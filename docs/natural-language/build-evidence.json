@@ -8,9 +8,9 @@
   "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
-    "pages": 27,
-    "bytes": 428938,
-    "sha256": "307d63ff00bb1609749589c5eeedf4e5a291aa68070c032d02d574294b567c32",
+    "pages": 33,
+    "bytes": 484618,
+    "sha256": "8e963b5ea7917eec459e58e336284d125397704c944928fb850d19bedd39bfe8",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -30,15 +30,26 @@
       "proof": 1,
       "proposition": 4
     },
-    "source_labels_reused": 26,
+    "source_labels_reused": 28,
     "original_notation_section_label_replaced_by_numbered_heading": true,
     "rendered_pages_for_detail_review": [
-      7,
-      16,
-      20,
-      24
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
-    "page_structure_review": "Default ctexbook blank verso behavior and table of contents checked."
+    "page_structure_review": "Chapter 5 and bibliography rendered and inspected. Prior chapter numbers and front matter layout retained.",
+    "section_5": {
+      "source_file": "sections/spaces.tex",
+      "source_and_target_blocks_including_headings": 23,
+      "unchanged_original_unnumbered_displays": 9,
+      "unchanged_original_numbered_displays": 1,
+      "equivariance_equation_number": 16,
+      "one_inline_moved_to_display": true
+    }
   },
   "not_checked": [
     "Complete manuscript translation",

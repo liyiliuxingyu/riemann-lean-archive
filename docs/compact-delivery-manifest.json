@@ -2,7 +2,7 @@
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
   "generated_at_utc": "2026-11-26T12:36:36.226681+00:00",
-  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the first Chinese natural-language manuscript batch and its editable sources.",
+  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 5 and its editable sources.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
     {
@@ -32,8 +32,8 @@
     {
       "path": "README.md",
       "bytes": 19834,
-      "sha256": "32f706ebf151dc683160c20d45718a8793727a86835fab24bc488921a80489bd",
-      "git_blob_sha1": "303aefc60227b97a44f779ebc4c58a9104411b06"
+      "sha256": "4eb97db66c563f02fe34f8dc2187b7e929d990ca1a484878c1a1b9eb8d9bfa66",
+      "git_blob_sha1": "8f20806a67a6fe27c5b48e0e02834373b9c8ae1c"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -289,9 +289,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 4585,
-      "sha256": "36df94601e3f24a032522f85a7d518edb7f3d32c7d0afd6a621ab466a42b7184",
-      "git_blob_sha1": "b19019e9396f07e2f86bbba54e1233f64a4e7f51"
+      "bytes": 4587,
+      "sha256": "3b07f6a30c3794073d0e5fb8839003037f8ae823837cee7f3b27048fdccf4145",
+      "git_blob_sha1": "15194c03e205527d19dea9da01880061e9c5a2ee"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -343,9 +343,9 @@
     },
     {
       "path": "docs/natural-language/GRH-natural-language-zh.pdf",
-      "bytes": 428938,
-      "sha256": "307d63ff00bb1609749589c5eeedf4e5a291aa68070c032d02d574294b567c32",
-      "git_blob_sha1": "ad6346de0c7df77ac723578024924f5814069cac"
+      "bytes": 484618,
+      "sha256": "8e963b5ea7917eec459e58e336284d125397704c944928fb850d19bedd39bfe8",
+      "git_blob_sha1": "1da838a52a823f3213aa97ea25d92e4b6bbb84bc"
     },
     {
       "path": "docs/natural-language/LICENSES/Apache-2.0.txt",
@@ -367,21 +367,27 @@
     },
     {
       "path": "docs/natural-language/PROGRESS.md",
-      "bytes": 2327,
-      "sha256": "c00cc8651bf2b080294c71146a1d7773ad408bbf8a6713363a7993011b536869",
-      "git_blob_sha1": "7e9f487105f4af522c99cbadab2b5c1964310d1d"
+      "bytes": 2280,
+      "sha256": "e8ec9303701e4c93003327b115a3d49ebc0dc3677a032b3719c39b2cc2eb0b66",
+      "git_blob_sha1": "d03e8bcdaa04f0a74dd87d3a026f6df55b86a8e0"
     },
     {
       "path": "docs/natural-language/README.md",
-      "bytes": 2420,
-      "sha256": "3950b4db3c3b2c34c05f9bdb4e995c6fa5984c5fd9238dff913d5f2237d86874",
-      "git_blob_sha1": "de9710f2b42a2dd8269c3b232cb5f1bbb2508ae5"
+      "bytes": 2524,
+      "sha256": "a77ac9dd5e4c8b88489401d165f19762510b2398ce09cbcf90b26cbebe156afb",
+      "git_blob_sha1": "bf8fca6b750b274275db0544056e8427d662c13f"
+    },
+    {
+      "path": "docs/natural-language/REVIEW-05.md",
+      "bytes": 2461,
+      "sha256": "aa81e98f9573f3396a3bf0e098ff756e605cd28adcdbf46468e1d059c010de49",
+      "git_blob_sha1": "28b1569cc17f1f1bad741e9583d63ff398e2c13e"
     },
     {
       "path": "docs/natural-language/build-evidence.json",
-      "bytes": 1817,
-      "sha256": "3755833604ac6a0aaa699b9d63dc5c6074ac397e09c6a11ee76dec23189656e3",
-      "git_blob_sha1": "e372c0ca74b6a8f1211c41e052bbe1b052b5d17e"
+      "bytes": 2197,
+      "sha256": "f08bf4ff29aeea5c836cf1dda40b358484275086b358cc11c51665eb65d5b685",
+      "git_blob_sha1": "31586885b99e691120d220d7f9416d2ea99204be"
     },
     {
       "path": "docs/natural-language/build.py",
@@ -391,9 +397,9 @@
     },
     {
       "path": "docs/natural-language/main.tex",
-      "bytes": 3735,
-      "sha256": "71e792246660a57dd92b96ef44b40995dca1a689a15f36b2978c501d86b2f1f8",
-      "git_blob_sha1": "3c7e4f66645add53eb634a83ff95726a628dd12b"
+      "bytes": 3976,
+      "sha256": "f1136bbc3fe27120e48ca2be286bdb44fe885eaf6e144c29a0a9d3336302f3ec",
+      "git_blob_sha1": "3b8913790abf5b90a0b36d4232bfe916a37d346d"
     },
     {
       "path": "docs/natural-language/sections/01-introduction.tex",
@@ -420,10 +426,16 @@
       "git_blob_sha1": "1e36376dd572ce286c9c6b30f1a8e75d31189221"
     },
     {
+      "path": "docs/natural-language/sections/05-spaces.tex",
+      "bytes": 16891,
+      "sha256": "ced6201606d08f32bd5e2740162e49a4dea7246fee2285663272a8fd32c068a7",
+      "git_blob_sha1": "5de0f59b55374b2131e020a48b67af00ff04cd7c"
+    },
+    {
       "path": "docs/natural-language/sources.json",
-      "bytes": 2376,
-      "sha256": "cea34df348596434449cecc33263a383db30ff0aa52d1417f83f7a09639eef51",
-      "git_blob_sha1": "54d6ca13b709ee1208d05726f019c7b9fbf21b27"
+      "bytes": 2627,
+      "sha256": "7e8fbf5f12681145291d57d41fc199da2cc5560398ece9f0bf5fcb24f07f8362",
+      "git_blob_sha1": "d2399716ee40b84a5ba983148d7026de0ddc3081"
     },
     {
       "path": "docs/release-expansion.json",

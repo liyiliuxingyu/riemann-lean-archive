@@ -20,7 +20,9 @@
       "README.md": "0671e73e721ec54e35b5163ce07fc347be9c9302630c60ad0a9a83bec14360f6",
       "LICENSE": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
       "LICENSES/Apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "LICENSES/NOTICE": "f63848ff13c38c00892104e521ba44005177631ffa4e20cd11ccab4d459c0478"
+      "LICENSES/NOTICE": "f63848ff13c38c00892104e521ba44005177631ffa4e20cd11ccab4d459c0478",
+      "sections/spaces.tex": "20ec081c5e36d868668277279c91a8e7d7ef77cd1c4cfc13273b26f2ca05c652",
+      "references.bib": "80c9b752e6e100a32fcd2fcfb94ca47d6456e1d5d1bd802e62dc44b818fa447f"
     },
     "license": "English exposition CC-BY-4.0, upstream Lean adapted material Apache-2.0"
   },
@@ -39,7 +41,7 @@
     "workflow_executed": false
   },
   "translation": {
-    "completed": "Abstract and sections 1–4 of the pinned English revision",
+    "completed": "Abstract and sections 1–5 of the pinned English revision",
     "source_pages_with_translated_content": [
       1,
       4,
@@ -54,11 +56,17 @@
       13,
       14,
       15,
-      16
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
     ],
-    "next_section": "5",
-    "next_file": "sections/spaces.tex",
-    "next_source_page": 16,
+    "next_section": "6",
+    "next_file": "sections/spanning.tex",
+    "next_source_page": 22,
     "full_translation": false,
     "new_lean_compile": false,
     "new_comparator_run": false,
