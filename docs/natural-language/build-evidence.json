@@ -1,6 +1,6 @@
 {
   "schema": "grh-nl-translation-build-v1",
-  "edition_date": "2026-12-01",
+  "edition_date": "2026-12-02",
   "document_class": "ctexbook (default options)",
   "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
   "driver": "Latexmk, John Collins, 11 Dec. 2024. Version 4.86",
@@ -8,9 +8,9 @@
   "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
-    "pages": 33,
-    "bytes": 484618,
-    "sha256": "8e963b5ea7917eec459e58e336284d125397704c944928fb850d19bedd39bfe8",
+    "pages": 43,
+    "bytes": 559245,
+    "sha256": "52083b78f475731b2a0ae35ea4016d40be4c61ea711d6a7c6ea23e86b4099831",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -30,18 +30,22 @@
       "proof": 1,
       "proposition": 4
     },
-    "source_labels_reused": 28,
+    "source_labels_reused": 38,
     "original_notation_section_label_replaced_by_numbered_heading": true,
     "rendered_pages_for_detail_review": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
     ],
-    "page_structure_review": "Chapter 5 and bibliography rendered and inspected. Prior chapter numbers and front matter layout retained.",
+    "page_structure_review": "Chapter 6, blank verso as required by default ctexbook and bibliography rendered and inspected. Prior chapter numbers and the front matter layout retained.",
     "section_5": {
       "source_file": "sections/spaces.tex",
       "source_and_target_blocks_including_headings": 23,
@@ -49,6 +53,25 @@
       "unchanged_original_numbered_displays": 1,
       "equivariance_equation_number": 16,
       "one_inline_moved_to_display": true
+    },
+    "section_6": {
+      "source_file": "sections/spanning.tex",
+      "source_and_target_blocks_including_headings": 31,
+      "matching_display_blocks": 23,
+      "inline_expressions_retained_by_block": true,
+      "labels": 10,
+      "reference_occurrences": 33,
+      "citation_occurrences": 4,
+      "numbered_equations": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
     }
   },
   "not_checked": [
