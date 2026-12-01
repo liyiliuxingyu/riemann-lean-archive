@@ -1,0 +1,314 @@
+\chapter{四个命题及其应用}\label{sec:assembly}
+
+以下存在性和比较命题共同约束上一章的数据。特别是，上界和下界使用
+存在性命题中的\emph{同一套映射和整模}。
+
+\begin{proposition}[比较数据的存在性]\label{prop:data}
+固定上述 \(q_0,d\) 和 \(0<\varepsilon<1/100\)。对每个充分大的
+实数 \(x\)，构造得到满足 \eqref{eq:scales} 的数据，并且
+\begin{equation}\label{eq:scales-exact}
+ \log b=x^\varepsilon,\qquad
+ \log x_1=x^{\varepsilon/6},\qquad |A|\le |B|\log b .
+\end{equation}
+上述秩、层级、扭曲映射族和实数属于同一个数据组，
+且 \((10^6\log x)^2\le\log x_1\)。其目标维数为正，共同主项满足
+\begin{equation}\label{eq:crude-main}
+ |H|+m|\mathcal R|\le b^2x^{99}.
+\end{equation}
+\end{proposition}
+
+\begin{proposition}[短提升族]\label{prop:short}
+对命题 \ref{prop:data} 中的数据，\(W\) 中存在独立元组
+\(y_1,\ldots,y_n\)，指数至多为 \(\delta\)，且
+\begin{align}
+ n&\ge(1-4/b^2)D,&
+ \delta&\le5D\log(1+b^2)\B,\label{eq:short-index}\\
+ \volG_\sigma(y)&\le\exp\{n(H-m\mathcal R+\Bcov)\}
+  &&(\sigma\in\operatorname{Aut}(\C)).\label{eq:short-vol}
+\end{align}
+\end{proposition}
+
+\begin{proposition}[余体积下界]\label{prop:long}
+在同一数据组中，令 \(y_1,\ldots,y_n\) 在 \(W\) 中独立，
+\(n\ge(1-4/b^2)D\)，指数至多为 \(\delta\)。
+若对每个 \(\sigma\) 有 \(\volG_\sigma(y)\le e^{V_{\mathrm{up}}}\)，
+则
+\begin{equation}\label{eq:long}
+ D(H-3\Bcov)\le V_{\mathrm{up}}+2\delta .
+\end{equation}
+\end{proposition}
+
+\begin{proposition}[单侧零点判据]\label{prop:zeros}
+设 \(8\mid q_0\)，\(a_0\) 是模 \(q_0\) 的单位类且
+\(a_0\equiv7\bmod8\)，并设 \(\beta>1/2\)。
+假设对每个素数 \(d\equiv a_0\bmod q_0\)，当实数 \(x\) 充分大时均有
+\(R_{q_0}(x)\le x^{\beta-1}\)，其中阈值可依赖 \(d\)。
+则每个 \(\psi\bmod q_0\) 以及每个满足 \(\Re\rho>\beta\) 的
+\(\rho\)，都有 \(\Lnat(\rho,\psi)\ne0\)。
+\end{proposition}
+
+\section{选择分歧素数}
+
+短向量族在 \(A\) 的每个处都使用惩罚项 \(a\log N\)。定义
+\[
+ H_{\mathrm{row}}=H+m\sum_{\tau\in A}(J(a)-P(a,\tau))-|A|a\log N.
+\]
+这就是第 \ref{sec:archimedean-size} 节的 \(H_N\)。其中用
+\(\log N\ge\lambda\) 以及 \(\lambda\) 中的
+\(-\tfrac{15}{2}\log b\)，可知 \(H_{\mathrm{row}}\le H-m\mathcal R+\B\)。
+同节还证明 \(|H|+m|\mathcal R|=o(b^2)\)，得到
+\eqref{eq:crude-main}。又由 \(a\ge xb\)，当 \(x\) 充分大时
+\(b\le\Bcov\)。
+
+\section{共同主项相消}
+
+取命题 \ref{prop:short} 的元组，置 \(h=H-m\mathcal R+\Bcov\)。
+在命题 \ref{prop:long} 中取 \(V_{\mathrm{up}}=nh\)。
+由独立性得 \(n\le D\)，由 \eqref{eq:crude-main} 得
+\(-h\le b^2x^{99}\)。所以即使 \(h\) 为负，也有
+\[
+ nh=Dh+(D-n)(-h)\le Dh+4Dx^{99}.
+\]
+结合指数界得到
+\begin{align*}
+ D(H-3\Bcov)
+ &\le D(H-m\mathcal R+\Bcov)\\
+ &\quad+4Dx^{99}+10D\log(1+b^2)\B .
+\end{align*}
+因 \(D>0\)，除以 \(D\) 并相消 \(H\)，可知在
+\eqref{eq:scales-exact} 的尺度下，对充分大的 \(x\) 有
+\begin{equation}\label{eq:star-reduction}
+\begin{split}
+ m\mathcal R
+ &\le4\Bcov+4x^{99}+10\log(1+b^2)\B\\
+ &\le fa(\log b)^5.
+\end{split}
+\end{equation}
+验证末一不等式时，以 \(\Bcov\) 为除数。
+因 \(a\ge x\exp(x^\varepsilon)\) 且 \(f\ge1\)，
+\(x^{99}/\Bcov\to0\)。又
+\(\log(1+b^2)/\log b\to2\)。相除后的表达式有界，故最终不超过
+\(\log b\)。计算未使用 \(\mathcal R\) 或 \(H\) 的符号。
+
+该短向量族只使用一个在所有处相同的有理数缩放。
+原文第 6 节的秩估计用于未缩放的像，原文第 8 节的整除性估计
+用于缩放后的像。原文第 11 节从有限处分母界及 theta 比较导出
+下界，其中两个整测试在同一个 Gram 配对的两个参数中，各对原
+元组计入一次指数损失。
+
+\section{第二尺度的估计}
+
+余项 \(R_q\) 的归一化在这里很重要。置
+\(E_q(t)=\sum_{n\le t}\lambda_q(n)-t/\varphi(q)\)。
+固定 \(q,d\)。对任意 \(J>0\)，算术级数素数定理给出
+\begin{equation}\label{eq:pnt-error}
+ E_q(t)=O_{q,d,J}\!\bigl(t(\log t)^{-J}\bigr)\quad(t\to\infty).
+\end{equation}
+事实上，对固定的模 \(qd\) 的单位类应用 Siegel--Walfisz 定理
+\cite[推论 11.19]{MV}。模 \(q\) 只取 \(1\) 类。模 \(d\) 的单位
+类上，权重 \(1-(a/d)\) 的和是 \(d-1\)，由中国剩余定理可得
+主项 \(t/\varphi(q)\)。底数为 \(d\) 的素数幂贡献 \(O(\log t)\)。
+底数为整除 \(q\) 的素数的素数幂不在模 \(q\) 的 \(1\) 类中。
+当 \(q=1\) 时，同样只使用模 \(d\) 的类。
+
+利用 \(\int_n^y t^{-2}\,dt=1/n-1/y\) 逐项积分，得
+\[
+ R_q(y)=\int_1^y E_q(t)\,\frac{dt}{t^2}-c_q .
+\]
+当 \(\Re s>1\) 时，特征正交性与 Euler 乘积给出
+\[
+ G_q(s)=\sum_{n\ge1}\lambda_q(n)n^{-s}
+       -\frac{s}{\varphi(q)(s-1)}
+       =s\int_1^\infty E_q(t)t^{-s-1}\,dt .
+\]
+减项来自唯一的主特征。每个 \(\psi\bmod q\) 的
+\(\psi\chi_d\) 都是非主特征。当实数 \(s\downarrow1\) 时，
+取 \(J>1\)，由 \eqref{eq:pnt-error} 得到可积控制函数。
+所以 \(G_q(1)=\int_1^\infty E_q(t)t^{-2}\,dt\) 为实数，等于 \(c_q\)。
+对 \(B_0'>0\) 取 \(J=B_0'+1\)，得到
+\begin{equation}\label{eq:pnt-smoothed}
+ |R_q(y)|=\left|\int_y^\infty E_q(t)\,\frac{dt}{t^2}\right|
+  =O_{q,d,B_0'}\bigl((\log y)^{-B_0'}\bigr)\quad(y\to\infty).
+\end{equation}
+
+在 \eqref{eq:distribution} 中解出 \(R_{q_0}(x)\)。
+使用 \eqref{eq:star-reduction}、\(f=\varphi(q_0)|A|\) 和命题
+\ref{prop:data} 中同一个 \(x_1\)，有
+\begin{align*}
+ R_{q_0}(x)
+ &\le \frac{\varphi(q_0)(\log b)^6}{m}
+       +|R_{q_0}(x_1)|+(\log b)|R_1(x_1)|\\
+ &\le \varphi(q_0)x^{-1/2+6\varepsilon}
+       +O_{q_0,d,\varepsilon}(x^{-2}).
+\end{align*}
+末行在 \eqref{eq:pnt-smoothed} 中选
+\(B_0'\varepsilon/6\ge3\)。由于 \(\log x_1=x^{\varepsilon/6}\)、
+\(\log b=x^\varepsilon\)，两个余项在乘 \(\log b\) 之前均为
+\(O(x^{-3})\)。此界对所需剩余类中的每个固定 \(d\) 和所有充分大的
+实数 \(x\) 成立，并不要求关于 \(d\) 一致。
+
+\section{推广到所有特征}
+
+令 \(\chi\) 为模 \(q\ge1\) 的特征，令 \(q_0=18480q\)。
+取由 \(\chi\) 诱导的模 \(q_0\) 特征 \(\psi\)。其 Euler 乘积
+相差 \(p\mid q_0,\ p\nmid q\) 的因子 \(1-\chi(p)p^{-s}\)。
+在 \(\Re s>0\) 中 \(|\chi(p)p^{-s}|<1\)，因此这些因子都非零。
+乘积关系由 \(\Re s>1\) 亚纯延拓过去。
+
+若 \(\Re\rho>1/2\)，选择
+\[
+ 1/2<\beta<\min\{1,\Re\rho\},\qquad
+ 0<\varepsilon<\min\{1/100,(\beta-1/2)/6\}.
+\]
+第二尺度的界给出，对每个素数 \(d\equiv q_0/2-1\bmod q_0\)，
+最终都有 \(R_{q_0}(x)\le x^{\beta-1}\)。对该剩余类应用命题
+\ref{prop:zeros}，即排除 \(\Lnat(s,\psi)\) 在 \(\rho\) 处的零点。
+若 \(\rho=1\) 且原特征是主特征，\(L\) 在此是命题排除的极点。
+其余上述点由 Euler 因子的比较可知 \(L(\rho,\chi)\ne0\)。
+
+若 \(\chi\) 为导子 \(q'\) 的本原特征，在 \(0<\Re s<1\) 中，
+完备函数为
+\[
+ (q'/\pi)^{(s+a_\chi)/2}
+   \Gamma((s+a_\chi)/2)L(s,\chi),
+ \qquad (-1)^{a_\chi}=\chi(-1),\quad a_\chi\in\{0,1\}.
+\]
+它在此带内与 \(L\) 有同样的零点。函数方程把 \(\rho\) 处的零点
+反射到 \(\bar\chi\) 的完备函数在 \(1-\rho\) 处的零点。
+反射关系也适用于导子 \(1\) 的平凡本原特征，完备 zeta 的极点不在
+开带中。由右半平面非零性，开带中 \(\Re s<1/2\) 的零点亦被排除。
+非本原特征与其本原诱导源之间的 Euler 因子在整个开带内也非零。
+于是从四个命题得出定理 \ref{thm:grh}。
+
+\section{单侧判据的证明}\label{sec:zero-proof}
+
+当 \(\beta\ge1\) 时，结论由 \(\Re s>1\) 的收敛 Euler 乘积
+立即得到。以下设 \(\beta<1\)。
+
+二次扭曲用于分离对数导数和的极点。先证明所需的扭曲非零性。
+固定模 \(q\)、实数 \(T_0\ge0\) 和 \(1/2<\beta<1\)。
+在指定的、由 \(d\equiv7\bmod8\) 的素数组成的模 \(q\) 单位类中，
+存在一个素数 \(d\)，使得所有 \(\psi\bmod q\) 的
+\(L(s,\psi\chi_d)\) 在
+\[
+ \Re s\ge\beta,\qquad |\Im s|\le T_0
+\]
+内都非零。这里考虑应用中 \(8\mid q\) 的单位类。
+
+证明时，令 \(\psi_0\) 为给定 \(\psi\) 的本原诱导源。
+\(\psi_0\) 与 \(\chi_d\) 的导子互素，所以它们的乘积是本原特征。
+\(\psi\chi_d\) 的额外 Euler 因子在 \(\Re s>0\) 无零点。
+只需控制有限多个 \(\psi_0\) 各自的本原扭曲的例外素数。
+
+对 \(j\in\{0,1\}\) 定义 \(g_j(u)=u^j e^{-\pi u^2}\)。
+对绝对值不超过 \(1\) 的数列 \(c\)，定义
+\[
+ \theta_{d,c}(t)=\sum_{n\ge1}c(n)
+   \left(\frac{-d}{n_{\mathrm{odd}}}\right)g_j(nt),
+\]
+其中 \(n_{\mathrm{odd}}\) 是 \(n\) 的奇数部分，符号为 Jacobi 符号。
+当 \(d\) 是所选类的素数时，二次互反律及 \((2/d)=1\) 表明该符号
+等于 \(\chi_d(n)\)。令 \(T\ge1\)、\(X\le T^2\)、\(\eta>0\)。
+对 \(t\ge T^{-1}\)，展开平方得到
+\begin{equation}\label{eq:theta-mean}
+ \sum_{1\le d\le X}|\theta_{d,c}(t)|^2\ll_\eta T^2t^{-1-2\eta}.
+\end{equation}
+若 \(nm\) 或 \(2nm\) 是平方，内层 \(d\) 的和以 \(T^2\) 为界，
+并用 \(g_j(u)\ll_\eta u^{-1/2-\eta}\)。
+当 \(nm\) 为平方时，写 \(n=av^2,\ m=aw^2\)，其中 \(a\) 为共同的
+无平方因子部分。对 \(a,v,w\) 的级数收敛。
+当 \(2nm\) 为平方时，将同样的论证用于 \(2n,m\)，只增加一个常数。
+其余情况下，对 \(d\) 求和的特征是模 \(nm\) 奇数部分的非主特征。
+Pólya--Vinogradov 不等式对这里的非本原特征也给出
+\(O(\sqrt{nm}\log(2nm))\) 的界 \cite[定理 9.18]{MV}。
+使用 \(g_j(u)\ll_\eta u^{-3/2-\eta}\)，再用
+\(\sum_{n,m}(nm)^{-1-\eta}\log(2nm)<\infty\)，得到
+\(O_\eta(t^{-3-2\eta})\)，由 \(t\ge1/T\) 知不超过
+\eqref{eq:theta-mean} 的右侧量级。
+
+将 \eqref{eq:theta-mean} 的 Cauchy--Schwarz 界对
+\(dt/\sqrt t\) 积分，得到
+\[
+ \sum_{1\le d\le X}\int_{1/T}^\infty|\theta_{d,c}(t)|
+               \,\frac{dt}{\sqrt t}\ll_\eta T^{2+\eta}.
+\]
+取 \(T=(qX)^{1/2}\)，分别用 \(c=\psi_0\) 和 \(c=\mu\psi_0\)，
+其中 \(\mu\) 是 Möbius 函数。\(j\) 取 \(\psi_0\chi_d\) 的奇偶性，
+在指定的这类 \(d\) 中固定。除了至多
+\(O_{q,\eta}(X^{1-\eta/2})\) 个素数外，对
+\(\chi=\psi_0\chi_d\)，两个积分之和不超过 \(T^{2\eta}\)。
+这是用总和界除以 \(T^{2\eta}\) 得到的例外数上界。
+
+对具有上述奇偶性、导子 \(Q\le T^2\) 的本原非主特征 \(\chi\)，写
+\(\theta_\chi(t)=\sum_{n\ge1}\chi(n)g_j(nt)\)。
+由 Poisson 求和得到的 theta 变换给出
+\[
+ |\theta_\chi(t)|
+   =(\sqrt Q\,t)^{-1}|\theta_{\bar\chi}(1/(Qt))|.
+\]
+因 \(Q\le T^2\) 且 \(|\theta_{\bar\chi}|=|\theta_\chi|\)，
+从 \(0\) 到 \(1/T\) 的 \(|\theta_\chi(t)|\,dt/\sqrt t\)
+的积分，不大于从 \(1/T\) 到无穷的积分。换元
+\(u=1/(Qt)\) 后，下限为 \(T/Q\ge1/T\)，权重仍为 \(du/\sqrt u\)。
+
+定义 \(G_j(s)=\tfrac12\pi^{-(s+j)/2}\Gamma((s+j)/2)\)。
+\(\theta_\chi\) 对 \(t^{s-1}dt\) 的 Mellin 变换是
+\(G_j(s)L(s,\chi)\)，先在绝对收敛域逐项计算，再用 theta
+变换延拓。置 \(M_{\mu\chi}(s)=\int_{1/T}^\infty
+t^{s-1}\theta_{\mu\chi}(t)\,dt\)。
+在 \(1/2\le\Re s\le2\) 中考虑
+\[
+ F(s)=G_j(s)^2-G_j(s)L(s,\chi)M_{\mu\chi}(s).
+\]
+由积分表达式，\(F\) 在带内有界，在左边界由上述两个尾积分界
+得 \(O(T^{4\eta})\)。在右边界，\(L(s,\chi)^{-1}\) 的
+Euler 乘积表明该差等于 \(G_j(s)L(s,\chi)\) 乘
+\(\theta_{\mu\chi}\) 从 \(0\) 到 \(1/T\) 的 Mellin 积分。
+对 \(0<t\le1\)，有 \(\sum_n|g_j(nt)|\ll t^{-1}\)，故右边界
+为 \(O(T^{-1})\)。三线定理给出当
+\(\Re s\ge1/2+9\eta\) 且仍在带内时，\(F(s)=O(T^{-2\eta})\)。
+因为三线插值在 \(\Re s=1/2+9\eta\) 的右端权重为 \(6\eta\)，
+相应指数不大于 \(4\eta(1-6\eta)-6\eta\le-2\eta\)。
+
+在 \(L(s,\chi)\) 的零点处，\(F(s)=G_j(s)^2\)。
+在 \(1/2\le\Re s\le1,\ |\Im s|\le T_0\) 上，\(G_j(s)^2\)
+的绝对值有正下界。故当 \(T\) 充分大时，对非例外素数排除上述区域
+内且满足 \(\Re s\ge1/2+9\eta\) 的零点。取
+\(0<9\eta<\beta-1/2\)。指定级数中的素数定理给出
+\(\gg_q X/\log X\) 个合格素数，多于有限多个诱导源对应例外集合的并。
+这证明了要求的扭曲非零性。
+
+现在假定某个 \(\Lnat(s,\psi)\) 有满足 \(\Re\rho>\beta\) 的零点
+\(\rho\)。取 \(q=q_0\)、\(T_0=|\Im\rho|\)，按上段选 \(d\)。
+\(G_q,R_q\) 的定义适用于每一对这样的互素 \(q,d\)。
+当 \(\Re s>1\) 时，对素数幂及对数项积分得
+\[
+ I(s)=\int_1^\infty R_q(x)x^{-s}\,dx
+     =\frac{G_q(s)/s-c_q}{s-1}.
+\]
+右侧在 \(\Re s>0\) 亚纯，在 \(1\) 正则，因为 \(G_q(1)=c_q\)。
+离开 \(1\)，可能的极点为单极点，留数为
+\[
+ \frac{\displaystyle\sum_{\psi\bmod q}
+       \left[\ord_z\Lnat(s,\psi)-\ord_z\Lnat(s,\psi\chi_d)\right]}
+ {\varphi(q)z(1-z)} .
+\]
+\(\ord_z\) 表示 \(s=z\) 处的阶。对实点 \(z\in(\beta,1)\)，
+按 \(d\) 的选取，分子非负。
+
+按命题 \ref{prop:zeros} 的假设，
+\(A(x)=x^{\beta-1}-R_q(x)\) 最终非负。其 Mellin 变换为
+\[
+ \int_1^\infty A(x)x^{-s}\,dx=\frac1{s-\beta}-I(s).
+\]
+若收敛横坐标为实点 \(z>\beta\)，由 Landau 引理
+\cite[引理 15.1]{MV}，变换在那里必有奇点。在实轴的 \(1\) 点
+及其右侧无奇点。若在 \(z\in(\beta,1)\) 有实极点，则上述留数公式
+意味着这个变换的留数为负。从右侧逼近时，变换将趋于负无穷。
+但最终非负的部分给出的积分非负，有限初始区间的贡献有界。
+矛盾。故该变换在 \(\Re s>\beta\) 全纯。
+
+在 \(\rho\) 处，所有扭曲项的阶均为零，未扭曲项的阶之和为正。
+由于 \(\rho\ne1\)，留数公式给出 \(I(s)\) 在 \(\rho\) 处有
+真正的极点，且 \(1/(s-\beta)\) 在那里正则。这与全纯性矛盾，
+证明了命题 \ref{prop:zeros}。

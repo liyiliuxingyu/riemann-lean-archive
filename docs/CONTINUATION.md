@@ -46,6 +46,8 @@ python3 tools/verify_compact_delivery.py
 
 ## 下一步起点
 
+- **337 页英文手稿的中文译写：** 已完成摘要及第 1–4 节，从[项目入口](natural-language/README.md)进入。下一步从英文修订稿第 16 页、第 5 节 `sections/spaces.tex` 开始；[进度表](natural-language/PROGRESS.md)记录未译入各节及附录。自然语言审阅和 Lean 形式检查仍分开记账。
+
 - **继续精简 Lean：**从 `src/Main.lean` 的五个出口及 `src/New/Main.lean` 开始，按中文导航追溯共享输入。全部 794 个模块在导入闭包内，不能仅凭文件名或文本搜索没有引用就删除。一次修改一处，保留命题和假设，随后重建受影响模块并完成最终接口/公理验收。
 - **独立验证：**以固定版本和五个根声明为对象运行 Comparator 或独立内核，保存实际命令、版本、日志及未通过事项。原始 `Challenge.lean` 的五个 `sorry` 属于比较器题面，排除在生产 Main 导入闭包中。
 - **中文数学稿：**从 `project/proof_process/` 的阶段说明与 `project/chapters/` 已标明的待展开处继续；本轮没有新增页码进度，不应伪造“下一页已完成”。使用原 `ctexbook` 工程，并同步区分原始与紧凑论证的来源。

@@ -131,6 +131,8 @@ python3 tools/extract_one_module.py --bundle lean/RH_AllSources.lean --index lea
 
 ## 中文数学稿及其边界
 
+**2026-12-01 新增**：[337 页英文修订稿的中文第 1–4 节](docs/natural-language/README.md)，含默认 `ctexbook` PDF、可编辑源码、英文节号与 Lean 声明对照、分节续作状态。它从英文稿的同族余体积比较出发，单列固定模数素数定理与紧凑 Lean 窗口法的差异。原 31 页中文稿仍独立保存。
+
 `黎曼猜想_人类可读证明主线.pdf` 为 31 页中文稿，源文件采用 `ctexbook` 的默认正文字号和默认中文 Fandol 字体；目录采用正常字号，图形由 TikZ 生成。随包保存可编辑 TeX、分章、CTeX/xeCJK/zhnumber 资源、Fandol 字体及其许可证。
 
 稿件展开了由明确引用的“算术窗口”结论推出 RH 的解析论证，并进一步解释非负部分和、若干量词顺序、窗口缩放、截断余量、有限特征正交及统一阈值等步骤。自守与 Galois 表示构造、模性长度窗口、几何宿主内部构造，以及部分尺度和厚薄区域估计仍依赖上游结果，尚未全部转写为独立的纸面证明。

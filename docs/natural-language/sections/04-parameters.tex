@@ -1,0 +1,171 @@
+\chapter{选择比较数据}\label{sec:parameter-choice}
+
+固定命题 \ref{prop:data} 中的 \(q_0,d,\varepsilon\)。
+本章关于 \(x\) 的阈值均可依赖这三者。置
+\(\log b=x^\varepsilon,\ \log x_1=x^{\varepsilon/6}\)。
+取 \(m,r\) 分别为不小于 \(x^{1/2},x^5\) 的最小的 \(2,3\) 的幂。
+对充分大的 \(x\)，这些选择满足 \eqref{eq:scales}、
+\((10^6\log x)^2\le\log x_1\) 和
+\(6\log\log x_1=\log\log b\)，最后这个量超过任意仅依赖于
+\(q_0,d\) 的常数。置 \(s=22\log_2m,\ c=\lfloor\log_3s\rfloor+5\)，则
+\[
+ s\le32\log x,\qquad x^{11}\le2^s\le 2^{22}x^{11},\qquad
+ |A|=2^s3^c\le243s\,2^s.
+\]
+\(|A|\) 的公式是两个 Euler 函数值之商，用到 \(2,3\mid q_0\)。
+
+\section{阶数较大的处所组成的集合}
+
+记 \(\phi\colon(\Z/N_1\Z)^\times\to(\Z/2^s\Z)^\times\) 为约化。
+在模 \(q_03^c\) 的 \(-1\) 类中选 \(B\)，使得
+\(|B|\ge|A|/\log b\)，且对 \(\sigma,\tau,\rho\in B\) 和
+\(0<i<j\le324s\)，满足
+\begin{equation}\label{eq:three-place}
+ \phi(\tau/\sigma)^j=\phi(\rho/\sigma)^i
+ \quad\Longrightarrow\quad\phi(\tau/\sigma)=1.
+\end{equation}
+置 \(u=1+q_03^c\)，它模 \(N_1\) 为单位。设 \(v=v_2(q_0)\)，
+则 \(v\ge2\)，而 \(v_2(u^{2^h}-1)=v+h\) 对 \(h\ge0\) 成立。
+每次平方时因子 \(u^{2^h}+1\) 的赋值都是 \(1\)。
+因 \(\phi(u)\) 的阶是 \(2\) 的幂，\(x\) 充分大时该阶为 \(2^{s-v}\)。
+
+选整数 \(n>264/\varepsilon\)，置 \(J_0=324s\)，令 \(M\) 为满足
+\(M^n\le 2^s/\log x_1\) 的最大 \(2\) 的幂。\(x\) 充分大时
+\(M\ge2\)，且
+\[
+ \frac{2^s}{2^n\log x_1}<M^n\le\frac{2^s}{\log x_1},
+ \qquad (J_0M)^n\le2^{s-v}.
+\]
+后式来自 \(2^vJ_0^n/\log x_1\to0\)。在 \(M^n\) 个 \(n\) 位
+数码向量（每位取 \(0,\dots,M-1\)）中，平方范数只取从 \(0\)
+到 \(n(M-1)^2\) 的整数值，故可选成含至少 \(M^n/(nM^2)\) 个
+同平方范数向量的集合 \(\mathcal S\)。给 \(a\in\mathcal S\)
+对应类 \(-u^{[a]}\)，其中 \([a]=\sum_{h=0}^{n-1}a_h(J_0M)^h\)。
+令 \(B\) 由这些类组成。各指数小于 \(\phi(u)\) 的阶，故类互异且
+\(\phi\) 在 \(B\) 上单射。
+
+取三个向量 \(a,b',c'\in\mathcal S\)。\eqref{eq:three-place}
+的前提给出
+\(j[b']\equiv i[c']+(j-i)[a]\pmod{2^{s-v}}\)。
+两端都小于 \((J_0M)^n\)，每位数码均小于 \(J_0M\)，所以没有进位。
+逐位比较得 \(b'=(i/j)c'+(1-i/j)a\)。
+平方范数的严格凸性给出 \(a=b'=c'\)。最后，
+\[
+ |B|\ge\frac{M^n}{nM^2}
+    >\frac{2^s}{2^n n\,x^{\varepsilon/6}(2^{22}x^{11})^{2/n}} .
+\]
+指数 \(\varepsilon/6+22/n<\varepsilon/4\)。
+与 \(|A|\le243s\,2^s\) 比较，可知充分大时有要求的基数界。
+
+\paragraph{阅读补注}
+同一个球面上，若两点不同，其线段内部的平方范数严格变小。
+选较大的进位基数 \(J_0M\)，就能把模运算还原为向量的凸组合，
+再用这个几何事实排除非平凡的三点关系。
+
+\section{标记素数与层级}
+
+设 \(M_\omega=(q_0d)^{s+6},\ Q=M_\omega^2\)。
+因 \(2,3\mid q_0\) 且 \(c\le s+5\)，有 \(N_1d\mid M_\omega\)。
+当 \(x\) 充分大时，每个 \(U\ge10\log b\) 的区间
+\((e^U,e^{U+1}]\) 含一个模 \(Q\) 同余于 \(1\) 的素数。
+事实上 \(Q=x^{O_{q_0,d}(1)}\)，可固定 \(A_0\) 使在这个范围
+\(Q\le U^{A_0}\)。相减两个 Siegel--Walfisz 估计
+\cite[推论 11.19]{MV}，得到区间中的加权素数幂和为
+\[
+ \frac{(e-1)e^U}{\varphi(Q)}
+      +O_{A_0}(e^Ue^{-c_0\sqrt U}),\qquad c_0>0.
+\]
+对每个幂次分别计数可能的底数，得到幂次至少为 \(2\) 的总权重为
+\[
+ O\bigl(e^{(U+1)/2}(1+U)^2\bigr).
+\]
+两项误差在 \(U\ge10\log b\) 上一致为 \(o(e^U/\varphi(Q))\)。
+
+在对数尺度上取左端点 \(10\log b+2i\) 的互不相交区间，
+其中 \(0\le i\le|\operatorname{Cl}(K)|\)，每区间选一个上述素数。
+充分大时，这些素数均在 \([b^{10},b^{11}]\) 内。
+它们在 \(E\) 中完全分裂，因为 \(E\subset\Q(\zeta_{N_1d})\)
+且它们模 \(N_1d\) 同余于 \(1\)。域的包含关系可由二次 Gauss
+和 \(\tau=\sum_{a\bmod d}\chi_d(a)\zeta_d^a\) 看出。
+有 \(\bar\tau=-\tau\) 及 \(|\tau|^2=d\)，前式将 \(a\) 换成
+\(-a\)，后式按两个非零剩余的比求和。
+
+在每个素数上方取 \(K\) 的一个素理想。理想类数加一的选取保证
+其中两个理想 \(\mathfrak p_0,\mathfrak p_1\) 有相同理想类，
+设分别在 \(g_0,g_1\) 上方。从而
+\(\mathfrak p_0\overline{\mathfrak p_1}=(\pi_g)\)，其中
+\(\pi_g\in\OO_K\)，且 \(\pi_g\overline{\pi_g}=g_0g_1\)。
+\(E\) 中整除 \(\overline{\pi_g}\) 且在 \(g_i\) 上方的素理想，
+在每个共轭对中选了一个。每个 \(i\) 有 \(f\) 个这样的素理想，
+剩余域大小为 \(g_i\)。
+
+\(\Q(\zeta_{N_1d})\) 的根判别式至多为 \(N_1d\)。
+在本原单位根处对 \(T^{N_1d}-1\) 的分圆因式分解求导，
+可见 \(\Phi_{N_1d}'(\zeta_{N_1d})\) 在分圆整环中整除 \(N_1d\)。
+取范数以界定该整环的判别式。判别式的塔公式给出
+\(\log\operatorname{rd}_E=O_{q_0,d}(\log x)\)。
+因为 \(a=xb+O(N_1)\) 且 \(\log x_1=o(\log b)\)，
+\(\log w(\sigma)=(1+o(1))\log b\) 对 \(\sigma\) 一致成立。
+又有
+\[
+ (20-o(1))\log b\le G\le(22+o(1))\log b.
+\]
+充分大时 \(m\log b\le\lambda\le29m\log b\)。
+由上述素数估计选 \(N\equiv1\bmod Q\)，且
+\(\lambda<\log N\le\lambda+1\)，因而
+\[
+ \lambda\le\log N\le\lambda+\sqrt{\log b},\qquad
+ \log N\le30m\log b .
+\]
+此素数异于 \(g_0,g_1\)。因 \(N\equiv1\bmod4\)，它是两个整数
+平方之和。可在 \(\Z[\sqrt{-1}]\) 内对 \(N\) 与 \(u+\sqrt{-1}\)
+取最大公因子，其中 \(u^2\equiv-1\bmod N\)。
+于是可选 \(\pi_N\in\OO_E\) 使 \(\pi_N\overline{\pi_N}=N\)。
+在 \(E\) 的每个 \(N\) 上方素位，两个因子的赋值分别为 \(1,0\)，
+赋值在 \(N\) 上归一为 \(1\)。
+
+\section{所选层级上的无穷处大小}\label{sec:archimedean-size}
+
+初等界给出 \(f=O_{q_0}(x^{12})\)，且充分大时
+\(a\le2xb,\ w_0(\sigma)\le2b\)。当 \(0<u\le a\) 时，
+\[
+ 0\le P(u,\tau)\le2u\sum_{n\le a}\frac{\Lambda(n)}n
+                   \le2u\log a(1+\log a).
+\]
+因 \(\log(\Omega/g)=O_{q_0,d}(\log b)\)，有
+\(|J(w_0(\sigma))|=O_{q_0,d}(b\log b)\)。特别地，
+\[
+ |H|=O_{q_0,d}(mkfb(\log b)^2),\qquad
+ m|\mathcal R|=O_{q_0,d}(mfa(\log b)^2).
+\]
+两者之和为 \(o(b^2)\)，因为 \(m,k,f,\log b\) 均被 \(x\) 的幂
+控制，而 \(b=\exp(x^\varepsilon)\)。
+
+高阶导数数据的无穷处大小与层级收益合并为
+\[
+ H_N=H+m\sum_{\tau\in A}(J(a)-P(a,\tau))-|A|a\log N .
+\]
+在 \eqref{eq:mean} 中利用 zeta 在 \(1\) 处的 Laurent 展开，得
+\[
+ c_1=-1-\gamma+\frac{L'(1,\chi_d)}{L(1,\chi_d)}
+    =-1-\log(\Omega\operatorname{rd}_E/(2\pi)).
+\]
+因此
+\[
+ J(a)-P_*=\log(a!)-a\log a+a(1+\overline w+G).
+\]
+由凹性，\(\log(a!)-\tfrac12\log a\le\int_1^a\log t\,dt\)。
+再利用 \(\log N\ge\lambda\)，有
+\begin{align*}
+ H_N&\le H-m\mathcal R+
+    |A|\left(m(1+\tfrac12\log a)+a(G+\tfrac{15}{2}\log b)\right)\\
+ &\le H-m\mathcal R+\B .
+\end{align*}
+最后一步中，第一行的附加项为 \(O_{q_0,d}(fa\log b)\)，
+而 \(\B=fa(\log b)^3\)。
+
+\paragraph{本批终点}
+到此译完原文第 4 节。下一节为原文第 5 节
+\emph{Hermitian spaces and levels}，从第 16 页开始。
+第 4 节完成了参数和层级估计，短提升族、余体积下界及比较数据的
+自守部分还须继续翻译、核对。
