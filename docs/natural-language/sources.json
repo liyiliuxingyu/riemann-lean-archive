@@ -1,0 +1,67 @@
+{
+  "schema": "grh-nl-translation-sources-v1",
+  "upstream": {
+    "repository": "https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis",
+    "commit": "6aef966fdad559c5bc53141cf3820cbfb8985e44",
+    "edition_date": "2026-11-30",
+    "english_pdf_pages": 337,
+    "credits": {
+      "proof": [
+        "Levent Alpöge",
+        "Claude"
+      ],
+      "english_exposition": "Kaiwen Jin"
+    },
+    "files": {
+      "proof-of-GRH.pdf": "990325b2b638b16486ab90814d2bb885b9859b95ac06d700f97f3268d29320fa",
+      "main.tex": "ffcb6a9c31234523ce3ba986ccba89a66cee03c475046edba815b581b6ed19c5",
+      "sections/opening.tex": "1da5e276e571378b53c75e7c33b92d21fb936efc3a1d203447b202b316e30638",
+      "sections/parameters.tex": "8f433087aaa7cb1227d186fa8c534c455f1d7b2f796a234fb00d371566b3e9c6",
+      "README.md": "0671e73e721ec54e35b5163ce07fc347be9c9302630c60ad0a9a83bec14360f6",
+      "LICENSE": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "LICENSES/Apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "LICENSES/NOTICE": "f63848ff13c38c00892104e521ba44005177631ffa4e20cd11ccab4d459c0478"
+    },
+    "license": "English exposition CC-BY-4.0, upstream Lean adapted material Apache-2.0"
+  },
+  "reference_formalization": {
+    "repository": "https://github.com/lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "local_directory": "project/lean/compact",
+    "lean": "4.35.0",
+    "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "ci_run": 45758680116,
+    "independent_lean_verification": "https://math.mit.edu/~drew/shortgrh/"
+  },
+  "workflow_reference": {
+    "repository": "https://github.com/yuiyuiui/Yui",
+    "observed_head": "15a76b53fc1502d9bf7d647cfb2902ae5677a798",
+    "workflow_executed": false
+  },
+  "translation": {
+    "completed": "Abstract and sections 1–4 of the pinned English revision",
+    "source_pages_with_translated_content": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "next_section": "5",
+    "next_file": "sections/spaces.tex",
+    "next_source_page": 16,
+    "full_translation": false,
+    "new_lean_compile": false,
+    "new_comparator_run": false,
+    "independent_natural_language_audit": false
+  }
+}

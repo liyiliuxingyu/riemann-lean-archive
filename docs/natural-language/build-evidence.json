@@ -1,0 +1,50 @@
+{
+  "schema": "grh-nl-translation-build-v1",
+  "edition_date": "2026-12-01",
+  "document_class": "ctexbook (default options)",
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "driver": "Latexmk, John Collins, 11 Dec. 2024. Version 4.86",
+  "build_command": "python3 docs/natural-language/build.py --tex-env <existing TEXMF environment JSON> --outdir <separate build directory>",
+  "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
+  "pdf": {
+    "path": "GRH-natural-language-zh.pdf",
+    "pages": 27,
+    "bytes": 428938,
+    "sha256": "307d63ff00bb1609749589c5eeedf4e5a291aa68070c032d02d574294b567c32",
+    "fonts_embedded": true
+  },
+  "diagnostics": {
+    "missing_characters": 0,
+    "overfull_boxes": 0,
+    "undefined_references_or_citations": 0,
+    "font_warnings_in_tex_log": 0,
+    "environment_advisories": [
+      "Vendored xeCJK and zhnumber advertise generated package names",
+      "Private xdvipdfmx configuration did not find pdftex.map and kanjix.map. Fandol and mathematical fonts were checked as embedded and representative pages rendered correctly."
+    ]
+  },
+  "checked": {
+    "source_numbered_environments": {
+      "theorem": 1,
+      "lemma": 1,
+      "proof": 1,
+      "proposition": 4
+    },
+    "source_labels_reused": 26,
+    "original_notation_section_label_replaced_by_numbered_heading": true,
+    "rendered_pages_for_detail_review": [
+      7,
+      16,
+      20,
+      24
+    ],
+    "page_structure_review": "Default ctexbook blank verso behavior and table of contents checked."
+  },
+  "not_checked": [
+    "Complete manuscript translation",
+    "External mathematical peer review",
+    "Yui Audit A/B",
+    "New Lean build or Comparator run",
+    "Byte reproducibility across TeX distributions"
+  ]
+}

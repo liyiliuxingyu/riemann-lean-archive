@@ -1,0 +1,80 @@
+\documentclass{ctexbook}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks,unicode]{hyperref}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\len}{len}
+\DeclareMathOperator{\length}{length}
+\newcommand{\C}{\mathbf C}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\A}{\mathbb A}
+\newcommand{\GG}{\mathsf G}
+\newcommand{\B}{\mathcal B}
+\newcommand{\Bcov}{\mathcal B_{\mathrm{cov}}}
+\newcommand{\volG}{\mathcal V}
+\newcommand{\Lnat}{L^\natural}
+\renewcommand{\theequation}{\arabic{equation}}
+\counterwithout{equation}{chapter}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\renewcommand{\proofname}{证明}
+\title{Dirichlet \(L\) 函数的广义黎曼猜想\\[.65em]
+       \large 自然语言证明中文稿 · 原文第 1--4 节}
+\author{原证明：Levent Alpöge 与 Claude\\
+        英文阐述：Kaiwen Jin\\
+        中文翻译与补注：本工程}
+\date{2026 年 12 月 1 日}
+\begin{document}
+\frontmatter
+\maketitle
+\chapter*{版本与阅读说明}
+本批译自 2026 年 11 月 30 日发布的 337 页英文修订稿，固定提交
+\texttt{6aef966fdad559c5bc53141cf3820cbfb8985e44}，覆盖摘要及正文
+第 1--4 节（原 PDF 第 1、4--16 页的相应部分）。以下四章与原文四节一一对应。
+原文第 5--11 节及附录 A--F 尚未译入；正文中引用这些部分时保留原节号。
+文中的交叉引用编号按本子册排版生成，不应据其推断后续英文稿的公式编号。
+
+英文稿版权和署名见
+\href{https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/tree/6aef966fdad559c5bc53141cf3820cbfb8985e44}{固定版本原仓库}。
+根据其许可说明，英文阐述依
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}
+许可使用，改编自 Lean 项目的材料另受 Apache 2.0 约束。本版进行了中文翻译、
+重排及标明的阅读补注。
+
+\paragraph{摘要}
+比较同一族 theta 提升的余体积的两个界，可以得到平滑素数幂和的单侧估计，
+由此推出 Dirichlet 广义黎曼猜想。上界利用一族几乎张满目标空间的提升的
+整除性。对下界，在每个有限处嵌入选一扭曲，使其最初若干幂同时满足
+Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
+乘积公式把针对同一族向量的两个界联系起来，固定模数的素数定理
+给出零点判据所需的估计。
+
+\paragraph{阅读补注}
+可先读第 1 章和第 3 章。若把格想成规则排布的网点，余体积就是一个基本
+平行多面体的体积，Gram 行列式给出这个体积的平方。例如平面上的
+两个向量 \((2,0),(1,3)\) 张成底为 \(2\)、高为 \(3\) 的平行四边形。
+面积为 \(6\)，而 Gram 行列式是 \(4\cdot 10-2^2=36\)。
+这里真正有用的是对\emph{同一组向量}作两种估计，
+就像用两把尺子测量同一个物体。
+第 3 章先把这种比较当成输入，展开怎样消去共同主项、怎样从素数幂余项
+走到零点结论。后续原文第 5--11 节及附录负责自守形式、格与局部比较等
+大量论证，本子册尚未译完这些输入的证明。
+
+\tableofcontents
+\mainmatter
+\input{sections/01-introduction}
+\input{sections/02-remainder}
+\input{sections/03-assembly}
+\input{sections/04-parameters}
+\backmatter
+\begin{thebibliography}{9}
+\bibitem{MV}
+Hugh L. Montgomery and Robert C. Vaughan,
+\emph{Multiplicative Number Theory I. Classical Theory},
+Cambridge University Press, 2007.
+本文使用原文所引推论 11.19、定理 9.18 与引理 15.1。
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,224 @@
+\chapter{素数幂余项与自守形式空间}\label{sec:data}
+
+令 \(q_0\) 为 \(18480\) 的正倍数，令 \(d\) 为满足
+\(d\equiv q_0/2-1\pmod{q_0}\) 的素数。因为
+\((q_0/2-1)^2\equiv1\pmod{q_0}\)，且 \(8\mid q_0/2\)，所以
+\(d\equiv7\pmod8\) 并且 \(d\) 与 \(q_0\) 互素。
+设 \(K=\Q(\sqrt{-d})\)，\(\chi_d(n)=(n/d)\) 为 Legendre 符号，
+在 \(d\) 的倍数上取零。
+
+当 \(q=1\) 或 \(q=q_0\) 时，定义
+\[
+ \lambda_q(n)=\mathbf 1_{n\equiv1\ (q)}\Lambda(n)(1-\chi_d(n)),
+\]
+其中 \(\Lambda\) 是 von Mangoldt 函数。使用整函数
+\[
+ \Lnat(s,\psi)=
+ \begin{cases}
+ (s-1)L(s,\psi),&\psi\text{ 为主特征},\\
+ L(s,\psi),&\psi\text{ 为非主特征}.
+ \end{cases}
+\]
+对固定的 \(q,d\)，置
+\begin{equation}\label{eq:mean}
+\begin{split}
+ G_q(s)&=\frac{1}{\varphi(q)}
+ \left[\sum_{\psi\bmod q}
+  \left(
+   \frac{(\Lnat)'(s,\psi\chi_d)}{\Lnat(s,\psi\chi_d)}
+   -\frac{(\Lnat)'(s,\psi)}{\Lnat(s,\psi)}
+  \right)-1\right],\\
+ c_q&=\Re G_q(1).
+\end{split}
+\end{equation}
+乘积 \(\psi\chi_d\) 是模 \(qd\) 的特征。Dirichlet \(L\) 函数
+在 \(1\) 处的非零性和主特征情形的单极点，保证上式中的对数导数
+在那里正则。对 \(y\ge1\) 定义余项
+\begin{equation}\label{eq:remainder}
+ R_q(y)=\sum_{n\le y}\lambda_q(n)
+ \left(\frac1n-\frac1y\right)-\frac{\log y}{\varphi(q)}-c_q .
+\end{equation}
+
+下面说明平方余体积比较所需的数据。固定 \(q_0,d\)。三个实尺度
+\(x,x_1,b>1\) 及整数 \(m\) 满足
+\begin{equation}\label{eq:scales}
+ (\log b)^{100}\le x,\quad x^{10^6}\le x_1,\quad
+ x_1^{10^6}\le b,\quad \sqrt{x}\le m\le2\sqrt{x}.
+\end{equation}
+取 \(m=2^u\)，置 \(s=22u\)，
+\(N_1=q_0\,2^s3^{\lfloor\log_3s\rfloor+5}\) 及
+\(E=K(\zeta_{N_1})\)，其中 \(\zeta_{N_1}\) 是本原单位根。
+延拓 \(K\) 的一个固定嵌入的复嵌入，为 \(E\) 的无穷处集合 \(\Phi\)
+提供指标。记 \(f=|\Phi|\)。因 \(d\nmid N_1\)，\(K\) 与
+\(\Q(\zeta_{N_1})\) 在 \(\Q\) 上不相交。按照嵌入对
+\(\zeta_{N_1}\) 的作用，将 \(\Phi\) 与 \((\Z/N_1\Z)^\times\)
+等同。设 \(A=\{\tau\in\Phi:\tau\equiv1\bmod q_0\}\)。
+到 \((\Z/q_0\Z)^\times\) 的约化满射，因此
+\(f=\varphi(q_0)|A|\)。数据还包括非空集合
+\(B\subseteq\{\sigma\in\Phi:\sigma\equiv-1\bmod q_0\}\)，满足
+\(|A|\le |B|\log b\)。令 \(a\) 为不小于 \(xb\) 的最小 \(N_1\)
+倍数。在 \(\sigma\in\Phi\) 处定义名义阶数
+\[
+ w(\sigma)=
+ \begin{cases}a/x,&\sigma\in B,\\ a/x_1,&\sigma\notin B.\end{cases}
+\]
+把与 \(N_1\) 互素的整数标为其单位类，否则标为单位元，记作 \([n]\)。
+对 \(u>0\) 定义
+\[
+ P(u,\tau)=\sum_{n\le a}\Lambda(n)(1-\chi_d(n))
+       \left(\frac un-w([-n]\tau)\right)_+,\qquad z_+=\max(z,0).
+\]
+每个整除 \(N_1\) 的素数都在 \(K\) 中分裂，所以
+\(\Lambda(n)(1-\chi_d(n))\ne0\) 时有 \((n,N_1)=1\)。
+事实上，\(c=(1+\sqrt{-d})/2\) 的范数为 \((d+1)/4\)。
+整除 \(N_1\) 的素数也整除这个范数，而
+\((c)+(\bar c)=\OO_K\)。若它是惰性素数，则其素理想若整除 \((c)\)
+也整除 \((\bar c)\)，矛盾。\(K\) 的判别式为 \(-d\)，所以这些
+素数也不分歧。
+
+记 \(c_1=c_q|_{q=1}\)。阶数 \(a\) 的导数和中共同减掉的是
+\[
+ P_* =a\left(\log a+c_1-\frac1f\sum_{\sigma\in\Phi}\log w(\sigma)\right),
+ \qquad \mathcal R=\sum_{\tau\in A}(P(a,\tau)-P_*).
+\]
+
+\begin{lemma}\label{lem:distribution}
+上述素数幂权重满足精确的分布恒等式
+\begin{equation}\label{eq:distribution}
+ \mathcal R=a\left\{|B|\left(R_{q_0}(x)-R_{q_0}(x_1)\right)
+                         +|A|R_1(x_1)\right\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+对每个有贡献的 \(n\)，乘以 \([-n]\) 将 \(A\) 双射到
+模 \(q_0\) 的 \(-n\) 类上方。若 \(n\equiv1\bmod q_0\)，
+则恰有 \(|B|\) 个 \(\tau\in A\) 使 \([-n]\tau\in B\)，
+否则没有。对 \(y=x,x_1\)，当 \(n\le y\) 时有
+\((a/n-a/y)_+=a(1/n-1/y)\)，当 \(n>y\) 时为零。
+因 \(x\le x_1\le b\le a\)，在两种权重中都可去掉 \(a\) 处的截断。
+因此
+\begin{align*}
+ a^{-1}\sum_{\tau\in A}P(a,\tau)
+ &=|A|\sum_{n\le x_1}\lambda_1(n)(1/n-1/x_1)\\
+ &\quad+|B|\sum_{n\le x}\lambda_{q_0}(n)(1/n-1/x)\\
+ &\quad-|B|\sum_{n\le x_1}\lambda_{q_0}(n)(1/n-1/x_1).
+\end{align*}
+将右边各和式写成 \(R_q\) 时，带出的对数及常数项之和是
+\[
+ |A|(\log x_1+c_1)
+   +|B|(\log x-\log x_1)/\varphi(q_0).
+\]
+由 \(w\) 的定义和 \(f=|A|\varphi(q_0)\)，这正是 \(|A|P_*/a\)。
+\end{proof}
+
+\section{余体积与指数}\label{sec:covol-index}
+
+自守部分取 \(k=r+1-m\)，其中 \(r\) 是区间 \([x^5,3x^5]\) 内的
+\(3\) 的幂。源空间是秩 \(k\) 的定型酉群上的代数自守形式空间。
+有两个分裂层级素数 \(g_0,g_1\)，以及一个分裂素数 \(N\)。
+记 \(g=g_0g_1\)。在 \(E\) 中选定的 \(g\) 上方的素位 \(v\)，
+秩 \(r\) 的主层级约化给出 \(\GG=\prod_v\mathrm{GL}_r(\F_v)\)。
+目标 \(W\) 的维数为 \(D\)。它是在第一个秩 \(r\) 的群
+\(U(Y_0)\) 的主层级形式空间上，取原文第 6 节指定的实秩一投影后，
+正交中心幂等元 \(e_0\) 的像。
+
+\(e_0\) 是由有限类型元组得到的投影之和；这些类型以常数项非零的
+无平方因子首一 \(r\) 次多项式为指标。在每个层级素数上至少有
+一个标签为不可约多项式并带本原根。所有标签都不得在其剩余域中有
+被驯指数 \(M_\omega=(q_0d)^{s+6}\) 的幂杀掉的根。
+第一步的秩 \(r\) 群对应于 \(\varrho=m/2-1\) 个双曲平面及
+秩 \(k+1\) 的中间空间，分裂素数 \(N\) 放在其负直线上。
+Poincaré 映射从列空间出发。先限制到在 \(N\) 处分歧的列，
+用对所有平移都相同的非零 seesaw 常数缩放，再施加
+\(|\GG|e_0 s\)，其中 \(s\in\GG\)。因此，两种比较针对层级 \(g\)
+的同一目标空间。
+
+扭曲 \(\vartheta\) 是权为零的反分圆特征，其驯导子的支集避开
+\(gN\)，且与共轭导子的支集不相交。整条链均用原先为
+\(\vartheta\) 选出的素位规定层级，即使其剩余特征的某个幂在该处
+平凡也如此。允许取平凡特征。\(m\) 个提升在主层级空间 \(V\) 上
+复合为 \(\Theta_\vartheta\)，第 \(j\) 步用 \(\vartheta^j\)。
+比较使用它在 \(W\) 上的限制。接收空间记为 \(W_\vartheta\)。
+
+\(W_\vartheta\) 上的 Petersson 内积采用类求和归一化：稳定子阶数为
+\(a_c\) 的层级类的权重为 \(1/a_c\)。类值是指定权的多项式表示中的
+向量，该表示带固定的有理 Weyl Gram 型。令 \(\C_\ell\) 为
+\(\overline{\Q}_\ell\) 的完备化，且 \(|\ell|_\ell=\ell^{-1}\)。
+在嵌入 \(\iota\colon\C\hookrightarrow\C_\ell\) 处，
+\(W_\vartheta\) 内的整模由下列形式组成：每个类的值都落在由该类有限
+阿代尔代表搬运的局部 Weyl 格内。记为 \(\mathcal L_{\vartheta,\iota}\)，
+标量环为 \(\OO_\iota=\iota^{-1}(\OO_{\C_\ell})\)。
+对元组 \(y\) 和 \(\sigma\in\operatorname{Aut}(\C)\)，置
+\[
+ \volG_\sigma(y)=\det
+ \bigl[\langle(\Theta_1 y_i)^\sigma,(\Theta_1 y_j)^\sigma\rangle\bigr]_{i,j}.
+\]
+先将自同构作用于有限类和中的坐标，再取 Hermitian 内积。这个
+描述使共轭后内积的正性直接来自 Weyl Gram 型的正性。
+
+称该元组的指数至多为 \(\delta\)，如果存在实数 \(e_\ell\)，
+对每个有限素数集 \(T\) 有 \(\sum_{\ell\in T}e_\ell\le\delta\)，
+并满足如下性质。给定 \(\ell,\iota,\vartheta\)，其中 \(\ell\)
+与 \(\vartheta\) 的导子互素，存在 \(\OO_\iota\) 上的矩阵
+\(U=(u_{ij})\)，使
+\begin{equation}\label{eq:index}
+ |\iota(\det U)|_\ell\ge e^{-e_\ell},\qquad
+ \sum_j u_{ij}\Theta_\vartheta y_j\in\mathcal L_{\vartheta,\iota}
+ \quad\text{对每个 }i.
+\end{equation}
+\(e_\ell\) 对该 \(\ell\) 上所有嵌入与扭曲通用，但矩阵分别选择。
+
+为给出共同主项，令
+\[
+ \Omega=\frac{2\pi}{\operatorname{rd}_E}
+    \exp\left(\gamma-\frac{L'(1,\chi_d)}{L(1,\chi_d)}\right),
+ \qquad J(j)=\log(j!)-j\log(\Omega/g).
+\]
+这里 \(\operatorname{rd}_E=|\operatorname{disc}(E)|^{1/[E:\Q]}\)，
+\(\gamma\) 为欧拉常数。将 \(w(\sigma)\) 向上取整到 \(N_1\)
+的倍数后加 \(r^8\)，得到 \(w_0(\sigma)\)。定义
+\[
+ H=mk\sum_{\sigma\in\Phi}(J(w_0(\sigma))-P(w(\sigma),\sigma)),
+ \qquad \B=fa(\log b)^3.
+\]
+比较的误差预算为 \(\Bcov=\B\log b\)。另记
+\[
+ \overline w=f^{-1}\sum_\sigma\log w(\sigma),
+ \qquad G=\log(g\operatorname{rd}_E/(2\pi)).
+\]
+层级素数 \(N\equiv1\bmod M_\omega^2\)，其对数在从
+\[
+ \lambda=m(\overline w+G)-G-\tfrac{15}{2}\log b
+\]
+起、长度为 \(\sqrt{\log b}\) 的区间内选择。
+
+\section{记号和约定}
+
+余项 \(R_q\) 一如 \eqref{eq:remainder}，主特征的 \(\Lnat\)
+去掉 \(s=1\) 的极点。比较在 \(x,x_1\) 两处计算余项，
+\(\log x_1=x^{\varepsilon/6}\)，\(\log b=x^\varepsilon\)。
+令 \(x\) 趋于无穷时，固定 \(q_0,d,\varepsilon\)。
+
+在 \(K(g)\) 的主层级空间 \(V\) 中，中心幂等元 \(e_0\) 选出
+\(W=e_0V\)。\(\Theta_\vartheta\) 的第 \(j\) 步使用 \(\vartheta^j\)，
+层级依原 \(\vartheta\) 的支集规定。原文第 5 节的 Haar 测度给有限处
+格稳定子体积 \(1\)，实处采用紧对偶归一化。商空间在有理点用计数测度。
+定型群中稳定子阶数为 \(a_c\) 的类带权 \(1/a_c\)。提升链中的每个
+theta 积分，都除以其源层级的体积。
+
+在系数处 \((\ell,\iota)\)，视 \(\iota\) 为
+\(\C\hookrightarrow\C_\ell\)，取 \(|\ell|_\ell=\ell^{-1}\) 及
+\(v_\ell(\ell)=1\)。若 \(O\) 为 \(\Q_\ell\) 的有限扩张的整数环，
+则 \(\length_O\) 是通常的 \(O\)-模长度，
+\(\len_\ell=\length_O/e(O/\Z_\ell)\)；因此 \(O/\ell O\) 的
+归一化长度为 \(1\)。
+
+\(\mathcal L_{\vartheta,\iota}\) 用在 \(\iota\) 处搬运的 Weyl
+格定义。\(\volG_\sigma(y)\) 是未经扭曲的提升在对其类值坐标
+施加 \(\sigma\) 后的平方余体积。共同主项是 \(H\)，误差预算
+是 \(\Bcov\)。下界命题中的 \(V_{\mathrm{up}}\) 是上界
+\(\volG_\sigma(y)\le e^{V_{\mathrm{up}}}\) 的指数，\(\delta\)
+是 \eqref{eq:index} 的指数界。粗体表示 \(\Q,\C\) 等数域，
+黑板粗体 \(\A\) 表示阿代尔环，花体如 \(\OO,\mathcal L\) 表示
+整数环与格，Fraktur 字体如 \(\mathfrak p\) 表示理想。
+\(\ord\) 和 \(\length\) 等算子写成正体。
