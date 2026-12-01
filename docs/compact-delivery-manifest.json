@@ -2,7 +2,7 @@
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
   "generated_at_utc": "2026-11-26T12:36:36.226681+00:00",
-  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 6 and its editable sources.",
+  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 10 and its editable sources.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 19834,
-      "sha256": "70fdc08203553158c14ed1eb9e29ef0126c9be2937de5467cf8846448db3b6ae",
-      "git_blob_sha1": "d62357b60a6787ede0356db742f7144b8c0d8272"
+      "bytes": 19835,
+      "sha256": "3a237ca2003eba2709b546237e4cb05e2b686e4997dc5d5eb7d27def64c85fa5",
+      "git_blob_sha1": "1d4a1d29b4deb09df261be9eff434a7732bce2db"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -289,9 +289,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 4585,
-      "sha256": "a76d6fb8f41cb59f028fedd9c24164129fd0ffe2d624d3752c2eab89d5adea0c",
-      "git_blob_sha1": "f22a3d92ea251322c56b3565eec8f0fcb67594b9"
+      "bytes": 4589,
+      "sha256": "e2291ec9efb68badb11771e34d84031fe9138841918e21103478b89d92a74720",
+      "git_blob_sha1": "1eb615aa9027caf51e4b39aac5b2e83b6127aef3"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -343,9 +343,9 @@
     },
     {
       "path": "docs/natural-language/GRH-natural-language-zh.pdf",
-      "bytes": 559245,
-      "sha256": "52083b78f475731b2a0ae35ea4016d40be4c61ea711d6a7c6ea23e86b4099831",
-      "git_blob_sha1": "d53382c414d14e5c2779dd2816625a942e13eb76"
+      "bytes": 1103438,
+      "sha256": "8215bff3d312bbcecfab8ba2cfded6ed1424f0c12e902e490941528efc50f46f",
+      "git_blob_sha1": "c44853ada63e4e35790e86d7f8b95a1739397feb"
     },
     {
       "path": "docs/natural-language/LICENSES/Apache-2.0.txt",
@@ -367,15 +367,15 @@
     },
     {
       "path": "docs/natural-language/PROGRESS.md",
-      "bytes": 2356,
-      "sha256": "a1088dad02991eda8de86eefbcadd375c6b64a932a60f7a6a94c93d3456fef53",
-      "git_blob_sha1": "6e748c6d5c9f49b8fb80e0b11c784ebdc809c14f"
+      "bytes": 2423,
+      "sha256": "6353ce0b341e4f9ed7ef338bdf672d8e30b6d6b7c60f3b2963fc687c05fb28ac",
+      "git_blob_sha1": "6c55ab2a0754e8aa11b88144915e59b3d54eb483"
     },
     {
       "path": "docs/natural-language/README.md",
-      "bytes": 2516,
-      "sha256": "12714465bd20d34b0ebbaf89aebb3e876932a5676221f1edea26eb4e1c426945",
-      "git_blob_sha1": "2fa7e1b41c7c29f203de6eb83b16c6f837405b7d"
+      "bytes": 2432,
+      "sha256": "30be68933ff3e8abed83ee982876c11cee3c2d782355afa8f586a2d8e1792cb8",
+      "git_blob_sha1": "52671257097819454968b95d9c261709e4fe51d4"
     },
     {
       "path": "docs/natural-language/REVIEW-05.md",
@@ -390,10 +390,16 @@
       "git_blob_sha1": "49b51767c4060c1399479732ce81306099168014"
     },
     {
+      "path": "docs/natural-language/REVIEW-07-10.md",
+      "bytes": 2362,
+      "sha256": "adf9fab806311f41dd9721427b96089508c4b320c9458b6efbc5371c13e80da2",
+      "git_blob_sha1": "3352fcb7ab4b8d951015c6077ac65a4efa705440"
+    },
+    {
       "path": "docs/natural-language/build-evidence.json",
-      "bytes": 2725,
-      "sha256": "7f4f8a61aa887f772b2e9650fcf425e457f89d10dae6b2362452964d481b58cf",
-      "git_blob_sha1": "95471dd8007c753f1e149f0c82bd340f2f950a2f"
+      "bytes": 5700,
+      "sha256": "a10f941b5d531d10134c3f0805a8b5557261e1efeac61f70b1e756bc82090a83",
+      "git_blob_sha1": "cb611db8b562498a58959b0c3459b9df9e04e39e"
     },
     {
       "path": "docs/natural-language/build.py",
@@ -403,9 +409,9 @@
     },
     {
       "path": "docs/natural-language/main.tex",
-      "bytes": 4664,
-      "sha256": "bc657c18512488e878423463b57732b4572d10c032a823ec081057ac69639339",
-      "git_blob_sha1": "3d11cde92b3465ff81b3649559d2121a4411762d"
+      "bytes": 7421,
+      "sha256": "6b256e734a5fbd80587edf24a525262fc5cebc18b182816c06d2430e90327b80",
+      "git_blob_sha1": "c85c29b4e5f187d84fb39a108d6b02beb67b5722"
     },
     {
       "path": "docs/natural-language/sections/01-introduction.tex",
@@ -444,10 +450,34 @@
       "git_blob_sha1": "9f30f56bdc12e8f82d192b69432ff6d831c87d4a"
     },
     {
+      "path": "docs/natural-language/sections/07-seesaw.tex",
+      "bytes": 48989,
+      "sha256": "103fdf3b863f84b3448d7af8700814d5cc8dc4519cafa95cd31dadc7fb8d80fc",
+      "git_blob_sha1": "bcb4e1908b989de687de5eca89127097773a4ff7"
+    },
+    {
+      "path": "docs/natural-language/sections/08-short-comparison.tex",
+      "bytes": 85353,
+      "sha256": "efb8419a53f100aa245c7a8f05635d831157dc732fec2b3ad325b2bae63c6c61",
+      "git_blob_sha1": "9c755ffa9175757ace01d6a20c57c5c152a91d36"
+    },
+    {
+      "path": "docs/natural-language/sections/09-fit-twists.tex",
+      "bytes": 88461,
+      "sha256": "c56f5fabfd56b3680e973062dd68fcc6a9d70fd1dd168d2dfa66f92fcb17f20b",
+      "git_blob_sha1": "00a6c47a1d779020a74f6b953fb5d64393dea970"
+    },
+    {
+      "path": "docs/natural-language/sections/10-denominators.tex",
+      "bytes": 21503,
+      "sha256": "6cf2940612c642c9a4c172f8d53aba37dd0b87a1678ed5ab3f0aedc9a8d7bf62",
+      "git_blob_sha1": "e5370c0ba8549532079e438fcf28bfce7084fce3"
+    },
+    {
       "path": "docs/natural-language/sources.json",
-      "bytes": 2794,
-      "sha256": "15617ac2cd3be45393932d877d5bee28754f42bf1a9c10b783260b04cec67ea8",
-      "git_blob_sha1": "c0f698d5548a15a1cf12ab3cc5dec56c27ba50fc"
+      "bytes": 4075,
+      "sha256": "c0d8980493e5397e85ccdf81b97dfdd8cf71b497c8c6e1885d04814062c5a43a",
+      "git_blob_sha1": "01d2b2818e4b34ba477ebd215e3e9c4de15b4af6"
     },
     {
       "path": "docs/release-expansion.json",

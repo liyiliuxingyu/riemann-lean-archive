@@ -8,9 +8,9 @@
   "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
-    "pages": 43,
-    "bytes": 559245,
-    "sha256": "52083b78f475731b2a0ae35ea4016d40be4c61ea711d6a7c6ea23e86b4099831",
+    "pages": 130,
+    "bytes": 1103438,
+    "sha256": "8215bff3d312bbcecfab8ba2cfded6ed1424f0c12e902e490941528efc50f46f",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -26,26 +26,31 @@
   "checked": {
     "source_numbered_environments": {
       "theorem": 1,
-      "lemma": 1,
-      "proof": 1,
-      "proposition": 4
+      "lemma": 9,
+      "proof": 9,
+      "proposition": 6,
+      "corollary": 1
     },
-    "source_labels_reused": 38,
+    "source_labels_reused": 105,
     "original_notation_section_label_replaced_by_numbered_heading": true,
     "rendered_pages_for_detail_review": [
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43
+      43,
+      44,
+      55,
+      61,
+      64,
+      86,
+      89,
+      91,
+      103,
+      110,
+      120,
+      121,
+      126,
+      129,
+      130
     ],
-    "page_structure_review": "Chapter 6, blank verso as required by default ctexbook and bibliography rendered and inspected. Prior chapter numbers and the front matter layout retained.",
+    "page_structure_review": "Selected pages of each new chapter and the bibliography were rendered. Full log and embedded fonts checked. See REVIEW-07-10.md.",
     "section_5": {
       "source_file": "sections/spaces.tex",
       "source_and_target_blocks_including_headings": 23,
@@ -71,6 +76,172 @@
         22,
         23,
         24
+      ]
+    },
+    "section_7": {
+      "refs": 15,
+      "labels": 6,
+      "citations": 9,
+      "inline": 526,
+      "display": 25,
+      "source_blocks": 47,
+      "translation_blocks": 47,
+      "source_math_missing_blocks": 0,
+      "additional_inline_explanatory_symbols": [],
+      "numbered_equations": [
+        "25",
+        "26"
+      ]
+    },
+    "section_8": {
+      "refs": 65,
+      "labels": 21,
+      "citations": 1,
+      "inline": 1385,
+      "display": 73,
+      "source_blocks": 103,
+      "translation_blocks": 103,
+      "source_math_missing_blocks": 0,
+      "additional_inline_explanatory_symbols": [
+        [
+          94,
+          [
+            [
+              "inline",
+              "E"
+            ]
+          ]
+        ]
+      ],
+      "numbered_equations": [
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39"
+      ]
+    },
+    "section_9": {
+      "refs": 49,
+      "labels": 27,
+      "citations": 3,
+      "inline": 1510,
+      "display": 76,
+      "source_blocks": 96,
+      "translation_blocks": 96,
+      "source_math_missing_blocks": 0,
+      "additional_inline_explanatory_symbols": [
+        [
+          14,
+          [
+            [
+              "inline",
+              "\\ell"
+            ]
+          ]
+        ],
+        [
+          17,
+          [
+            [
+              "inline",
+              "\\ell"
+            ]
+          ]
+        ],
+        [
+          43,
+          [
+            [
+              "inline",
+              "O"
+            ],
+            [
+              "inline",
+              "O"
+            ]
+          ]
+        ],
+        [
+          44,
+          [
+            [
+              "inline",
+              "O"
+            ]
+          ]
+        ],
+        [
+          58,
+          [
+            [
+              "inline",
+              "\\ell"
+            ]
+          ]
+        ],
+        [
+          65,
+          [
+            [
+              "inline",
+              "\\ell"
+            ],
+            [
+              "inline",
+              "\\ell"
+            ],
+            [
+              "inline",
+              "\\ell"
+            ]
+          ]
+        ]
+      ],
+      "numbered_equations": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56"
+      ]
+    },
+    "section_10": {
+      "refs": 28,
+      "labels": 11,
+      "citations": 3,
+      "inline": 288,
+      "display": 14,
+      "source_blocks": 34,
+      "translation_blocks": 34,
+      "source_math_missing_blocks": 0,
+      "additional_inline_explanatory_symbols": [],
+      "numbered_equations": [
+        "57",
+        "58",
+        "59",
+        "60",
+        "61"
       ]
     }
   },
