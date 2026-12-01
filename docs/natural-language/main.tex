@@ -18,6 +18,11 @@
 \newcommand{\B}{\mathcal B}
 \newcommand{\Bcov}{\mathcal B_{\mathrm{cov}}}
 \newcommand{\volG}{\mathcal V}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\calB}{\mathcal B}
 \newcommand{\Lnat}{L^\natural}
 % Forward references use the fixed English numbering until the target is translated.
 \newcommand{\upref}[2]{\ifcsname r@#1\endcsname\ref{#1}\else#2\fi}
@@ -25,10 +30,11 @@
 \counterwithout{equation}{chapter}
 \newtheorem{theorem}{定理}[chapter]
 \newtheorem{proposition}[theorem]{命题}
+\newtheorem{corollary}[theorem]{推论}
 \newtheorem{lemma}[theorem]{引理}
 \renewcommand{\proofname}{证明}
 \title{Dirichlet \(L\) 函数的广义黎曼猜想\\[.65em]
-       \large 自然语言证明中文稿 · 原文第 1--6 节}
+       \large 自然语言证明中文稿 · 原文第 1--10 节}
 \author{原证明：Levent Alpöge 与 Claude\\
         英文阐述：Kaiwen Jin\\
         中文翻译与补注：本工程}
@@ -39,8 +45,8 @@
 \chapter*{版本与阅读说明}
 本稿译自 2026 年 11 月 30 日发布的 337 页英文修订稿，固定提交
 \texttt{6aef966fdad559c5bc53141cf3820cbfb8985e44}，覆盖摘要及正文
-第 1--6 节（原 PDF 第 1、4--29 页的相应部分）。以下六章与原文六节一一对应。
-原文第 7--11 节及附录 A--F 尚未译入；注明「原文」的前向引用可按英文底本编号查找。
+第 1--10 节（原 PDF 第 1、4--105 页的相应部分）。中文章号与原文节号一致。
+原文第 11 节及附录 A--F 尚未译入；注明「原文」的前向引用可按英文底本编号查找。
 已译入的章、公式与文献使用本子册的交叉引用。
 
 英文稿版权和署名见
@@ -68,7 +74,7 @@ Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
 第 3 章先把这种比较当成输入，展开怎样消去共同主项、怎样从素数幂余项
 走到零点结论。第 5 章给出 Hermitian 空间、格和 theta 提升的局部设置。
 第 6 章把两个能量估计用于投影和张成，构造维数接近目标空间的子空间。
-原文第 7--11 节及附录中的定号表达式、整除性与余体积估计仍待续译。
+第 7 章写出定号空间上的提升公式，第 8 章估计局部整性损失，构造共同的短向量族。第 9 章为下界比较同时选取扭曲。第 10 章估计原层级上投影的分母。
 
 \tableofcontents
 \mainmatter
@@ -78,8 +84,12 @@ Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
 \input{sections/04-parameters}
 \input{sections/05-spaces}
 \input{sections/06-spanning}
+\input{sections/07-seesaw}
+\input{sections/08-short-comparison}
+\input{sections/09-fit-twists}
+\input{sections/10-denominators}
 \backmatter
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{MV}
 Hugh L. Montgomery and Robert C. Vaughan,
 \emph{Multiplicative Number Theory I. Classical Theory},
@@ -94,5 +104,45 @@ Transactions of the American Mathematical Society, 80(2), 402--447, 1955.
 \bibitem{HarrisLabesse}
 Michael Harris and Jean-Pierre Labesse, \emph{Conditional base change for
 unitary groups}, Asian Journal of Mathematics, 8(4), 653--684, 2004.
+\bibitem{IchinoTempered}
+Atsushi Ichino, \emph{Theta lifting for tempered representations of real unitary groups},
+Advances in Mathematics, 398, 108188, 2022.
+\bibitem{VoganZuckerman}
+David A. Vogan, Gregg J. Zuckerman, \emph{Unitary representations with non-zero cohomology},
+Compositio Mathematica, 53(1), 51--90, 1984.
+\bibitem{HoweDuality}
+Roger Howe, \emph{Transcending classical invariant theory},
+Journal of the American Mathematical Society, 2(3), 535--552, 1989.
+\bibitem{HarishChandraCollectedV}
+{Harish-Chandra}, \emph{Collected Papers {V} (Posthumous): Harmonic Analysis in Real Semisimple Groups},
+Springer, 2018.
+\bibitem{BorelReductive}
+Armand Borel, \emph{Automorphic Forms on Reductive Groups},
+Automorphic Forms and Applications, IAS/Park City Mathematics Series, American Mathematical Society, 12, 5--39, 2007.
+\href{https://homepages.math.uic.edu/~rtakloo/papers/borel/borel3.pdf}{作者讲义}.
+\bibitem{HarishChandraAutomorphic}
+{Harish-Chandra}, \emph{Automorphic forms on semisimple {Lie} groups},
+Lecture Notes in Mathematics, Springer-Verlag, 62, 1968.
+\bibitem{MillerSchmidDecay}
+Stephen D. Miller, Wilfried Schmid, \emph{On the rapid decay of cuspidal automorphic forms},
+Advances in Mathematics, 231, 940--964, 2012.
+\bibitem{BanaszczykTransference}
+Wojciech Banaszczyk, \emph{New bounds in some transference theorems in the geometry of numbers},
+Mathematische Annalen, 296, 625--635, 1993.
+\bibitem{BlochKato}
+Spencer Bloch, Kazuya Kato, \emph{{$L$}-functions and Tamagawa numbers of motives},
+The Grothendieck Festschrift, Progress in Mathematics, Birkh{\"a}user, 86, 333--400, 1990.
+\bibitem{IyengarKhareManningUrban}
+Srikanth B. Iyengar, Chandrashekhar B. Khare, Jeffrey Manning, Eric Urban, \emph{Congruence modules in higher codimension and zeta lines in {Galois} cohomology},
+Proceedings of the National Academy of Sciences, 121(17), e2320608121, 2024.
+\bibitem{LiuArithmeticTheta}
+Yifeng Liu, \emph{Arithmetic theta lifting and {$L$}-derivatives for unitary groups, {I}},
+Algebra Number Theory, 5(7), 849--921, 2011.
+\bibitem{MilneADT}
+James S. Milne, \emph{Arithmetic Duality Theorems},
+BookSurge, 2006.
+\bibitem{TadicSpherical}
+Marko Tadi{\'c}, \emph{Spherical unitary dual of general linear group over non-archimedean local field},
+Annales de l'Institut Fourier, 36(2), 47--55, 1986.
 \end{thebibliography}
 \end{document}

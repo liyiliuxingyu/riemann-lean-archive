@@ -1,0 +1,249 @@
+\chapter{整关系与提升投影的分母}\label{sec:denominators}
+
+固定素数 \(\ell\) 和同构 \(\iota\colon \C\to\overline{\Q}_\ell\)。对第~\ref{sec:fit-twists} 章所选扭曲的一个幂，固定该章的一个截取子空间 \(Z\)。
+记 \(d_Z=\dim_\C Z\)，设 \(V\) 为其接收空间，配备第~\ref{sec:data} 章的类值格和类和内积。符号 \(e\)、\(r_{\rm in}\)、\(t_{\rm in}\)、\(s_w\) 沿用第~\ref{sec:fit-twists} 章。
+将 \(\ell\) 进绝对值归一化为 \(|\ell|_\ell=\ell^{-1}\)。
+
+置 \(t_{\max}=5r\)，令 \(M_g\) 为 \(\prod_{w\mid g}^{\mathrm{chosen}}\mathrm{GL}_{rt_{\max}}(\F_w)\) 的阶。由分块对角嵌入，较小秩下的相应群阶都整除 \(M_g\)。
+设 \(X_{\rm odd}\) 为控制奇部分的类群项的整数。取 \(h_2=r^8\)，令 \(b_1\) 为 \(N_1\) 的倍数中不小于 \(a/x\) 的最小者，定义
+\begin{align*}
+ c_\ell&=v_\ell(M_g)+2^{-\ell},\\
+ \lambda_\ell&=
+ v_\ell\!\left((2b_1)!
+    \left(\prod_{b_1-30h_2^3< j\le b_1+30h_2^3,\ j\ge1}j\right)^{h_2^3}\right),\\
+ L_\ell&=10^6\frac mk\bigl(b_1v_\ell(g)+\lambda_\ell\bigr),\\
+ B_\ell&=h_2^{27}\bigl(c_\ell+v_\ell(X_{\rm odd})\bigr)+4fL_\ell .
+\end{align*}
+\begin{proposition}[原层级上的分母]\label{prop:original-level-denominator}
+设此截取子空间满足第~\ref{sec:fit-galois} 节的 Galois 条件，取引理~\ref{lem:fit-strict-selmer} 所述扭曲的一个幂。
+对在 \(\ell\) 上方的每个嵌入下均为整的任意 \(y_1,\ldots,y_{d_Z}\)，以及在 \(\iota\) 处为整且满足式~\eqref{eq:fit-split-test} 的任意 \(y'_1,\ldots,y'_{d_Z}\)，有
+\begin{equation}\label{eq:tested-det}
+ \left|\iota\det\bigl[\langle y_a,\operatorname{pr}_Z y'_b\rangle
+                  \bigr]_{a,b=1}^{d_Z}\right|_\ell
+ \le \exp(d_Z r_{\rm in}B_\ell\log\ell).
+\end{equation}
+此估计中的向量、检验以及投影均在 \(V\) 的层级上。
+\end{proposition}
+
+当 \(d_Z=0\) 时采用空行列式。对正的 \(d_Z\)，先估计施加有限局部条件所引起的损失。
+附录~\upref{app:first-order-return}{E} 将用这一界构造进入行列式的原层级算子。
+
+\section{原始行上的损失}
+
+在扭曲 Galois 表示的整格 \(T\) 上，取一个秩 \(n\) 的行。以下在充分大的有限系数扩张的整数环 \(O\) 上工作。
+将 \(O\) 长度除以 \(v_O(\ell)\) 来归一化长度，故 \(O/\ell O\) 的长度为一。置 \(m_0=\lfloor rB_\ell\rfloor+1\) 及 \(a=\ell^{m_0}\)。
+对 Hecke 计算所用的有限多个特征系，设 \(u_x\) 为整格上的列表示。所选提升处的分块为 \(T\) 和分圆特征 \(1,\epsilon^{-1},\ldots,\epsilon^{1-t}\)。
+
+受检验的行上闭链在 \(T/aT\) 中取值，并满足各 \(u_x(\gamma)-1\) 之间的线性关系，即
+\[
+ \sum_{\gamma}\theta_\gamma(u_x(\gamma)-1)=0
+ \quad\text{对一切 }x,\qquad \theta_\gamma\in O
+ \quad\text{且支撑有限}.
+\]
+将这些关系作用于上闭链，得到 \(\sum_\gamma\theta_\gamma c(\gamma)=0\)。现在考察在 \(v\mid\ell\) 处增添有限局部条件的影响。
+记 \(\Gamma_v\) 为固定的分解群，置 \(T^\dagger=\operatorname{Hom}_O(T,O(1))\)；以 \(Z_f(T)\) 表示那些有理上同调类属于 Bloch--Kato 有限子空间的整上闭链。
+等价地，它们所对应的有理扩张在 \(B_{\rm cris}\) 上分裂。可在使这些表示成为晶体表示的一个有限扩张上检验分裂性，
+因为由限制与余限制的复合公式，有理周期上同调上的限制映射是单射。
+
+\begin{lemma}[关系的图]\label{lem:graph}
+设 \(U\) 为各列矩阵格的直和，Galois 群在每一项上按左乘作用。凡是满足上述关系的行上闭链，
+都可表为某个 Galois 稳定格 \(Y\subset U\) 中的晶体上闭链在等变映射 \(Y\to T/aT\) 下的像。
+\end{lemma}
+
+\begin{proof}
+由于 \(\delta D(\gamma)=D(\delta\gamma)-D(\delta)\)，各 \(D(\gamma)=(u_x(\gamma)-1)_x\) 的 \(O\) 线性张成 \(Y_0\) 是稳定的。上述关系在 \(Y_0\) 上给出映射 \(D(\gamma)\mapsto c(\gamma)\)，其等变性由上闭链恒等式给出。
+由 Artin--Rees 引理，对某个 \(k\) 有 \(Y_0\cap a^k U\subset aY_0\)。因而可将此映射延拓至 \(Y=Y_0+a^k U\)，只需令其在 \(a^k U\) 上为零。
+取值于 \(Y\) 的上闭链 \(D\) 是 \(Y\otimes_O
+\operatorname{Frac}(O)\) 中由各单位矩阵组成的元组的上边界。
+故它的每个局部限制都属于 \(Z_f(Y)\)，其像为 \(c\)。
+\end{proof}
+
+设 \(A_v(T)\) 为 \(Z_f(T)\) 模 \(a\) 的约化。它也正是由 \(Z_f(T)\) 上有限支撑的线性关系约化后所刻画的空间。
+事实上，由于有限性条件是在有理层面定义的，\(Z_f(T)\) 在所有 \(T\) 值函数中饱和。由 Bloch--Kato 理论，其有理维数有限。
+在有限多个坐标处取值，将它嵌入一个有限自由 \(O\) 模，故它自身也是有限自由的。
+由饱和性，一组基的约化线性无关；因此，这组基在有限多个坐标上组成的某个子式是单位。
+利用这个子式的坐标可恢复任一线性组合的系数。用这些系数表示全部其余坐标，即得所述约化前后的关系。
+
+在保持原格的条件下可以给出有限局部条件的长度估计。
+设 \(\mathcal C_v\) 为满足 \(v\) 处列表示的周期、权及惯性多项式各项界的一类格。它包含各列矩阵直和项以及分块 \(T\)。
+这类格对有限直和及直和的子格封闭，因为各个周期分裂条件可在有理表示上检验，子表示的 Hodge--Tate 跳跃点取自原表示的跳跃点，惯性零化多项式也仍可限制到子表示上。
+令 \(H_v\subset Z_f(T^\dagger)\) 由满足下述条件的上闭链组成：它与此类格中满足有限条件的上闭链之杯积在约化后为零。
+对 \(\ell\) 的每个幂 \(a\)，检验使用所有使 \(a^{-1}dp\) 既整又晶体的配对 \(p\colon Y\otimes T^\dagger\to O(1)\)。
+为由引理~\ref{lem:graph} 得到这样的配对，将 \(Y\to T/aT\) 提升为 \(O\) 线性映射 \(p_0\colon Y\to T\)，并置 \(p(y,t')=t'(p_0(y))\)。
+此时，由模 \(a\) 的等变性可知 \(a^{-1}dp\) 为整，且它在有理层面是一个上边界。因此，每个受检验行上闭链的约化与 \(H_v\) 的约化配对为零。
+
+为确定零化子，置 \(q=|T/aT|\) 及 \(d_v=[E_v:\Q_\ell]\)。把 \(O(1)\) 值配对与 \(\operatorname{Hom}_{\Z_\ell}(O,\Z_\ell)\) 作为 \(O\) 模的一个生成元复合，就将两个有限系数模认作互为 Tate 对偶。
+这一生成元存在，因为逆不同理想是离散赋值环中的分式理想。有理的有限上同调类恰好互为零化子，它们的维数为
+\(\dim H^0+\dim D_{\mathrm{dR}}/F^0\)，见~\cite[命题~3.8 和推论~3.8.4]{BlochKato}。由于 \(H^2(E_v,\Z_\ell(1))\) 无挠，它们的整杯积为零。在两个维数公式中分别加上上边界的秩再求和，得到 \( (2+d_v)\operatorname{rank}_{\Z_\ell}T\)。
+因此由饱和性，
+\[
+ |A_v(T)|\,|A_v(T^\dagger)|=q^{2+d_v}
+       =|Z^1(E_v,T/aT)|\,|B^1(E_v,T^\dagger/aT^\dagger)|.
+\]
+第二个等号来自局部 Euler 示性数公式与 Tate 对偶~\cite[第一章，推论~2.3 和定理~2.8]{MilneADT}。事实上，\(|Z^1(E_v,T/aT)|=q^{1+d_v}|H^0(E_v,T^\dagger/aT^\dagger)|\)。
+这两个有限子群 \(A_v\) 都包含各自的上边界，故由这个阶数等式和 \(H^1\) 上的完美配对，得到在上闭链上 \(A_v(T)\) 是 \(A_v(T^\dagger)\) 的零化子。
+
+若 \(S_v\) 为受检验行上闭链的限制所成的空间，则与 \(A_v^\dagger\) 模去 \(H_v\) 的约化所成的商配对，得到
+\begin{equation}\label{eq:local-loss}
+ \length_O(S_v/(S_v\cap A_v))
+ \le \length_O\bigl(Z_f(T^\dagger)/H_v\bigr).
+\end{equation}
+事实上，左边的商嵌入上述 \(A_v^\dagger\) 的有限商的特征对偶，且这个有限商的阶整除 \(H_v\) 在 \(Z_f(T^\dagger)\) 中的指数。
+由 Kummer 正合列和 Hilbert 定理 90，以单位根为值的杯积既可在有限模中计算，也可在 \(\overline{E}_v^\times\) 中计算。
+这就是直接在行坐标中得到的长度估计。
+
+对一阶系数所用的上闭链，新增素点处的约束关系迫使驯取值为零，归一化条件又迫使它在标量 \(\gamma_0\) 处取值为零。
+各列表示在允许的处以外均非分歧，由关系图的构造可知，上闭链在那里也非分歧。
+因此，若一个上闭链在各处的局部限制都属于相应的 \(A_v(T)\)，它就属于 \(T/aT\) 上扭曲行的严格 Selmer 群。
+由式~\eqref{eq:fit-strict-selmer}，该群的归一化长度至多为 \((10fn+1)c_\ell\)。相应的商嵌入式~\eqref{eq:local-loss} 中各局部商的直和。
+同样的局部论证也适用于分圆分块，其整体上界由第~\ref{sec:fit-odd-cocycles} 节的奇上闭链估计给出。
+对一个截取子空间的所有分块求和，式~(\upref{eq:crys-defect-all-blocks}{182}) 给出各局部商的归一化长度之和至多为 \(4r_{\rm in}fL_\ell\)。
+因此，局部贡献以加法计入，且只出现一次，即便一个系数涉及多个素点也是如此。
+
+\begin{lemma}[球形处的根]\label{lem:denominator-hecke-string}
+在分裂球形处 \(w\nmid\ell\)，若归一化的 Frobenius 具有特征值 \(1\)，则对 \(0\le i<t_{\rm in}\)，首一 Hecke 多项式都有根 \(a_w(Nw)^i\)。
+\end{lemma}
+
+\begin{proof}
+第~\ref{sec:fit-galois} 节的零化多项式条件给出根 \(a_w\)，且 \(|a_w|^2=(Nw)^{r_{\rm in}}\)。
+将各根都除以 \((Nw)^{(r_{\rm in}+t_{\rm in}-1)/2}\) 后，此根的绝对值为 \((Nw)^{-(t_{\rm in}-1)/2}\)。在球形酉表示的分类~\cite[定理~3.2]{TadicSpherical} 中，一个区段或者以零为中心，或者作一偏移，其偏移量的绝对值严格介于 \(0\) 与 \(1/2\) 之间。
+其绝对值的指数以一为间距。偏移过的区段中没有半整数指数。
+因此，包含上述根的未偏移区段也包含指数 \((t_{\rm in}-1)/2\) 以及两者间每一步的指数，并且酉因子相同。恢复原来的尺度，即得所述的全部根。
+\end{proof}
+
+\begin{lemma}[同一组 Frobenius 元上的余因子]\label{lem:denominator-cofactor}
+固定一个提升，其归一化表示为 \(T\oplus\bigoplus_{i=0}^{t_{\rm in}-1}\epsilon^{-i}\)，其中 \(T\) 是扭曲行。设 \(\gamma\) 在分圆特征下取值一，且 \(T(\gamma)=sI\)，其中 \(|s|_\ell=1\)。
+若对 \(1\le j\le\dim T\) 均有 \(|s^j-1|_\ell=1\)，则每个 \(g\in G_E\) 都有一个平移 \(\gamma^i g\)，其中 \(0\le i\le\dim T\)，且该平移有一个开邻域，\(\det(1-T)\) 在整个邻域上均为单位。
+
+考虑有限多个与该提升比较的特征系，设它们的归一化特征多项式模极大理想与此提升的相应多项式同余，且它们的每个归一化 Galois 矩阵都具有特征值 \(1\)。
+在上述邻域中的一个分裂球形 Frobenius 元处，假设对集合中每个特征系，第~\ref{sec:fit-galois} 节逐系数比较所得之差的绝对值均严格小于一，即各系数之差都属于极大理想。
+则每个归一化 Hecke 多项式都有分解
+\begin{gather*}
+ \iota(Q_{w,x})(X)
+    = A_{w,x}(X)\prod_{i=0}^{t_{\rm in}-1}(X-(Nw)^i),\\
+ A_{w,x}\in\OO_{\overline{\Q}_\ell}[X],
+ \qquad |A_{w,x}(1)|_\ell=1 .
+\end{gather*}
+特别地，\(A_{w,x}\) 有一个整标量倍，其在 \(1\) 处的值为 \(1\)。
+\end{lemma}
+
+\begin{proof}
+\(G_E\) 的连续表示的像有界。将此用于任一元素的正幂和负幂，可知其全部特征值都为单位。
+令 \(\lambda_1,\ldots,\lambda_n\) 为 \(T(g)\) 的特征值。固定 \(a\) 后，\(s^i\lambda_a\) 的 \(n+1\) 个约化中至多有一个等于 \(1\)，因为各幂 \(s^i\) 的约化互不相同。
+因此存在某个 \(i\)，对所有特征值相应的约化都不等于 \(1\)。于是 \(\gamma^i g\) 处的行列式为单位，其连续性给出所需的邻域。
+
+在此邻域的一个 Frobenius 元处，以 \(A_0\) 表示 \(T\) 的特征多项式，以 \(S_w\) 表示上式中由一串根给出的首一因子。
+由于几何 Frobenius 在分圆特征的逆之下取值 \(Nw\)，该提升的特征多项式为 \(A_0S_w\)。在特征零下，所有根 \((Nw)^i\) 互不相同。
+因此，引理~\ref{lem:denominator-hecke-string} 给出 \(\iota(Q_{w,x})\) 的因子 \(S_w\)。两次系数比较给出 \(\|(A_{w,x}-A_0)S_w\|_{\rm G}<1\)，其中 Gauss 范数是各系数绝对值的最大值。
+对两个非零多项式，分别将其除以绝对值最大的一个系数，即得两个约化非零的多项式。它们的乘积仍有非零约化，这就证明了 Gauss 范数的乘法性。
+由于 \(\|S_w\|_{\rm G}=1\)，遂得 \(\|A_{w,x}-A_0\|_{\rm G}<1\)。多项式 \(A_0\) 为整，且 \(A_0(1)\) 为单位，故 \(A_{w,x}\) 为整而 \(A_{w,x}(1)\) 为单位，得证。
+因为所有比较都已在同一组 Frobenius 处施加，此论证适用于其中的每一处。
+\end{proof}
+
+\section{原层级上的投影}
+
+固定一个良好的有限处标签 \(c_0\) 以及该标签上截取子空间的各特征系 \(\mathcal X\)。以 \(\mathcal P_{c_0}\) 表示该标签的正交幂等元。
+定理~\upref{thm:actual-galois-rows}{F.1} 和引理~\ref{lem:denominator-cofactor} 在各辅助处给出共同的根以及取值为单位的余因子。
+附录~\upref{app:first-order-return}{E} 的一阶计算对每个 \(\pi\in\mathcal X\) 构造一个多项式 \(f\) 和一个整 Hecke 归一化因子 \(b_{\pi}\)。乘积 \(b_\pi f\) 属于迹理想。
+归一化因子，以及 \(f\) 中对应于完整无平方因子单项式的各个真因子的系数，在 \(\mathcal X\) 上全部消失。
+以 \(d_\pi\) 表示完整单项式的系数在 \(\pi\) 上的值。该附录给出估计
+\begin{equation}\label{eq:main-first-order-bound}
+       v_\ell(M_g^3d_\pi)\le r_{\rm in}B_\ell .
+\end{equation}
+相对于固定的归一化因子以及辅助处的数目，迹理想的深度可取得任意大。
+
+按照式~(\upref{eq:fo-normalizer}{191}) 选取 \(b_\pi\)，使其在有某个 \(U_x(\gamma)-1\) 可逆的每个原层级特征系上非零。
+由该处证明的有限多个多项式的避零论证，此选择可行。令 \(P_{\mathrm{supp}}\) 为对应于有限多个非零 \(b_\pi\) 值的线性因子之积。
+于是 \(P_{\mathrm{supp}}(0)\ne0\)，且在其非零集 \(P_{\mathrm{supp}}(b_\pi)\ne0\) 上，每个 \(U_x(\gamma)\) 都具有特征值 \(1\)。
+
+在 \(\ell\) 以及这一有限集合的各个层级以外，选取一个范数为素数的分裂球形处。
+对满足 \(P_{\mathrm{supp}}(b_\pi)\ne0\) 的特征系应用引理~\ref{lem:denominator-hecke-string}。由于多项式 \(H_w\) 是自倒数的，它在 \(s_w\) 处的值在这些特征系上均为零。
+
+张成截取子空间的各个提升都是特征形式，因此子空间 \(Z\) 在有限处标签投影与球形 Hecke 算子下稳定。
+良好部分的投影及各球形算子均与其伴随可交换，因而它们也保持 \(Z^\perp\)。由分裂处检验知，
+\[
+  l_b=\mathcal P_{c_0}y'_b,\qquad
+  w_b=\mathcal P_{c_0}\operatorname{pr}_Zy'_b
+\]
+在 \(P_{\mathrm{supp}}(b_\pi)\ne0\) 的各个特征系上具有相同的分量。事实上，两者之差属于 \(Z^\perp\)，而其在 \(\im\mathcal P_{c_0}\cap\ker H_w(s_w)\) 中的部分由检验可知为零。
+由第~\ref{sec:fit-galois} 节的整标签投影可知，\(M_g l_b\) 在 \(\iota\) 处为整。
+
+命题~\upref{prop:fo-lattice-return}{E.2} 随即在辅助层级的格上给出整算子 \(V'\) 和一个对角 Hecke 系数 \(s\)，使 \(V'l_b=M_g s w_b\)。
+这是特征零下的恒等式，右端是原层级上的形式。由此得到 \(M_g^2s w_b\) 在原格中为整。
+在 \(s\) 中与最高项系数相乘的分离因子在 \(\pi\) 处为单位。因此 \(G_\pi=s\mathcal P_{c_0}|_Z\) 在张成子空间的特征向量上对角作用，并满足
+\begin{equation}\label{eq:operators}
+ \begin{split}
+ v_\ell\bigl(\iota(M_g^3 G_\pi|_\pi)\bigr)&\le r_{\rm in}B_\ell,\\
+ \iota\!\left(M_g^3
+       \langle y_a,G_\pi\operatorname{pr}_Z y'_b\rangle\right)
+      &\in\OO_{\overline{\Q}_\ell}
+      \qquad(1\le a,b\le d_Z).
+ \end{split}
+\end{equation}
+第一行的标量表示在 \(\pi\) 上的特征值。第二行中的三个 \(M_g\) 因子，前两个分别来自标签投影和返回原层级，第三个用于清除原类和中各稳定子的阶；
+在选定素点处约化，可知这些阶都整除 \(M_g\)。左侧 Weyl 坐标在共轭嵌入下为整，右侧坐标在 \(\iota\) 下为整。
+这给出第二行中每个配对的整性。
+
+在张成子空间的特征向量中取 \(Z\) 的一组基 \((z_i)\)，并构造算子 \(G_i=G_{z_i}\)。置 \(\gamma=r_{\rm in}B_\ell\log\ell\)、\(M=M_g^3\)。
+对每个 \(j\)，各 \(\iota(MG_i)|_{z_j}\) 所给的对角元中，至少有一个的范数不小于 \(e^{-\gamma}\)。
+可以找到各 \(\iota(MG_i)\) 的同一个整线性组合，使其每个对角元的范数均不小于 \(e^{-\gamma}\)。为此，对每个 \(j\)，将相应各项除以其中范数最大的一项。
+所得组合在约化后消失的条件只排除 \(\overline{\F}_\ell\) 上的系数空间中的一个超平面。有限个真超平面的并不能覆盖该空间。
+取任一允许的系数并提升到赋值环。由式~\eqref{eq:operators}，此组合的配对矩阵为整矩阵。
+在基 \((z_i)\) 下，它是左取值矩阵、组合所得的对角矩阵及 \((\operatorname{pr}_Zy'_b)\) 的坐标矩阵的乘积。取行列式即得式~\eqref{eq:tested-det}。
+
+\section{压缩为 Gram 行列式}
+
+\begin{corollary}[压缩后的 Gram 行列式]\label{cor:original-level-gram}
+设 \(Z=Z_{j,\xi}\) 为秩 \(r\) 的截取子空间，设 \(B\colon \mathcal T\to V\) 是从配有指定 Weyl 内积的表空间出发的线性映射。
+以 \(h=h_j\) 表示与这些内积对应的钩长整数。设 \(B^*|_Z\) 为单射，且 \(BB^*Z\) 满足式~\eqref{eq:fit-split-test}。
+再设对每个嵌入 \(\phi\colon \C\hookrightarrow\C_\ell\)，只要 \(\zeta\) 在每个表分量中的共轭坐标均属于在 \(\phi\circ\mathrm{conj}\) 处搬移所得的 Weyl 格，\(B\zeta\) 就在 \(\phi\) 处为整。
+在命题~\ref{prop:original-level-denominator} 的假设下，
+\begin{equation}\label{eq:compressed-gram}
+ \left|\iota\det\bigl(h\operatorname{pr}_ZBB^*|_Z\bigr)\right|_\ell
+       \le\exp(d_ZrB_\ell\log\ell).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+以 \(G\) 表示一个表分量的有理 Weyl Gram 矩阵，以 \(F\) 表示在由子式的乘积 \(q_i\) 构成的整基中 Fischer 内积的矩阵。
+回顾归一化条件 \(GF=hI\)。若 \(P\) 为最高权子式之积，则定义 \(G\) 的核为 \(P(Y^{\mathsf t}X)\)。
+单项式 \(X^\alpha,X^\beta\) 的 Fischer 配对是 \(\delta_{\alpha\beta}\alpha!\)，故转置的代换给出互为伴随的作用，且 \(F\) 为整。
+在这些子式乘积中，最高行权的权空间是由 \(P\) 张成的直线。
+事实上，要得到这一权，填表时必须在高度为 \(i\) 的每一列依次使用前 \(i\) 行，行指标按递增排列。
+在 \(Y=1\) 处取值时，只有这一权有贡献，并且 \(P(1)=1\)。因此，\(P\) 与任意基多项式 \(q\) 的配对为 \(h\,q(1)\)，其中 \(h=(P,P)_{\rm Fischer}\)。
+由转置代换，\(P(Y^{\mathsf t}X)\) 与 \(q(X)\) 的配对是 \(h\,q(Y)\)。在给定的基中比较系数，得到 \(GF=hI\)。
+对各阿基米德因子取积时，使用张量积配对及各 \(h\) 之积。
+
+对每个类 \(c\)，由其酉群的弱逼近性质，可取有理搬移 \(\delta_c\)，使有限处的代表在 \(\ell\) 上方的一切处均落入整坐标域。
+这是因为，在这些处代表的逆属于指定搬移的开陪集。设 \(C_c\) 为 \(\delta_c\) 的权表示作用，它保持 Hermitian 的 Weyl 内积；
+由于 \(G\) 是实矩阵，其共轭也保持此内积。对具有这一类的表分量和坐标 \(i\)，取 \(f_{c,i}\)，使其只有该分量非零，且共轭坐标为 \(C_c^{-1}F e_i\)，其中 \(e_i\) 是对应的坐标向量。
+由 \(B\) 的给定性质，\(B f_{c,i}\) 在每个 \(\phi\) 处均为整。由酉性与 \(GF=hI\) 得
+\[
+ \langle f_{c,i},\zeta\rangle
+       =h\,\overline{(C_c\overline{\zeta_c})_i}.
+\]
+若多个表分量使用同一个类 \(c\)，则每个分量都使用一个这样的泛函。
+
+由 \(B^*|_Z\) 的单射性，各泛函 \(\langle f_{c,i},B^*z\rangle\) 张成 \(Z^\vee\)。
+在其中选取 \(d_Z\) 个，使得在 \(Z\) 的任一固定基下，它们组成的行列式具有最大的 \(\iota\) 范数。设 \(z_b\) 为与所选泛函对偶的基。
+将所选子式中的一行换成任一原泛函，由极大性可知，对每个原泛函都有
+\[
+       |\iota\langle f_{c,i},B^*z_b\rangle|_\ell\le1
+\]
+由上面的恒等式，\(hB^*z_b\) 在每个搬移后的分量中的共轭坐标在 \(\iota\circ\mathrm{conj}\) 下均为整。
+因此 \(hBB^*z_b\) 在 \(\iota\) 处为整，并依假设落在满足分裂处检验的子空间中。
+
+在式~\eqref{eq:tested-det} 中取 \(y_a=Bf_{c_a,i_a}\) 与 \(y'_b=hBB^*z_b\)。由对偶基的定义，
+\[
+ \langle y_a,\operatorname{pr}_Zy'_b\rangle
+   =\langle f_{c_a,i_a},B^*(h\operatorname{pr}_ZBB^*z_b)\rangle
+\]
+就是 \(h\operatorname{pr}_ZBB^*|_Z\) 的矩阵的 \(a,b\) 元。取行列式即得式~\eqref{eq:compressed-gram}。
+\end{proof}
+
+设 \(u\) 为像是 \(Z\) 的提升，在 \(Z\) 的一组正交归一基下写出其矩阵。将压缩后的乘积中的三个矩阵相乘，得到
+\[
+ \det(u^*u)\det(h\operatorname{pr}_ZBB^*|_Z)
+       =h^{d_Z}\det\!\bigl((B^*u)^*(B^*u)\bigr).
+\]
+由于 \(u\) 和 \(B^*|_Z\) 都是单射，左边的两个行列式均非零。在比较不同扭曲时，将用此恒等式替换单个提升的体积。
