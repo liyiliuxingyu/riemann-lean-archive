@@ -8,6 +8,7 @@
 \DeclareMathOperator{\tr}{tr}
 \DeclareMathOperator{\diag}{diag}
 \newcommand{\C}{\mathbf C}
+\newcommand{\R}{\mathbf R}
 \newcommand{\Q}{\mathbf Q}
 \newcommand{\Z}{\mathbf Z}
 \newcommand{\F}{\mathbf F}
@@ -18,6 +19,8 @@
 \newcommand{\Bcov}{\mathcal B_{\mathrm{cov}}}
 \newcommand{\volG}{\mathcal V}
 \newcommand{\Lnat}{L^\natural}
+% Forward references use the fixed English numbering until the target is translated.
+\newcommand{\upref}[2]{\ifcsname r@#1\endcsname\ref{#1}\else#2\fi}
 \renewcommand{\theequation}{\arabic{equation}}
 \counterwithout{equation}{chapter}
 \newtheorem{theorem}{定理}[chapter]
@@ -25,20 +28,20 @@
 \newtheorem{lemma}[theorem]{引理}
 \renewcommand{\proofname}{证明}
 \title{Dirichlet \(L\) 函数的广义黎曼猜想\\[.65em]
-       \large 自然语言证明中文稿 · 原文第 1--5 节}
+       \large 自然语言证明中文稿 · 原文第 1--6 节}
 \author{原证明：Levent Alpöge 与 Claude\\
         英文阐述：Kaiwen Jin\\
         中文翻译与补注：本工程}
-\date{2026 年 12 月 1 日}
+\date{2026 年 12 月 2 日}
 \begin{document}
 \frontmatter
 \maketitle
 \chapter*{版本与阅读说明}
 本稿译自 2026 年 11 月 30 日发布的 337 页英文修订稿，固定提交
 \texttt{6aef966fdad559c5bc53141cf3820cbfb8985e44}，覆盖摘要及正文
-第 1--5 节（原 PDF 第 1、4--22 页的相应部分）。以下五章与原文五节一一对应。
-原文第 6--11 节及附录 A--F 尚未译入；正文中引用这些部分时保留原节号。
-文中的交叉引用编号按本子册排版生成，不应据其推断后续英文稿的公式编号。
+第 1--6 节（原 PDF 第 1、4--29 页的相应部分）。以下六章与原文六节一一对应。
+原文第 7--11 节及附录 A--F 尚未译入；注明「原文」的前向引用可按英文底本编号查找。
+已译入的章、公式与文献使用本子册的交叉引用。
 
 英文稿版权和署名见
 \href{https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/tree/6aef966fdad559c5bc53141cf3820cbfb8985e44}{固定版本原仓库}。
@@ -64,7 +67,8 @@ Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
 就像用两把尺子测量同一个物体。
 第 3 章先把这种比较当成输入，展开怎样消去共同主项、怎样从素数幂余项
 走到零点结论。第 5 章给出 Hermitian 空间、格和 theta 提升的局部设置。
-原文第 6--11 节及附录中的张成、整除性与余体积估计仍待续译。
+第 6 章把两个能量估计用于投影和张成，构造维数接近目标空间的子空间。
+原文第 7--11 节及附录中的定号表达式、整除性与余体积估计仍待续译。
 
 \tableofcontents
 \mainmatter
@@ -73,6 +77,7 @@ Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
 \input{sections/03-assembly}
 \input{sections/04-parameters}
 \input{sections/05-spaces}
+\input{sections/06-spanning}
 \backmatter
 \begin{thebibliography}{9}
 \bibitem{MV}
@@ -82,5 +87,12 @@ Cambridge University Press, 2007.
 本文使用原文所引推论 11.19、定理 9.18 与引理 15.1。
 \bibitem{MilneCFT}
 James S. Milne, \emph{Class Field Theory}, 讲义，版本 4.03，2020 年。
+\bibitem{Green}
+J. A. Green, \emph{The characters of the finite general linear groups},
+Transactions of the American Mathematical Society, 80(2), 402--447, 1955.
+\href{https://doi.org/10.1090/S0002-9947-1955-0072878-2}{DOI}.
+\bibitem{HarrisLabesse}
+Michael Harris and Jean-Pierre Labesse, \emph{Conditional base change for
+unitary groups}, Asian Journal of Mathematics, 8(4), 653--684, 2004.
 \end{thebibliography}
 \end{document}

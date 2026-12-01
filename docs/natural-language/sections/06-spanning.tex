@@ -1,0 +1,458 @@
+\chapter{主层级下的张成}\label{sec:spanning}
+
+设 \(G_\infty\) 是第~\ref{sec:data} 章第一个 Poincaré 构造中的实群。
+它的 Hermitian 空间是 \(\varrho\) 个双曲平面与一个
+Gram 矩阵为 \(\diag(1_k,-N)\) 的中间空间的直和。
+第~\ref{sec:hermitian-spaces} 章在 \(Y_0\) 上构造的格确定了有限处稳定子
+\(K_f\) 和在标记处的约化核 \(K(g)\)。
+记 \(\GG=\GG_0\times\GG_1=K_f/K(g)\)，其中 \(\GG_i\) 由
+\(g_i\) 上方的因子组成。每个 \(g_i\) 上方有 \(f=[E:\Q]/2\) 个
+标记处，剩余域的大小为 \(g_i\)。
+
+在每个 \(v\) 处，令 \(e_v\) 为以 \(\lambda_v\) 的最低紧型中单位
+最高权向量的共轭矩阵系数乘以形式度得到的卷积幂等元。
+空间 \(V\) 由层级 \(K(g)\) 上落在这些幂等元乘积的像中的尖点形式组成。
+由 Schur 正交关系，这一像认同于所指定实表示的重数空间，因为
+该投影在此表示上秩为一。因此，同一维数也可以用迹为一的伪系数计数。
+
+Bessel 子群 \(\mathsf S=\mathsf U H_0\) 通过其幺幂特征和中间空间中
+\(k\) 维正定部分 \(H_0\) 上的酉多项式表示作用。
+现在验证其实处 Bessel 函数所需的权假设。
+依第~\ref{sec:hermitian-spaces} 章的次序，最低紧型的权为
+\(\Lambda=\lambda+\rho-2\rho_c\)。在均为正号的前 \(k-1\) 项上，
+此权为零，因为 \(\lambda_i=k/2-1-i\)、\(\rho_i=(r-1)/2-i\)，且
+\((\rho_c)_i=(k+\varrho-1)/2-i\)。
+其余各项对应的符号从正号开始交替出现，并且
+\(\lambda_{k-1+j}=-w_0(v)-(2j+1)h_2\)。
+修正项 \(\rho-2\rho_c\) 的每一项的绝对值至多为 \(2r\)。
+因此当 \(x\) 充分大时，其余最低紧型权严格递减，且落在
+\([-3w_0(v),-w_0(v)]\) 中。\(H_0\) 上与之配套的紧群表示
+是次数为 \(a_{v,1}\) 的单行表示。
+在原文命题~\upref{prop:real-peak-supplier}{B.1} 中取 \(B=w_0(v)\)。
+异号坐标的参数间隔至少为 \(h\)，大于原文式~\upref{eq:real-gap}{(137)}
+中的界，因为 \(h=2r^8\)、\(f=O_{q_0}(x^{12})\)，且 \(r\ge x^5\)。
+包括 \(H_0\) 上的参数在内，所有倍增参数均以 \(3a+4r\) 为界，
+并且 \(3w_0(v)+a_{v,1}\le2b^2\)。
+
+令 \(h_c\) 为 \(H_0\) 在 \(K(g)\) 的原像层级下的各类代表。
+令 \(W_a(y)\) 为相应的无穷处 Bessel 函数之积。
+由原文引理~\upref{lem:real-cutoff}{B.2}，在指定的商测度下，
+这些函数在 \(\mathsf U(\R)\backslash G_\infty\) 上正交归一。
+列空间 \(C\) 具有以 \((c,a)\) 为指标的正交归一基，记 \(d_c=\dim C\)。
+Bessel 函数所用的实坐标由如下缩放得到：在 \(v\) 处，将迷向标架的
+第 \(j\) 个向量乘以 \(\kappa_v^{\varrho-j}/\sqrt N\)，其中
+\(\kappa_v=g\,v(\varpi)/(2\pi i)\)，\(\varpi\) 生成不同理想。
+对偶向量乘以上述因子的倒数。在这些坐标中，令 \(\nu\) 为类幺幂格的
+余体积。原文附录~\upref{app:unipotent-measure}{B.4} 的计算给出了
+各类共同的余体积。
+
+\section{两个能量估计}
+
+使用原文~\upref{app:real-cell}{B.14} 节的截断函数 \(\beta_c\)；
+它在类幺幂格下的各平移之和为 \(1\)。
+对在 \(\mathsf U\) 左乘和右乘下稳定的有理元素子集 \(T\)，置
+\begin{align*}
+ A_T(c,s,c')_{a,a'}
+ &=\sum_{\gamma}\int_{G_\infty}\beta_c(y)
+       \beta_{c'}(\gamma^{-1}y)
+       W_a(y)\overline{W_{a'}(\gamma^{-1}y)}\,dy ,
+\end{align*}
+其中求和遍及满足 \(h_c^{-1}\gamma h_{c'}\) 属于 \(K_f\)
+且约化为 \(s\) 的所有 \(\gamma\in T\)。
+公式中，\(\gamma\) 的有限处坐标和实坐标分别使用指定的格基和
+重新缩放后的实标架。以 \(A_T(s)\) 表示整个分块矩阵。
+令 \(A=A_{\mathsf S}+A_{\mathsf T}\)，其中 \(\mathsf T\) 是
+\(\mathsf S\) 的补集。对 \(\Omega\subset\GG\) 定义
+\[
+ \mathcal E(A_T,\Omega)=\nu^{-2}\sum_{s\in\Omega}\|A_T(s)\|_{\rm HS}^2.
+\]
+令 \(B_f\) 为将 \(Y_0\) 上添入的向量列的缩放系数 \(u_0\) 置为
+\(1\) 时的有限处格基矩阵，将 \(\eta=u_0^{-1}1_k\in H_0(\A_f)\)
+延拓为在奇数长度的添入向量列上作用为恒等的 \(\widehat\eta\)。
+映射 \(u_0\widehat\eta\) 固定 \(X_0\)，将添入的向量列乘以 \(u_0\)，
+并将例外的基向量送到
+\(\overline{\pi_N}^{-1}e+N^{-1}u_0z\)。
+因此，第~\ref{sec:hermitian-spaces} 章的基为 \(u_0\widehat\eta B_f\)，
+该章中的正交归一标架为 \(x_f=u_0\widehat\eta B_f k_f\)，
+其中 \(k_f\) 是整可逆矩阵，在标记处约化为 \(1\)。
+置 \(\eta_B=B_f^{-1}\widehat\eta B_f\)。从标准有限处坐标到格坐标的变换为
+\[
+ \Phi_f(g_f)=\eta_B^{-1}B_f^{-1}x_f g_f x_f^{-1}B_f\eta_B
+            =k_f g_f k_f^{-1}.
+\]
+它认同了两套坐标下的稳定子、约化核和商上的作用。
+由于 \(\eta\) 属于 \(H_0(\A_f)\) 的中心，\(\Phi_f\) 在该群上等于
+在基 \(B_f\) 下的嵌入。对于列，在右平移 \(u_0 1_k\) 之后于正交归一
+Bessel 坐标中取值。这会置换各类，并与 \(N\) 上方的剩余标量平移交换。
+
+令 \(Q\colon C\to V\) 在重新缩放的实标架中，按指定的 Haar 测度
+对 \(\beta_c W_a\) 作周期化。有限处支撑条件为
+\(h_c^{-1}\eta_B\Phi_f(g_f)\in K(g)\)，其中 \(h_c\) 用基 \(B_f\)
+表示。由有理元素 \(\gamma\) 作左平移时，
+\(\eta_B\Phi_f(g_f)\) 被替换为
+\((B_f^{-1}\gamma B_f)\eta_B\Phi_f(g_f)\)。
+
+在落入支撑的点选一个有理平移。对该类，其余各项与选定项相差一个
+相对有限分量在 \(K(g)\) 中的元素。取剩余类为恒等元、两侧都为类
+\(c\)，原文推论~\upref{cor:real-absolute-tail}{B.4} 的逐点估计
+一致地控制了各初始函数值绝对值之和。在类幺幂格下的分解之和为 \(1\)，
+且特征在此格上平凡。由 Fubini 定理，可积的实处幂等元再生此级数，
+而原文~\upref{sec:seesaw-projections}{7.2} 节关于尖点性和衰减的论证
+表明它属于 \(V\)。
+
+令 \(u_{c,a}\) 为列基向量。取 Hermitian 内积对第二个变量线性，
+展开周期化后得到
+\begin{equation}\label{eq:unfold}
+ \langle \rho(s)Q u_{c',a'},Q u_{c,a}\rangle
+     =\vol(K(g))A(c,s,c')_{a,a'} .
+\end{equation}
+因此 \(Q^*\rho(s)Q\) 在列基下的矩阵为
+\(\vol(K(g))\overline{A(s)}\)。
+对 \(s\) 在标准坐标中的一个提升 \(k\)，记
+\(y_f^0=\eta_B\Phi_f(g_f)\) 及 \(\gamma_f^{\rm latt}=B_f^{-1}\gamma B_f\)。
+利用各类的截断函数展开两次周期化后，右平移 \(\rho(s)\) 对应的条件为
+\(y_f^0\in h_cK(g)\) 和
+\((\gamma_f^{\rm latt})^{-1}y_f^0\Phi_f(k)\in h_{c'}K(g)\)。
+由于 \(\Phi_f(k)\) 正规化 \(K(g)\) 且剩余类为 \(s\)，
+交集恰好等于第一个陪集的充要条件是
+\(h_c^{-1}\gamma_f^{\rm latt}h_{c'}\in\Phi_f(k)K(g)\)。
+此时其体积为 \(\vol(K(g))\)，余下的积分给出 \(A(s)\) 的各项。
+原文推论~\upref{cor:real-absolute-tail}{B.4} 保证绝对收敛。
+
+\paragraph{标记处的相容性。}
+令 \(\chi_f\) 为与实 Bessel 特征配对的有限处幺幂特征。
+由乘积公式，两者在有理幺幂元素上的值互为倒数。
+对 \(u,u'\in\mathsf U(\A_f)\cap K_f\)，设其剩余类为
+\(\bar u,\bar u'\)，则
+\[
+ A_T(c,\bar u s\bar u'^{-1},c')
+   =\chi_f(u)^{-1}\chi_f(u')A_T(c,s,c').
+\]
+选取有理幺幂元素 \(\xi,\xi'\)，使
+\(h_c^{-1}\xi_f h_c\in uK(g)\) 且
+\(h_{c'}^{-1}\xi'_f h_{c'}\in u'K(g)\)。
+这可用多项式指数映射和对数映射，从有理点在有限阿代尔李代数中的
+稠密性得到。由于 \(H_0\) 的共轭作用保持单根坐标之和，且 \(\chi_f\)
+在 \(\mathsf U(\A_f)\cap K(g)\) 上平凡，有
+\(\chi_f(\xi_f)=\chi_f(u)\) 和 \(\chi_f(\xi'_f)=\chi_f(u')\)。
+用 \(\xi\gamma\xi'^{-1}\) 重编求和指标，并将 \(y\) 换为
+\(\xi_\infty y\)，即得所示的特征因子。每个有理平移都正规化
+相应的类幺幂格，因为在类坐标中，其有限处分量属于 \(K_f\)，
+且 \(K(g)\) 在 \(K_f\) 中正规。变换后的截断函数在同一批双侧轨道上的
+和仍为 \(1\)，故由原文推论~\upref{cor:real-absolute-tail}{B.4}
+可作上述替换。截断后的核满足同一公式，因为截断在左幺幂作用下不变。
+所以，振幅非零的必要条件是：只要 \(\bar u s=s\bar u'\)，
+就有 \(\chi_f(u)=\chi_f(u')\)。
+
+将 \(\mathsf S\) 的整点的像记为 \(\overline{\mathsf S}\subset\GG\)。
+令 \(\Omega_i\) 为所有第 \(i\) 个分量出现于 \(\overline{\mathsf S}\)
+的 \(s\) 所成的集合。记 \(d_\infty\) 为各 Bessel 度之积，\(M_r\)
+为秩 \(r\) 的标准自对偶格属的质量。对这些矩阵的两个界为
+\begin{align}
+ \mathcal E(A_{\mathsf T},\Omega_i)&\le
+           b^{-12}|\overline{\mathsf S}|d_c,\qquad i=0,1,
+           \label{eq:off-energy}\\
+ \mathcal E(A,\GG)&\le(1+9b^{-4})\frac{d_c^2}{d_\infty M_r}.
+           \label{eq:total-energy}
+\end{align}
+第一个估计适用于固定第 \(i\) 个分量、让另一分量自由变化所得的整条纤维
+的并。因此，在另一因子上施加中心投影之后，仍可使用这一估计。
+
+置 \(\tau=b^{kf/4}\)、\(c_{\mathrm{ind}}=2\tau^6/g^{kf}\)、
+\(E_0=d_c^2/(d_\infty M_r)\) 及 \(E_1=|\overline{\mathsf S}|d_c\)。
+这两个尺度之比满足
+\begin{equation}\label{eq:energy-scale-ratio}
+\begin{split}
+ \log(E_0/E_1)={}&fk(\log g-\tfrac{15}{2}\log b)\\
+             &+\log B_\infty+f\log((k-1)!)+o(fk\log b),
+\end{split}
+\end{equation}
+其中 \(B_\infty=d_c/\#\{c\}\)。
+事实上，使用原文~\upref{sec:finite-cell-energy}{B.13} 节的类数公式
+\(\#\{c\}=|\bar H_0|(N^k-1)^f M_k\)，以及
+\(|\overline{\mathsf S}|=|\bar H_0|g^{f\varrho(2k+2\varrho+1)}\)。
+后式中的指数来自在各分裂剩余域上计数标架旗的幺幂根基的自由坐标。
+在原文~\upref{sec:infinite-tests}{C.3} 节的度数公式中，
+前 \(k-1\) 项之间的差贡献 \(\prod_{j=0}^{k-2}j!\)。
+这些项各自与其余各项之差的绝对值为 \(w(v)+O(mh+k)\)，
+而其余各项之间的差为正，且可用 \(x\) 的多项式界定。
+由于 \(mh+k=o(w(v))\) 一致成立，得到
+\[
+ \log d_\infty=m(k-1)f\overline w
+      -f\sum_{j=k-1}^{r-1}\log(j!)+o(fk\log b).
+\]
+原文~\upref{sec:finite-cell-energy}{B.13} 节的逐次质量比给出
+\[
+ \log(M_r/M_k)=f\sum_{j=k}^{r-1}\log(j!)
+   +fk(m-1)\log(\operatorname{rd}_E/(2\pi))+o(fk\log b).
+\]
+将这些式子代入 \(E_0/E_1\)。以 \(k\log N\) 代替 \(\log(N^k-1)\)
+的误差为 \(O(N^{-k})\)，并且
+\(\varrho(2k+2\varrho+1)=(m-2)k+O(m^2)\)。
+再代入 \(\log N\) 的公式，就得到 \eqref{eq:energy-scale-ratio}。
+在 \(v\) 处，多项式坐标的个数为 \(B_v=\binom{k-1+a_{v,1}}{k-1}\)，
+其中当 \(v\in A\) 时 \(a_{v,1}=a\)，否则为零。
+由于 \(a\le 2xb\)，由二项式系数的乘积公式可得
+\[
+ 0\le\log B_\infty+f\log((k-1)!)\le(1+o(1))fk\log b.
+\]
+特别地，当 \(x\) 充分大时，有 \(B_\infty\le b^{2kf}\)、
+\(\tau^{44}E_1\le E_0\) 和 \(\tau^{18}c_{\mathrm{ind}}E_0\le E_1\)。
+最后一个不等式用到了
+\(\tau^{18}c_{\mathrm{ind}}=2b^{6kf}/g^{kf}\)。
+又因 \(g\ge b^{20}\)，有 \(c_{\mathrm{ind}}\le1\)。
+
+在选定的 \(w\mid g_i\) 处，\(\Omega_i\) 中的元素固定第一个标架向量。
+在共轭处，作用在对偶标架中以逆转置给出；在那里，它也固定对应的
+第一个向量。这些约束涉及的剩余域范数之积为 \(X=g_i^{2f}\)。
+由于 \(g\le b^{23}\) 且 \(g_i\ge b^{10}\)，有
+\[
+ \frac{\tau^{12}}{X^k}\le
+ \frac{b^{6kf}}{g^{kf}}\le \tau^{18}c_{\mathrm{ind}}.
+\]
+粗能量界中的例外旗位置要求：对每个标架指标 \(a\)，两面旗直到第 \(a\)
+条直线都重合，并具有同一个范数为一的首项系数 \(\zeta\)。
+在 \(a=0\) 时，\(\zeta\) 是整元，并在 \(g_i\) 上方每个选定处
+约化为 \(1\)。若 \(\zeta\ne1\)，非零代数范数
+\(N_{E/\Q}(\zeta-1)\) 的绝对值至少为 \(g_i^f\)。
+\(\zeta\) 的所有复共轭的绝对值均为 \(1\)，故同一范数的绝对值
+至多为 \(2^{2f}\)。所以 \(\zeta=1\)。
+在公共旗中依次表示各标架向量，得到单位三角的标架变换，
+这使得 \(\gamma\) 属于 \(\mathsf S\)。
+因此，对 \(\Omega_i\) 上的 \(A_{\mathsf T}\)，没有处于此例外位置的项。
+在这里运用粗界时，没有保留的链节项。取容许量 \(C=E_1\)，
+即得 \eqref{eq:off-energy}。原文附录~\upref{app:local}{C}
+对相同的求和保留单链节的平方项，得到 \eqref{eq:total-energy}。
+
+
+\section{投影与张成比例}
+
+对 \(j=0,1\)，令 \(e^{(j)}\) 为 \(g_j\) 上方所有良好元组的
+张量幂等元之和。该构造中的投影满足
+\begin{equation}\label{eq:small-share}
+ (1-e^{(j)})(1)\le \tfrac12 b^{-8}.
+\end{equation}
+左端是在群代数中取恒等元的系数。
+总的良好投影元为 \(e_0=e^{(0)}e^{(1)}\)。
+记 \(R=\rho(e_0)\) 为到 \(W\) 的正交投影，并置
+\(P=Q/\sqrt{\vol(K(g))\nu}\)。
+
+为验证 \eqref{eq:small-share}，考虑一个大小为 \(Q=g_j\) 的剩余域。
+若无重因子的标签 \(c\) 的各互异不可约因子的次数为
+\(d_1,\ldots,d_s\)，则由 Green 的次数公式 \cite[定理~14]{Green}，
+相应表示的维数为
+\(\prod_{i=1}^r(Q^i-1)/\prod_k(Q^{d_k}-1)\)。
+它在正则表示中所占的份额为该维数的平方除以
+\(|\mathrm{GL}_r(\F_Q)|\)，因而至少为
+\[
+ Q^{-r}\prod_{i=1}^r(1-Q^{-i})\ge Q^{-r}(1-r/Q).
+\]
+在 \(Q^r\) 个 \(r\) 次首一多项式中，含禁用一次因子的至多有
+\((1+M_\omega)Q^{r-1}\) 个，这里禁用因子包括 \(X\)。
+含重因子的至多有 \(rQ^{r-1}\) 个：对每个次数 \(d'\ge1\)，
+能被某个 \(d'\) 次首一多项式的平方整除的个数至多为
+\(Q^{d'}Q^{r-2d'}\)。因此，不满足局部标签条件的份额至多为
+\((1+M_\omega+2r)/Q\)。
+
+按 Frobenius 轨道计数 \(\F_{Q^r}^\times\) 的生成元，得到本原标签
+有 \(\varphi(Q^r-1)/r\) 个。对整数 \(a_1>1\)，有
+\(a_1/\varphi(a_1)\le1+2\log a_1\)：若它有 \(u\) 个不同素因子，
+则 Euler 乘积至多为 \(\prod_{i=1}^u(1+1/i)=u+1\)，且
+\(2^u\le a_1\)。对这里的参数，
+\((1-r/Q)(Q^r-1)\ge Q^r/2\)，所以本原标签的份额至少为
+\(1/(2r(1+2r\log Q))\)。
+在这 \(f\) 个剩余域因子上，按正则表示份额作的选择相互独立。
+至少一个局部条件失败的概率至多为 \(f(1+M_\omega+2r)/Q\)；
+没有本原标签的概率至多为 \(\exp(-f/(2r(1+2r\log Q)))\)。
+对固定的 \(q_0,d\)，\(f(1+M_\omega+2r)\) 至多按 \(x\) 的多项式增长，
+而 \(Q\ge b^{10}\)，故第一个界最终不超过 \(b^{-9}\)。
+对于第二个界，\(f\ge 2^s=m^{22}\ge x^{11}\)、\(r\le3x^5\)
+及 \(\log Q\le11\log b\) 表明最终有
+\(f/(2r(1+2r\log Q))\ge9\log b\)。
+所以不良份额总计至多为 \(2b^{-9}\le b^{-8}/2\)。
+
+Bessel 子群的贡献有两个有用性质。首先，\(A_{\mathsf S}(1)=\nu I\)。
+事实上，在剩余类为 \(1\) 的项中投影到 \(H_0\)，可知两侧的列类相同，
+且类的自同构平凡。因此这些项恰为类幺幂格的各元素。
+对第二个截断函数求和后，剩下的是幺幂商上的正交归一积分乘以 \(\nu\)。
+其次，对每个 \(s\in\overline{\mathsf S}\) 和 \(c\)，存在有理元素
+\(\sigma_c\in\mathsf S\)，对应于 \((c,s,p_s(c))\)。
+构造时，将 \(h_c\) 与 \(s\) 的一个整提升的乘积分解为幺幂分量和
+\(H_0\) 分量。由双陪集分解，\(H_0\) 分量选定 \(p_s(c)\)，再由
+幺幂坐标中的加法逼近将余下有限分量送入 \(K(g)\)。
+将具有同一右类的两个这样的项复合，其中一个取逆，得到一个在恒等元
+上方的项，所以 \(c\mapsto p_s(c)\) 是置换。
+在振幅中用 \(\sigma_c\) 作换元，在 Bessel 坐标上以酉映射实现此置换。
+幺幂特征贡献一个模为一的标量。变换后的截断函数给出相同的积分，
+因为双侧的类格作用保持核不变，且变换前后两组截断函数的乘积
+在各轨道上的和都为 \(1\)。
+
+设 \(x\) 为 \(\C[\GG_j]\) 的自伴中心幂等元，令
+\(F_x=x*(A_{\mathsf T}/\nu)\)，其中采用左卷积。
+由 \(x(s^{-1})=\overline{x(s)}\) 与 \eqref{eq:unfold}，
+\(F_x(1)\) 等于 \(P^*\rho(x)P\) 中 \(\mathsf T\) 的贡献
+\(\sum_s x(s)\overline{A_{\mathsf T}(s)}/\nu\) 逐项取共轭。
+由上述换元，以及 \(x\) 在第 \(j\) 个分量的共轭下不变，可知
+当 \(s\in\overline{\mathsf S}\) 时，
+\(\|F_x(s)\|_{\rm HS}=\|F_x(1)\|_{\rm HS}\)。
+在 \(\Omega_{1-j}\) 上的矩阵值函数空间中，由 \(x\) 作卷积是
+正交投影。特别地，由 \eqref{eq:off-energy} 得
+\[
+ |\overline{\mathsf S}|\,\|F_x(1)\|_{\rm HS}^2
+ \le\sum_{s\in\Omega_{1-j}}\|F_x(s)\|_{\rm HS}^2
+ \le b^{-12}|\overline{\mathsf S}|d_c .
+\]
+由 Cauchy--Schwarz 不等式，\(F_x(1)\) 的各列范数之和至多为
+\(b^{-6}d_c\)，不超过 \(b^{-4}d_c\)。
+取 \(x=1\)，对列基 \((u_a)\) 有
+\begin{equation}\label{eq:near-isometry}
+ \sum_a\|(P^*P-I)u_a\|\le b^{-4}d_c
+\end{equation}
+
+对 \(x=1-e^{(j)}\)，其系数范数满足 \(\sum_t|x(t)|^2=x(1)\)。
+为计算来自 \(\mathsf S\) 的迹，在标记处的整子群上取有限 Haar
+概率积分。在 \(t\) 陪集上，若该陪集与幺幂子群相交，
+则被积值是幺幂特征的相位；否则为零。
+将任意有贡献的有理项按 \(\mathsf U H_0\) 分解，即得此公式。
+其 \(H_0\) 分量在另一个层级素数上方约化平凡，因此由该层级上的
+自由性可知，此分量为恒等元。按 \(x(t)\) 加权的和在对整共轭
+取平均后不变。记共轭后的各陪集中的相位为 \(\phi_t\)，
+有限相位界为 \(\sum_{t\in\GG_j}|\phi_t|^2\le2\)。
+这是在互不相交的层级陪集上应用原文附录~\upref{app:local}{C}
+的共轭平均相位估计得到的。
+因此，来自 \(\mathsf S\) 的迹的绝对值至多为
+\(d_c\sqrt{2x(1)}\le b^{-4}d_c\)。
+由已证的列范数界，补集的迹也以 \(b^{-4}d_c\) 为界。
+两个良好投影交换，因此，在正算子次序下有
+\(1-R\le\rho(1-e^{(0)})+\rho(1-e^{(1)})\)。于是
+\begin{equation}\label{eq:lost-trace}
+ \tr(P^*(1-R)P)\le4b^{-4}d_c.
+\end{equation}
+特别地，\(\tr(P^*RP)\ge(1-5b^{-4})d_c>0\)。
+
+记 \(D=\dim W\)，取 \(Y\subset W\)，并置 \(\phi=\dim Y/D\)。
+实际空间 \(W\) 的维数估计为
+\begin{equation}\label{eq:target-dimension}
+ D\le|\GG|d_\infty M_r .
+\end{equation}
+其中的迹比较将在下文给出。现在先取 \(U_s=(R\rho(s)P)^{-1}Y\)。
+在 \(U_s\) 上，\(\rho(s)P\) 的像向量的范数平方等于它到 \(Y\)
+和 \(W^\perp\) 的两个投影的范数平方之和。
+沿 \(U_s\) 的一个正交归一基求和，得
+\[
+ \dim U_s\le\tr(\operatorname{pr}_Y\rho(s)PP^*\rho(s)^*)+
+                      5b^{-4}d_c .
+\]
+事实上，\(W^\perp\) 对应的迹由 \eqref{eq:lost-trace} 控制，
+将 \(P^*P\) 替换为恒等算子的修正由 \eqref{eq:near-isometry} 控制：
+设 \(P_{U_s}\) 为到 \(U_s\) 的投影，则每个求和项
+\(\langle P_{U_s}u_a,(P^*P-I)u_a\rangle\) 的绝对值至多为
+\(\|(P^*P-I)u_a\|\)。
+
+对 \(T=\sum_s\rho(s)PP^*\rho(s)^*\)，展开其 Hilbert--Schmidt
+范数的平方，并按 \(s^{-1}t\) 对成对的项分组，得到
+\[
+ \|T\|_{\rm HS}^2=|\GG|\sum_s\|P^*\rho(s)P\|_{\rm HS}^2 .
+\]
+由 Cauchy--Schwarz 不等式、\eqref{eq:total-energy}
+与 \eqref{eq:target-dimension}，可将
+\(\tr(\operatorname{pr}_Y\rho(s)PP^*\rho(s)^*)\) 的平均值界定为
+\[
+ d_c\sqrt{\phi(1+9b^{-4})}\le\tfrac12d_c(1+\phi+9b^{-4}).
+\]
+所以存在某个 \(s\)，使
+\(\dim U_s\le(1+\phi+19b^{-4})d_c/2\)。
+
+列上的分歧算子是 \(N\) 上方 \(f\) 个选定处的各个 \(1-z_w\) 之积，
+其中 \(z_w\) 表示按 \(w\) 处剩余标量子群的一个生成元作平移。
+\(z_w\) 的不动空间的维数至多为 \(d_c/(N-1)\)：
+由 \(w\) 处的约化，扩大到包含该标量作用的子群后，
+原列层级在其中的指数是 \(N-1\) 的倍数。
+两个层级都仍施加标记素数处的同余条件，故其类稳定子平凡。
+扩大层级后的列类数等于原列类数除以该指数，两层级的系数维数相同。
+对任意线性映射 \(A\) 和子空间 \(Y\)，有
+\(\dim(A(1-z_w))^{-1}Y\le\dim A^{-1}Y+\dim\ker(1-z_w)\)。
+逐次应用此式，施加分歧算子后映射的原像维数界成为
+\[
+ \dim(\operatorname{pr}_W\rho(s)P R_N)^{-1}Y
+ \le d_c\left(\frac{1+\phi}{2}+\frac{19}{2b^4}+
+                         \frac f{N-1}\right),
+\]
+其中 \(R_N=\prod_{w\mid N}(1-z_w)\)。构造中有
+\(N-1\ge b^9\)、\(f\le b\) 及 \(b\ge1000\)，故最后两项之和
+至多为 \(\eta=b^{-2}\)。
+
+从 \(Y=0\) 开始，每当缺额 \(t=1-\dim(Y)/D\) 大于 \(4\eta\) 时，
+就将上述像加入 \(Y\)。缺额至少减少
+\(\Delta=(t/2-\eta)d_c/D\)。若实际减量为 \(\Delta'\ge\Delta\)，
+则势函数 \(5D\log(1+t/\eta)\) 的减量至少为
+\[
+ \frac{5D\Delta'}{t+\eta}\ge d_c .
+\]
+事实上，对 \(u\ge0\)，有 \(\log(1+u)\ge u/(1+u)\)，
+而当 \(t\ge4\eta\) 时，\(5(t/2-\eta)\ge t+\eta\)。
+此势函数的初始值为正数 \(5D\log(1+b^2)\)。
+因此这一构造给出第~\ref{sec:assembly} 章所述的秩与代价。
+
+\section{主层级下的维数比较}
+\label{sec:principal-traces}
+
+在 Hermitian 格 \(\OO_E^r\) 上取秩 \(r\) 的定号空间，
+赋予与 \(W\) 相同的有限层级和权参数。
+分别比较 \(e_0\) 各直和分量上的迹。对一组良好标签 \(c=(c_w)_w\)，
+记 \(\tau_{c_w}\) 为 \(w\) 处的有限不可约表示。
+其卷积函数支撑于稳定子 \(K_w\)，且为
+\[
+  F_{c,w}(u)=
+     \frac{\dim\tau_{c_w}}{\vol(K_w)}
+           \overline{\operatorname{tr}\tau_{c_w}(\bar u)}
+       \qquad(u\in K_w).
+\]
+在其余有限处，取在稳定子上的归一化平均。
+由各处函数的乘积作卷积，其像落在主层级不变量中，
+且在该不变量空间上作用为 \(c\) 对应的张量幂等元。
+
+对 \(g_0,g_1\) 中的每一个，都存在一个分裂处，
+该处的 \(\tau_{c_w}\) 是尖点表示。
+将其对偶提升到 \(\mathrm{GL}_r(\OO_w)\)，
+并令中心素元平凡作用，从而延拓到 \(E_w^\times\mathrm{GL}_r(\OO_w)\)。
+在一个非中心 Cartan 双陪集中，有两块指数严格分开。
+相应的两个紧群相交于一个子群，它在一侧约化满到某个真抛物子群的
+幺幂根基，在另一侧约化为 \(1\)。尖点性使相应的交织算子为零。
+因此，Mackey 分解表明紧诱导中恰有一份诱导型。
+对任意非零子表示，先作平移使某个向量在 \(1\) 处的取值非零，
+再投影到这一份诱导型，便知该子表示包含它，而它生成整个诱导表示。
+由其矩阵系数模中心具有紧支撑，该诱导表示是超尖点的。
+取支撑在诱导子群中的一组正交归一基，其矩阵系数经
+\(\mathbf1_{|\det|=1}\) 截断，给出带有上述因子的 \(F_{c,w}\)。
+这些函数是 \cite[\S1.9]{HarrisLabesse} 意义下的强尖点函数。
+
+自对偶格在有限处的等距同构认同了各群及全部测试函数。
+在不分裂处，两边归一化的球面单位元是公共拟分裂群上的同一个函数，
+故给出相同的转移 \cite[\S1.6]{HarrisLabesse}。
+在无穷处，原文~\upref{sec:infinite-tests}{C.3} 节带符号的
+伪系数与紧群投影在稳定轨道积分上匹配。
+它在所指定的级数表示上的迹为 \((-1)^{p_+p_-}\)；
+由于 \(f\) 为偶数且符号型恒定，各处的迹之积为 \(1\)。
+
+将 \cite[命题~1.10.6]{HarrisLabesse} 应用于每个截断矩阵系数的乘积，
+在第一个分裂因子上对对角矩阵系数之和使用线性性。
+第一个因子满足 (a.1)，并以恒等方式转移，第二个因子满足 (b.1)，
+实处测试函数满足 (c)。两个形式上所指定的函数具有相同的稳定转移。
+更具体地，同一文献的命题 1.10.5(i) 将各自的尖点迹与这个公共函数
+的迹比较。在非标记处，有限处的认同还认同了层级测试函数同
+Hecke 函数的卷积。因此，此论证比较任一这样的 Hecke 算子
+在每个良好直和分量上的迹。对两个非紧形式，只要将两者各自与同一个
+定号形式匹配，论证也适用。对所有良好标签求和，得到在良好空间上
+的迹相等。
+
+对恒等 Hecke 算子，这给出维数相等。
+由第~\ref{sec:hermitian-spaces} 章，在主层级 \(K(g)\) 上，
+秩 \(r\) 的定号群的类稳定子平凡。
+因此，极大层级上稳定子阶为 \(a_c\) 的类有
+\(|\GG|/a_c\) 个到 \(K(g)\) 的提升。
+由原文~\upref{sec:infinite-tests}{C.3} 节的紧对偶维数公式，
+无穷处的系数维数为 \(d_\infty\)。
+定号一侧的全空间维数是
+\(|\GG|d_\infty\sum_c1/a_c=|\GG|d_\infty M_r\)，
+从而按 \eqref{eq:target-dimension} 界定了其良好直和分量的维数。
