@@ -8,9 +8,9 @@
   "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
-    "pages": 130,
-    "bytes": 1103438,
-    "sha256": "8215bff3d312bbcecfab8ba2cfded6ed1424f0c12e902e490941528efc50f46f",
+    "pages": 172,
+    "bytes": 1324619,
+    "sha256": "41836d15804617db6b9b16c2580e6d42feed03348268be7eeb0f23ddeadac852",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -26,31 +26,27 @@
   "checked": {
     "source_numbered_environments": {
       "theorem": 1,
-      "lemma": 9,
-      "proof": 9,
+      "lemma": 13,
+      "proof": 14,
       "proposition": 6,
-      "corollary": 1
+      "corollary": 2
     },
-    "source_labels_reused": 105,
+    "source_labels_reused": 128,
     "original_notation_section_label_replaced_by_numbered_heading": true,
     "rendered_pages_for_detail_review": [
-      43,
-      44,
-      55,
-      61,
-      64,
-      86,
-      89,
-      91,
-      103,
-      110,
-      120,
-      121,
-      126,
-      129,
-      130
+      131,
+      132,
+      136,
+      144,
+      148,
+      153,
+      160,
+      163,
+      169,
+      171,
+      172
     ],
-    "page_structure_review": "Selected pages of each new chapter and the bibliography were rendered. Full log and embedded fonts checked. See REVIEW-07-10.md.",
+    "page_structure_review": "Reviewed representative pages of sections 11.1–11.6 and the bibliography. All PDF fonts embedded. See REVIEW-11-1-6.md.",
     "section_5": {
       "source_file": "sections/spaces.tex",
       "source_and_target_blocks_including_headings": 23,
@@ -243,6 +239,33 @@
         "60",
         "61"
       ]
+    },
+    "sections_11_1_to_11_6": {
+      "source_blocks": 119,
+      "translation_blocks": 119,
+      "inline": 1673,
+      "display": 87,
+      "labels": 23,
+      "internal_and_forward_references": 67,
+      "literature_citations": 5,
+      "numbered_equations": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "first_new_paragraph": "rank-one-values.tex:264",
+      "next_untranslated_file": "sections/comparison-exchange-top.tex",
+      "next_untranslated_line": 1
     }
   },
   "not_checked": [

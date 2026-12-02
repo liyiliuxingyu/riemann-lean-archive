@@ -15,7 +15,7 @@
 | §8 整除性与短向量族 | 45 | `short-comparison.tex`、`marked-scale.tex` | 已译，含 §8.1–8.6 |
 | §9 适用于下界的同时扭曲 | 72 | `fit-twists.tex` | 已译，含 §9.1–9.7 |
 | §10 整关系与提升投影的分母 | 99 | `denominators.tex` | 已译，含 §10.1–10.3 |
-| §11 高度和余体积下界 | 106 | `volumes.tex`及其 Rallis、rank-one、exchange、comparison、completion 子文件 | 下一步，从本节开头开始 |
+| §11 高度和余体积下界 | 106 | `volumes.tex`及其 Rallis、rank-one、exchange、comparison、completion 子文件 | 已译至 §11.6 末尾；§11.7–11.17 待译 |
 | 附录 A 耦合 theta 导数 | 204 | `derivatives.tex`、`theta-products.tex` | 待译 |
 | 附录 B 开胞腔和局部估计 | 218 | `sieve.tex`、`finite-cell.tex`、`real-cell.tex` | 待译 |
 | 附录 C 局部比较 | 273 | `local.tex` | 待译 |
@@ -24,6 +24,6 @@
 | 附录 F 行列系统的 Galois 表示 | 326 | `galois-rows.tex` | 待译 |
 | 参考文献 | 336 | `references.bib` | 本批引用的文献已列，余项随正文补入 |
 
-下一步从固定英文 PDF 第 106 页续译第 11 节「高度与余体积下界的比较」。从 `sections/volumes.tex` 的节首开始，依 `\input` 的实际插入次序翻译 §11.1–11.17。[第 7–10 节校对记录](REVIEW-07-10.md)列出本批逐节核对结果。
+下次从固定英文 PDF 第 141 页 §11.7 的首段继续，文件 `sections/comparison-exchange-top.tex` 第 1 行。§11.6 后两段的有限处归一化也已译入。[本批校对记录](REVIEW-11-1-6.md)列出覆盖内容与核验范围。
 
 已实际做了英文固定版本与页码核对、第一批术语和主线依赖对照、中文 PDF 构建与版面检查。完整的独立自然语言审阅、Yui NL0 / Audit A、针对英文稿另行形式化、全稿翻译均未完成。
