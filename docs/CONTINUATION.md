@@ -1,6 +1,6 @@
 # 接续说明
 
-更新时间：2026-12-02。仓库：`liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
+更新时间：2026-12-03。仓库：`liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
 
 ## 已完成与实际通过
 
@@ -10,13 +10,14 @@
 - 增加交付文件哈希、保留档案的 Git 对象及已验证证明输入的联合检查；根目录 NDJSON 清单的陈旧 `pending` 已修正。
 - 原始归档、历史失败记录与当时的验证边界继续保留，不能用本次紧凑版成功覆盖它们。
 
+- [中文字幕科普视频](outreach/holtz-rh/holtz-rh-zh.mp4)已交付，片长 1 分 46 秒，1280 × 720，H.264，无配音。[渲染源](outreach/holtz-rh/render.py)含完整字幕，成片已逐帧解码校验。
+
 ## 尚未完成或尚未验证
 
 1. 原始 Lean 4.33.1 的 175,187 模块大工程尚未重新完整构建。此次成功来自独立 Lean 4.35.0 紧凑工程。
 2. Comparator、其他独立 Lean 内核重放、逐条数学语义审查和同行评议尚未执行。
 3. 31 页中文 `ctexbook` 稿仍有标明依赖的上游论证未完全展开，包括自守/Galois 表示、模性长度窗口、几何构造及部分尺度估计。紧凑版构建成功不等于中文纸面稿已经全部完成。
 4. 本次没有重新下载和散列全部 168.55 GB 注释正文；本轮远端元数据核对与既有字节检查通过固定 Git 对象关联。
-5. 当前 Git 路径清单未找到 MP4/WebM/MOV/AVI 科普视频成品；早先的视频目标不能标为已交付。
 
 ## 只取继续本轮所需的小文件
 

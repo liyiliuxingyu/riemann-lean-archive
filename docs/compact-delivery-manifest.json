@@ -2,7 +2,7 @@
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
   "generated_at_utc": "2026-11-26T12:36:36.226681+00:00",
-  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.6 and its editable sources.",
+  "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.6 and its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 19848,
-      "sha256": "b42fc7c347b2ff531e05be97c7ec20adc7a6172f082aeef66bf0f0552e6902a0",
-      "git_blob_sha1": "6e81f1a00c44bce10e83b7c04a9d2cf18d3b3bce"
+      "bytes": 20479,
+      "sha256": "c2d0b3cada8b44e1bbf0995acd8afe959d7e7d6a2aaf35b19e38f75da9add1bf",
+      "git_blob_sha1": "c6406f628d3ed236c4f41215e4ecbeea947437e3"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -289,9 +289,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 4624,
-      "sha256": "360b7be83cababb497c26fa301cb519d7a9e0a09829ff10309c0053bb2e0098b",
-      "git_blob_sha1": "cbc0c3e32105cab01cf75372147e796d3076e8a4"
+      "bytes": 4725,
+      "sha256": "b960a2dc0bb37c4186d97299fb6c3915540435253155e6461ca0fe84b9ee064d",
+      "git_blob_sha1": "c5da2b6096f1f219b14299a0acbbdc93e629a711"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -328,6 +328,18 @@
       "bytes": 74110,
       "sha256": "3decc78a4744583657c6a8d9a087dfaac1b51cc2587b3b1e7920a86a41bf664d",
       "git_blob_sha1": "f3726edcc0c151da0d6f3c4ec52c68786c57a1cb"
+    },
+    {
+      "path": "docs/holtz-2612.03144v1/holtz-zh.pdf",
+      "bytes": 363499,
+      "sha256": "13f37630e11634dd99c4b74f331433c5771efc7c8aa96663ea6af00e64f1b54a",
+      "git_blob_sha1": "f3ad2b679059b4532f8d68af4a41dff0c8da928f"
+    },
+    {
+      "path": "docs/holtz-2612.03144v1/holtz-zh.tex",
+      "bytes": 27127,
+      "sha256": "ffc791404c6b6860843dbd5485659d004a851673dfcb96f0b7b9b436774e9182",
+      "git_blob_sha1": "9a16c6ec2d695688d167902002c333bfae38c822"
     },
     {
       "path": "docs/natural-language/.gitignore",
@@ -490,6 +502,18 @@
       "bytes": 5060,
       "sha256": "d6cc6833f36d85574659716862018967cd2304e507b20203aa29388d3a7c8c6a",
       "git_blob_sha1": "0493234f32b4231338aafa4a081ab6617a6e3861"
+    },
+    {
+      "path": "docs/outreach/holtz-rh/holtz-rh-zh.mp4",
+      "bytes": 673870,
+      "sha256": "b81df6c1ec6c6e4eb2817472b05da409f643b907fa3af7065f3f4c9867266c12",
+      "git_blob_sha1": "a42b95a06021e31c7855cd9fe7600324888b1de2"
+    },
+    {
+      "path": "docs/outreach/holtz-rh/render.py",
+      "bytes": 11710,
+      "sha256": "0c5452bd4d071bfe13878a44693097165a8ff93f690b9a2a78b37f399f10ff38",
+      "git_blob_sha1": "d347f5f7529a932cc4b3000fe1b88a9f145a37c6"
     },
     {
       "path": "docs/release-expansion.json",

@@ -131,6 +131,8 @@ python3 tools/extract_one_module.py --bundle lean/RH_AllSources.lean --index lea
 
 ## 中文数学稿及其边界
 
+[106 秒中文字幕科普视频](docs/outreach/holtz-rh/holtz-rh-zh.mp4) · [可复现的渲染脚本](docs/outreach/holtz-rh/render.py)。短片用复平面展示黎曼猜想，并解释 Holtz 的四次幂判据、有限处估计（A）及 Lean 核验的范围。
+
 Olga Holtz《写给人类的黎曼猜想》中文全译本（9 页）。论文证明，有限处的带符号估计（A）若成立，即可推出黎曼猜想。该估计在文中作为待证条件。[中文 PDF](docs/holtz-2612.03144v1/holtz-zh.pdf) · [LaTeX 源码](docs/holtz-2612.03144v1/holtz-zh.tex) · [arXiv 原文](https://arxiv.org/abs/2612.03144v1)。
 
 **2026-12-02 更新**：[337 页英文修订稿的中文稿（译至第 11.6 节）](docs/natural-language/README.md)，含默认 `ctexbook` PDF、可编辑源码、英文节号与 Lean 声明对照、分节续作状态。它从英文稿的同族余体积比较出发，单列固定模数素数定理与紧凑 Lean 窗口法的差异。原 31 页中文稿仍独立保存。
