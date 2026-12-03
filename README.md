@@ -4,6 +4,24 @@
 
 本仓库保存黎曼猜想相关工程及其可复查的证据。**紧凑版已在本仓库的 GitHub Actions 中完整构建，五个公开定理的类型和公理依赖均通过检查。** 2026 年 12 月 3 日，又在本地使用独立 Rust 检查器 con-ron 验证了 MIT 发布的题面与紧凑版解答导出，五个目标均获接受。该次检查没有从本仓库源码重新生成导出。原始 Lean 4.33.1 大工程的本仓重编和自然语言证明的独立数学审阅仍待完成。[命令、哈希及原始日志](docs/verification-20261203/README.md)
 
+## 只下载论文和源码 · Download the translations
+
+直接下载 PDF 即可阅读，无需克隆仓库。Download either PDF directly.
+
+- [Holtz 论文中文译本，9 页，355 KiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/holtz-2612.03144v1/holtz-zh.pdf) · [可编辑 TeX](docs/holtz-2612.03144v1/holtz-zh.tex)
+- [Dirichlet 广义黎曼猜想手稿中文全译本，396 页，2.30 MiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/natural-language/GRH-natural-language-zh.pdf) · [分章源码及许可](docs/natural-language/README.md)
+
+同时取回两套译本及全部可编辑文件，可在一个新目录的上级执行下列命令。To get both translations and their sources, use a shallow partial clone with sparse checkout.
+
+```bash
+git clone --depth 1 --single-branch --branch main --filter=blob:none --no-checkout https://github.com/liyiliuxingyu/riemann-lean-archive.git rh-translations
+cd rh-translations
+git sparse-checkout set --no-cone '/docs/natural-language/' '/docs/holtz-2612.03144v1/'
+git checkout main
+```
+
+在提交 `6adce2c8` 上实测得到 40 个工作文件，共 3,978,684 字节。含 Git 元数据的整个目录在测试系统上占用 45.34 MiB。后续可在此目录运行 `git pull --ff-only` 更新译本。只读者可用上面的 PDF 直链；需要核验 Lean 交付文件时，见[接续说明](docs/CONTINUATION.md)。
+
 ## 已验证的 Lean 紧凑版（2026-11-26）
 
 参照 `lsernau/grh-lean` 引入[独立紧凑版工程](project/lean/compact/)，生产源码为 794 个文件、7,420,187 字节、112,827 个物理行，五个公开陈述与原归档一致。固定 Lean 4.35.0 / Mathlib `56a00585…`。本仓库 [CI 运行 45758680116](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/45758680116) 的 13 个阶段全部通过；完整构建耗时 8852.495 秒，五个出口均仅依赖 `propext`、`Classical.choice`、`Quot.sound`。

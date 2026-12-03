@@ -31,9 +31,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 20753,
-      "sha256": "79bb167a446511bc1923eaed69d010e056e29af63a242838548cab31aabc959d",
-      "git_blob_sha1": "d5c36cd62ab258bface386c3c36d8353c562fc80"
+      "bytes": 22196,
+      "sha256": "2850f598f028a866c5d5d2d7f19669625762ed6e39462703bed63e183c93db56",
+      "git_blob_sha1": "b91f7ff3132230a7076adb72935e2a7cb4d7cd84"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -289,9 +289,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 5063,
-      "sha256": "24dec609a9058d1c1cf24bcac842994906673f35e203b379c66756225729a798",
-      "git_blob_sha1": "711ce183296840aab9ade1de67030b2e78ce0389"
+      "bytes": 6231,
+      "sha256": "f9e94531c35606ec4452825bd901cf8efd559f2b561bcd55ba193c0ec85f761c",
+      "git_blob_sha1": "94192b302011d4400d7355fd4487f17ae8c8197e"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",

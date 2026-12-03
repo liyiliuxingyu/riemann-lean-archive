@@ -22,7 +22,15 @@
 3. 31 页中文导读保留归档原貌。短稿中省略的五组论证已经[对照全译本](natural-language/READING_CROSSWALK.md)，原始形式化、紧凑形式化与英文手稿之间的逐步逻辑对应仍需审阅。
 4. 本次没有重新下载和散列全部 168.55 GB 注释正文；本轮远端元数据核对与既有字节检查通过固定 Git 对象关联。
 
-## 只取继续本轮所需的小文件
+[草稿 PR #1](https://github.com/liyiliuxingyu/riemann-lean-archive/pull/1) 修改原始 Lean 4.33.1 归档，在该分支中去除重复导入并重构四项局部证明。所公开的独立测试覆盖这四项证明。整棵源码树在该分支的集成构建还待验证，当前紧凑版 CI 和五项目标重放都对应另一套源码。
+
+若要复核原工程，入口是其固定工具链下的 `lake build Main`。MIT 公布的原工程解答导出为 61,570,595,788 字节，本次本地环境的总磁盘容量为 20 GiB。若要从紧凑版源码重新导出，可在空间充足的环境，从 `project/lean/compact/` 运行 `lake comparator --paranoid`，保存两份导出及校验和；现有紧凑版 CI 的范围、固定依赖和已有证据见[核验记录](verification-20261203/README.md)。
+
+## 按用途下载
+
+两份译本合计 40 个工作文件，首页的[论文直接下载与稀疏检出方法](../README.md)已用全新工作副本测试。该办法缓解了[整库下载过大的反馈](https://github.com/liyiliuxingyu/riemann-lean-archive/issues/5)。迁移已有归档或改写 Git 历史仍需仓库所有者另行决定。
+
+## 只取完整性核验所需的小文件
 
 以下是 Bash / Git Bash 命令，使用部分克隆与稀疏检出。大型归档的 Git 树可核验，正文按需要另取。
 
