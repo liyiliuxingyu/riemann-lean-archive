@@ -1,0 +1,341 @@
+\chapter{theta 导数的耦合}
+\label{app:coupled-derivatives}
+
+在素数 \(p\) 于 \(K\) 中惰性或分歧时，形式 theta 参数的约化使不同的复嵌入发生配对。指数 \(p^j\) 所对应的嵌入对由 \(-p^j\) 在 \(\Phi\) 中的类决定。下面计算如何在 theta 函数的乘积中消去这些配对。
+
+\section{归一化的复乘 theta 函数}
+\label{sec:cm-theta}
+
+设格 \(\Lambda\) 由 \(\OO_K\) 经数乘得到，取 \(t_0\) 使它在 \(\tfrac12\Lambda/\Lambda\) 中的类在 \(\OO_K/2\OO_K\) 的两个因子上都非零。将 \(\Lambda\) 与 \(t_0\) 同时作尺度变换，使 \(\wp''(t_0)=2\)。这总能做到，因为 \(\wp(t_0)\) 是 Weierstrass 三次多项式的单根。取 sigma 函数 \(\sigma\)，采用与 \(\pi z\overline w/\operatorname{area}(\Lambda)\) 对应的 Appell--Humbert 归一化；令 \(\theta\) 为它的平移，使之在 \(t_0\) 处为零，并按 \(\theta(0)=1\) 归一化。以 \(U_y\) 表示一次 theta 函数上带因子 \(\exp(-\pi(z\overline y+|y|^2/2)/\operatorname{area}(\Lambda))\) 的平移。记 \(\xi=\wp(z+t_0)-\wp(t_0)\)，置 \(\phi=(\xi'-a_1\xi)/2\)，其中 \(a_1^2=12\wp(t_0)\)。则
+\begin{equation}\label{eq:cm-cubic}
+ \phi^2+a_1\xi\phi=\xi^3+\xi,\qquad
+ \xi'=2\phi+a_1\xi,\qquad \phi'=1+3\xi^2-a_1\phi .
+\end{equation}
+在 Weierstrass 方程中作平移 \(\wp(t_0)\)，再用 \(\wp''(t_0)=2\)，即得这些等式。特别地，\(\xi=z^2+O(z^4)\) 且 \(\phi=z+O(z^2)\)。
+
+\begin{lemma}\label{lem:cm-integral-algebra}
+对于每个嵌入 \(\iota\colon \C\hookrightarrow\C_p\)，三次方程~\eqref{eq:cm-cubic} 的系数均为整，且其判别式为单位。令 \(R=\OO_{\C_p}\)，将原点处的 Taylor 级数视为 \(\C_p\) 上的级数，所用嵌入为 \(\iota\)。环 \(\mathcal A=R[[\phi]]\) 在 \(d/dz\) 作用下稳定。若 \(\delta\in\OO_K\setminus\{0\}\)、\(D=\delta\bar\delta\) 且 \(\delta y\in\Lambda\)，则
+\begin{equation}\label{eq:cm-translate-integrality}
+ (U_y\theta)(\bar\delta z)=\theta(z)^D V_y(z),
+ \qquad V_y\in\mathcal A .
+\end{equation}
+写成 \(\theta=\exp(-L)\)，有 \(L(0)=L'(0)=0\)、\(L''=L_2+\xi\) 以及 \(\sqrt{-d}\,L_2\in R\)。
+\end{lemma}
+
+\begin{proof}
+这条复曲线的 \(j\)-不变量是代数整数，故曲线具有潜在好约化~\cite[Theorem~II.6.1]{SilvermanAdvanced}。取有限扩张，使曲线具有好约化且其自同态均在该扩张上有定义；这些自同态作用在光滑模型上。标记的二阶挠点有非零约化。在奇素数处，此事由二挠群概形的平展性得出。在 \(2\) 处，\(\OO_K/2\OO_K\) 的两个幂等元把有限平坦二挠群概形分成两个秩二群概形。至少有一个是平展的。若两个因子都连通，则其特殊纤维各有非零切空间，这与椭圆曲线的切空间为一维矛盾。标记点在平展因子上的分量非零。在一个整 Weierstrass 方程中，将它移到 \((0,0)\)。这时 \(a_3=a_6=0\)，且由该点处的光滑性可知 \(a_4\in R^\times\)。以 \(a_4\) 的一个四次根作 Weierstrass 尺度变换，使 \(a_4=1\)；再对第二个坐标作剪切，所加的是第一个坐标的 \(s\) 倍，由此可消去 \(a_2\)，其中在缩放后的方程中有 \(s^2+a_1s=a_2\)。经过扩张，这些变换都是整的。在具有同一标记点的两个此类归一化方程之间，坐标变换不含平移项；其尺度因子满足 \(u^4=1\)，这由比较二者的 \(a_4\) 可知。因此，这里的特定方程~\eqref{eq:cm-cubic} 的系数为整，判别式 \(a_1^4-64\) 为单位。在原点，\(\xi\) 可写成以 \(R\) 为系数环、以 \(\phi\) 为变量的级数，因为该方程关于 \(\xi\) 的偏导数为单位。式~\eqref{eq:cm-cubic} 的最后一个恒等式即证得对微分的稳定性。
+
+为作整性估计，令 \(h(z)=\max(|\sigma(z)|_p,|\theta(z)|_p)\)，其中绝对值经由 \(\iota\) 计算。这两个截面的零点集不相交。sigma 加法公式给出 \(\sigma^2/\theta^2=\xi\) 和 \(\theta^2/\sigma^2=\wp(z)-\wp(t_0)\)。由 \(\sigma\) 的倍点公式得 \(\sigma(2z)^2=\wp'(z)^2\sigma(z)^8\)。利用平移后的三次方程和 \(\wp(z)-\wp(t_0)=1/\xi\)，再用第一坐标的倍点公式，可得
+\[
+ \begin{split}
+ \sigma(2z)^2&=\sigma^2\theta^2
+         (4\theta^4+a_1^2\sigma^2\theta^2+4\sigma^4),\\
+ \theta(2z)^2&=(\theta^4-\sigma^4)^2 .
+ \end{split}
+\]
+右端各因子均取在 \(z\) 处。这两个八次齐次多项式在 \((\sigma,\theta)/h\) 的非零约化处没有公共零点；这里的除法指用一个绝对值为 \(h\) 的元素作缩放。事实上，在第二个多项式为零处，两个归一化坐标都是单位，且在剩余域中 \(\xi=\pm1\)。余下的因子相差一个单位等于 \(a_1^2\pm8\) 所给的两个值之一。这两个值的乘积为判别式，故二者均为单位。因此 \(h(2z)=h(z)^4\)。考察 \(\phi\theta^3\) 所满足的首一方程，它由式~\eqref{eq:cm-cubic} 导出，故整条曲线上均有 \(|\phi\theta^3|_p\le h^3\)。次数为 \(u\) 的截面由 \(\theta^{u-2i-3j}(\sigma^2)^i(\phi\theta^3)^j\) 张成，其中 \(j=0,1\) 且 \(2i+3j\le u\)，这由 \(t_0\) 处的极点阶数可见。每个这样的截面均以某个常数乘以 \(h^u\) 为界。
+
+对自同态 \(a\ne0\)，设其次数为 \(D=a\bar a\)，记
+\[
+ R_{a,y}(z)=
+   \frac{|\exp(-\pi(az\bar y+|y|^2/2)/
+                     \operatorname{area}(\Lambda))|_p\,h(az+y)}
+        {h(z)^D}.
+\]
+若 \(y\) 是挠点，则该量的上确界有限。事实上，将分子里的每一个平移截面取其挠阶的两倍次幂，便得到次数为 \(D\) 的线丛的相应幂的截面。这由挠点平移的乘子律以及拉回的次数公式得出。对于后者，在 \(\lambda\in\Lambda\) 处的符号乘子为 \(\exp(\pi i E(\bar\omega\lambda,\lambda))\)，其中 \(E\) 是格上的整值交错型，且 \(\omega=(1+\sqrt{-d})/2\)。Hermitian 型和 \(E\) 都变为原来的 \(D\) 倍，这里是按 \(a\) 拉回。因此可使用刚证明的截面上界。倍点恒等式和平移因子的指数给出
+\[
+ R_{a,y}(z)^4=R_{a,y}(2z) R_{1,y}(2az+y).
+\]
+先对 \(a=1\) 的情形取上确界，再对任意 \(a\) 取上确界，即得 \(R_{a,y}\le1\)。
+
+对于 \(a=\bar\delta\) 和 \(\delta y\in\Lambda\)，平移后的拉回本身就是次数为 \(D\) 的截面。它的乘子与未经平移的拉回的乘子相差一个在 \(D(y/\bar\delta)=\delta y\) 处给出的特征，而此特征在 \(\Lambda\) 上平凡。因此式~\eqref{eq:cm-translate-integrality} 中的商等于 \(P(\xi)+\phi Q(\xi)\)，其中 \(P,Q\) 是多项式。在 \(\xi\) 取整值处有 \(h=|\theta|_p\)，故在 \(\xi\) 上方的两个点处，此商的绝对值都至多为一。在剩余域中，对每个剩余值 \(\xi\)，只要它不在 \(4\xi^3+a_1^2\xi^2+4\xi\) 的零点集中，这两点的 \(\phi\) 坐标之差为单位。此处用来排除若干点的多项式在每种特征下都非零，因为 \(a_1\) 在 \(2\) 处为单位。将两点的取值相减，先得 \(Q\)，继而得 \(P\) 在这些纤维上的绝对值都至多为一。由于剩余域是无限域，每个多项式的 Gauss 范数都至多为一。这就证明了式~\eqref{eq:cm-translate-integrality}。
+
+theta 加法恒等式为
+\[
+ \theta(z+w)\theta(z-w)
+  =\theta(z)^2\bigl(\theta(w)^2-\xi(z)\sigma(w)^2\bigr).
+\]
+取 \(w^2\) 的系数得到 \(L''=L_2+\xi\)。对于 \(a\in\OO_K\)，在式~\eqref{eq:cm-translate-integrality} 中取 \(y=0\)，即知 \(\exp(a\bar a L(z)-L(az))\) 是 \(\mathcal A\) 中常数项为一的单位。其对数导数属于 \(\mathcal A\)。分别取 \(\omega\) 与 \(\bar\omega\) 时，所得两个对数导数之差的一次项系数是 \(\pm\sqrt{-d}\,L_2\)，因为它们的范数相同且 \(\omega^2-\bar\omega^2=\sqrt{-d}\)。\(\mathcal A\) 中任一元素的一次项系数均为整，这是因为 \(\phi'(0)=1\)。这就证明了最后的估计。
+\end{proof}
+
+在分裂素数处将用到如下推论，即通常的整性射流计算。给定挠点 \(y_i\)，满足 \(\delta y_i\in\Lambda\)，考察将各个 \(U_{y_i}\theta\) 取在线性形式 \(\sum_j c_{ij}z_j\) 上所得的乘积，其中 \(c_{ij}/(\bar\delta d)\in R\)。此乘积在原点的一切导数均为整。事实上，由 \(\mathcal A,L'\) 和 \(\theta\) 生成的代数在 \(d\,d/dz\) 作用下稳定，这是因为 \(dL_2\in R\)，且它的所有元素均有整的常数项。由式~\eqref{eq:cm-translate-integrality} 和链式法则即得断言，其中对每个线性形式除以 \(\bar\delta\) 后使用该代数的一份副本。
+
+\begin{lemma}\label{lem:cm-nonsplit-parameter}
+设 \(p\ge13\) 在 \(K\) 中不分裂。令 \(q=p^e\)，其中惰性时取 \(e=2\)，而取 \(e=1\) 对应于 \(p=d\) 的情形，并记 \(\nu=e/2\)、\(Q=q-1\)。存在 \(\varpi,\pi\in R\)，其赋值分别为 \(\nu/Q,\nu\)，且存在 \(S,\psi\in XR[[X]]\)，满足
+\begin{equation}\label{eq:cm-parameter-congruence}
+ S-S^q\equiv X,\qquad
+ \psi\equiv u_0X^2+u_1S^{p+1}+u_2S^{p+q}\pmod{\pi}.
+\end{equation}
+惰性时有 \(u_0=0\) 且 \(u_1\in R^\times\)。对每个正整数 \(n\)，若它与 \(p\) 互素，则存在 \(N_p\in R^\times\) 以及 \(\kappa\)，后者的赋值为 \(1/(p-1)-\nu\)，使得只要 \(ny\in\Lambda\)，在 \(\varpi X\) 处的展开就为
+\begin{equation}\label{eq:cm-normal-form}
+ (U_y\theta)(\varpi X)
+       =\exp(\kappa\psi(N_pX))V_y(N_pX),
+       \qquad V_y\in R[[X]] .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+好模型的自同态作用在单位元处的完备局部环上。在参数曲线的坐标 \(\phi(z)\) 中，它们以 \(z\mapsto az\) 作用。此坐标在 \(z=0\) 处为零，该处对应于式~\eqref{eq:cm-cubic} 的标记点；按该点平移即给出两个完备局部环的同构。对极限元素 \(a\in\OO_{K,p}\)，同样的稳定性仍成立。对于这些极限，指数式 \(\exp((a\bar a)L(z)-L(az))\) 属于 \(\mathcal A\)，因为每个系数都连续依赖于 \(a\) 和 \(a\bar a\)。特别地，对 \(\zeta^Q=1\)，这个指数中的范数为 \(\zeta^{p+1}\)。在惰性情形，这是非分歧扩张的范数。在分歧情形，\(\zeta\) 属于 \(\Q_p\) 且 \(\zeta^{p+1}=\zeta^2\)。
+
+取 \(T=Q^{-1}\sum_{\zeta^Q=1}\zeta^{-1}\phi(\zeta z)\)。它是 \(\mathcal A\) 的形式参数，因为它关于 \(\phi\) 的一次项是 \(\phi\)。其复合逆级数 \(Z\) 的形式为
+\[
+ Z(T)=T+\sum_{j\ge1} z_{1+jQ}T^{1+jQ},\qquad Z'\in R[[T]].
+\]
+上述各次幂由 \(\mu_Q\)-等变性确定，而导数的整性来自 \(dT/dz\) 是 \(\mathcal A\) 中的单位。在惰性情形取 \(\alpha=p\)，在分歧情形取 \(\alpha=\sqrt{-d}\)。其约化是次数为 \(q\) 的纯不可分同源。在分歧情形，其切映射为零，次数为 \(p\)。在惰性情形，若存在平展的 \(p\)-挠分量，就会给出 \(\F_{p^2}\) 的保幺作用，其作用对象为阶为 \(p\) 的循环群；因此 \([p]\) 的约化没有可分部分。若 \(F_\alpha(T)\) 是用坐标 \(T\) 表出的整自同态，则其 \(T^q\) 项的系数为单位。在 \(Z(F_\alpha(T))=\alpha Z(T)\) 中比较这一次数的系数，得 \(v_p(z_q)=-\nu\)。选取 \(\varpi^Q=-1/z_q=\pi\)。对 \(j\ge2\) 有 \(v_p(1+jQ)\le(j-1)\nu\)。当 \(e=2\) 时，对于 \(j\ge3\)，结论由 \(1+jQ<p^j\) 得出，而在 \(j=2\) 的情形相应整数为单位。当 \(e=1\) 时，\(j=2,3\) 两种情形相应整数均为单位，而对 \(j\ge4\) 有 \(1+jQ<p^{1+\lfloor(j-1)/2\rfloor}\)。于是由导数的整性可知 \(\varpi^{-1}Z(\varpi X)\) 为整，且与 \(X-X^q\) 模 \(\pi\) 同余。其复合逆级数就是 \(S\)。
+
+置 \(\kappa_0=\varpi^{p+1}/p\)，令 \(\mathcal P\) 仅保留次数同余于 \(p+1\bmod Q\) 的项。我们断言 \(\psi=\kappa_0^{-1}(\mathcal P L)(\varpi X)\) 满足式~\eqref{eq:cm-parameter-congruence}。为核查两个可能出现的非二次项，置 \(M=(L-L_2 z^2/2)\circ Z\)。则 \(M'=A Z'\)，其中 \(A(0)=0\)，且 \(A'=(\xi\circ Z)Z'\) 为整。对于 \(D_j=p+1+jQ\)，\(M'\) 的 \(D_j-1\) 次系数中的每一项用到 \(A\) 的 \(i=p+(j-h)Q>0\) 次系数，以及 \(Z'\) 的 \(hQ\) 次系数。该项对 \([T^{D_j}]\kappa_0^{-1}M(\varpi T)\) 的贡献的赋值至少为
+\[
+ 1+j\nu-v_p(D_j)-v_p(i)+v_p([T^{hQ}]Z').
+\]
+这里最后一项非负，其值为 \(\nu\) 的情形之一是 \(h=1\)。对于 \(j=0\)，这一界非负。对于 \(j=1\)，有 \(v_p(D_j)=1\)，且 \(i\) 可被 \(p\) 整除的情形仅有 \(h=1\)，此时 \(i=p\)。因此该界仍然非负。对于 \(2\le j\le7\)，\(D_j\) 与 \(p\) 互素，而正赋值只可能出现在 \(i=p\) 时。对于 \(j\ge8\)，两个指标均至多为 \((j+2)q\)，且有 \(1+j\nu-2\log_p((j+2)q)\ge\nu\)，这里用到了 \(p\ge13\) 和 \(e=1,2\)。因此，所有满足 \(j\ge2\) 的项模 \(\pi\) 都消失。级数 \(M\) 的最低次数至少为四。只有 \(e=1\) 时二次项才被保留，此时 \(v_p(\kappa_0^{-1}\varpi^2L_2/2)\ge0\)。由 \(Z\) 的等变性，投影与代入 \(Z\) 的操作可交换；因此缩放后再代入 \(S\)，便证得式~\eqref{eq:cm-parameter-congruence}。
+
+在惰性情形，\(T^{p+1}\) 项的系数给出
+\[
+ u_1=\frac{[z^{p-1}]\xi}{p+1}.
+\]
+为证明它是单位，注意对于 \(f\in\mathcal A\)，\([z^{p-1}]f'\) 的约化为零。事实上，在不超过 \(p\) 的次数内有 \(Z=T\)，且 \(f\circ Z\) 的系数为整，因此求导带来一个因子 \(p\)。由三次方程，对于 \(a\ge0\) 可得
+\[
+  (\xi^a\xi')'=(4a+6)\xi^{a+2}
+                +(a+1)a_1^2\xi^{a+1}+(4a+2)\xi^a .
+\]
+此处被求导的函数均属于 \(\mathcal A\)。若 \([z^{p-1}]\xi\) 在剩余域中为零，则对 \(0\le a\le(p-5)/2\) 作归纳可知，\(\xi^{(p-1)/2}\) 的同次系数也为零，但该系数为一。这就证明了关于 \(u_1\) 的断言。
+
+最后置 \(n_0=nQ\)，取 \(N_p=n_0^{-1}\) 和 \(\kappa=-n_0^2\kappa_0\)。乘积
+\[
+ \prod_{\zeta^Q=1}
+     \exp\bigl(\zeta^{-(p+1)}L(\zeta z)-L(z)\bigr)
+       =\exp\bigl(Q(\mathcal P L-L)(z)\bigr)
+\]
+是 \(\mathcal A\) 中的单位。对于每个因子，取自同态 \(\zeta^{-1}\) 对应的整指数式，再在 \(\zeta z\) 处求值。把式~\eqref{eq:cm-translate-integrality} 应用于 \(\delta=n_0\)，并将上式乘积取 \(n_0^2/Q\) 次幂，便可把 \(\theta(z)^{n_0^2}\) 替换成 \(\exp(-n_0^2(\mathcal P L)(z))\) 与 \(\mathcal A\) 中某个元素的乘积。\(\mathcal A\) 中的元素在 \(z=\varpi X\) 处都成为整系数级数，因为 \(T(\varpi X)=\varpi S(X)\)。这就给出式~\eqref{eq:cm-normal-form}，其中对所有平移均可取同一对 \(N_p,\kappa\)。\(\kappa_0\) 的赋值为 \((p+1)\nu/(q-1)-1=1/(p-1)-\nu\)。
+\end{proof}
+
+\section{各处之间的耦合}
+
+记 \(R=\OO_{\C_p}\)，令 \(\iota\colon \C\hookrightarrow\C_p\)，取归一化 \(v_p(p)=1\)。我们采用
+\[
+ (e,\nu)=
+ \begin{cases}
+ (2,1),&p\text{ 在 }K\text{ 中惰性},\\
+ (1,\tfrac12),&p=d.
+ \end{cases}
+\]
+选择 \(\pi\in R\) 使其赋值为 \(\nu\)。设 \(u_a\in E\) 为有限多个向量，满足 \(N_1u_a\in\OO_E\) 以及
+\[
+ \sum_a v(u_a)\overline{v'(u_a)}=M\,\mathbf 1_{v=v'},
+ \qquad M\in\Z_{>0},\quad p\nmid M .
+\]
+对 \(\beta\in R\)，置 \(z_{v,a}=\beta\iota(\overline{v(u_a)})\)。这些量属于 \(R\)，因为 \(p\nmid N_1\)。
+
+\begin{lemma}\label{lem:coupling}
+在 \(R/(\pi)\) 中，惰性时取奇数 \(j\)，分歧时取 \(j\ge0\)，则有
+\begin{equation}\label{eq:frame-coupling}
+ \sum_a z_{v,a}^{p^j}z_{v',a}
+   =\beta^{p^j+1}M\,\mathbf 1_{v'=[-p^j]v}.
+\end{equation}
+设 \(S,\psi\in R[[X]]\) 在原点为零，且满足
+\[
+ S-S^{p^e}\equiv X,\qquad
+ \psi\equiv u_0X^2+u_1S^{p+1}+u_2S^{p+p^e}\pmod{\pi},
+\]
+其中在惰性情形有 \(u_0=0\) 和 \(u_1\in R^\times\)。对有限多个指标 \(c\)，记 \(L_{a,c}(X)=\sum_v z_{v,a}X_{v,c}\) 和 \(\Psi(X)=\sum_{a,c}\psi(L_{a,c}(X))\)。设 \(Z_{v,c}\) 是 \(R\) 上常数项为零的幂级数，且 \(B\ge1\)。假设关系
+\begin{equation}\label{eq:null-couplings}
+ \sum_{v,c}Z_{v,c}^{p^j}Z_{[-p^j]v,c}=0
+\end{equation}
+在模 \(\pi\) 并舍去次数 \(>B\) 的项后，对上述满足 \(p^j\le B\) 的指数均成立。若 \(v_p(\kappa)=1/(p-1)-\nu\)，则 \(\exp(\kappa\Psi(Z))\) 中直到 \(B\) 次（含）的各项系数均为整。当 \(p\) 惰性且 \(\beta\) 为单位时，\(\partial_{X_{v',c}}\Psi\) 模 \(R\) 的极大理想的约化，恰好在下列单项式处具有非零系数：\(X_{v,c}^{p^j}\)，其中 \(j\) 为奇数且 \(v'=[-p^j]v\)。
+\end{lemma}
+
+\begin{proof}
+对 \(\overline{v(u_a)}\) 施行 \(j\) 次 Frobenius，在模 \(\pi\) 的意义下，等同于将嵌入 \([-p^j]v\) 作用于 \(u_a\)。在分圆生成元上，这就是等式 \((\zeta^{-s})^{p^j}
+=\zeta^{-sp^j}\)，这里取类 \(s=v\)。在 \(\OO_K\) 上，当 \(p\) 惰性时，Frobenius 模 \(p\) 等于共轭，故其奇数次幂抵消原来的共轭。当 \(p=d\) 时，模 \(\pi\) 后共轭在 \(\OO_K\) 上已是平凡的，而该整数环的像是素域。这两个等式延及 \(\OO_K[\zeta]\)，并可用于分母 \(N_1\)，因为这些分母均为单位。由标架的配对关系即得式~\eqref{eq:frame-coupling}。
+
+在特征为 \(p\) 的截断环中，正阶级数均为幂零元。记 \(L=L_{a,c}(Z)\)；在该环中有 \(S(L)=\sum_{i\ge0}L^{p^{ei}}\)，这是迭代等式 \(S(L)-S(L)^{p^e}=L\) 的结果。该和在截断环中是有限和。由式~\eqref{eq:frame-coupling} 和式~\eqref{eq:null-couplings}，可得 \(\sum_{a,c}L_{a,c}(Z)^{p^j+1}=0\)，这对上述每个 \(j\) 都成立；对于更大的 \(j\)，各项的次数 \(>B\)。在 \(\sum_{a,c}S(L_{a,c}(Z))^{p+1}\) 中，每一项若对应 Frobenius 指数 \(b,b'\)，则它是 \(\sum_{a,c} L_{a,c}(Z)^{p^{|b-b'|}+1}\) 的某个 Frobenius 幂。这里\(b-b'\) 在 \(e=2\) 时为奇数，因为这两个指数分别来自 \(ei+1\) 和 \(ei'\)。在幂次为 \(p+p^e\) 的表达式中，两个指数分别为 \(ei+1\) 和 \(ei'+e\)，具有相同的奇偶性质。这两个和都消失。若 \(e=1\)，则幂次为 \(2\) 的表达式由 \(j=0\) 的关系消失；若 \(e=2\)，则其系数 \(u_0\) 为零。因此 \(\Psi(Z)\) 在不超过 \(B\) 次的各系数都属于 \(\pi R\)。在不超过 \(B\) 次的范围内，指数展开式第 \(n\) 项的赋值至少为 \(n/(p-1)-v_p(n!)\ge0\)，因为 \(\kappa\pi\) 的赋值为 \(1/(p-1)\)。每个次数只有有限多项对其系数有贡献。
+
+在惰性情形，先约化到剩余域再求导便消去 \(u_2 S^{p+p^2}\)，而 \(S'=1\) 由 \(S-S^{p^2}=X\) 得出。因此导数为
+\[
+ u_1\sum_a z_{v',a}S(L_{a,c}(X))^p
+   =u_1\sum_{\substack{j\ge1,\ j\ {\rm odd}\\v\in\Phi}}
+       \left(\sum_a z_{v',a}z_{v,a}^{p^j}\right)X_{v,c}^{p^j}.
+\]
+这里的单项式两两不同。当 \(v'=[-p^j]v\) 时，由式~\eqref{eq:frame-coupling} 知其系数为单位，因为 \(\beta,u_1,M\) 均为单位。其他系数皆为零。
+\end{proof}
+
+在引理~\ref{lem:cm-nonsplit-parameter} 中，对各挠点取一个与 \(p\) 互素的公共挠阶，并将 \(N_p\) 吸收到 \(\beta\) 中。代入线性形式后，平移后的各 theta 函数的乘积由指数部分 \(\exp(\kappa\Psi)\) 与一个整幂级数因子组成。因此，在经缩放的变量上按引理~\ref{lem:coupling} 作代换后，其系数在引理所述次数内为整。
+
+\section{Schur 导数的整除性}
+
+固定一组 Frobenius 指数 \(J\)，如引理~\ref{lem:coupling} 所述。在 \(v\in\Phi\) 处，用 \(\kappa_{v,h}\) 表示一个 Young 图中高度为 \(h<n'\) 的列数，并令 \(B=\sum_{v,h} h\kappa_{v,h}\) 为对所有 \(v\) 求和所得的方格总数。对一组处 \(V_0\)，定义
+\[
+ t_v=\mathbf 1_{v\notin V_0}\kappa_{v,1},\qquad
+ r_v=\sum_{h\ge2}\kappa_{v,h},\qquad
+ B_v=\sum_{h\ge2}h\kappa_{v,h}.
+\]
+集合 \(V_0\) 标记某些高度为一的列；对这些列，其整除性将由指定行上的标量提供。消去所有其余配对的代价为
+\begin{equation}\label{eq:coupling-cost}
+ C=\sum_{\substack{j\in J,\ v\in\Phi\\v'=[-p^j]v}}
+ \left\{\min\left(\frac{t_v}{p^j},r_{v'}+t_{v'}\right)
+       +\frac{r_v}{p^j}
+       +\min\left(\frac{B_v}{p^j},B_{v'}\right)\right\}.
+\end{equation}
+
+为证明这一点，任取 \(Y_{v,a,i}\in R\)，其中 \(a\) 为行指标，且 \(0\le i<n'\)。对每个 \(v,h\)，可把长度为 \(h\) 的坐标列 \((Y_{v,a,i})_{i<h}\) 换成它与同一个 \(h\times h\) 矩阵 \(M_{v,h}\) 的乘积，矩阵取值于 \(R\)。记 \(m_a\) 为乘积的一个坐标，而 \(m'_a\) 为 \(v',h'\) 处的一个坐标。我们要求 \(\sum_a m_a^{p^j}m'_a=0\bmod\pi\)。仅当 \(h=1\) 且下列两个条件至少有一个成立时，才免除此要求：（一）\(v\in V_0\)；（二）\(h'=1,\ v'\in V_0\) 同时成立。
+
+在矩阵的容许行上，可使一个 \(R\)-线性泛函的值被 \(c\in R\setminus\{0\}\) 整除，所付出的行列式赋值代价为 \(v_p(c)\)。事实上，施加此前所有条件后，该泛函在所选各行上的取值所成向量的各分量皆在 \(R\) 中。选取赋值最小的非零分量并消去其他分量，即可通过幺模行变换将该向量的非零分量集中到一个位置。把对应行乘以 \(c\) 即可。若该向量为零，则无需另外加限制。所得各行仍是此前各行的 \(R\)-线性组合。
+
+对一对处 \(v,v'\) 和一个指数 \(j\)，记 \(P=p^j\)，并取 \(\pi_j^P=\pi\)。共有以下三种限制。
+\begin{enumerate}
+\item 若 \(v\) 处高度为一且 \(v\notin V_0\)，可将源坐标乘以 \(\pi_j\)。也可改在 \(v'\) 处对每种高度施加如下要求（但排除 \(V_0\) 中高度为一的情形）：系数为 \(Y_{v,a,0}^P\) 的线性泛函在变换后的坐标上取值于 \(\pi R\)。将所有列对应的行列式因子计入后，这两种做法的代价分别为 \(\nu t_v/P\) 和 \(\nu(r_{v'}+t_{v'})\)。取较小者。
+\item 若 \(v\) 处高度至少为二，并与 \(v'\) 处高度一配对，则使用一个线性泛函，其系数的 \(P\) 次幂为 \(Y_{v',a,0}\)。要求其值可被 \(\pi_j\) 整除，对每个高度 \(h\ge2\) 均如此，这里考察的是 \(v\) 处。将该值取 \(P\) 次幂再模 \(\pi\)，便给出与 \(v'\) 处原坐标所需的配对。\(v'\) 处高度一的坐标只能乘标量，因此这也消去了与变换后坐标的配对。代价至多为 \(\nu r_v/P\)。
+\item 若两处的高度都至少为二，则在代价较小的一侧对每个坐标乘以同一个因子：若取源侧则乘 \(\pi_j\)，若取目标侧则乘 \(\pi\)。代价为 \(\nu\min(B_v/P,B_{v'})\)。
+\end{enumerate}
+这些计算用到 \(R/(\pi)\) 中的 Frobenius，该环的特征为 \(p\)。进一步施行整行变换后，每项约束仍成立。故可以对全部嵌入对同时施加这些约束，并使
+\begin{equation}\label{eq:tilt-determinant}
+ \sum_{v,h}\kappa_{v,h}\,v_p(\det M_{v,h})\le\nu C .
+\end{equation}
+
+现设 \(\Theta\) 为矩阵变量 \(z_{v,b,a}\) 的级数，其中 \(1\le b\le n'\) 且 \(1\le a\le n\)。假设 \(\Theta(\varpi_p Z)\) 在直到 \(B\) 次的范围内的系数均为整，条件是所作代换满足式~\eqref{eq:null-couplings}，对所有 \(j\in J\) 均如此，其中 \(v_p(\varpi_p)=\rho_p\)。这正是引理~\ref{lem:coupling} 对重定尺度后的 theta 乘积给出的结论。在目标端取子式之积 \(F_T\)，用杨表 \(T\) 作指标。每个高度为 \(h\) 的列使用表中所列出的 \(h\) 个行及前 \(h\) 个辅助列。对于每个目标行 \(b\) 和高度 \(h\)，给定一个非负整数 \(g_{v,h,b}\)，称为该位置的负荷。对每对豁免的高度，要求至少一端的负荷为正，并使用相同的行指标 \(b\)，这里比较的是 \(v,v'\) 两处。令 \(m_T\) 为 \(T\) 中各方格负荷之和。
+
+对 \(B\ge1\)，Schur 矩阵在这个目标行的各矩阵元的导数的赋值至少为
+\begin{equation}\label{eq:schur-derivative-val}
+ \left(\frac{1}{p-1}-\rho_p\right)B
+    -\nu C - f(n')^3(1+\lfloor\log_p B\rfloor)-m_T .
+\end{equation}
+这里源端的 Young 图高度至多为 \(n\)，其中高度为 \(n\) 的部分作为行列式因子计入。
+
+具体计算时，固定 \(Y\)，使用变量 \(X_{v,b,h,i}\)，其中 \(i<h<n'\)。置
+\[
+ Z_{v,b,a}
+   =\sum_{h,\,i<h}X_{v,b,h,i}\,
+        p^{g_{v,h,b}}(M_{v,h}Y_{v,a,\bullet})_i .
+\]
+将 \(Z_{v,b,a}^{p^j} Z_{v',b,a}\) 对 \(v,b,a\) 求和，所得结果模 \(\pi\) 为零。每一系数要么是已消去的一个配对，要么由负荷条件可知被 \(p\) 整除。因此代换后的级数 \(\Theta(\varpi_p Z)\) 在所需次数内为整。在 \(X\) 这些变量上，取 \(T\) 所给的子式之积，将第 \(h\) 组变量用于高度为 \(h\) 的各列，并施加其对应的微分算子。对次数为 \(B\) 的单项式，取相应射流使其级数系数乘以 \(\prod_u d_u!\)，其中 \(\sum_u d_u=B\)。变量个数至多为 \(f(n')^3\)，由 \(v_p(d_u!)\) 的数位和公式得
+\[
+ \sum_u v_p(d_u!)\ge
+ \frac{B}{p-1}-f(n')^3(1+\lfloor\log_p B\rfloor).
+\]
+展开各行列式时只用到整系数，因此同一下界也适用于子式之积对应的微分算子。
+
+由链式法则，此射流等于用 \(F_T(zY)\) 对 \(\Theta\) 取出的射流，再乘以
+\[
+ \varpi_p^B p^{m_T}
+       \prod_{v,h}(\det M_{v,h})^{\kappa_{v,h}} .
+\]
+事实上，每一列的前 \(h\) 个坐标之间作的变换是 \(M_{v,h}\)，而每个选取的行贡献一个 \(p^{g_{v,h,b}}\)。即使多个列使用相同的辅助变量，该恒等式仍成立，因为常系数微分算子彼此可交换。除以上列因子，再用式~\eqref{eq:tilt-determinant}，即得 \(F_T(zY)\) 所对应的射流的估计，对每个整的 \(Y\) 都成立。
+
+对于以 \(Y\) 为变量的多项式，只要它在 \(R\) 上所有取值的赋值都满足同一下界，其系数也满足该下界。否则，以赋值最小的系数去除该多项式后，所得非零约化必在无限剩余域上的某一点非零。在将 \(F_T(zY)\) 按变量 \(Y\) 的标准杨表多项式展开时，展开系数就是变量 \(z\) 的 Schur 矩阵的上述矩阵元。从单项式系数转到这些系数不会损失赋值。在使每个子式以其对角线项为首项的单项式序下，各标准杨表乘积的首单项式两两不同，且首项系数为一。杨表中的行指标沿每一行弱递增，因而首单项式中每个辅助列的各个指标的重数确定了杨表的相应行。依次减去各首项，即得关于各个 Schur 导数的系数的断言。
+
+\label{page:theta-products}
+\section{标准 theta 函数的周期}
+\label{sec:theta-period}
+
+记 \(\Lambda=\Omega_0\OO_K\) 为第~\ref{sec:cm-theta}~节的归一化格。给定自同构 \(\sigma\)，设它固定 \(K\)，以 \(\Lambda^\sigma\) 表示共轭三次曲线的格，并取共轭的不变微分与标记二挠点。其 \(\OO_K\) 作用为原作用的共轭。每个自同态 \(a\in\OO_K\) 的微分仍为 \(a\)，所以此格是一个分式 \(\OO_K\)-理想的数乘。
+
+存在标量 \(u\)，它在每个有限处嵌入下均为单位，且满足
+\begin{equation}\label{eq:cm-period}
+ |\sigma u|^2\operatorname{area}(\Lambda^\sigma)
+   =\frac{2\pi^2}{\sqrt d}
+        \exp\!\left(\gamma-\frac{L'(1,\chi_d)}{L(1,\chi_d)}\right).
+\end{equation}
+\(K\) 的理想类群具有奇数阶。事实上，若一个理想类等于其共轭，则对联系某个代表理想及其共轭理想的标量使用 Hilbert 第九十定理，可知该类有一个在共轭下不变的代表。每个这样的理想都是主理想：分裂素因子成共轭对出现，惰性素因子由有理素数生成，而唯一的分歧素理想是 \((\sqrt{-d})\)。因此，理想的平方 \(I_c^2\) 代表所有理想类，这里 \(I_c\) 遍及各理想类的一组代表，且 \(\prod_c I_c^2=(a_0)\) 为主理想。令 \(\Lambda_c=u_c I_c^2\Lambda\) 对应于相同的归一化三次方程形式，记其判别式为 \(\Delta_c\)。\(u_c I_c^2\) 和 \(u_c^{-1}I_c^{-2}\) 中的元素分别是这两条曲线之间两个方向上的同源的微分。此类微分在引理~\ref{lem:cm-integral-algebra} 的好模型上为整。于是，在每个有限处嵌入下，\(v_p(u_c)\) 等于 \(I_c^2\) 的赋值的相反数。因此 \(a_0\prod_c u_c\) 及每个 \(\Delta_c\) 在每个有限处嵌入下均为单位。
+
+设 \(h_K\) 为理想类数。按下式选取 \(u\)：
+\[
+ u^{12h_K}=(a_0\textstyle\prod_c u_c)^{12}\prod_c\Delta_c.
+\]
+对两个方向上的同源取共轭，得到 \(\Lambda_c^\sigma=\sigma(u_c)I_c^2\Lambda^\sigma\)。记 \(A_c=\operatorname{area}(\Lambda_c^\sigma)\)，将这些面积相乘，得到
+\[
+ (|\sigma u|^2\operatorname{area}(\Lambda^\sigma))^{6h_K}
+  = \prod_c A_c^6|\sigma\Delta_c|.
+\]
+为求出这个乘积，对格的 zeta 函数 \(\sum_{z\in\Lambda_c^\sigma\setminus\{0\}}(A_c/|z|^2)^s\) 关于理想类求和。将一个理想的非零元素与其逆理想类中的整理想相对应，可知总和为 \(2(\sqrt d/2)^s\zeta(s)L(s,\chi_d)\)。因子 \(2\) 是 \(K\) 的整数环中的单位数。对于面积为 \(A_c\) 的格，该格的 zeta 函数在 \(s=1\) 处的留数为 \(\pi\)，常数项为 \(\pi(2\gamma-\log(A_c/\pi^2)-\tfrac16\log|\sigma\Delta_c|)\)。这就是 Kronecker 极限公式~\cite[Proposition~1]{ChamizoLimit}，其中二次型为 \(|z|^2/A_c\)，判别式为 \(4\)。比较留数得 \(\sqrt d L(1,\chi_d)=\pi h_K\)；比较常数项得式~\eqref{eq:cm-period}。
+
+在有限伊代尔上记 \(\chi_f(z)=\upsilon(z)|z|_{\A_f}^{-1/2}\)，所用特征见第~\ref{sec:hermitian-spaces}~节。可以取 \(h\) 次幂，使得有限伊代尔 \(z\) 的该次幂与某个主伊代尔 \(a\) 在各处赋值相同，这里 \(h\ge1\)。由于 \(\upsilon\) 在有限处非分歧且在主伊代尔上平凡，有
+\[
+ \chi_f(z)^h=\prod_{v\in\Phi}v(\bar a).
+\]
+因此，有 \(|\sigma(\chi_f(z))|^2=|z|_{\A_f}^{-1}\)，其中 \(\sigma\) 固定 \(K\)，且该特征值的 \(p\) 进绝对值等于 \(z\) 在各嵌入 \(\iota\circ\bar v\) 处相应分量的绝对值之积。令 \(s_0\) 为 按主值取的 \(f\) 次根，被开方数为 \(\chi_f(\alpha)^{-1}\)。置 \(s_1=s_0/u\)，并令
+\[
+ A_*=(2\pi/\sqrt d)^{1/2},\qquad
+ c_{\rm jet}=s_1 A_*/\Omega_0 .
+\]
+\(\alpha\bar\alpha\) 的各分量生成相对逆不同理想，因而 \(|\sigma(s_0)|^2=\operatorname{rd}_E/\sqrt d\)。在 \(p\) 进绝对值下，\(s_1\) 的绝对值是 \(\alpha\) 在任意 \(\iota\circ\bar v\) 处的绝对值的倒数。\(\alpha\) 的这些绝对值与 \(v\) 无关，因为\(\alpha\) 或者为 \(1\)，或者其赋值等于分圆逆不同理想的赋值，这在所诱导的 \(K\)-处上方的整个选定半部内一致成立。
+
+\section{乘积、真空与有限处导数}
+\label{sec:standard-theta-products}
+
+令 \(I=E\cap\alpha\widehat{\OO}_E\)。在 \(I\) 上取具有交错因子 \(1/\sqrt{-d}\) 的绝对迹配对。由于 \(I\bar I=\mathfrak D_{E/K}^{-1}\)，此配对是完美的。我们使用有限族 \(w_a\in I\)，满足
+\[
+ \sum_a v(w_a)\overline{v'(w_a)}=M^2\mathbf 1_{v=v'} .
+\]
+对任一给定素数，都可选到满足 \(p\nmid M\) 的这样的族。若 \(p\nmid N_1\)，取 \(\zeta\) 的各次幂，并将每个幂重复 \(N_1\) 次，于是 \(M=N_1\)。对于其余素数，如下改动可从标架大小的平方中去掉因子 \(p\)。
+
+置 \(L_0=N_1\)、\(n_0=(d+1)/4\)，并选取 \(0\le z<L_0\) 满足 \(n_0z^2+z+1=0\bmod L_0\)。事实上，\(z\mapsto n_0z^2+z\) 模 \(L_0\) 是一个置换，因为 \(n_0\) 可被 \(L_0\) 的每个素因子整除。置 \(t_0'=1-C_0+n_0z\)，于是 \(t_0'\bar t_0'=n_0(1+z+n_0z^2)\)。对 \(\ell^e\Vert L_0\)，记 \(m_\ell=L_0/\ell^e\)、\(r_\ell=L_0/\ell\)、\(\eta_\ell=\zeta^{r_\ell}\) 和 \(\tau_\ell=t_0'/\ell^e\)。取向量
+\[
+ \zeta^j
+   \bigl(\mathbf 1_{k=0}\eta_\ell^i+
+           \tau_\ell(\eta_\ell^i-\eta_\ell^k)\bigr),
+ \quad 0\le j<r_\ell,\quad 0\le k,i<\ell .
+\]
+它们属于 \(I\)。在 \(\ell\) 上方满足 \(C_0\) 为单位的那些素理想处，有 \(v_\ell(t_0')\ge e\)，这是由上列 \(t_0'\) 的范数公式得出的。在 \(K\) 的另一个素理想上方，\((\eta_\ell^i-\eta_\ell^k)/\ell^e\) 乘以相对不同理想后即为整。这里用到的赋值为 \(v_\ell(\eta_\ell-1)=1/(\ell-1)\) 及 \(v_\ell(\Phi'_{L_0}(\zeta))=e-1/(\ell-1)\)。后一等式可通过对全分歧扩张中的 \(\ell^e\) 次单位根的方程求导而得到，而阶与 \(\ell\) 互素的单位根位于非分歧扩张中。
+
+给定两个嵌入，关于 \(i,k\) 的和为零，除非这两个嵌入在 \(\eta_\ell\) 上的值相同。如果相同，该和为 \(\ell(1+\tau_\ell+\bar\tau_\ell+2\ell\tau_\ell\bar\tau_\ell)\)，这是对 \(\eta_\ell\) 的幂求和得到的。此后关于 \(j\) 的和也为零，除非两个嵌入相同。对角线上每个嵌入的贡献是正整数
+\[
+ C_\ell=L_0+m_\ell\bigl(1+2n_0(z+\ell m_\ell D_0)\bigr),
+ \qquad D_0=(1+z+n_0z^2)/L_0 .
+\]
+若 \(p\mid L_0\)，仅取对应于 \(\ell=p\) 的这个族。它的对角权 \(C_p\) 与 \(p\) 互素，因为 \(C_p\equiv m_p\bmod p\)。将该族重复 \(C_p\) 次后，所得权为平方 \(M^2\)，其中 \(M=C_p\)。
+
+对于秩为 \(h'\) 的标准正定空间，采用实坐标 \(z_{vc}\)，其中 \(v\in\Phi\)、\(1\le c\le h'\)，Hermitian 型为 \(\sum|z_{vc}|^2\)。在实分量为高斯函数的振子表示中，给定有限处向量 \(F\)，记 \(\Theta_F(z)\) 为它在实向量 \(z\) 处的 theta 取值除以 \(e^{-\|z\|^2/2}\) 的结果。由高斯再生积分，这是整函数。由阿代尔平移律和有理点的有限坐标的稠密性，该映射为单射。对 \(\gamma\in E^{h'}\)，在有限处坐标中令 \(x_\gamma=\alpha^{-1}\gamma\)。在该映射下，平移 \(\rho_f(x_\gamma)\) 对应于按 \(-A_* (v(\gamma_c))_{vc}\) 的归一化 theta 平移。事实上，由有理点的实部分和有限部分所给的两个 Heisenberg 平移在 theta 取值时相互抵消。有限处的格所用的半特征 \(\psi_0(C_0 x^*x/2)\) 对应于自对偶加法配对 \(\psi_0\)；在实坐标下，乘积公式将这个半特征的逆与同一平移的典范乘子等同起来。等价地，格特征是 \(\pi i E(\overline{C_0}\lambda,\lambda)\) 的指数函数，其中 \(E\) 为整值交错型。这可通过将 \(\lambda\) 与 \(\overline{C_0}\lambda\) 配对并利用 \(C_0+\overline{C_0}=1\) 得到。平移中的标量相位因子均为单位根。
+
+对于大小参数为 \(M\) 的向量族，置
+\[
+ S(z)=\prod_{a,c}
+   \theta\!\left(\frac{\Omega_0}{M A_*}
+                     \sum_v\overline{v(w_a)}z_{vc}\right).
+\]
+由标架恒等式，各个 Hermitian 乘子相乘便得到给定实 Hermitian 型的乘子。对 \(\gamma\in I^{h'}\)，按 \(MA_*(v(\gamma_c))_{vc}\) 作平移时，每个 theta 自变量中的位移属于 \(\Lambda\)，因为 \(\operatorname{Tr}_{E/K}(\gamma_c\bar w_a)
+\in\OO_K\)。各个符号乘子也正确地相乘，因为拉回与 \(\overline{C_0}\) 可交换。因此 \(S\) 属于有限处格层级 \(M\) 的 theta 函数空间，它的乘子就是该层级下标准真空的乘子。实格是原格的 \(M\) 倍，其对偶格是原格的 \(M^{-1}\) 倍。对偶格模该格所得商群的阶为 \(M^{4fh'}\)。借助两个互为对偶的极大迷向子群的平移表示和乘法表示，有限 theta 群在这些 theta 函数上不可约地作用~\cite[Section~1, Theorems~1 and~2]{MumfordTheta}。特别地，标准真空的平移张成该空间，因此 \(S=\Theta_F\)，其中 \(F\) 为某个有限处振子向量。该函数在原点的值为一。对任意有理平移，平移后的函数仍是同样形式的乘积，只是各因子换为 \(U_{y_{ac}}\theta\)，其中 \(y_{ac}=-\Omega_0\operatorname{Tr}_{E/K}(\gamma_c\bar w_a)/M\)。
+
+以 \(T_c(F)\) 表示 \(\Theta_F(cz)\) 的 Taylor 级数。设 \(\delta x\) 在 \(p\) 上方为整，其中 \(x\) 是有限处位移，且 \(\delta\in\OO_K\setminus\{0\}\)。由稠密性和局部常值性，可将按 \(x\) 对 \(F\) 平移后得到的 Taylor 级数在 \(x=x_\gamma\) 处计算。作逼近时可使 \(\delta\gamma\in I\) 在 \(p\) 上方局部成立。因此，所得挠点模 \(\Lambda\) 被 \(n\delta\) 零化，其中 \(p\nmid n\)：只需清除其他分母，并把因子 \(M\) 计入 \(n\)。进一步按有限 theta 群指标作平移所产生的项，其分母整除 \(M\)，故也有同样性质。在尺度 \(c\,c_{\rm jet}\) 下，此乘积中各线性形式的系数为 \(c s_1\overline{v(w_a)}/M\)。
+
+为叙述完整，现说明如何借助有限正交恒等式从 \(F\) 过渡到真空向量。令 \(A\) 为对偶格的 \(M^{4fh'}\) 个平移类所成的集合，并记 \(D=M^{2fh'}\)。对这个有限维空间的任一线性泛函 \(\lambda\)，有
+\[
+ D\sum_{a\in A}\lambda(\rho_f(a)\phi^0)\rho_f(-a)F
+     = |A|\lambda(F)\phi^0 .
+\]
+对秩一算子 \(u\mapsto\lambda(u)F\) 按各平移的共轭取平均。平移指标会使互逆的相位抵消，因此由不可约性，共轭算子之和是标量算子。其迹为 \(|A|\lambda(F)\)。将该标量算子作用到 \(\phi^0\) 上，就得到所列恒等式。首先在秩一时选取由 \(\zeta\) 的幂组成的标架。\(\phi^0\) 有一个平移与 \(F\) 的内积非零，因为这些平移张成整个空间。以它的矩阵系数为 \(\lambda\)；系数 \(\lambda(\rho_f(a)\phi^0)\) 要么为零，要么为单位根。于是 \(\kappa_0=|A|\lambda(F)/D\) 非零，且 \(\kappa_0\phi^0\) 在有限处向量上的 theta 取值在每一嵌入下均为整。为证明整性，在那些向量上计算等式左右两端。由有理平移公式和局部常值性，\(F\) 的每个这种取值都是若干 \((U_y\theta)(0)\) 之积，其中 \(y\) 是挠点。整性由估计 \(R_{1,y}\le1\) 得出，见引理~\ref{lem:cm-integral-algebra}。对于秩 \(h'\)，取乘积即可使用 \(\kappa_0^{h'}\phi^0\)。现在，对任意素数 \(p\)，在同一正交恒等式中使用满足 \(p\nmid M\) 的标架，并取 \(\lambda(F)=\Theta_F(0)=1\)。由此把经缩放的真空向量表示为 \(F\) 的各平移的线性组合，其系数在 \(p\) 处均为整。
+
+由此可得第~\ref{sec:short-integral-columns}~节关于平移真空射流的两个结论。其一，在尺度 \(\bar\delta d\,c_{\rm jet}\) 下，由所述经平移和缩放的真空向量以整系数形成的每个有限线性组合，其射流均为整。在每个乘积中均可应用通常的整性射流计算，因为 \(s_1\overline{v(w_a)}\) 为整，且 \(M,n\) 为单位。其二，在不分裂素数处，若各平移在 \(p\) 上方为整，则用 \(c\,c_{\rm jet}\) 作缩放，所用的 \(p\) 进单位为 \(c\)。每个乘积具有的公共剩余线性系数如引理~\ref{lem:coupling} 所述，带有单位乘子 \(\beta=c s_1N_p/M\)。这里 \(p\nmid N_1\)，而挠点的零化子与 \(p\) 互素。因此该引理对有条件代换所要求的全部假设，确实适用于这里得到的射流。
+
+\section{theta 导数的共轭}
+\label{sec:arch-theta-conjugates}
+
+先考察复乘 theta 函数经挠点平移后的共轭行为。由微分方程可知，对形式坐标 \(\xi,\phi\)（见式~\eqref{eq:cm-cubic}）逐系数取共轭，即得共轭标记点处的坐标。函数 \(\theta(az)/\theta(z)^{a\bar a}\)（其中 \(a\in\OO_K\setminus\{0\}\)）是椭圆曲线上的有理函数。它的除子由同源 \([a]\) 和 \(t_0\) 确定，在原点的值为一。这两个条件唯一确定它在 \(\Lambda^\sigma\) 上的共轭。若 \(\sigma\theta\) 与 \(\Lambda^\sigma\) 上的 theta 级数之比的首个非常数项的次数为 \(h\)，上述恒等式就会给出 \(a^h=a\bar a\)，对所有 \(a\in\OO_K\) 均成立。取 \(a=2\) 将迫使 \(h=2\)，再取 \(a=C_0\) 则排除了这个次数。故这两个 theta 级数相等。
+
+给定 \(K\) 的一个有限子集，取 \(n\) 清除其中元素的分母，再选 \(v_\sigma\in\Lambda^\sigma\) 使挠点 \(\Omega_0/(2n^2)\) 的像可表示为 \(v_\sigma/(2n^2)\)。对于该平移集中由 \(y=x\Omega_0\) 给出的平移，令 \(y'=xv_\sigma\)。椭圆函数 \((U_y\theta)(nz)/\theta(nz)\) 的除子为 \([n]^*([t_0-y]-[t_0])\)。其共轭的除子与 \(y'\) 的相应商函数的除子相同。在 \(-y/(2n)\) 和它的共轭挠点处分别求值，即知常数也相同。由 \(\theta\) 的偶性和平移因子的指数，这两个值都为一。若 \(y/2=t_0\bmod\Lambda\)，则由符号特征，两侧经平移后的原点取值都为 \(-1\)，所以商函数仍相同。因此，对各 theta 级数取共轭与上述挠点平移完全相容。由于类群具有奇数阶，可写成 \(\Lambda^\sigma=\Omega_\sigma J^2/\operatorname{N}J\)，其中 \(J\) 是某个分式理想，故其面积为 \(|\Omega_\sigma|^2\sqrt d/2\)。随着有限子集的变化，所有标量 \(v_\sigma/\Omega_\sigma\) 均落在某个固定分式理想中。将这些有限子集依包含关系排序，在该理想的紧阿代尔闭包中取一个收敛子网，极限记为 \(b_\sigma\)。对于每个固定的有限子集，从子网的某个指标起，各指标所代表的有限集都包含该子集。
+
+取由 \(\zeta\) 的幂组成、满足 \(M=N_1\) 的标架，作用于 \(\Lambda\)。在 \(\Lambda^\sigma\) 上，在同一乘积中改用 \(\Omega_\sigma\) 来替换 \(\Omega_0\)，便得到一个有限处向量 \(F^\sigma\) 所对应的乘积。事实上，将 \(M\) 和格元素 \(\Omega_\sigma\) 同乘一个使后者落入 \(\Lambda^\sigma\) 的整数，然后施行同一个 theta 群构造即可。对每个有限处位移，\(F\) 的各平移级数在 \(\sigma\) 作用下等于 \(F^\sigma\) 的相应平移级数，位移则乘以 \(b_\sigma\)。对于有理位移，此事由乘积中有限多个迹值上的等式得出，并在 \(F^\sigma\) 的局部常值平移中取上述聚点。再由稠密性即得所有位移的恒等式。变量由 \(\sigma\) 在 \(\Phi\) 上的作用所置换；对 \(F^\sigma\) 所用的尺度，在与 \(T_{c_{\rm jet}}(F)\) 共轭的级数中为
+\[
+ t_\sigma=\sigma(s_1)A_*/\Omega_\sigma,\qquad
+ |t_\sigma|^2=1/\Omega .
+\]
+最后一个等式由式~\eqref{eq:cm-period} 及 \(|\sigma(s_0)|^2=\operatorname{rd}_E/\sqrt d\) 得出。
+
+任一非零有限处向量的各有限处 Heisenberg 平移张成整个有限处振子表示。因此，上述关于平移的恒等式定义了一个 \(\sigma\)-半线性映射 \(L_\sigma\)，使 \(T_{t_\sigma}(L_\sigma F)\) 等于 \(T_{c_{\rm jet}}(F)\) 先取共轭、再置换变量所得的级数。Taylor 级数映射的单射性保证各平移之间的关系均得到保持。取平移算子的交换子可知，中心加法特征的共轭是将它的自变量乘以 \(b_\sigma\bar b_\sigma\)。由其导子可知，这个范数在每一处都是单位。由局部单位群上范数映射的满射性，可写成 \(b_\sigma=zu\)，其中 \(z\bar z=1\)、\(u\in\widehat{\OO}_E^\times\)。由于整 Heisenberg 格的真空直线为一维，有 \(L_\sigma\phi^0=c_\sigma\omega(z)\phi^0\)，其中 \(c_\sigma\) 是一个标量。
+
+若 \(\Delta(g_f)\) 是等距变换 \(g_f\) 的有限处 Weil 乘子，则交织关系为
+\[
+ L_\sigma\omega(g_f)=
+    \frac{\sigma(\Delta(g_f))}{\Delta(g_f)}\omega(g_f)L_\sigma .
+\]
+除去标量因子，两端交织相同的平移作用。为确定此标量，采用真空矩阵系数 \(\langle\phi^0,\omega(g_f)\phi^0\rangle
+=1/\overline{\Delta(g_f)}\)。与平移真空的配对在整格内取单位根值，且经 \(\sigma\) 作共轭；在此格外该配对为零。标量 \(z\) 与 \(g_f\) 可交换。由于 \(|\Delta(g_f)|^2\) 是有理数，所述比值公式随之得证。具体地，\(\Delta(g_f)=\chi_f(\det U)\)，其中 \(U\) 是 \(\widehat{\OO}_E^{h'}\cap
+g_f^{-1}\widehat{\OO}_E^{h'}\) 在 \(\A_f^{h'}\) 中的基矩阵。投影到真空直线给出该倒数形式的矩阵系数，而 \(\Delta\) 的绝对值的平方等于相应的格指数。由前面对 \(\chi_f\) 的幂通过主伊代尔所作的描述，可知 \(|\sigma(\Delta(g_f))/\Delta(g_f)|=1\)。
+
+这些恒等式给出如下关于有限处平移及等距变换 \(g_f\) 的一致上界：
+\begin{equation}\label{eq:conjugate-vacuum-bound}
+ \bigl|(L_\sigma\rho_f(x)\omega(g_f)
+                  (\kappa_0^{h'}\phi^0))(y)\bigr|
+       \le \exp\!\bigl(C_d(N_1h'+1)^2\bigr).
+\end{equation}
+为证明此式，注意绝对值 \(e^{-\pi|z'|^2/(2\operatorname{area}(\Lambda^\sigma))}
+|\theta_{\Lambda^\sigma}(z')|\) 在紧的复乘环面上以一个只依赖于 \(d\) 的常数为界。由于归一化曲线的共轭只有有限多种，该常数可一致选取。同一上界对截面的每个平移也成立。对乘积标架和高斯函数应用此界，以此常数的 \(N_1^2h'\) 次幂为上界，可估计 \(F^\sigma\) 在所有阿代尔点的绝对值。定义经缩放真空向量的正交和至多含 \(N_1^{4fh'}\) 项，各项系数的绝对值均为一，因此 \(L_\sigma(\kappa_0^{h'}\phi^0)\) 的 Hilbert 范数以 \(\exp(O_d((N_1h'+1)^2))\) 为界。由此可控制它在单位范数的平移真空向量上的标量。对搬移后的真空向量，其取值的绝对值以平移后的有限处格内有理点上的高斯和为界。这些点中任意两相异点在实坐标中的距离至少为 \(c_d/N_1\)。事实上，由有限处标架的酉性，它们的差落在某个格中，该格中向量的 Hermitian 平方范数乘以 \(N_1\) 后为整。非零的整 Hermitian 平方范数至少有一个实共轭的绝对值不小于一。将半径为 \(c_d/(2N_1)\) 的互不相交球放置在实维数 \(2fh'\) 的空间中，再在以整数为界的球壳上对高斯函数求和，所得和以 \((C_d N_1(2fh'+1))^{C(2fh'+1)}\) 为界。此界为 \(\exp(O_d((N_1h'+1)^2))\)，式~\eqref{eq:conjugate-vacuum-bound} 得证。

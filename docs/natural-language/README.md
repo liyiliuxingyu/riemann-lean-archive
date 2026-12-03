@@ -1,9 +1,9 @@
 # Dirichlet 广义黎曼猜想自然语言证明中文稿
 
-**当前范围：摘要及英文原稿第 1 节至第 11.6 节，覆盖原 PDF 第 1、4–141 页的相应部分。** 中文章号与原文节号对应。中文稿采用默认 `ctexbook`，保留原论证结构、公式、假设和局部引文。加写的内容以“阅读补注”标出。
+**中文全译本，共 396 页。** 底本为 337 页英文修订稿，涵盖摘要、正文第 1–11 节、附录 A–F 和全部 42 条参考文献。各定理和公式沿用原编号。文中的“阅读补注”为中文稿所加。
 
 - [中文 PDF](GRH-natural-language-zh.pdf) · [可编辑 TeX 入口](main.tex) · [分章源码](sections/)
-- [纸面与 Lean 对照、依赖审阅](COMPARISON.md) · [全稿续作表](PROGRESS.md) · [固定来源与摘要](sources.json) · [PDF 构建记录](build-evidence.json)
+- [纸面与 Lean 对照、依赖审阅](COMPARISON.md) · [全书覆盖表](PROGRESS.md) · [固定来源与摘要](sources.json) · [PDF 构建记录](build-evidence.json)
 
 底本不是此前的 322 页稿，而是 2026 年 11 月 30 日发布的 [337 页修订稿](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/proof-of-GRH.pdf)，固定英文提交 `6aef966fdad559c5bc53141cf3820cbfb8985e44`。原证明署名 Levent Alpöge 与 Claude，英文阐述为 Kaiwen Jin。见[变更记录](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/CHANGELOG.md)。
 
@@ -19,7 +19,7 @@ python3 docs/natural-language/build.py
 
 ## 验证范围
 
-累计稿现包括第 11.1–11.6 节。见[第 11 章校对记录](REVIEW-11-1-6.md)和[第 7–10 节校对记录](REVIEW-07-10.md)。第 11.7–11.17 节和六个附录待续译。英文稿采用固定模数素数定理的部分与紧凑 Lean 的窗口论证分别记录。没有执行 Yui 的完整 NL0 / Audit A 或重新形式化，也没有修改已验证的 Lean 源码。
+本次补全第 11.7–11.17 节及六个附录，并复核全稿的定理、公式编号、交叉引用和书目。[全稿校核记录](REVIEW-COMPLETE.md)列出实际检查范围。[31 页说明与全译本对照](READING_CROSSWALK.md)可按问题定位短稿所压缩的依赖。英文稿的固定模数办法与紧凑 Lean 窗口法的差异见[论证对照](COMPARISON.md)。
 
 ## 署名和许可
 

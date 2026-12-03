@@ -1,0 +1,260 @@
+{
+  "bibliography": {
+    "english_count": 42,
+    "chinese_count": 42,
+    "missing_keys": [],
+    "extra_keys": [],
+    "different_numbers": []
+  },
+  "english_source": {
+    "theorem_environments": {
+      "theorem": 4,
+      "lemma": 24,
+      "proposition": 12,
+      "corollary": 3
+    },
+    "proof_environments": 35,
+    "source_headings": {
+      "section": 17,
+      "subsection": 91,
+      "subsubsection*": 8,
+      "subsubsection": 8
+    }
+  },
+  "chinese_source": {
+    "theorem_environments": {
+      "theorem": 4,
+      "lemma": 24,
+      "proposition": 12,
+      "corollary": 3
+    },
+    "proof_environments": 35,
+    "source_headings": {
+      "chapter": 17,
+      "section": 91,
+      "subsection*": 8,
+      "subsection": 8
+    }
+  },
+  "numbered_headings": {
+    "identical_order": true,
+    "english": {
+      "1": 17,
+      "2": 91,
+      "3": 8
+    },
+    "chinese": {
+      "1": 17,
+      "2": 91,
+      "3": 8
+    },
+    "missing": [],
+    "extra": [],
+    "chapters": {
+      "1": {
+        "english": {
+          "1": 1
+        },
+        "chinese": {
+          "1": 1
+        }
+      },
+      "2": {
+        "english": {
+          "1": 1,
+          "2": 2
+        },
+        "chinese": {
+          "1": 1,
+          "2": 2
+        }
+      },
+      "3": {
+        "english": {
+          "1": 1,
+          "2": 5
+        },
+        "chinese": {
+          "1": 1,
+          "2": 5
+        }
+      },
+      "4": {
+        "english": {
+          "1": 1,
+          "2": 3
+        },
+        "chinese": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "5": {
+        "english": {
+          "1": 1,
+          "2": 3
+        },
+        "chinese": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "6": {
+        "english": {
+          "1": 1,
+          "2": 3
+        },
+        "chinese": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "7": {
+        "english": {
+          "1": 1,
+          "2": 6
+        },
+        "chinese": {
+          "1": 1,
+          "2": 6
+        }
+      },
+      "8": {
+        "english": {
+          "1": 1,
+          "2": 6
+        },
+        "chinese": {
+          "1": 1,
+          "2": 6
+        }
+      },
+      "9": {
+        "english": {
+          "1": 1,
+          "2": 7
+        },
+        "chinese": {
+          "1": 1,
+          "2": 7
+        }
+      },
+      "10": {
+        "english": {
+          "1": 1,
+          "2": 3
+        },
+        "chinese": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "11": {
+        "english": {
+          "1": 1,
+          "2": 17
+        },
+        "chinese": {
+          "1": 1,
+          "2": 17
+        }
+      },
+      "A": {
+        "english": {
+          "1": 1,
+          "2": 6
+        },
+        "chinese": {
+          "1": 1,
+          "2": 6
+        }
+      },
+      "B": {
+        "english": {
+          "1": 1,
+          "2": 14,
+          "3": 8
+        },
+        "chinese": {
+          "1": 1,
+          "2": 14,
+          "3": 8
+        }
+      },
+      "C": {
+        "english": {
+          "1": 1,
+          "2": 3
+        },
+        "chinese": {
+          "1": 1,
+          "2": 3
+        }
+      },
+      "D": {
+        "english": {
+          "1": 1,
+          "2": 4
+        },
+        "chinese": {
+          "1": 1,
+          "2": 4
+        }
+      },
+      "E": {
+        "english": {
+          "1": 1,
+          "2": 4
+        },
+        "chinese": {
+          "1": 1,
+          "2": 4
+        }
+      },
+      "F": {
+        "english": {
+          "1": 1,
+          "2": 5
+        },
+        "chinese": {
+          "1": 1,
+          "2": 5
+        }
+      }
+    }
+  },
+  "labels": {
+    "english_count": 335,
+    "chinese_count": 323,
+    "same_key_and_printed_number": {
+      "page_key_present": 5,
+      "theorem": 43,
+      "section": 63,
+      "equation": 210
+    },
+    "different_numbers": [],
+    "missing_numbered_items": [],
+    "probable_label_aliases": [],
+    "present_section_missing_source_label": [],
+    "missing_page_locators": [
+      "page:parameters",
+      "page:spaces",
+      "page:spanning",
+      "page:short",
+      "page:fit-twists",
+      "page:denominators",
+      "page:volumes",
+      "page:derivatives",
+      "page:sieve",
+      "page:local",
+      "page:crystalline-defect",
+      "page:first-order-return",
+      "page:galois-rows",
+      "page:bibliography"
+    ],
+    "chinese_only_keys": [
+      "sec:covol-index",
+      "sec:zero-proof"
+    ]
+  }
+}

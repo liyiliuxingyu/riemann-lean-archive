@@ -33,20 +33,26 @@
 \newtheorem{corollary}[theorem]{推论}
 \newtheorem{lemma}[theorem]{引理}
 \renewcommand{\proofname}{证明}
-\title{Dirichlet \(L\) 函数的广义黎曼猜想\\[.65em]
-       \large 自然语言证明中文稿 · 译至原文第 11.6 节}
+\title{Dirichlet \(L\) 函数广义黎曼猜想的一个证明\\[.65em]
+       \large 自然语言证明中文稿 · 全译本}
 \author{原证明：Levent Alpöge 与 Claude\\
-        英文阐述：Kaiwen Jin\\
+        英文阐述：Kaiwen Jin\thanks{原文署名注：Kaiwen Jin 依据 \texttt{grh-compact}（Lean 4）撰写英文阐述。联系邮箱为 \texttt{yui.ui.siki@gmail.com}。}\\
         中文翻译与补注：本工程}
-\date{2026 年 12 月 2 日}
+\date{2026 年 12 月 3 日}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\Mass}{mass}
+\newcommand{\pa}[2]{\langle #1,#2\rangle}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
 \begin{document}
 \frontmatter
 \maketitle
 \chapter*{版本与阅读说明}
 本稿译自 2026 年 11 月 30 日发布的 337 页英文修订稿，固定提交
 \texttt{6aef966fdad559c5bc53141cf3820cbfb8985e44}，覆盖摘要及正文
-第 1 节至第 11.6 节（原 PDF 第 1、4--141 页的相应部分）。中文章号与原文节号一致。
-原文第 11.7--11.17 节及附录 A--F 尚待续译；注明「原文」的前向引用可按英文底本编号查找。
+第 1 至第 11 节、附录 A--F 及参考文献。中文章号与原文节号一致。
+全文依据同一份英文底本译出。
 已译入的章、公式与文献使用本子册的交叉引用。
 
 英文稿版权和署名见
@@ -89,70 +95,202 @@ Selmer 长度估计和 Hecke 值估计，再在原格上比较相应行列式。
 \input{sections/09-fit-twists}
 \input{sections/10-denominators}
 \input{sections/11-lower-volume}
+\setlength{\emergencystretch}{2em}
+\input{sections/11-lower-volume-continued}
+\appendix
+\input{sections/appendix-A}
+\input{sections/appendix-B}
+\input{sections/appendix-C}
+\input{sections/appendix-D}
+\input{sections/appendix-E}
+\input{sections/appendix-F}
 \backmatter
+\providecommand{\bysame}{同上作者}
 \begin{thebibliography}{99}
+\bibitem{AdrianRoeRectifiers}
+Moshe Adrian and David Roe, \emph{Rectifiers and the local {Langlands}
+  correspondence: the unramified case}, Math. Res. Lett. \textbf{23} (2016),
+  no.~3, 593--619.
+
+\bibitem{AxZeros}
+James Ax, \emph{Zeros of polynomials over local fields---the {Galois} action},
+  Journal of Algebra \textbf{15} (1970), 417--428.
+
+\bibitem{BanaszczykTransference}
+Wojciech Banaszczyk, \emph{New bounds in some transference theorems in the geometry of numbers},
+Mathematische Annalen, 296, 625--635, 1993.
+
+\bibitem{BLGGTLocalGlobal}
+Thomas Barnet-Lamb, Toby Gee, David Geraghty, and Richard Taylor,
+  \emph{Local-global compatibility for {$l=p$}, {II}}, Ann. Sci. \'Ec. Norm.
+  Sup\'er. (4) \textbf{47} (2014), 165--179.
+
+\bibitem{BLGGTPotential}
+\bysame, \emph{Potential automorphy and change of weight}, Ann. of Math. (2)
+  \textbf{179} (2014), 501--609.
+
+\bibitem{BlochKato}
+Spencer Bloch, Kazuya Kato, \emph{{$L$}-functions and Tamagawa numbers of motives},
+The Grothendieck Festschrift, Progress in Mathematics, Birkh{\"a}user, 86, 333--400, 1990.
+
+\bibitem{BorelReductive}
+Armand Borel, \emph{Automorphic Forms on Reductive Groups},
+Automorphic Forms and Applications, IAS/Park City Mathematics Series, American Mathematical Society, 12, 5--39, 2007.
+\href{https://homepages.math.uic.edu/~rtakloo/papers/borel/borel3.pdf}{作者讲义}.
+
+\bibitem{CasselsGeometry}
+J.~W.~S. Cassels, \emph{An introduction to the geometry of numbers},
+  Grundlehren der mathematischen Wissenschaften, vol.~99, Springer, 1959.
+
+\bibitem{ChamizoLimit}
+Fernando Chamizo, \emph{A simple evaluation of a theta value, the {Kronecker}
+  limit formula and a formula of {Ramanujan}}, The Ramanujan Journal
+  \textbf{59} (2022), 947--954.
+
+\bibitem{ClozelDelorme}
+Laurent Clozel and Patrick Delorme, \emph{Le th{\'e}or{\`e}me de
+  {Paley--Wiener} invariant pour les groupes de {Lie} r{\'e}ductifs. {II}},
+  Annales Scientifiques de l'\'Ecole Normale Sup\'erieure \textbf{23} (1990),
+  no.~2, 193--228.
+
+\bibitem{Green}
+J. A. Green, \emph{The characters of the finite general linear groups},
+Transactions of the American Mathematical Society, 80(2), 402--447, 1955.
+\href{https://doi.org/10.1090/S0002-9947-1955-0072878-2}{DOI}.
+
+\bibitem{HarishChandraDSII}
+{Harish-Chandra}, \emph{Discrete series for semisimple lie groups. {II}.
+  explicit determination of the characters}, Acta Mathematica \textbf{116}
+  (1966), 1--111.
+
+\bibitem{HarishChandraAutomorphic}
+{Harish-Chandra}, \emph{Automorphic forms on semisimple {Lie} groups},
+Lecture Notes in Mathematics, Springer-Verlag, 62, 1968.
+
+\bibitem{HarishChandraCollectedV}
+{Harish-Chandra}, \emph{Collected Papers {V} (Posthumous): Harmonic Analysis in Real Semisimple Groups},
+Springer, 2018.
+
+\bibitem{HarrisLabesse}
+Michael Harris and Jean-Pierre Labesse, \emph{Conditional base change for
+unitary groups}, Asian Journal of Mathematics, 8(4), 653--684, 2004.
+
+\bibitem{HoweDuality}
+Roger Howe, \emph{Transcending classical invariant theory},
+Journal of the American Mathematical Society, 2(3), 535--552, 1989.
+
+\bibitem{IchinoTempered}
+Atsushi Ichino, \emph{Theta lifting for tempered representations of real unitary groups},
+Advances in Mathematics, 398, 108188, 2022.
+
+\bibitem{IyengarKhareManningUrban}
+Srikanth B. Iyengar, Chandrashekhar B. Khare, Jeffrey Manning, Eric Urban, \emph{Congruence modules in higher codimension and zeta lines in {Galois} cohomology},
+Proceedings of the National Academy of Sciences, 121(17), e2320608121, 2024.
+
+\bibitem{LabesseEndoscopy}
+Jean-Pierre Labesse, \emph{Introduction to endoscopy}, Representation Theory of
+  Real Reductive Groups, Contemporary Mathematics, vol. 472, American
+  Mathematical Society, 2008, pp.~175--213.
+
+\bibitem{LabesseCM}
+\bysame, \emph{Changement de base {CM} et s{\'e}ries discr{\`e}tes}, On the
+  Stabilization of the Trace Formula, Stabilization of the Trace Formula,
+  Shimura Varieties, and Arithmetic Applications, vol.~1, International Press,
+  2011, pp.~429--470.
+
+\bibitem{LandherrHermitian}
+Walther Landherr, \emph{{\"A}quivalenz Hermitescher Formen {\"u}ber einem beliebigen algebraischen Zahlk{\"o}rper},
+Abh. Math. Sem. Univ. Hamburg, 11, 245--248, 1935.
+
+\bibitem{LiuArithmeticTheta}
+Yifeng Liu, \emph{Arithmetic theta lifting and {$L$}-derivatives for unitary groups, {I}},
+Algebra Number Theory, 5(7), 849--921, 2011.
+
+\bibitem{MillerSchmidDecay}
+Stephen D. Miller, Wilfried Schmid, \emph{On the rapid decay of cuspidal automorphic forms},
+Advances in Mathematics, 231, 940--964, 2012.
+
+\bibitem{MilneADT}
+James S. Milne, \emph{Arithmetic Duality Theorems},
+BookSurge, 2006.
+
+\bibitem{MilneCFT}
+James S. Milne, \emph{Class Field Theory}, 讲义，版本 4.03，2020 年。
+
+\bibitem{MoeglinWaldspurger}
+Colette M{\oe}glin and Jean-Loup Waldspurger, \emph{Le spectre r\'esiduel de
+  {GL}({$n$})}, Ann. Sci. \'Ec. Norm. Sup\'er. (4) \textbf{22} (1989),
+  605--674.
+
 \bibitem{MV}
 Hugh L. Montgomery and Robert C. Vaughan,
 \emph{Multiplicative Number Theory I. Classical Theory},
 Cambridge University Press, 2007.
 本文使用原文所引推论 11.19、定理 9.18 与引理 15.1。
-\bibitem{MilneCFT}
-James S. Milne, \emph{Class Field Theory}, 讲义，版本 4.03，2020 年。
-\bibitem{Green}
-J. A. Green, \emph{The characters of the finite general linear groups},
-Transactions of the American Mathematical Society, 80(2), 402--447, 1955.
-\href{https://doi.org/10.1090/S0002-9947-1955-0072878-2}{DOI}.
-\bibitem{HarrisLabesse}
-Michael Harris and Jean-Pierre Labesse, \emph{Conditional base change for
-unitary groups}, Asian Journal of Mathematics, 8(4), 653--684, 2004.
-\bibitem{IchinoTempered}
-Atsushi Ichino, \emph{Theta lifting for tempered representations of real unitary groups},
-Advances in Mathematics, 398, 108188, 2022.
-\bibitem{VoganZuckerman}
-David A. Vogan, Gregg J. Zuckerman, \emph{Unitary representations with non-zero cohomology},
-Compositio Mathematica, 53(1), 51--90, 1984.
-\bibitem{HoweDuality}
-Roger Howe, \emph{Transcending classical invariant theory},
-Journal of the American Mathematical Society, 2(3), 535--552, 1989.
-\bibitem{HarishChandraCollectedV}
-{Harish-Chandra}, \emph{Collected Papers {V} (Posthumous): Harmonic Analysis in Real Semisimple Groups},
-Springer, 2018.
-\bibitem{BorelReductive}
-Armand Borel, \emph{Automorphic Forms on Reductive Groups},
-Automorphic Forms and Applications, IAS/Park City Mathematics Series, American Mathematical Society, 12, 5--39, 2007.
-\href{https://homepages.math.uic.edu/~rtakloo/papers/borel/borel3.pdf}{作者讲义}.
-\bibitem{HarishChandraAutomorphic}
-{Harish-Chandra}, \emph{Automorphic forms on semisimple {Lie} groups},
-Lecture Notes in Mathematics, Springer-Verlag, 62, 1968.
-\bibitem{MillerSchmidDecay}
-Stephen D. Miller, Wilfried Schmid, \emph{On the rapid decay of cuspidal automorphic forms},
-Advances in Mathematics, 231, 940--964, 2012.
-\bibitem{BanaszczykTransference}
-Wojciech Banaszczyk, \emph{New bounds in some transference theorems in the geometry of numbers},
-Mathematische Annalen, 296, 625--635, 1993.
-\bibitem{BlochKato}
-Spencer Bloch, Kazuya Kato, \emph{{$L$}-functions and Tamagawa numbers of motives},
-The Grothendieck Festschrift, Progress in Mathematics, Birkh{\"a}user, 86, 333--400, 1990.
-\bibitem{IyengarKhareManningUrban}
-Srikanth B. Iyengar, Chandrashekhar B. Khare, Jeffrey Manning, Eric Urban, \emph{Congruence modules in higher codimension and zeta lines in {Galois} cohomology},
-Proceedings of the National Academy of Sciences, 121(17), e2320608121, 2024.
-\bibitem{LiuArithmeticTheta}
-Yifeng Liu, \emph{Arithmetic theta lifting and {$L$}-derivatives for unitary groups, {I}},
-Algebra Number Theory, 5(7), 849--921, 2011.
-\bibitem{MilneADT}
-James S. Milne, \emph{Arithmetic Duality Theorems},
-BookSurge, 2006.
-\bibitem{TadicSpherical}
-Marko Tadi{\'c}, \emph{Spherical unitary dual of general linear group over non-archimedean local field},
-Annales de l'Institut Fourier, 36(2), 47--55, 1986.
-\bibitem{LandherrHermitian}
-Walther Landherr, \emph{{\"A}quivalenz Hermitescher Formen {\"u}ber einem beliebigen algebraischen Zahlk{\"o}rper},
-Abh. Math. Sem. Univ. Hamburg, 11, 245--248, 1935.
+
+\bibitem{MumfordTheta}
+David Mumford, \emph{On the equations defining abelian varieties. {I}},
+  Inventiones Mathematicae \textbf{1} (1966), 287--354.
+
+\bibitem{OlbrichDegree}
+Martin Olbrich, \emph{{$L^2$}-invariants of locally symmetric spaces},
+  Documenta Mathematica \textbf{7} (2002), 219--237.
+
+\bibitem{OzekiLubinTate}
+Yoshiyasu Ozeki, \emph{Explicit bounds on torsion of {CM} abelian varieties
+  over {$p$}-adic fields with values in {Lubin--Tate} extensions}, Pacific J.
+  Math. \textbf{330} (2024), 171--197.
+
+\bibitem{PlatonovRapinchuk}
+Vladimir Platonov and Andrei Rapinchuk, \emph{Algebraic groups and number
+  theory}, Pure and Applied Mathematics, vol. 139, Academic Press, 1994.
+
+\bibitem{ReutenauerSchutzenberger}
+Christophe Reutenauer and Marcel-Paul Sch{\"u}tzenberger, \emph{A formula for
+  the determinant of a sum of matrices}, Letters in Mathematical Physics
+  \textbf{13} (1987), 299--302.
+
+\bibitem{SalamancaRiba}
+Susana Salamanca~Riba, \emph{On the unitary dual of some classical {Lie}
+  groups}, Compositio Mathematica \textbf{68} (1988), no.~3, 251--303.
+
+\bibitem{ShottonTypes}
+Jack Shotton, \emph{The {Breuil--M\'ezard} conjecture when {$l\ne p$}}, Duke
+  Math. J. \textbf{167} (2018), 603--678.
+
+\bibitem{SilvermanAdvanced}
+Joseph~H. Silverman, \emph{Advanced topics in the arithmetic of elliptic
+  curves}, Graduate Texts in Mathematics, vol. 151, Springer-Verlag, 1994.
+
 \bibitem{SunMatrixCoefficients}
 Binyong Sun, \emph{Matrix coefficients of cohomologically induced representations},
 Compositio Mathematica, 143, 201--221, 2007.
+
+\bibitem{TadicUnitary}
+Marko Tadi{\'c}, \emph{Classification of unitary representations in irreducible
+  representations of general linear group (non-archimedean case)}, Ann. Sci.
+  {\'E}cole Norm. Sup. (4) \textbf{19} (1986), no.~3, 335--382.
+
+\bibitem{TadicSpherical}
+Marko Tadi{\'c}, \emph{Spherical unitary dual of general linear group over non-archimedean local field},
+Annales de l'Institut Fourier, 36(2), 47--55, 1986.
+
+\bibitem{TateThesis}
+John~T. Tate, \emph{Fourier analysis in number fields and {Hecke's}
+  zeta-functions}, Algebraic Number Theory (J.~W.~S. Cassels and
+  A.~Fr{\"o}hlich, eds.), Academic Press, 1967, pp.~305--347.
+
+\bibitem{VoganZuckerman}
+David A. Vogan, Gregg J. Zuckerman, \emph{Unitary representations with non-zero cohomology},
+Compositio Mathematica, 53(1), 51--90, 1984.
+
 \bibitem{WeilSiegel}
 Andr{\'e} Weil, \emph{Sur la formule de {Siegel} dans la th{\'e}orie des groupes classiques},
 Acta Mathematica, 113, 1--87, 1965.
+
+\bibitem{ZelevinskySegments}
+Andrei~V. Zelevinsky, \emph{Induced representations of reductive {$p$}-adic
+  groups {II}. on irreducible representations of {GL}($n$)}, Ann. Sci. \'Ec.
+  Norm. Sup\'er. (4) \textbf{13} (1980), 165--210.
 \end{thebibliography}
 \end{document}

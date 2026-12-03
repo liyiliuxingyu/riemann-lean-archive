@@ -1,0 +1,189 @@
+{
+  "schema": "rh-proof-evidence-v1",
+  "checked_on_utc": "2026-12-03",
+  "theorems": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "local_source_check": {
+    "archive_commit_read": "449dd081afbfa4b69776a8616c1f842c48f663b8",
+    "archive_source_git_tree": "b834f80c6399db99d54ce171ba541c4a95a4f90f",
+    "upstream_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "upstream_url": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact",
+    "upstream_download_url": "https://codeload.github.com/lsernau/grh-lean/tar.gz/72fead102f663d5c7a407964a13dc0cf9d977207",
+    "archive_source_root": "project/lean/compact",
+    "byte_comparison": "Exact filenames and bytewise equality with the downloaded GitHub snapshot, with local Git blob IDs and independent MIT SHA-256 values also checked.",
+    "lean_src_count": 794,
+    "lean_src_bytes": 7420187,
+    "lean_src_lines": 112827,
+    "source_checksum_list_sha256": "e5a4cefa373e2f1b4ee43cb030a698ed3fd26ff5c9509f5488212091624ef2ff",
+    "checksum_list_recipe": "sha256 each source, format \"<hex>  <path relative to grh-compact>\\n\", concatenate in ascending path order, SHA-256 the UTF-8 list",
+    "additional_identical_files_sha256": {
+      "Challenge.lean": "b729a3ccbc3290cf9d9356d8dd8009ad19b5bad10bb50d5a4711ff3d5133b055",
+      "comparator.json": "af227d4d6a09bd1449d297a745a7a28d1ecd22ecf85ec62deb2825bd0f164304",
+      "lake-manifest.json": "1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae",
+      "lakefile.toml": "f36c58efd8ff5e936868990c4ce23598d84dd3c2acf0cd1c64423fcd888c6010",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "scripts/PrintAxioms.lean": "9d6e2aae8260e4926914e3cd61d9117f5221f168de1fdc2c671d883abc25594f"
+    },
+    "mit_file_hash_list": {
+      "url": "https://math.mit.edu/~drew/shortgrh/source-files.sha256",
+      "sha256": "cd537287df9d0580afa93fcf7237370967520295f38075805964e4d4bbb9f1f8",
+      "bytes": 192400
+    }
+  },
+  "compact_mit_reports": {
+    "source": "https://math.mit.edu/~drew/shortgrh/",
+    "sha256sums_sha256": "245c3d994f61845f4d8e5f6d63ebf40158802018e5f16d6e161e6ff1eff06917",
+    "reports": {
+      "machine_A": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-local.log",
+        "sha256": "e261c4380e56bdf3d880f5ef9787429f8a1f3941d964dc126c27a5f541a64eb0",
+        "bytes": 166718,
+        "verdict": "accepted",
+        "exit": 0,
+        "kernel_acceptance_lines": [
+          "nanoda",
+          "Lean paranoid",
+          "lean4lean",
+          "nanoda",
+          "con-leche",
+          "con-ron",
+          "Lean default"
+        ]
+      },
+      "machine_B": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-lake-comparator-paranoid-remote.log",
+        "sha256": "d4ec5069774b0dc38e910adfd57b3ead6f04ed7e5c704d2ddc1df6b3e0fd6cd2",
+        "bytes": 199379,
+        "verdict": "accepted",
+        "exit": 0,
+        "kernel_acceptance_lines": [
+          "nanoda",
+          "Lean paranoid",
+          "lean4lean",
+          "nanoda",
+          "con-leche",
+          "con-ron",
+          "Lean default"
+        ]
+      },
+      "con-ron_compare": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-standalone-con-ron-compare.log",
+        "sha256": "fe96560210ab6b98b7ff5fd5f24d371f722f23255f12b77d9b12f851054c7c03",
+        "bytes": 1338,
+        "exit": 0,
+        "five_named_roots_justified": true
+      },
+      "con-leche_compare": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-standalone-con-leche-compare.log",
+        "sha256": "408e1f693e0c9d66e87ec4c0dbc8037eef9cb24b381b0754ad97cc8330ef6568",
+        "bytes": 2539,
+        "exit": 0,
+        "five_named_roots_justified": true
+      }
+    },
+    "module_replay": {
+      "url": "https://math.mit.edu/~drew/shortgrh/compact-replay-leanchecker.results.txt",
+      "sha256": "afda4b95fb0c64a06d3b4935398836470a7840009fc4a154f00db29ae78838c5",
+      "bytes": 39430,
+      "distinct_accepted_modules_in_log": 794
+    }
+  },
+  "original_mit_reports": {
+    "source": "https://math.mit.edu/~drew/grh/",
+    "sha256sums_sha256": "af523dac0400b6fbb920d376b65d5959fba46c5949fd114bd9d16395bf476be6",
+    "original_production_files": 175187,
+    "lean_toolchain": "4.33.1",
+    "independent_rebuild_export_bytes": 61570595788,
+    "independent_rebuild_export_sha256": "5ea74b912147c5c93cc2b6d70cc727cf908df2f62ac6a20480a3fa02f6be244e",
+    "module_replay_reported": 175187,
+    "rebuild_equal_oleans": 175186,
+    "old_comparator_build_reused": true,
+    "reports": [
+      {
+        "url": "https://math.mit.edu/~drew/grh/lake-comparator-v4.36.0.log",
+        "sha256": "4dd7b9cd7a3e4905ef45341afedfd735ef889c2e6ce5a37aa5b767ab94498e9e",
+        "bytes": 1221
+      },
+      {
+        "url": "https://math.mit.edu/~drew/grh/comparator-v4.33.0.log",
+        "sha256": "64daebb5459cb1c8ce363a2c1bba7d3a294fb3575e1f997a028b5b167bafad46",
+        "bytes": 2097
+      },
+      {
+        "url": "https://math.mit.edu/~drew/grh/con-ron-compare.log",
+        "sha256": "dcf2fbbde0e27ef8828b7d788ea7b9f9f65ba7a8246798ffd47298f89a3ee2ff",
+        "bytes": 2969
+      },
+      {
+        "url": "https://math.mit.edu/~drew/grh/con-leche-compare.log",
+        "sha256": "5a068bf55f24904eea9f05eda947c63d43bdee3c6ab0490e43943a3bd9af1f6e",
+        "bytes": 5875
+      }
+    ]
+  },
+  "local_export_comparison": {
+    "accepted": true,
+    "exit_code": 0,
+    "stop_reason": null,
+    "checker": "con-ron",
+    "checker_source_url": "https://github.com/leanprover/con-ron/tree/3f22699b8fd370f97fa9a784f7df7c5decf8e100",
+    "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "build_command": "cargo build --release --locked -p con-ron -j 3",
+    "checker_binary_sha256": "118034f5f40e1c8ba84860df7f11446db5604598c1d6d26a28a90ba55a24257c",
+    "argv": [
+      "con-ron",
+      "--jobs=4",
+      "--compare",
+      "challenge.ndjson",
+      "compact-solution.ndjson"
+    ],
+    "start_utc": "2026-12-03T10:51:29.878414+00:00",
+    "finish_utc": "2026-12-03T10:54:19.553226+00:00",
+    "max_rss_observed_kib": 3884160,
+    "proc_meminfo_before_kib": {
+      "MemTotal": 10206444,
+      "MemAvailable": 9080444,
+      "SwapTotal": 0
+    },
+    "cgroup_context": "/proc/self/cgroup lists 0::/; controller filesystem unavailable; no hard memory limit could be read.",
+    "worker_count": 4,
+    "inputs": {
+      "challenge.ndjson": {
+        "url": "https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst",
+        "compressed_bytes": 46679352,
+        "compressed_sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+        "bytes": 354827875,
+        "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      },
+      "compact-solution.ndjson": {
+        "url": "https://math.mit.edu/~drew/shortgrh/compact-solution.ndjson.zst",
+        "compressed_bytes": 664051500,
+        "compressed_sha256": "d558294b0c2c659b76118cc8af8aa24c42464a22e1c0180440fa46997a4518c3",
+        "bytes": 5172274528,
+        "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+      }
+    },
+    "log_sha256": "cfe9bc96ad03a9a71028b7e0897e993450b6b301b490e25a2c52458225cf7c1c",
+    "log_file": "con-ron-compare.log",
+    "theorems_justified": [
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "solution_declarations_accepted": 204583,
+    "challenge_declarations_accepted": 52173,
+    "scope": "Replay and cross-check of the official compact solution/challenge exports. No local Lean source build/export, standalone Lean kernel replay of all modules, or replay of the original 17-million-line proof in this task."
+  }
+}

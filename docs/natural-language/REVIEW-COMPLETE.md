@@ -1,0 +1,55 @@
+# 337 页英文手稿的中文全译审查记录
+
+本次从英文第 141 页 §11.7 首段接续，译完第 11 章余下的 11 节、附录 A–F 和第 336–337 页参考文献。第 141 页含有此前已译的 §11.6 末尾，因此接续位置按节和段落确定。英文底本固定于提交 `6aef966fdad559c5bc53141cf3820cbfb8985e44`，英文 PDF 的 SHA-256 为 `990325b2b638b16486ab90814d2bb885b9859b95ac06d700f97f3268d29320fa`。英文各章、附录的起始页见 [PROGRESS.md](PROGRESS.md)，各输入文件的身份见 [sources.json](sources.json)。
+
+## 全稿编号与引文
+
+分别编译中英文源码，从两份目录核对所有编号标题的次序，从两份辅助文件逐项比较标签键、印刷编号和文献序号。另在输入树中清点定理类和证明环境。结果详见 [number-comparison.json](number-comparison.json)。
+
+| 核查对象 | 中英文结果 |
+| --- | --- |
+| 编号目录 | 两版依次都有 17 个一级标题（正文 11 章、附录 6 篇）、91 个二级标题、8 个三级标题。全部编号与次序一致。另有 8 个无编号的同层次小标题。 |
+| 带标签公式 | 共 210 个，编号为（1）至（205），另有（101a）至（101e）。每个英文公式标签在中文稿中都指向相同编号。 |
+| 定理类陈述 | 定理 4 个、引理 24 个、命题 12 个、推论 3 个，合计 43 个；两版标签与编号一致。另各有 35 个显式证明环境。 |
+| 带标签章节 | 63 个英文结构标签在中文稿中以相同键对应相同章节编号。 |
+| 参考文献 | 42 条文献的引用键、顺序和编号全部一致。 |
+
+英文共有 335 个标签，中文有 323 个。除上表三类带编号的标签外，两版还共有 5 个 `page:` 定位键。另有 14 个仅供英文排版定位的 `page:` 键，在英文正文中没有交叉引用，中文稿未设置。它们均以 `page:` 开头，具体后缀为 `parameters`、`spaces`、`spanning`、`short`、`fit-twists`、`denominators`、`volumes`、`derivatives`、`sieve`、`local`、`crystalline-defect`、`first-order-return`、`galois-rows`、`bibliography`。相应正文及书目均已译入。中文另设两个阅读定位键，`sec:covol-index` 指向 §2.1「余体积与指数」，`sec:zero-proof` 指向 §3.5「单侧判据的证明」。
+
+## 影响数学含义的复核实例
+
+- **§11.16 的加权类积分。** 式（101d）中，每个类的权重为其稳定子阶的倒数；紧子群上的平均用概率 Haar 测度，在全文采用的有限 Haar 测度下，极大紧子群的体积为一。若子层级 $K' \subset K$ 固定被积函数，则加权积分等于子层级类和乘以指数 $[K:K']$ 的倒数，即 $\mathcal I_K f=[K:K']^{-1}\Sigma_{K'}f$。译文保留了这三个不同位置的归一化。
+- **§B.14 的 Cartan 分解。** 在末标架配对的绝对值大于一时，分解中的左右因子属于紧子群，中间因子给出非紧方向。已将此处译为「相对于紧子群的 Cartan 分解」。该节 33 个带标签公式已与英文逐项比对，包括顶层 Gram 表达式、逐层积分递推式，以及底层能量上界。用作积分和式指标的「链节」沿用第 6 章译名，其子空间定义见 §B.1。
+- **§D.2 的共同符号假设。** 已补入「在每个标号处，两侧的符号相反」。此句位于四组估计之前，适用于该节的估计。该节 5 个带标签公式均已复核；周期环整除条件中的蕴含方向，以及结论中的包含关系，在译文中均与原文一致。
+
+## 复现编号核查
+
+以下命令从本仓库根目录运行，使用 Git、Python 3 和具备 XeLaTeX、BibTeX、`latexmk`、CTeX 的 TeX 环境。示例在临时目录检出固定英文版本，保留中英文两次编译的 `main.aux` 和 `main.toc`，并另存比较结果。
+
+```sh
+set -eu
+review_dir=$(mktemp -d)
+english_src="$review_dir/english"
+chinese_src="$PWD/docs/natural-language"
+
+git clone -q https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis.git "$english_src"
+git -C "$english_src" checkout -q --detach 6aef966fdad559c5bc53141cf3820cbfb8985e44
+(
+  cd "$english_src"
+  xelatex -interaction=nonstopmode -halt-on-error main.tex
+  bibtex main
+  xelatex -interaction=nonstopmode -halt-on-error main.tex
+  xelatex -interaction=nonstopmode -halt-on-error main.tex
+)
+python3 "$chinese_src/build.py" --outdir "$review_dir/chinese-build"
+python3 "$chinese_src/audit_numbers.py" \
+  --english-source "$english_src" \
+  --english-build "$english_src" \
+  --chinese-source "$chinese_src" \
+  --chinese-build "$review_dir/chinese-build" \
+  --output "$review_dir/number-comparison.json"
+```
+
+## 数学审查范围
+
+全稿的结构、交叉引用和书目经过逐项核查，数学文字经过分节翻译和重点对读。逐行独立重证英文推导、全面复核所引定理在各处的适用条件、Yui NL0 或 Audit A/B，以及依据中文译稿重新给出 Lean 形式化，均未完成。现有 Lean 工程针对其固定提交的核验有单独记录；原论文的数学结论仍应按相应证明及其审查范围判断。各阶段的英文与 Lean 对读范围见 [COMPARISON.md](COMPARISON.md)。

@@ -1,0 +1,1094 @@
+\chapter{行格上的晶体余循环}
+\label{app:crystalline-defect}
+
+固定 \(E\) 的一个处 \(v\mid\ell\)，置 \(F_v=E_v\)，并记 \(D_v=[F_v:\Q_\ell]=e_v f_v\)。将第~\ref{sec:denominators}~节的系数环 \(O\) 取得充分大，使它包含各局部系数域、对所有这些处所需的 \(\ell^{f_v}-1\) 阶 Teichmüller 单位根，以及奇 Selmer 估计所需的根。在局部计算和行上的关系中，我们使用同一批整分块格。以 \(T_b\) 表示一个分块格，\(P=T_b^\dagger\) 表示其 Tate 对偶，并令 \(n_b=\rank_O T_b\)。Hodge--Tate 跳跃指滤过的指标，因此 \(O(1)\) 的跳跃为 \(-1\)，而取值于 \(O(1)\) 的对偶将 \(u\) 换为 \(-u-1\)。
+
+令 \(U_\sigma\) 为行分块与特征分块的跳跃集合之并，跳跃取自在 \(v\) 处给定的系数嵌入所对应的复嵌入 \(\sigma\)。当 \(\ell\nmid g\) 时，类 \(\mathcal C_v\) 由跳跃落在这些集合中的晶体格组成。当 \(\ell\mid g\) 时，该类由具有这些跳跃且满足公共有限处标号所规定的惯性零化多项式条件的潜在晶体格组成。这里惯性零化多项式是指能使惯性在潜在晶体周期上的作用为零的多项式。对给定的惯性元素，有限处比较中的每一列都施加同一个多项式条件。在选定的特征值系处，列格是所选行格与特征格的直和。带标号的列具有与该直和相同的跳跃多重集，改取左乘作用所用的矩阵格时，各跳跃的重数重复出现。由有理周期上的相应运算可知，该类对有限和以及稳定子格封闭。因此，它既含上述矩阵格，也含每个选定分块，且都采用同一套惯性零化多项式条件。
+
+给定格 \(P\)，以 \(H_v(P)\subset Z_f(P)\) 表示如下子模：其元素与 \(Y\in\mathcal C_v\) 的 \(Z_f(Y)\) 作杯积时，在式~\eqref{eq:local-loss} 之前指定的每个配对中所得结果均为零。确切地说，要取遍所有取值于 \(O(1)\)、满足余边界除以 \(\ell^a\) 后为晶体余循环的 \(O\) 双线性型，并用每一个 \(\Z_\ell\) 线性泛函 \(O\to\Z_\ell\) 读出模 \(\ell^a\) 的杯积。这些条件对每个 \(a\ge0\) 都须成立。定义 \(\operatorname{len}_\ell=e(O/\Z_\ell)^{-1}\length_O\)，其中 \(e(O/\Z_\ell)\) 是系数环的分歧指数。特别地，\(\operatorname{len}_\ell(O/\ell O)=1\)。
+
+对任意潜在晶体 \(O\) 格 \(P\)，有限局部条件的维数公式~\cite[推论~3.8.4]{BlochKato} 给出
+\begin{equation}\label{eq:crys-defect-rank}
+ \rank_O Z_f(P)=\rank_O P+
+          \sum_{\sigma\text{ 位于 }v\text{ 之上}}\#\{P\text{ 的负跳跃}
+                                             \text{（在 }\sigma\text{ 处）}\}.
+\end{equation}
+事实上，在有理上同调中，有限子空间的维数等于 de Rham 滤过的负部维数加上不变子空间维数。改取余循环时，还须加上表示的维数再减去不变子空间维数。\(F_v\) 到系数域共有 \(D_v\) 个嵌入。如第~\ref{sec:denominators}~节关于有限局部条件的计算所示，整的有限余循环构成这一秩的有限自由模。因此，对整数 \(A\ge0\)，有
+\begin{equation}\label{eq:crys-defect-power}
+ \ell^A Z_f(P)\subset H_v(P)
+ \quad\Longrightarrow\quad
+ \operatorname{len}_\ell\bigl(Z_f(P)/H_v(P)\bigr)
+       \le 2D_v\,\rank_O(P) A.
+\end{equation}
+这里的商是 \(Z_f(P)/\ell^A Z_f(P)\) 的商，且 \(1+D_v\le2D_v\)。
+
+\section{跳跃窗口与剩余域上的 Frobenius}
+
+沿用第~\ref{sec:denominators}~节的 \(t_{\max}=5r\)，令 \(t\le t_{\max}\) 为实际出现的串长。置
+\[
+ Q_*=kt_{\max},\qquad \eta=h_2^2+1,\qquad
+ W=4t_{\max},\qquad
+ \delta_j=(2j+1)h_2-2t_{\max}.
+\]
+记 \(b_2\) 为不小于 \(a/x_1\) 的最小的 \(N_1\) 的倍数。在第 \(1\le j\le m\) 步，两个中心分别为 \(B_j=b_1+\delta_j\) 和 \(G_j=b_2+\delta_j\)。在选定的 CM 型上令 \(\varepsilon(\sigma)=1\)，在其共轭上令其等于 \(-1\)。若 \(\tau\) 是 \(\sigma\) 对应的处，则当 \(\tau\in B\) 时记 \(b_\tau=B_j\)，否则记 \(b_\tau=G_j\)。于是，检验类和对偶分块的跳跃集分别包含于
+\begin{equation}\label{eq:crys-defect-windows}
+ [-\eta,\eta]\ \cup\ (-\varepsilon(\sigma))[b_\tau,b_\tau+W],
+ \qquad
+ [-\eta,\eta]\ \cup\ \varepsilon(\sigma)[b_\tau,b_\tau+W].
+\end{equation}
+
+对于秩 \(r\) 的行，计入重数的跳跃为
+\[
+ u_q(\sigma)=\lfloor t_{\max}/2\rfloor
+    -\varepsilon(\sigma)(\varsigma_q(\tau)+w_j(\tau)),
+ \qquad 0\le q<r,
+\]
+其中，若 \(q<k-1\) 则 \(\varsigma_q(\tau)=k/2-1-q\)，否则取 \(h_2-w_{q+2-k}(\tau)\)。这些是将第~\ref{sec:hermitian-spaces}~节的行参数平移到接收端表示中出现的分块之后所得的参数。当 \(q<k-1\) 时，它们与 \(-\varepsilon(\sigma)w_j(\tau)\) 的差的绝对值至多为 \(t_{\max}\)。当 \(q\ge k-1\) 时，量 \(\varsigma_q+w_j\) 是 \(h_2\) 的奇数倍，且绝对值至多为 \((2m-1)h_2\)。这样的分量共有 \(m\) 个，平移后其绝对值落在 \([h_2/2,h_2^2]\) 中。\(\sigma,\bar\sigma\) 处的两个分量之和为 \(2\lfloor t_{\max}/2\rfloor\)，因此对每个指标，两者合起来至多给出一个负跳跃。在秩一比较直线上，行的跳跃改为 \(z-1-\varepsilon(\sigma)c(\tau)\)，其中 \(2z\) 是接收端的秩，且有 \(c(\tau)\le w_j(\tau)\le c(\tau)+t_{\max}-r\)、\(z\le r\)。它满足同一个大跳跃不等式，并且没有小跳跃。这一行就是行族中的秩一成员。串分块的跳跃为 \(c\in\{0,\ldots,t-1\}\)，其对偶的跳跃为 \(-c-1\)。
+
+大跳跃不等式表明，按符号定向后，绝对位置落在区间 \([w_j-t_{\max},w_j+t_{\max}]\) 中。式~\eqref{eq:crys-defect-windows} 的下端点为 \(w_j-2t_{\max}\)，因此这个区间以及将其平移一位后的区间都容纳在相应窗口内。低跳跃及其平移落在 \([-\eta,\eta]\) 内。对检验类和行分块的对偶而言，每个负跳跃都至多为 \(-h_2/2\)。在每个嵌入处计重数，对偶行在低窗口内的跳跃数至多为 \(\lfloor n_bm/k\rfloor\)。在串的情形，使用更强的条件，即其所有对偶跳跃均落在 \([-\eta,0]\) 中。这些关于权的断言用到了行的权公式，以及带标号列所共有的跳跃条件。
+
+\(F_v\) 处的 Kummer 坐标图具有非分歧环 \(W(\F_{\ell^{f_v}})\) 和分歧参数 \(e_v\)。当 \(e_v=1\) 时指数为 \(d_v=0\)，否则为 \(d_v=v_\ell(e_v)+1\)。当 \(F_v/\Q_\ell\) 非分歧时，坐标图可取为非分歧的。选取 \(\ell^{f_v}-1\) 阶本原单位根 \(\zeta\in O\)。坐标图的标号是非分歧域的所有 Teichmüller 单位。在标号 \(z_0\) 处，对所有把 \(\zeta\) 映为 \(z_0\) 的系数嵌入，取其跳跃集合的并，并为每个余循环扩张的平凡商添入零。坐标图上的 Frobenius 对这些标号的作用为 \(z_0\mapsto z_0^\ell\)。
+
+为读出标号，固定 \(v\) 处的嵌入 \(E\hookrightarrow
+\overline{\Q}_\ell\)。作用在系数环上的 Galois 元素 \(\gamma\) 所对应的 \(E\) 的嵌入，是先将 \(\gamma^{-1}\) 作用于所固定的嵌入，再搬回 \(\C\) 而得。每个系数嵌入都有这样的提升。若 \(\ell\nmid N_1d\)，则域 \(F_v\) 非分歧且由 \(\zeta\) 生成。两个提升若在 \(\zeta\) 上取值相同，所读出的 \(E\) 的嵌入也相同。因此，非空标号上的中心和符号均唯一确定。若 \(\ell\mid N_1d\)，则 \(v\) 处的所有厚嵌入都有相同的符号。当 \(\ell\mid N_1\) 时，这是因为 \(K\) 在 \(\ell\) 处分裂，从而在 \(K\) 上的两种限制位于不同的局部处之上。当 \(\ell=d\) 时，在阶与 \(d\) 互素的分圆单位根上的作用为 \(d\) 次 Frobenius 的一个幂。两个厚处模 \(q_0\) 均为 \(-1\)；若它们符号相反，就必须有 \(d\) 的某个幂模 \(q_0\) 等于 \(-1\)。但这里 \(d^2\equiv1\pmod{q_0}\)，并且 \(1\) 和 \(d\) 均不等于 \(-1\)。
+
+分歧素数都整除 \(N_1d\)，因此对充分大的 \(x\)，它们至多为 \(Q_*\)，这是因为可能出现的素因子均为固定整数 \(q_0d\) 的素因子。当 \(\ell\le Q_*\) 时，将对应于 \(B\) 中至少一个处的标号标记为厚标号。只要存在厚符号，就采用该符号，并将低窗口扩至 \([-2b_2,2b_2]\)。这样，无论其符号如何，每个标号上的薄跳跃都被包括。在分歧情形，每个标号都可以取同一个厚符号。若无厚标号，则任取一个常号即可。当 \(\ell>Q_*\) 时，坐标图非分歧，\(\ell\ge7\)，且原有的低窗口已足够。
+
+当 \(\ell\le Q_*\) 时置 \(J=\lfloor\log_\ell h_2^3\rfloor\)。间距条件排除了厚标号同时出现在 Frobenius 轨道的 \(0,d_1,d_1+d_2\) 三个位置且 \(1\le d_1,d_2\le J\) 的情形。为说明这一点，注意 \(\zeta_{N_1}\) 中阶与 \(\ell\) 互素的部分属于 \(F_v\) 的非分歧部分。因此在与 \(\ell\) 互素的分圆因子上，从两个这样的提升读出的处的类的比值，是 \(\ell\) 的相应次幂乘以二者的 CM 符号之积。确切地说，若 \(\gamma'\gamma^{-1}\) 在这些单位根上的作用是取 \(\ell^a\) 次幂，则比值 \(\tau_\gamma/\tau_{\gamma'}\) 在相同因子上的类为 \(\varepsilon(\sigma_\gamma)\varepsilon(\sigma_{\gamma'})
+\ell^a\)。事实上，\(\sigma_\gamma\) 和 \(\sigma_{\gamma'}\) 由相应 Galois 元素的逆给出，而对任一嵌入取 CM 代表时，若符号为负，其分圆作用即取逆。以最后一个厚处为参照点。若 \(\ell\) 为奇数，则中间处和第一个处的比值平方模 \(2^s\) 分别为 \(\ell^{2d_2}\) 和 \(\ell^{2(d_1+d_2)}\)。在式~\eqref{eq:three-place} 中取指标 \(2d_2\) 和 \(2(d_1+d_2)\)，可知中间比值模 \(2^s\) 为单位元。这里当 \(x\) 充分大时 \(J\le12s\)，因为 \(h_2=r^8\) 且 \(s=22\log_2 m\)。然而，对奇数 \(\ell\)，有
+\[
+ 2^{v_2(\ell^{2d_2}-1)}
+ =2^{v_2(\ell-1)+v_2(\ell+1)+v_2(d_2)}
+ \le 2(\ell+1)d_2<2^s .
+\]
+最后一个界来自 \(\ell\le kt_{\max}=O(x^{10})\)、\(d_2\le J=O(\log x)\) 和 \(2^s\ge x^{11}\)。若 \(\ell=2\)，仅由中间处和最后一个处就有 \(4^{d_2}\equiv1\pmod{3^c}\)，因为两处模 \(3^c\) 都为 \(-1\)。计算 \(4^{3^u}-1\) 的 \(3\) 进赋值，可知 \(4\) 模 \(3^c\) 的阶为 \(3^{c-1}>27s\)。这与 \(1\le d_2\le J\) 矛盾。
+
+\section{整局部周期估计}
+
+以下估计同时控制所有模下定义 \(H_v(P)\) 的整杯积。令 \(B_*>G_*\) 为两个中心，\(V_*\) 为大窗口的宽度，\(\eta_*\) 为低窗口的半径。在每个标号处，两侧的符号相反。坐标图的数据包含相应的群到 \(G_{\Q_\ell}\) 的嵌入，其像为开子群。
+
+\begin{enumerate}
+\item \emph{彼此分开的厚标号。} 在晶体情形，设不存在三个厚标号，其位置的两个相邻间距都在 \([1,J]\) 中。假设符号恒定，或者坐标图非分歧且 \(\ell\ge7\)。设 \(W_*\ge V_*+4\eta_*\) 且 \(\eta_*\ge1\)。若
+\[
+   \begin{gathered}
+     G_*+V_*\le\eta_*,\qquad
+     11(\ell^J+1)W_*\le B_*,\\
+     2e_vB_*\le \ell^{J+1}X,\qquad
+     8e_v\le\ell^{J+1},\\
+     4(J+1+d_v+\lfloor\log_\ell(2B_*)\rfloor)W_*\le X,
+   \end{gathered}
+  \]
+则 \(\ell^{10^4X(J+1)}Z_f(P)\subset H_v(P)\)。
+\item \emph{两种窗口大小。} 在 \(\ell\ge7\) 的晶体非分歧情形，设 \(\eta_*\ge1\) 且
+\[
+     \begin{gathered}W_*\ge V_*+4\eta_*,\quad 5W_*\le G_*\le B_*,\\
+     \quad B_*<X\ell^2,\quad 2G_*<X\ell,\quad W_*\le X.\end{gathered}
+  \]
+则 \(\ell^{10^4X(\lfloor\log_\ell(2B_*)\rfloor+1)}
+  Z_f(P)\subset H_v(P)\)。
+\item \emph{低跳跃较少的情形。} 在 \(\ell\ge5\) 的晶体非分歧情形，令 \(A\ge0\) 为整数。对每个中心 \(C\)，假设
+\[
+    C+V_*+\eta_*\le(\ell-3)A,\qquad
+    6(A+\eta_*+V_*)<C,\qquad \eta_*\ge1 ,
+  \]
+并假设与 \(0,C,-C\) 中任一点的距离不超过 \(6(A+\eta_*+V_*)\) 的范围内，没有 \(\ell\) 的非零倍数。若 \(P\) 的每个嵌入在低窗口内至多有 \(\mu\) 个跳跃，则归一化长度至多为
+\[
+    11f_v\bigl(\mu(A+1)+\rank_O(P)(V_*+1)\bigr).
+  \]
+如果两侧的跳跃都避开 \([-A,0)\)，或者所有对偶跳跃集合都包含在 \([-\eta_*,0]\) 中，则该长度为零。
+\item \emph{层级素数处的驯惯性。} 在 \(\Q_\ell\) 上，设符号恒定且只有一个中心 \(C\)。设对每一个惯性元素，允许的零化多项式包括 \(X^{E_0}-1\)（其中 \(E_0=\operatorname{lcm}_{1\le i\le r}(\ell^i-1)\)）及一个系数在 \(\Z_\ell\) 中、次数至多为 \(N_0'\) 的首一多项式。对于对偶格，采用在该惯性元素的逆元处所规定的多项式。置 \(\kappa=r^2(N_0'+1)^2\)。若 \(C+6(V_*+\eta_*)+\kappa+2<\ell\)，则
+\[
+    \ell^{3\kappa+150(\eta_*+V_*+1)}Z_f(P)\subset H_v(P).
+  \]
+\end{enumerate}
+
+\subsection*{在周期格中提升常数}
+
+记 \(p=\ell\)。设 \(e,f_0\) 分别为坐标图子群 \(\Gamma'\) 所对应的局部域 \(K'\) 的分歧指数和剩余次数。若 \(e=1\)，则置 \(\mathfrak d=0\)，否则置 \(\mathfrak d=v_p(e)+1\)。对于 \(F_v\) 的坐标图，这三个参数依次为 \(e_v,f_v,d_v\)。下面的驯坐标图在公共驯扩张上构造。令 \(\mathfrak S=W(\F_{p^{f_0}})[[z]]\subset A_{\inf}\)，令 \(\mathcal E\) 为其中的 Eisenstein 元。它的像生成 \(B_{\rm dR}^+\) 中的滤过理想。格 \(D\) 中的一个晶体余循环定义了一个以 \(D\) 为子对象、以平凡格为商的扩张。商中可以只取一个常数，也可以让所有余循环所成的平凡格同时充当商。下文中，标号 \(i\) 处的常数指 \(1\otimes c\) 向该标号的投影，其中 \(c\) 属于这个平凡商。
+
+在标号 \(i\) 处，用 \(i-a\) 表示沿 Frobenius 向后走 \(a\) 步所得的标号。称一个提升具有指数 \(o_a(u)\)，是指对 \(i-a\) 处每个型为 \(u\) 的不变周期泛函，将它作用于该提升的 \(a\) 重逆 Frobenius 平移所得的值属于 \(\operatorname{Fil}^{o_a(u)}B_{\rm dR}\)。这里型为 \(u\) 的泛函把该标号处的原整格映入 \(\operatorname{Fil}^{-u}B_{\rm dR}\)。提升的深度使它在坐标图子群下的所有 Galois 差都满足同样的界。称层数为 \(j\)，是指在 \(a<j\) 时取标准指数 \(0\)，在 \(a\ge j\) 时取标准指数 \(-u\)。
+
+\paragraph{坐标图上的标量运算}
+对于一族相容的 \(p\) 幂次单位根，使用 \(\tau=[\epsilon^{1/p}]-1\) 和 \(\mu_\epsilon=[\epsilon]-1=\varphi(\tau)\)。对于 \(K'\) 的一致化元 \(\pi\)，以 \(\pi\) 的一族相容的 \(p\) 幂次根构造 \(z\)，使 \(\theta(z)=\pi\)。\(\pi\) 在 \(\Lambda=W(\F_{p^{f_0}})\) 上的 Eisenstein 多项式为 \(X^e+pG(X)\)，其中 \(G(0)\) 是单位。因此 \(\mathcal E=p+z^e a(z)\) 属于 \(\ker\theta\)，其中 \(a(z)=G(z)^{-1}\)。它的约化与 \(\xi=\mu_\epsilon/\tau\) 的约化具有相同的倾斜域赋值，所以二者生成同一理想。对任意 \(m\ge0\)，坐标图的群中存在元素把 \(z\) 映到 \([\epsilon]^m z\)。在每个有限层，由 Eisenstein 不可约性，\(X^{p^n}-\pi\) 的两种选定的根互为共轭，而紧性给出作用在整个相容系上的同一个元素。置 \(\mathcal E_m=\varphi^m(\mathcal E)\)。记 \(A_{\max}\) 为 \(A_{\inf}[\xi/p]\) 的 \(p\) 进完备化，并令 \(B^+=A_{\max}[1/p]\)、\(B=B^+[1/\mu_\epsilon]\)。采用这些环到 \(B_{\rm dR}\) 中的通常嵌入。
+
+下面记录关于这些环的三个初等事实。置 \(\Xi=\xi/p\)。由关系 \(p\Xi=\xi\) 得 \(A_{\max}/p=(A_{\inf}/(p,\xi))[\bar\Xi]\)。事实上，多项式环对 \(pX-\xi\) 取商后无 \(p\) 挠，因为可将关系模 \(p\) 约化并利用 \(\bar\xi\ne0\) 看出这一点。因此，在 \(A_{\max}\) 中检验能否被 \(p^n\) 整除时，可以约去关于 \(\Xi\) 的首一多项式，这由对 \(n\) 的归纳得出。由 \(z^e\in pA_{\max}\) 可得 \(\varphi(\mathcal E)/p\in1+pA_{\max}\)。因此 Frobenius 连续延拓到 \(A_{\max}\)。此外，
+\[
+ p^n A_{\max}\cap A_{\inf}=(p,\xi)^n A_{\inf}.
+\]
+为证此等式中反向的包含关系，取 \(b\in p^nA_{\max}\cap A_{\inf}\)，并选取 \(c\in A_{\inf}\)，使得在 \(\OO_{\C_p}\) 中有 \(\theta(c)=p^{-n}\theta(b)\)。于是 \(b-p^n c=\xi d=p\Xi d\)。在检验能否被 \(p^{n-1}\) 整除时约去 \(\Xi\)，再对 \(d\) 应用归纳假设。最后，若在 \(A_{\inf}\) 中有 \(\xi=pb+\nu c\)，则
+\[
+ p^n A_{\max}\subset A_{\inf}+\nu^n A_{\max}.
+\]
+当 \(n=1\) 时，把 \(A_{\max}\) 的一个元素表成以 \(A_{\inf}\) 为系数的关于 \(\Xi\) 的多项式的 \(p\) 进和。减去这些多项式在 \(b\) 处的值，并使用 \(p(\Xi-b)=\nu c\)。反复施行这一分解即得一般 \(n\) 时的结论。
+
+由于对 \(m>0\) 有 \(\theta(\varphi^m\xi)=p\)，所以
+\[
+ \bigcap_{m\ge0}\ker(\theta\varphi^m)=\mu_\epsilon A_{\inf},
+ \qquad
+ \bigcap_{m\ge1}\ker(\theta\varphi^m)=\tau A_{\inf}.
+\]
+为证第一个等式，各个检验依次给出被 \(\xi,\varphi^{-1}\xi,\ldots\) 整除的条件。各有限乘积模 \(p\) 的赋值趋于 \(\mu_\epsilon\bmod p\) 的赋值，这是因为 \(\bar\xi=\bar\tau^{p-1}\) 且 \(\overline{\mu_\epsilon}=\bar\tau^p\)。所取交为 \(p\) 饱和，故反复提升模 \(p\) 的整除关系即得等式。把它应用于 \(\varphi(b)\)，便得第二个等式。特别地，\(\xi-p\in\tau A_{\inf}\)。这些检验延拓到 \(B^+\)。事实上，在前一分解中分别取 \(\nu=\tau,\xi\)，再利用 \(A_{\inf}[1/p]\) 的 \(p\) 进稠密性，对任意 \(j,n\ge0\) 均得
+\[
+ B^+=A_{\inf}[1/p]+p^j\mu_\epsilon^n A_{\max}.
+\]
+具体地，先逼近到 \(j+2n\) 阶，再对误差应用上述两个分解。取 \(n=1\) 即可将核的检验转移到 \(B^+\)，因为 \(\mu_\epsilon\) 在每个正次或零次 Frobenius 检验处均消失。对单个检验 \(\theta\) 运用同一论证，得 \(\ker(\theta|_{B^+})=\xi B^+\)。反复约去因子，可将这些整除条件的各次幂一并转移。特别地，\(\varphi(w)\in\mu_\epsilon^h B^+\) 蕴含 \(w\in\tau^h B^+\)。对 \(b\in B\) 还有如下极点判据：若对每个 \(m\ge0\) 均有 \(\varphi^m(b)\in t^{-H}B_{\rm dR}^+\)，则 \(\mu_\epsilon^H b\in B^+\)。写 \(\mu_\epsilon^H b=\mu_\epsilon^{-n}c\)，其中 \(c\in B^+\)。若 \(n>0\)，则 \(c\) 上的所有检验均消失，于是可以约去一个 \(\mu_\epsilon\) 因子，再重复这一过程。
+
+一个 \(\mathfrak S\) 线性映射 \(f\colon A_{\inf}\to A_{\inf}\) 可延拓至 \(B^+\)，并保持 \(A_{\max}\)。在 \(A_{\inf}[\mathcal E/p]\) 上将 \(f\) 作用于各系数。通乘 \(p\) 的某个幂以消去分母，并用 \(\mathcal E\) 线性，即可证明此定义良好。再取完备化并使 \(p\) 可逆。令 \(\mathfrak S_B\) 由满足以下性质的元素组成：用该元素作乘法与 \(B^+\) 上所有保持 \(A_{\max}\) 的 \(\mathfrak S\) 线性算子交换。它包含 \(\mathfrak S[1/p]\)，且对 \(B^+\) 中的 \(p\) 进极限封闭，因为这些算子对于由格 \(p^j A_{\max}\) 给出的 \(p\) 进拓扑连续。
+
+取 \(A_{\inf}\) 在 \(\mathfrak S\) 上的一组 \((p,z)\) 进基 \((b_\alpha)\)，坐标为 \(\lambda_\alpha\)，且 \(b_0=1\)。这组基通过提升模 \((p,z)\) 的一组基并逐次作齐次展开而得。正则序列 \(p,z\) 保证 \(n\) 次系数模 \((p,z)\) 唯一。事实上，将 \(n\) 次的一个关系模 \(p\) 约化，约去 \(z^n\)，再提出 \(p\) 并归纳即可。在这项归纳中，对于以该序列为正则序列的任意模 \(M\)，由 \(px\in(p,z)^{n+1}M\) 可推出 \(x\in(p,z)^nM\)；只需写出 \(px=py+z^{n+1}w\) 并先将 \(w\) 模 \(p\) 约化。Witt 环关于 \((p,z)\) 完备，因为此滤过与 \((p,\xi)\) 滤过共尾。因此，坐标的有限部分和在此进拓扑下收敛。由逐系数构造，延拓 \(\widehat\lambda_\alpha\) 的像包含在 \(\mathfrak S[1/p]\) 的 \(p\) 进闭包中。于是它们的像都在 \(\mathfrak S_B\) 中，而由交换性及 \(\widehat\lambda_0(1)=1\)，\(\widehat\lambda_0\) 在 \(\mathfrak S_B\) 上等于恒等映射。因此 \(\mathfrak S_B\) 正是上述闭包，它在 Frobenius 下稳定。
+
+对 \(\nu=\mathcal E\) 或 \(z\)，上述分解给出
+\begin{equation}\label{eq:crys-scalar-reduction}
+ p^n\widehat\lambda_0(A_{\max})\subset
+ \mathfrak S+\nu^n\mathfrak S_B .
+\end{equation}
+特别地，任意 \(b\in\mathfrak S_B\) 模 \(z\mathfrak S_B\) 等于来自 \(\Lambda[1/p]\) 的一个常数。它在 \(\theta\) 下的值属于 \(\theta(\mathfrak S)[1/p]\)。若坐标图群元素 \(g\) 固定 \(\Lambda\) 和 \(\theta(z)\)，则上述常数刻画给出 \((g-1)b\in zB^+\)，因为 \(g(z)/z\) 是 Teichmüller 单位。由于 \(\varphi^m b\in\mathfrak S_B\)，\(\varphi^m b\) 的 \(\theta\) 值被 \(g\) 固定。因此，正次 Frobenius 检验在 \((g-1)b/z\) 上均消失，从而有
+\[
+ (g-1)\mathfrak S_B\subset z\tau B^+ .
+\]
+
+环 \(B^+\) 关于 \(z\) 的幂次滤过是分离的。事实上，\(z^{e}\) 与 \(p(\Xi-\xi/\mathcal E)\) 相差一个单位因子。假定非零元素 \(y\in B^+\) 能被所有 \(z^n\) 整除，乘以 \(p\) 的一个适当幂，将它归一化为 \(A_{\max}\) 中约化非零的元素。利用首一多项式 \((\Xi-\xi/\mathcal E)^m\)，从各个商中约去 \(p\)。这样所得的约化就能被次数任意大的多项式整除，这是不可能的。由此推出 \(A_{\inf}\cap zB^+=zA_{\inf}\)。事实上，交中一个元素的所有坐标 \(\lambda_\alpha(r)\) 均落在 \(zB^+\cap\mathfrak S\) 中，因而落在 \(\mathfrak S\) 的极大理想 \((p,z)\) 中。由进展开得 \(r\in(p,z)A_{\inf}\)。减去一个 \(z\) 的倍数，再除以 \(p\)，并在这个 \(p\) 饱和的交中反复如此。由于在 \(B^+\) 中有 \(\mathcal E\equiv p\bmod z\)，这就证明了如下坐标图下降检验：
+\begin{equation}\label{eq:crys-chart-descent}
+ \begin{split}
+ z^n\mid\mathcal E^h r\ \text{ 于 }B^+
+       &\ \Longrightarrow\ z^n\mid r\ \text{ 于 }A_{\inf},\\
+ \tau z^n\mid\mathcal E^h r\ \text{ 于 }B^+
+       &\ \Longrightarrow\ \tau z^n\mid r\ \text{ 于 }A_{\inf}
+       \qquad(r\in A_{\inf}).
+ \end{split}
+\end{equation}
+对第二个蕴含，先将正次 Frobenius 检验用于 \(r\)，利用 \(m>0\) 时 \(\varphi^m(\mathcal E)\) 的剩余类非零，再约去 \(\tau\)。继而用归纳法使 \(z\) 的各幂下降。
+
+\paragraph{标量滤过与不变周期}
+记 \(K'=\theta(\mathfrak S)[1/p]\) 为坐标图子群所对应的域。如果一个周期的所有 Galois 差都在 \(\operatorname{Fil}^n\) 中，那么该周期模 \(\operatorname{Fil}^n\) 同余于 \(K'\) 中的一个元素。事实上，低于该阶的任一首项在某个分次部分 \(\C_p(j)\) 中不变。由 Tate--Sen 定理，这只能在 \(j=0\) 时发生，而此时不变标量属于 \(K'\)。减去这个标量即得结论。把同一论证应用于完全不变的周期，得到 \(B_{\rm dR}^{\Gamma'}=K'\)。
+
+给定 \(c_j\in K'\) 和 \(y_j\in B^+\)，对各 \(y_j\) 施加 \(B^+\) 上一个保持 \(A_{\max}\) 的 \(\mathfrak S\) 线性算子，不会降低 \(\sum_j c_j y_j\) 的阶。为证明这一点，把每个 \(c_j\) 的剩余类提升至 \(\mathfrak S[1/p]\)。若 \(m_j\) 是其极小多项式，取 \(q_j\in\Q_p[X]\) 使得 \(q_jm_j'\equiv 1\bmod m_j\)。对提升反复施行 \(X-q_j(X)m_j(X)\)，可得模 \(t\) 的任意次幂的逼近，因为这个多项式固定 \(c_j\)，且在该处导数为零。所得逼近属于 \(\mathfrak S_B\)。由 \(\theta\) 的核检验和约去因子可知，所得和在 \(B_{\rm dR}^+\) 中被 \(t^n\) 整除，等价于它在 \(B^+\) 中被 \(\mathcal E^n\) 整除。该算子与逼近和中的标量及 \(\mathcal E\) 都交换。
+
+特别地，\(B^{\Gamma'}=\Lambda[1/p]\)。若 \(b\in B^{\Gamma'}\)，则它的所有 Frobenius 迭代在 \(B_{\rm dR}\) 中不变，从而属于 \(K'\)。在极点判据中取 \(H=0\)，得 \(b\in B^+\)。将标量滤过的保持性应用于 \(by-by=0\)，并将第二个 \(b\) 看作固定系数，可知每个这样的算子都与乘以 \(b\) 的作用交换。因此 \(b\in\mathfrak S_B\)，从而有 \(b=b_0\bmod z B^+\)，其中 \(b_0\in\Lambda[1/p]\)。如果 \(b-b_0\) 非零，则它在 \(\Q_p\) 上代数，且其逆是它的一个多项式。这将使 \(z\) 成为 \(B^+\) 的单位。因此 \(b=b_0\)。
+
+记 \(\iota_a\) 为先作 \(\varphi^{-a}\) 再作 \(A_{\inf}\to B_{\rm dR}\) 的复合，并置 \(\mathcal K_a=K'(\iota_a(\mathfrak S),\mathfrak S_B)\)。对于 \(v_j\in\mathcal K_a\)，在 \(\sum_j\iota_a(r_j)v_j\) 中把 \(r_j\) 换为 \(\lambda_\alpha(r_j)\) 不会降低其 de Rham 阶。在 \(\mathcal K_a\) 中消去各 \(v_j\) 的公共分母，再将分子展开为来自 \(K'\)、\(\mathfrak S_B\) 和 \(\iota_a(\mathfrak S)\) 的因子的乘积之和。共轭后的坐标算子 \(\varphi^{-a}\lambda_\alpha\varphi^a\) 在 \(A_{\inf}\) 上与 \(\varphi^{-a}(\mathfrak S)\) 交换，其延拓与 \(\mathfrak S_B\) 交换。应用上面的标量滤过论证并约去公共分母。取 \(a=0\) 时，这证明了所有这些坐标算子都保持取值域上的点之间的关系，因为晶体泛函能区分该格在分式域上所张成的空间中的点。
+
+\paragraph{周期生成元}
+令 \(T\) 为扩张格或其平凡商，以 \(H\) 为其各跳跃绝对值的上界。在 \(T\) 的一组固定基下，取 \(B\) 上的不变晶体周期矩阵 \(P\)。对于每个 Frobenius 指标 \(m\)，其 Hodge 形为 \(P_m C_m=W_m\operatorname{diag}(t^{k_{m,s}})\)，其中 \(P_m=\varphi^m(P)\)，\(C_m\) 在 \(K'\) 上可逆，\(W_m\) 在 \(B_{\rm dR}^+\) 上可逆，且 \(|k_{m,s}|\le H\)。事实上，可取 \(C_m\) 和整数 \(k_{m,s}\)，使 \(W_m\) 为整，并使其行列式的阶尽可能小。如果 \(\theta(W_m)\) 有非零核，取一个支撑极小的向量 \((a_s)\)，并将其归一化为 \(a_j=1\)。由 \(W_m\) 各列满足的 Galois 方程，\((\chi(g)^{k_{m,j}-k_{m,s}}g(a_s))_s\) 仍属于该核，具有相同的支撑及相同的第 \(j\) 个坐标。由极小性，它必等于 \((a_s)_s\)。由 Tate--Sen 定理，\(\C_p\) 的非零扭曲的不变部分消失。因此，除非 \(k_{m,s}=k_{m,j}\)，否则 \(a_s=0\)，而其余 \(a_s\) 全部属于 \(K'\)。以此线性组合替换第 \(j\) 列，再将该列除以 \(t\)，使 \(k_{m,j}\) 增大。这与行列式阶的极小性矛盾。所得标架的约化给出 Hodge--Tate 跳跃，从而得到以 \(H\) 为上界的结论。\(P_m\) 和 \(P_m^{-1}\) 在全部这些指标处的极点界保证
+\[
+ U=(\mathcal E\tau)^H P,\qquad U_*=(\mathcal E\tau)^H P^{-1}
+\]
+属于 \(B^+\) 上的矩阵环。特别地，\(UU_*=(\mathcal E\tau)^{2H}I\)。对单位 \(u_0\) 写作 \(\mu_\epsilon=u_0\mathcal E\tau\)，则 Frobenius 关系为 \(\varphi(U)=u_0^H U F\)，其中 \(F=\varphi(\mathcal E)^H P^{-1}\varphi(P)\)。由于两组基满足同一 Galois 方程，商矩阵 \(P^{-1}\varphi(P)\) 的每个分量都被坐标图子群固定。因此它在 \(\Lambda[1/p]\) 上可逆。由 \(p/\varphi(\mathcal E)\) 的 \(p\) 进几何级数可知，\(\varphi(\mathcal E)\) 是 \(\mathfrak S_B\) 的单位。\(U\) 的整 Galois 关系来自 \(P\) 的不变性，以及 \(g(\mathcal E\tau)\) 和 \(\mathcal E\tau\) 只相差单位因子。设 \(d=\rank_{\Z_p}T\)，对 \(y\) 的系数施加一个 \(\mathfrak S\) 线性标量算子的延拓，仍会保持条件 \(Uy\in\mathcal E^{2H}(B^+)^d\)。事实上，\(m=0\) 时的 Hodge 形将这一条件表成对 \(C_0^{-1}y\) 各行的滤过条件，而这些行的系数属于不动域。因此，标量滤过论证适用于这些行。
+
+置 \(h=2H\) 和 \(v=u_0^H\)。定义 \(P_U=\{x\in A_{\inf}^d:\mathcal E^h x\in U\mathfrak S_B^d\}\) 及 \(P_U^+=\{x\in A_{\inf}^d:\mathcal E^h x\in U(B^+)^d\}\)。由于 \(p^{-1}\in\mathfrak S_B\)，模 \(P_U\) 在 \(A_{\inf}^d\) 中是 \(p\) 饱和的。它关于 \((p,z)\) 分离，且模 \(p P_U\) 后乘以 \(z\) 是单射，这来自 \(p\) 饱和性和 \(A_{\inf}\) 的相应性质。给定 \(\mathfrak S\) 线性无关的一族 \(x_j\in P_U\) 及其代表 \(Uy_j=\mathcal E^h x_j\)，则这族元素也在 \(A_{\inf}\) 上线性无关。事实上，\(x_j\) 间的任一线性关系在 \(y_j\) 之间同样成立，因为 \(U\) 为单射。对该关系逐一施加延拓后的坐标算子 \(\widehat\lambda_\alpha\)，可得系数属于 \(\mathfrak S\) 的关系，这是因为 \(y_j\) 的分量在 \(\mathfrak S_B\) 中。因此，原关系中所有系数的每个坐标都为零。于是 \(P_U\) 的秩至多为 \(d\)。对正则序列 \(p,z\) 作齐次展开的论证表明，\(P_U/(p,z)P_U\) 的一组基的提升线性无关。这样得到模 \((p,z)\) 的一组有限基。逐次展开并在 \(\mathfrak S\) 中对系数取极限，由分离性得到 \(P_U\) 的一组基。将这些基列记为 \(Q\)，将其代表记为 \(Z\)；若秩小于 \(d\) 则补以零列。于是 \(UZ=\mathcal E^h Q\)。
+
+接下来，把 \(P_U^+\) 与同一组基进行比较。存在整数 \(k_1,k_2\)，使得 \(Uy=\mathcal E^h x\)、\(x\in A_{\inf}^d\) 蕴含 \(p^{k_1}y\in A_{\max}^d\)，而 \(Uw=\mathcal E^h b\)、\(w\in A_{\max}^d\) 蕴含 \(p^{k_2}b\in A_{\max}^d\)。第一个界利用 \(\tau^h y=U_*x\)；第二个界则通过消去 \(U\) 的分母得到。在两种情形下，若 \(a\mid\mu_\epsilon\)，则消去一个 \(a^h\) 因子所需的代价为 \(p^{2h}\)。事实上，\(\xi(\xi-p)=p^2\Xi(\Xi-1)\) 是 \(\mu_\epsilon\) 的倍数，因为 \(\xi-p\in\tau A_{\inf}\)。首一多项式 \(\Xi^h(\Xi-1)^h\) 可以从 \(p\) 整性的检验中约去。
+
+对这样的 \(x,y\) 和 \(\mathfrak S\) 线性映射 \(f\)，令 \(w_f=\mathcal E^{-h}U\widehat f(y)\in(B^+)^d\)。取 \(w=U_*\varphi^{-1}(v\mathcal E^h x)\)。由 \(U,U_*\) 满足的关系得 \(F\varphi(w)=\varphi(\mathcal E\tau)^h y\)。由于 \(F\) 在 \(B^+\) 上可逆，正次 Frobenius 检验表明在 \((B^+)^d\) 中有 \(w=\tau^h y'\)。因此
+\[
+ Uy'=\mathcal E^h\varphi^{-1}(v\mathcal E^h x),
+ \qquad F\varphi(y')=\varphi(\mathcal E)^h y .
+\]
+\(A_{\inf}\) 上的映射 \(f'=\varphi^{-1}f\varphi\) 是 \(\mathfrak S\) 线性的。由连续性及它们在 \(A_{\inf}[1/p]\) 上相同，其延拓满足 \(\varphi\widehat f'=\widehat f\varphi\)。应用这些延拓，并利用 \(F\) 与 \(\varphi(\mathcal E)\) 的分量在 \(\mathfrak S_B\) 中这一事实，得 \(\varphi(w'_{f'})=v\mathcal E^h w_f\)，其中 \(w'_{f'}=\mathcal E^{-h}U\widehat f'(y')\)。
+
+因此，所有 \(p^{k_1+k_2}w_f\) 的分量均属于 \(A_{\max}\)，并在这个集合内部满足递推关系 \(\xi^h b=\alpha\varphi(b')\)，其中 \(\alpha=(\xi/\mathcal E)^h v^{-1}\)。对 \(A_{\max}\) 中任何这样的集合，都有 \(p^{h+1}b\in A_{\inf}\)。为证此结论，从 \(p^{h+1}b\in A_{\inf}+\tau^{h+1}A_{\max}\) 出发。若 \(p^{h+1}b'=c+p^n\tau^{h+1}d\)，则施加 \(\alpha\varphi\) 并除以 \(\xi^h\)。项 \(\alpha\varphi(c)\) 在 \(B^+\) 中可被 \(\xi^h\) 整除，因而由 \(\theta\) 检验及因子消去，在 \(A_{\inf}\) 中也可被它整除。另一项在作除法后属于 \(p^{n+1}\tau^{h+1}A_{\max}\)，因为 \(\varphi(\tau)=\xi\tau\) 且 \(\xi\in pA_{\max}\)。由 \(p^n A_{\max}\cap A_{\inf}=(p,\xi)^n A_{\inf}\) 可知，这些逼近元在 \(A_{\inf}\) 中收敛，结论得证。取 \(J=k_1+k_2+h+1\)，便一致地得到 \(p^J w_f\in A_{\inf}^d\)。
+
+因此对每个坐标映射 \(f=\lambda_\alpha\)，均有 \(p^J w_f=Q s_\alpha\)，其中 \(s_\alpha\in\mathfrak S^d\)。这里代表 \(p^J\widehat\lambda_\alpha(y)\) 的各分量在 \(\mathfrak S_B\) 中。有限部分和 \(\sum_\alpha b_\alpha\widehat\lambda_\alpha(y)\) 可以模任意 \(p^n A_{\max}^d\) 逼近 \(y\)。当 \(y\) 的各分量在 \(A_{\inf}[1/p]\) 中时，此结论首先由进展开得出；再用 \(p\) 进逼近可推广至一般的 \(y\)，因为有限和中的各算子保持 \(A_{\max}\)。对误差使用界 \(k_2\)，就得到由 \(\sum_\alpha b_\alpha Qs_\alpha\) 对 \(p^J x\) 的逼近，对每个 \((p,\xi)^n A_{\inf}^d\) 取模后均可实现。若一个行向量 \(L\) 满足 \(\Delta\mid LQ\) 且 \(p\nmid\Delta\)，这些逼近就给出 \(\Delta\mid p^J Lx\)。事实上，对每个 \(m\)，理想 \((\Delta,p^m)\) 包含 \((p,\xi)\) 的某个幂，这从模 \(p\) 的秩一赋值即可看出。理想 \((\Delta)\) 是 \(p\) 进闭的，因为该理想 \(p\) 饱和且 \(A_{\inf}\) 是 \(p\) 进完备的。约去 \(p^J\) 可得
+\begin{equation}\label{eq:crys-row-descent}
+ x\in P_U^+,\quad \Delta\mid LQ,\quad p\nmid\Delta
+ \quad\Longrightarrow\quad \Delta\mid Lx.
+\end{equation}
+矩阵 \(Q\) 满秩。否则取一个零化其各列的非零行向量 \(L\)，在式~\eqref{eq:crys-row-descent} 中取 \(\Delta=z^n\)，并应用于每个 \(\tau^h e_s\in P_U^+\)，其代表为 \(U_*\) 的相应列。由关于 \(z\) 的幂的分离性得到 \(L=0\)。
+
+下面证明，对于这组基有 \(p\nmid\det Q\)。由 \(\varphi(U)\) 的方程得
+\[
+ \varphi(Q)=vQ B_\varphi,\qquad
+ B_\varphi\in M_d(\mathfrak S).
+\]
+事实上，\((\mathcal E/\varphi(\mathcal E))^h
+F\varphi(Z)\) 是 \(P_U\) 中 \(v^{-1}\varphi(Q)\) 的一个代表。这里由 \(\mathcal E=p+z^{e}a(z)\) 和 \(z^{e}\in pA_{\max}\) 知 \(\varphi(\mathcal E)/p\) 属于 \(1+pA_{\max}\)；其逆由 \(p\) 进展开可知属于 \(\mathfrak S_B\)。取行列式，比较两端可被 \(p\) 的幂整除的最高次数，得到 \(p\nmid\det B_\varphi\)。矩阵 \(\lambda_\alpha(Q)\) 的行模 \(p\) 约化后，在 \(\operatorname{Frac}(\mathfrak S/p\mathfrak S)\) 上张成整个行空间。事实上，若模 \(p\) 有公共核向量，将它提升为 \(t\in\mathfrak S^d\)，进展开即给出 \(Qt\in p A_{\inf}^d\)，再由饱和性和基的性质得到 \(t\in p\mathfrak S^d\)。选取其中的 \(d\) 行构成矩阵 \(D\)，使其行列式模 \(p\) 非零。
+
+假设 \(\bar Q\) 在倾斜域上奇异。在 \((A_{\inf}/p)^d\) 中选取支撑极小的核向量 \(a\)，并把绝对值最大的一个坐标归一化为 \(1\)。逐点固定 \(\mathfrak S\) 的 Galois 群由交换性也固定 \(\mathfrak S_B\) 的每个元素。由 \(U\) 的整 Galois 关系可知，对每个这样的 \(g\)，\(ga\) 仍在核中。把支撑极小性应用于 \(ga-a\) 即得 \(ga=a\)。令 \(\theta_j=\theta\varphi^{-j}\)。固定 \(\mathfrak S\) 的群就是固定所有域 \(\operatorname{Frac}\theta_j(\mathfrak S)\) 的并的群，其中这些域由 \(\theta_j(z)\) 和非分歧系数生成。所有映射 \(\theta_j\) 合起来可以区分 \(A_{\inf}\) 的各个元素，这是因为可模 \(p\) 约化到倾斜域的各个分量，再逐次除以 \(p\)。这些域随 \(j\) 递增，其赋值环为 \(\theta_j(\mathfrak S)\)。为说明后一句，注意整商 \(\theta_j(s)/\theta_j(r)\) 在 \(\theta_j\) 下有一个 \(A_{\inf}\) 中的提升 \(w\)。将 \(\lambda_0\) 作用于 \(s-rw\in\mathcal E_j A_{\inf}\)，即得该商在 \(\mathfrak S\) 中的一个提升。由 Ax--Sen--Tate 不动域定理~\cite[主定理]{AxZeros}，对倾斜域的每个分量 \(m\) 和所有充分大的 \(n\)，存在一列 \(s\in\mathfrak S^d\)，其约化的第 \(m+n\) 个分量等于 \(a\) 的第 \(m\) 个分量。事实上，对每个坐标，用上述递增域之并的元素以模 \(p\) 的精度逼近 \(\theta_m([a_j])\) 即可。
+
+置 \(B_n=\prod_{j=0}^{n-1}\varphi^j(B_\varphi)\)，其中因子按指标递增的顺序排列。Frobenius 方程给出 \(\bar Q\bar B_n a^{p^n}=0\)。在第 \(m+n\) 个分量，前述选择给出 \(\theta_{m+n}(QB_n s)=0\bmod p\)。每个标量坐标映射均保持理想 \((p,\mathcal E_{m+n})\)，所以也有 \(\theta_{m+n}(DB_n s)=0\bmod p\)。\(s\) 的所选分量有一个坐标为 \(1\)。因此由伴随矩阵恒等式得 \(\det(\bar D\bar B_n)_{m+n}=0\)。非零元素 \(K=\overline{\det D\,\det B_\varphi}\) 满足 \(\det(\bar D\bar B_n)\mid K^{p^n}\)，因为 \(1+p+\cdots+p^{n-1}\le p^n\)。于是对每个 \(m\) 有 \(K_m=(K^{p^n})_{m+n}=0\)，矛盾。
+
+现在将式~\eqref{eq:crys-row-descent} 应用于 \(\operatorname{adj}Q\) 的各行，得到 \(P_U^+=QA_{\inf}^d\)。\(U_*\) 的各列给出 \(QQ'=\tau^h I\)。通过逼近写成 \(U=p^{-n}R+\mu_\epsilon^h V\)，其中 \(R\) 定义在 \(A_{\inf}\) 上，\(V\) 定义在 \(B^+\) 上。由于 \(\mu_\epsilon^h I=u_0^h UU_*\)，\(R\) 的各列属于 \(P_U^+\)。现在对误差项使用 \(QQ'=\tau^h I\)，得在 \(B^+\) 上有 \(U=QY\)，且 \(YZ=\mathcal E^h I\)。此外，若 \(g\) 固定 \(\Lambda\) 和 \(\theta(z)\)，则由 \(U\) 的 Galois 方程以及 \(g(\mathcal E)\) 与 \(\mathcal E\) 只相差一个单位因子，知 \(\mathcal E^{-h}U g(Z)\) 的各列属于 \(P_U^+\)。将它们用基 \(Q\) 表出并约去 \(U\)，即得 \(g(Z)=ZG_g\)，其中 \(G_g\) 的系数在 \(A_{\inf}\) 中。
+
+对一个系数列 \(b\)，以 \([b]_T\) 表示在固定基下由该列给出的向量，并置
+\[
+ \nu_m(b)=\varphi^m(\tau)^{-H}[\varphi^m(Q)b]_T,
+ \qquad n_s=\nu_0(e_s).
+\]
+这里 \(e_s\) 为第 \(s\) 个标准坐标列。对于不变周期泛函 \(\lambda\)，由矩阵恒等式可得
+\[
+ \mathcal E_m^H\lambda(\nu_m(b))
+     =(\lambda|_T P_m)\,\varphi^m(Z)b.
+\]
+行向量 \(\lambda|_T P_m\) 被坐标图子群固定。环 \(\mathfrak S_B\) 在 Frobenius 下稳定，所以每个 \(\varphi^m(n_s)\) 在指标零处取值于坐标图的取值域。对每个 \(m>0\)，\(\mathcal E_m\) 是 de Rham 周期环的单位。因此，这些标架向量都属于第零层格。该格是 \((A_{\inf}\otimes T)[1/\tau]\) 中满足对所有 \(m>0\) 皆有 \(\lambda(\varphi^m x)\in B_{\rm dR}^+\) 这一条件的子格。
+
+将 \(P_m^{-1}\) 的各行作为泛函 \(\lambda_{m,s}\)，并乘以 \(\varphi^m(Y)\)，即可恢复系数列：
+\[
+ \varphi^m(Y)\bigl(\lambda_{m,s}(\nu_m(b))\bigr)_{s}
+      =\mathcal E_m^H b .
+\]
+若 \(x\) 属于第零层格，则取 \(N_0\) 使得 \(\tau^{N_0}x=[a]_T\)。关于 \(QQ'\) 的恒等式给出 \(\tau^{N_0+H}x=\nu_0(Q'a)\)。只要 \(\tau^k x=\nu_0(b)\) 且 \(k>0\)，就施行 Frobenius 的各个正次幂并使用系数恒等式。由定义中的检验，\(\varphi^m x\) 的各取值属于 \(B_{\rm dR}^+\)，而且在 \(m>0\) 时有 \(\theta(\varphi^m\tau)=0\)。因此，对任意正 \(m\) 都有 \(\theta(\varphi^m b_s)=0\)。由上面的核检验，对每个 \(s\) 均有 \(\tau\mid b_s\)。于是可逐次约去一个 \(\tau\)，得到 \(x\in\sum_s A_{\inf}n_s\)。对这些 \(\mathcal E_m\) 作局部化后，这些生成元除以任一局部化分母，仍为取值域上的点。因此，局部化格由这些点在 \(A_{\inf}\) 上生成。此外，由 \(\varphi(Q)\) 的方程有
+\[
+ \varphi(n_s)=\mathcal E^{-H}
+                  \sum_r(B_\varphi)_{rs}n_r .
+\]
+故第零层格的正次 Frobenius 平移都属于局部化格。
+
+\paragraph{层数与 Frobenius}
+在局部化格中，标号 \(i\) 处第 \(l\) 层的标准界，恰好刻画第零层格的 \(\varphi^l\) 平移在标号 \(i\) 处的部分。为说明此等价性，可以在所考虑的标号上取一个 Hodge 标架。向 Teichmüller 特征子空间的投影算子在 \(B_{\rm dR}^+\) 上为整，且与坐标图子群交换。在每个直和分量上，如上所述，在整基下可将不变 Hodge 标架写为 \(W\operatorname{diag}(t^{k_s})\)。其对偶各行的型为 \(k_s\)。任意不变泛函都是这些行的线性组合，系数在 \(K'\) 中。通常的整坐标泛函也是它们的线性组合，在型为 \(k_s\) 的行上的系数属于 \(\operatorname{Fil}^{k_s}\)。因此，指定处的标准界 \(-u\) 使通常坐标在该处为整，而界 \(0\) 使所有不变泛函在该处的取值为整。
+
+若 \(x=\varphi^l y\)，且 \(y\) 属于第零层，则对 \(y\) 的正次 Frobenius 检验适用于 \(a<l\) 时的各处。当 \(a\ge l\) 时，\(y\) 的分母 \(\tau^n\) 在该处取单位值，从而给出界 \(-u\)。反之，把满足第 \(l\) 层标准界的局部化元素 \(x\) 写成以 \(\tau^n\) 和有限个 \(\mathcal E_a\) 的乘积为分母的形式。满足 \(a<l\) 的因子与 \(\tau\) 都整除 \(\varphi^l(\tau)\) 的某次幂。当 \(a\ge l\) 时，由标准界，在检验 \(\theta_a\) 处每一个通常坐标均为整。其余所有 \(\mathcal E_b\) 与 \(\varphi^l(\tau)\) 都是该检验处的单位，且 \(\ker\theta_a=(\mathcal E_a)\)。因此在 \(A_{\inf}\) 中逐次约去因子，即可在每个 \(a\ge l\) 处从分母中消去 \(\mathcal E_a\)。故 \(\varphi^{-l}x\) 属于 \((A_{\inf}\otimes T)[1/\tau]\)。直至第 \(l\) 次所需的正次 Frobenius 检验，恰是 \(a<l\) 时的界 \(0\)。更高次的检验来自局部化格本身满足的检验，因为在施行正次 Frobenius 后，所有 \(\mathcal E_b\) 仍是 de Rham 周期环的单位。所述刻画得证。
+
+\paragraph{带滤过的生成性}
+当 \(3e\le p^l\) 且 \(e A\le p^l\delta\) 时，我们将证明：以 \(p^{4\delta}\) 乘第 \(l\) 层格中取值域上的任一点，结果都属于下述点的 \(\mathfrak S\) 线性包：在 \(\mathcal E\) 处对这些点的一切 Galois 差施加任一不变泛函，所得值的阶都至少为 \(A\)。
+
+在坐标图子群中选取 \(\gamma\) 使得 \(\gamma z=q z\)，其中 \(q=[\epsilon]\)，并写成 \(\gamma Z=ZG\)。将 \(\widehat\lambda_0\) 作用于 \(YZ=\mathcal E^hI\) 再约去 \(Z\)，可知 \(Y\) 的分量都在 \(\mathfrak S_B\) 中。由式~\eqref{eq:crys-scalar-reduction}，把 \(p^{-h}Y\) 模 \(z\mathfrak S_B\) 约化为 \(\Lambda[1/p]\) 上的矩阵 \(B_0\)。于是 \(D=B_0Z=I+zW_1\)，其中 \(W_1\) 的系数在 \(\mathfrak S_B\) 中。由于 \(\mathcal E^h(G-I)=Y(\gamma Z-Z)\)，由坐标图的同余式和式~\eqref{eq:crys-chart-descent} 得 \(G-I\in z\tau M_d(A_{\inf})\)。
+
+我们构造
+\(p^{c_n}D=A_n+z^nW_n\)，
+其中 \(c_n=n-1+v_p((n-1)!)\)，\(A_n\) 是 \(A_{\inf}\) 上的整矩阵，而 \(W_n\) 定义在 \(\mathfrak S_B\) 上。初始矩阵为 \(A_1=I\)。由等式 \(\gamma D=DG\) 得
+\[
+ A_n G-\gamma A_n
+   =z^n(q^n\gamma W_n-W_nG)
+   =z^n\bigl((q^n-1)W_n+z\tau R_n\bigr),
+\]
+由坐标图同余式知，\(R_n\) 定义在 \(B^+\) 上。按标量恒等式~\eqref{eq:crys-z-step} 选取 \(\alpha,\beta\)。乘以 \(\alpha\) 后，右端化为 \(z^n\tau(p^{1+v_p(n)}W_n+zR_n')\)，其中 \(R_n'\) 定义在 \(B^+\) 上，因为 \(\mathcal E=p\bmod z\)。左端属于 \(A_{\inf}\)，所以由式~\eqref{eq:crys-chart-descent} 可在该环中将它除以 \(z^n\tau\)。对所得等式施加 \(\widehat\lambda_0\)，得 \(p^{1+v_p(n)}W_n=s_n+zW_{n+1}\)，其中 \(s_n\) 定义在 \(\mathfrak S\) 上，\(W_{n+1}\) 定义在 \(\mathfrak S_B\) 上。于是，以 \(A_{n+1}=p^{1+v_p(n)}A_n+z^n s_n\) 所给的矩阵就得到下一个逼近。
+
+置 \(M=p^l\) 及 \(x_l=z^M/p^2\)。由于 \(z^{e}\in p A_{\max}\)，由条件 \(M\ge3e\) 得 \(x_l\in p A_{\max}\)。对各个逼近施加 \(\varphi^l\) 得
+\[
+ \varphi^l(D)=V_0(x_l),\qquad
+ V_0(X)=I+\sum_{n\ge1}p^{n-v_p(n!)}\varphi^l(s_n)X^n .
+\]
+这些系数均为整。该级数在 \(x_l\) 处收敛，并且由递推关系，与其前 \(n\) 项比较所得的误差属于 \(x_l^n B^+\)。关于 \(z\) 的幂的分离性确定了这个级数的和。级数 \(V_0\) 的常数项是 \(I\)，因此 \(\varphi^l(D)\) 在 \(A_{\max}\) 中可逆，而 \(B_0\) 在 \(\Lambda[1/p]\) 上可逆。写成 \(\mathcal E=p+z L(z)\) 就得到 \(\mathcal E_l=p(1+p\varphi^l(L)x_l)\)。因此
+\[
+ \begin{gathered}
+ \varphi^l(Z)=\mathcal E_l^H C\,V(x_l),\qquad
+ C=p^{-H}\varphi^l(B_0)^{-1},\\
+ V=(1+p\varphi^l(L)X)^{-H}V_0\in
+       \mathrm{GL}_d(\mathfrak S[[X]]) .
+ \end{gathered}
+\]
+坐标图子群固定 \(C\)。
+
+对 \(F\in\mathfrak S[[X]]\)，在次数 \(\delta\) 处截断即得 \(p^{2\delta}F(x_l)=s+z^{M\delta}w\)，其中 \(s\in\mathfrak S\)、\(w\in A_{\max}\)。由于各部分和属于 \(\mathfrak S[1/p]\)，这里有 \(F(x_l)\in\mathfrak S_B\)。由 \(M\delta\ge e A\) 可知，第二项属于 \(p^A A_{\max}\)。因此，施行 \(\widehat\lambda_0\) 并应用式~\eqref{eq:crys-scalar-reduction} 得到 \(p^{2\delta}F(x_l)\in\mathfrak S+\mathcal E^A\mathfrak S_B\)。将此结论应用于 \(V\) 和 \(V^{-1}\)，得到 \(\mathfrak S\) 上的矩阵 \(N_+\) 和 \(N_-\)，它们在 \(B^+\) 中模 \(\mathcal E^A\) 分别同余于 \(p^{2\delta}V(x_l)\) 和 \(p^{2\delta}V(x_l)^{-1}\)。矩阵 \(N_-\) 和 \(p^{4\delta}I-N_-N_+\) 的各列经 \(V(x_l)\) 作用后，模 \(\mathcal E^A\) 均成为常数列，前者分别成为 \(p^{2\delta}I\) 的相应各列，后者成为零。由 \(p^{4\delta}I=(p^{4\delta}I-N_-N_+)+N_-N_+\) 可知，这些列生成的模包含 \(p^{4\delta}\mathfrak S^d\)。
+
+\(\nu_l\) 的取值公式为 \(\lambda(\nu_l(b))=(\lambda|_T P_l)C V(x_l)b\)。对前述各列，右端模 \(t^A B_{\rm dR}^+\) 被坐标图子群固定。向量 \(\nu_l(e_s)\) 是第 \(l\) 层取值域上的点，并在 \(A_{\inf}\) 上生成该层格。给定其余任一取值域上的点 \(x=\nu_l(b)\)，将坐标算子 \(\lambda_0\) 作用于这个关系的各系数。由于它保持关系，且 \(\lambda_0(1)=1\)，可得 \(x=\nu_l(\lambda_0(b))\)，其中系数属于 \(\mathfrak S\)。这样就证明了带滤过的生成性，其中的两次损失在指数上各为 \(2\delta\)。
+
+\paragraph{公共修正项}
+记 \(\mathcal M^{(j)}\) 为第 \(j\) 层扩张标量至 \(A_{\inf}\) 后的 Breuil--Kisin 格。令 \(I_{j,i}\subset A_{\inf}\) 为乘子理想，其中的乘子把各常数的 \(A_{\inf}\) 线性包映入第 \(j\) 层、标号 \(i\) 处扩张标量至 \(A_{\inf}\) 后的 Breuil--Kisin 格的像中。记 \(I_{j,i}^{[q]}=I_{j,i}+p^qA_{\inf}\)。
+
+写 \(A_{\mathcal E}=A_{\inf}[\mathcal E_a^{-1}:a\ge0]\) 和 \(\mathfrak S_{\mathcal E}=\mathfrak S[\mathcal E_a^{-1}:a\ge0]\)。把第零层标架 \(n=(n_s)_s\) 写作行向量，就将局部化格与 \(A_{\mathcal E}^d\) 等同起来。对 Eisenstein 分母 \(d_1\)，由 \(\lambda_\alpha(r/d_1)=\lambda_\alpha(r)/d_1\) 延拓各 \(\lambda_\alpha\)。迭代 \(\varphi(n)\) 的公式，得到 \(\varphi^a(n)=n P_a\)，其中 \(P_a\) 定义在 \(\mathfrak S_{\mathcal E}\) 上，行列式非零。因此 \(\varphi^{-a}(n)=n\varphi^{-a}(P_a)^{-1}\)。这些逆平移在不变泛函下的取值属于 \(\mathcal K_a\)，因为 \(n_s\) 的相应取值属于 \(\mathcal K_0\)，并且该逆矩阵的各标量分量都属于 \(\iota_a(\mathfrak S_{\mathcal E})\) 的分式域。这里由于各 Eisenstein 因子的像非零，\(\iota_a\) 可延拓到局部化。定义
+\[
+ R\Bigl(\sum_s a_s n_s\Bigr)=\sum_s\lambda_0(a_s)n_s .
+\]
+消去一个 Eisenstein 分母后，由标量滤过的保持性可知，\(R\) 保持每个内在界。在位置零处，将关系的保持性应用于用公共分母写出的取值域上的点，即知 \(R\) 固定该点。反过来，\(\sum_s\mathfrak S_{\mathcal E}n_s\) 的元素都是取值域上的点。在同一滤过论证中再加入一个系数 \(1\)，即可保持与 \(K'\) 中不变标量的同余关系，从而保持深度。这个收缩映射不引入任何 \(p\) 的幂因子。
+
+由检验的拉回，整的等变映射保持第零层取值域上的点，因此它在这两个标架下的矩阵，其分量均在 \(\mathfrak S\) 中。这样的映射与 \(R\) 交换。商映射及系数乘法都适用这一结论，Teichmüller 标号的投影算子亦然。
+
+现令 \(f\in\mathfrak S\cap I_{j,i}^{[q]}\)。选取同一个 \(u\in A_{\inf}\) 满足 \(f-p^q u\in I_{j,i}\)。对每个 \(c_i\)，在第 \(j\) 层取 \((f-p^q u)c_i\) 的一个提升，并施行投影 \(R\)。元素 \(c_i\) 属于商中由取值域上的点组成的模。因此，投影后的提升的像为 \((f-p^q\lambda_0(u))c_i\)。于是，对所有常数可取同一个修正项 \(v=\lambda_0(u)\)；若 \(f\) 属于未经模约化的理想，则此修正可取为零。商在第 \(j\) 层取值域上的任意点都适用同一论证。商格是平凡格，因此在其标架中可取界 \(H=0\)，并将每一层等同于 \(A_{\inf}\otimes C\)，其中 \(C\) 表示平凡商。给定非负整数 \(H_+\)，若一切跳跃均至多为 \(H_+\)，则乘以 \(\mathcal E^{H_+}\) 把第零层送到第一层。在 \(a=0\) 处，它将 \(-u\) 变为 \(H_+-u\ge0\)；在 \(a>0\) 处，该因子是 de Rham 周期环的单位。另一方面，Frobenius 把标号 \(i\) 的第零层搬到标号 \(i+1\) 的第一层，并将 \(z^a\) 送到 \(z^{pa}\)。
+
+\paragraph{整差商}
+设 \(g\) 属于坐标图子群，并置 \(\delta=z\tau\)。用来定义 \(g(z)/z\) 的两族相容元素之比是倾斜域的一个单位 \(u\)，故 \(g(z)/z=[u]\)。由于 \(g\) 固定 \(\theta(z)\)，故 \(u^\sharp=1\)。对每个 \(m\ge0\)，Teichmüller 公式给出
+\[
+ \theta\varphi^m([u]-1)=(u^\sharp)^{p^m}-1=0 .
+\]
+如上所示，各映射的公共核为 \(\mu_\epsilon A_{\inf}\)。由 \(\mu_\epsilon=\tau\xi\) 以及 \(\xi\) 和 \(\mathcal E\) 所生成的理想相同，可得
+\[
+ g(z)-z\in z\mu_\epsilon A_{\inf}
+             =\delta\mathcal E A_{\inf}.
+\]
+对 \(v=\sum_{n\ge0}a_nz^n\in\mathfrak S\)，其系数 \(a_n\) 由 \(g\) 固定，且
+\[
+ (g-1)v=(g(z)-z)\sum_{n\ge1}a_n
+                       \sum_{t=0}^{n-1}g(z)^t z^{n-1-t}.
+\]
+由于 \(g(z)/z\) 为单位，差商之和中的第 \(n\) 项属于 \(z^{n-1}A_{\inf}\)。关于 \((p,z)\) 的完备性给出该和在 \(A_{\inf}\) 中收敛，从而得到 \((g-1)\mathfrak S\subseteq\delta\mathcal E A_{\inf}\)。
+
+对未经局部化的格中取值域上的点 \(x\)，其晶体泛函满足 \(\mathcal E^H\lambda(x)\in\mathfrak S_B\)。使用坐标图同余式 \((g-1)\mathfrak S_B\subset\delta B^+\)。由于 \(g\mathcal E-\mathcal E\) 可被 \(\delta\mathcal E\) 整除，故
+\[
+ \mathcal E^{2H}\lambda((g-1)x)\in\delta B^+ .
+\]
+利用以 \(P^{-1}\) 各行为泛函的系数恒等式可知，标架中的每个坐标乘以 \(\mathcal E\) 的某次幂，也满足相同的整除关系。取 \(r\in A_{\inf}\)，应用坐标图的整除判据，即若在 \(B^+\) 中有 \(\delta\mid\mathcal E^k r\)，则在 \(A_{\inf}\) 中有 \(\delta\mid r\)，就得到在未局部化格中可被 \(\delta\) 整除。为考察饱和化，若 \(y=\mathcal E_a x\) 则
+\[
+ \frac{(g-1)y}{\delta}
+  =\mathcal E_a\frac{(g-1)x}{\delta}
+     +\frac{g\mathcal E_a-\mathcal E_a}{\delta}\,gx.
+\]
+最后的标量是整的，因为 \(\delta\mid\varphi^a(\delta)\)，并且饱和后的模在 \(g\) 下稳定。这样就把整除性推广到了局部化之后取值域上的点。
+
+上述除法保持 Hodge 指数，因为对每个指标 \(a\)，\(\varphi^{-a}(\delta)\) 都是 de Rham 周期环的单位。对于第一层中取值域上的一个提升，在 \(a=0\) 处的所有检验所得的阶均非负。给定这样一个值 \(v\in\mathcal K_0\)，取适当的 \(k\ge0\)，用一个 \(r\in A_{\inf}\) 逼近 \(p^k v\bmod\operatorname{Fil}^1\)。由 \(\lambda_0\) 对标量滤过的保持性，将 \(r\) 换成 \(\lambda_0(r)\in\mathfrak S\) 后仍给出同样的逼近。标量同余式表明 \(gv-v\in\operatorname{Fil}^1\)。除以 \(\mathcal E\) 使指标零处的这个指数降低一，并保持其余所有指数不变。因此，\(D_g=(g-1)/(\delta\mathcal E)\) 把第一层取值域上的提升映入扩张标量后的第一层格，且保持标号不变。令 \(f\in\mathfrak S\cap I_{1,i}^{[q]}\)，并设 \(\alpha,\beta\in A_{\inf}\) 满足
+\[
+ \delta\mathcal E(s+\beta f)=\alpha(gf-f),
+\]
+其中 \(s\in A_{\inf}\)，因为 \(D_g f\in A_{\inf}\)。选取 \(u\in A_{\inf}\) 使得 \(f-p^q u\in I_{1,i}\)。由于 \(\lambda_0(f)=f\)，公共修正项 \(v=\lambda_0(u)\in\mathfrak S\) 对每个常数 \(c_i\) 都给出 \((f-p^qv)c_i\) 在取值域上的一个提升。坐标图子群固定各个常数及 \(p^q\)，故 \(\alpha D_g-\beta\) 把该提升映到扩张标量后的第一层中的一点，其投影为 \(\bigl(s-p^q(\alpha D_gv-\beta v)\bigr)c_i\)。项 \(\alpha D_gv-\beta v\) 属于 \(A_{\inf}\)，且对每个 \(c_i\) 都相同。因此 \(s\in I_{1,i}+p^qA_{\inf}=I_{1,i}^{[q]}\)。
+
+\paragraph{两个标量步骤}
+选取 \(g\)，其作用满足 \(g(z)=[\epsilon]z\)。对于 \(n>0\)，第一个关系是
+\begin{equation}\label{eq:crys-z-step}
+ \tau\mathcal E(p^{v_p(n)}+\beta z)
+       =\alpha([\epsilon]^n-1)
+\end{equation}
+其中 \(\alpha,\beta\in A_{\inf}\) 选择得当。以下模 \(z\mu_\epsilon\) 计算。由于 \(\xi\in(p,z)\) 且 \(\mu_\epsilon=\tau\xi\)，在此商中 \(p\mu_\epsilon\tau\) 整除 \(\mu_\epsilon^2\)。从 \(b=\mu_\epsilon\) 出发，逐次对 \((1+b)^p-1\) 作二项式展开，得到 \((1+\mu_\epsilon)^{p^j}-1=p^j\mu_\epsilon V_j\)，其中 \(V_j\equiv1\bmod\tau\)。事实上，对 \(b=p^j\mu_\epsilon V_j\)，\(pb\) 之后的每一项都是 \(pb\tau\) 的倍数，包括 \(b^p\)。再取 \(n\) 中剩余的与 \(p\) 互素部分所给的幂，只多出一个单位，因为相应的几何和模 \(\tau\) 同余于该指数。提升这些单位，并利用 \(\mu_\epsilon\) 和 \(\tau\mathcal E\) 只相差一个单位因子，便得到上式。取 \(f=z^n\)，这一步给出 \(s=p^{v_p(n)}z^{n-1}\)，后者仍属于 \(I_{1,i}^{[q]}\)。两项均属于 \(\mathfrak S\)，因此可以重复这一步，把 \(p\) 的幂一并带入。于是把指数 \(n\) 降至 \(pa\) 所需的代价为 \(v_p(n!)-v_p((pa)!)\)，再借助 Frobenius 就在前一标号的第零层得到 \(z^a\)。对于第二个步骤，使用 \(\mathcal E_b=\varphi^b(\mathcal E)\) 并选取 \(g(z)=[\epsilon]^{p^b}z\)。记 \(\omega=g(\mathcal E)/\mathcal E\)、\(\omega_b=\varphi^b(\omega)\) 及 \(\theta_b=\theta\varphi^{-b}\)。于是 \(g(\mathcal E_b)=\omega_b\mathcal E_b\) 且 \((g-1)\mathfrak S\subset\mathcal E_b A_{\inf}\)，因为 \(\theta_b(g(z))=\theta_b(z)\)。级数 \(\mathcal E\) 在 \(z\) 和 \(g(z)\) 处的差商的 \(\theta\) 值为 \(\theta(\mathcal E'(z))\)。因此
+\[
+ \theta(\omega-1)
+ =\theta(z\tau)\theta(u_0)\,p^b\,\theta(\mathcal E'(z)).
+\]
+几何和 \(([\epsilon]^{p^b}-1)/\mu_\epsilon\) 的剩余类为 \(p^b\)。导数的赋值至多为 \(\mathfrak d\)。事实上，\(\mathcal E\) 是 \(\theta(z)\) 的 Eisenstein 多项式 \(F\) 的单位倍数。在 \(F'(\theta(z))\) 中各非零项的赋值模 \(\Z\) 互异，因此其中的最小值至多为 \(v_p(e)+(e-1)/e\)，且在 \(e=1\) 时等于零。由此可知，\(\theta(\omega-1)\) 的赋值严格大于 \(1/(p-1)\)。对每个非零整数 \(n\)，由二项式公式，\(\theta(\omega^n-1)\) 的赋值等于该赋值加上 \(v_p(n)\)。置 \(X=(\omega_b^n-1)/(z\tau)\)，由于 \(z\tau\mid\varphi^b(z\tau)\)，这个元素为整。由 \(v_p(\theta_b(z\tau))=p^{-b}(1/e+1/(p-1))\) 可知
+\[
+ v_p(\theta_b(X))
+ \le v_p(n)+\mathfrak d+b+(1-p^{-b})(1/e+1/(p-1))
+ \le v_p(n)+\mathfrak d+3b .
+\]
+在 \(\theta_b\) 下提升剩余类的商，得 \(\upsilon X\equiv p^{v_p(n)+\mathfrak d+3b}\bmod\mathcal E_b\)。特别地，在 \(b=0\) 时得到 \(\upsilon X=p^C+\mathcal E B\)，其中 \(C=\mathfrak d+v_p(n)\)。写成 \(g(z)/z=1+\tau\mathcal E v_1\) 及 \((g(z)/z)^a-1=\tau\mathcal E v_1T_1\)。对 \(f=z^a\mathcal E^n\)，在差商中取 \(\alpha=z\upsilon\) 和 \(\beta=zB+\upsilon v_1T_1\omega^n\)，可得 \(s=p^C z^{a+1}\mathcal E^{n-1}\)。\(f\) 和 \(s\) 都属于 \(\mathfrak S\)。迭代可将 \(\mathcal E^n\) 换为 \(z^n\)，代价为 \(\mathfrak d n+v_p(n!)\)。
+
+由构造标架时采用的绝对值上界 \(H\)，\(\tau^H(A_{\inf}\otimes T)\) 包含在第零层格中。应用标号投影算子，可提升乘以 \(\tau^H\) 的每个常数，于是在每个标号处都得到一个起始乘子。在倾斜域的秩一赋值环中，\(z\bmod p\) 的某次幂可被 \(\tau\bmod p\) 整除。因此 \(z\) 属于每个 \(I_{0,i}^{[q]}\) 的根理想。令 \(\nu\) 为使 \(z^\nu\) 同时属于这些理想的最小整数。下一步只需使用上界 \(H_+\)。由于 \(z^{e}\in(\mathcal E,p)\)，由包含关系 \((\mathcal E,p)^{H_++q}\subset(\mathcal E^{H_+},p^q)\) 可知在每个标号处均有 \(z^{\nu+e(H_++q)}\in I_{1,i}^{[q]}\)。把最后这个指数降低到不超过它的最大 \(p\) 的倍数，代价为零。再用 Frobenius 将其搬回，并利用 \(\nu\) 的极小性，即得
+\begin{equation}\label{eq:crys-defect-seed}
+ (p-1)\nu\le e(H_++q).
+\end{equation}
+
+\paragraph{非分歧情形的余核} 此时\(e=1\)，且\(\mathcal E=z+p\)。
+若各跳跃至多为\((p-3)(s+t)\)，其中\(p\ge5\)，则对每个\(i\)都有\(p^s\mathcal E^t\in I_{0,i}\)。
+置\(K=s+t\)，取模\(p^{K+1}\)，并在式~\eqref{eq:crys-defect-seed}中取\(H_+=(p-3)K\)。
+由此得\(\nu+v_p(\nu!)\le K\)，因为当\(\nu>0\)时有\(v_p(\nu!)\le(\nu-1)/(p-1)\)及\((p-1)\nu\le(p-2)K+1\)。
+对\(0\le a\le t\)，从第一层的\(z^{p\max(\nu,a)}\)出发。
+降至第零层的\(z^a\)的代价为
+\[
+ v_p\big((p\max(\nu,a))!\big)-v_p((pa)!)\le K-a.
+\]
+因此\(p^{K-a}z^a\in I_{0,i}^{[K+1]}\)。
+乘上二项式系数再求和，便得\(p^s(z+p)^t\)属于该理想。
+取\(a=0\)这一项亦知\(p^K\)属于同一理想。
+若\(p^K\in I_{0,i}+(p^{K+1})\)，则单位\(1-pv\)与\(p^K\)之积属于\(I_{0,i}\)。
+因此\(p^{K+1}\)属于未经取模的理想，可去掉模数。
+
+\paragraph{驯分歧情形的余核} 公共驯分歧扩张在次数为\(r!\)的非分歧扩张上包含\(p\)的一个\(E_0\)次方根。
+因\(p>r\)且\(E_0\mid p^{r!}-1\)，该扩张的次数与\(p\)互素。
+此坐标图的分歧参数为\(E_0\)。
+该扩张的惯性群在潜在晶体周期上的作用平凡，因为指定的惯性特征值均为\(X^{E_0}-1\)的根。
+因此，三个格在此扩张上均为晶体的。
+配对本身定义了第三个余循环，其系数取在张量积的对偶中，并带 Tate 因子。
+其跳跃为\(-u-u'-1\)，另外其扩张的平凡商上还有跳跃\(0\)。
+要得到张量积的零化多项式，可在两个首一多项式代数的张量积上取乘以两个泛根之积的算子，再取此乘法算子的特征多项式。
+取对偶时用惯性作用的逆。
+由此，第三侧的次数至多为\((N_0')^2\)。
+
+对三侧中的一侧，令\(q\)为其惯性作用的首一多项式，并置\(Q(X)=(X-1)q(X)\)。
+额外的因子零化该余循环所定义扩张的平凡商。
+在\(\Lambda\)中选取本原\(E_0\)次单位根。
+对驯分歧素元取一族相容的\(p\)幂次方根，惯性作用将第\(n\)层的根映为该根乘以上述单位根在\(\mu_{E_0}\)中的\(p^n\)次方根。
+事实上，由 Eisenstein 多项式\(X^{E_0p^n}-p\)，这两个根在极大非分歧扩张上共轭，且不同\(n\)上的条件相容。
+由紧性可得惯性元素\(s\)使得\(s(z)=\zeta z\)，其中\(\zeta\)的约化的阶为\(E_0\)。
+对第零层的取值域上的提升\(y\)，我们验证\(Q(s)y\in z\mathcal M^{(0)}\)。
+该生成元正规化坐标图子群并固定\(\Lambda\)，故保持正向 Frobenius 检验及标号。
+令\(\lambda\)为晶体泛函，并置\(\lambda_k=s^{-k}\lambda s^k\)。
+在坐标图子群的一组不变\(B\)基上，\(\lambda(s^k\,\cdot)\)的值属于晶体周期的非分歧不动域。
+惯性在该域上的作用平凡，故由零化关系有\(\sum_k Q_k\lambda_k=0\)，其中\(Q_k\)为\(Q\)的系数。
+由于不变向量在\(B\)上张成全空间，这一关系在整格的分式张成空间上成立。
+因此
+\[
+ \lambda(Q(s)y)=\sum_k Q_k(s^k-1)\lambda_k(y).
+\]
+第零层标架及系数投影给出\(y\)在此标架下的展开，系数属于\(\mathfrak S\)。
+将非分歧不动域用于不变行，由取值公式可得\(\mathcal E^H\lambda_k(y)\in\mathfrak S_B\)。
+由常数项的描述可知，对\(b\in\mathfrak S_B\)，每个\(s^k\)都固定\(b\bmod zB^+\)。
+对此应用于\(\mathcal E^H\lambda_k(y)\)与\(\mathcal E^H\)，并利用\(s^k\mathcal E\)与\(\mathcal E\)相伴，可得\(\mathcal E^{2H}\lambda(Q(s)y)\in z B^+\)。
+由系数检验及式~\eqref{eq:crys-chart-descent}，\(Q(s)y\)的各标架系数均属于\(z A_{\inf}\)。
+
+取模\(p^{\kappa+1}\)，在式~\eqref{eq:crys-defect-seed}中令\(H_+=C+6(V_*+\eta_*)\)。
+三侧的全部跳跃均低于\(H_+\)，由\(H_++\kappa+2<p\)可得\(\nu<E_0\)。
+假设\(p^c z^a\)为下降某一步的乘子，其中\(1\le a\le\nu\)。
+记其提升为\(y\)，投影为\((p^c z^a-p^{\kappa+1}v)c_i\)，写\(v=v_0+zv_1\)，其中\(v_0\)属于非分歧系数环。
+作用\(Q(s)\)后除以\(z\)，得到下式的一个提升：
+\[
+ p^c Q(\zeta^a)z^{a-1}c_i
+ \quad\bmod p^{\kappa+1}\ \text{times the constants}.
+\]
+常数系数\(Q(1)v_0\)抵消。
+若\(Q(\zeta^a)\)是单位，便可无代价地将\(z\)的幂次降低一。
+否则先作用 Frobenius，再作第一层的降阶操作，使幂次降低一，其代价为
+\[
+ v_p((pa)!)-v_p((p(a-1))!)=1+v_p(a)\le r^2.
+\]
+由于各\(\zeta^a\)的约化互异，且\(Q\)首一，此类步骤至多有\(\deg Q\)个。
+总代价至多为\(r^2\deg Q\le\kappa\)。
+这就证明了\(p^\kappa\in I_{0,i}^{[\kappa+1]}\)，非分歧情形证明中的单位元论证同样可以去掉模数。
+
+在驯分歧估计中，其余提高深度的步骤位于\(0,C,-C\)附近，其中不含任何\(p\)的非零倍数。
+该坐标图满足\(\mathfrak d\le1\)。
+下文将述的局部杯积判据对三个余核乘子\(p^\kappa\)给出指数\(3(\kappa+48(\eta_*+V_*)+4)\)，它不超过驯分歧估计所断言的指数。
+
+\paragraph{在整格上提高深度} 在位置\(b\)，将深度从\(n\)提高到\(n+1\)的代价为\(c=v_p(n)+\mathfrak d+3b\)，约定\(v_p(0)=0\)。
+下面使用保持标量滤过的一个推论。
+对\(v\in\mathcal K_b\cap B_{\rm dR}^+\)，乘以适当的\(p\)幂后，其剩余类等于\(\iota_b(\mathfrak S)\)中某元素的剩余类。
+事实上，沿\(\theta_b\)将\(p^jv\)的整剩余类提升到\(A_{\inf}\)，再对\(\lambda_0\)应用标量滤过论证。
+因此，在 Galois 算子的加法和作用下，关于\(\iota_b(\mathfrak S)\)各元素的剩余类恒等式在约去\(p^j\)后也适用于这些值。
+
+设\(n\ne0\)，且提升\(x\)在\(b\)处的某个检验值为\(v_0+\iota_b(\mathcal E_b)^n v_1\)，其中\(v_0\in K'\)及\(v_1\in\mathcal K_b\cap B_{\rm dR}^+\)。
+因\(B_{\rm dR}/\operatorname{Fil}^n\)满足不动域代表元性质，只要各差的阶至少为\(n\)，便存在这样的\(v_0\)。
+沿用前面计算中的\(g,\upsilon,X\)。
+此\(g\)固定\(\iota_b(\mathfrak S)\)的剩余类，故\((g-1)v_1\in\operatorname{Fil}^1\)。
+施行
+\[
+ p^c x-\upsilon\,(g-1)x/(z\tau),
+\]
+后，所得值模\(\operatorname{Fil}^{n+1}\)等于\(p^c v_0\)。
+在\(\iota_b(\mathcal E_b)^n v_1\)的系数中，修正项为\(-\iota_b(\upsilon X)\)，它模\(\operatorname{Fil}^1\)抵消\(p^c\)。
+
+对\(n=0\)，取\(p^{\mathfrak d+3b}\)个坐标图群元素\(g_m\)使\(g_m(z)=[\epsilon]^m z\)，其中\(m\)从零起计。
+在\(\theta_b\)下，由本原\(p^b\)次单位根的幂和公式，这些平移之和零化次数不被\(p^b\)整除的单项式。
+其余单项式的剩余类均固定，因为\(\theta_b(z)^{p^b}=\theta(z)\)。
+模\(\mathcal E_b\)的 Weierstrass 除法将同一剩余类结论推广到全部\(\mathfrak S\)。
+因此\(\sum_m g_m x\)模\(\operatorname{Fil}^1\)具有所要求的值。
+
+两种情形均再应用坐标收缩映射\(R\)。
+在标量滤过论证中添入一个系数为\(1\)的项，可知该收缩映射保持与某固定标量同余的性质。
+新提升等于\(p^c x\)加上投影核中的一个向量，并且原先的深度界给出该向量的内在界。
+事实上，修正项是差商\((g-1)x/(z\tau)\)的整线性组合，且\(z\tau\)在每个检验处都是 de Rham 单位。
+坐标图群固定商中的常数。
+因此先前的各界均得以保留，按深度阈值递增的次序复合，各步代价相加，每对\((b,n)\)恰用一次。
+
+\subsection*{有限模数下杯积的下降}
+
+对模\(p^m\)的配对，将标量扩张到\(W(\C_p^\flat)\)，使其取值于\(M=W(\C_p^\flat)\otimes_{\Z_p}\Z/p^m(1)\)。
+以\(B\)表示此配对，并在其中计入分配给第三个提升的任何标量。
+令\(M_{\mathfrak m}\subset M\)为倾斜域的极大理想的 Witt 向量的像。
+\(m=0\)的情形平凡。
+因\(\tau\)与\(\mathcal E_a\)在倾斜域中的约化均非零，它们在\(W(\C_p^\flat)\)中是单位。
+为比较同一常数的各个提升，将较低的提升乘以所缺的幂，使它们位于同一个\(p\)幂之上。
+这不改变其周期阶。
+在\(M\)上，算子\(\varphi-1\)为满射，而模\(M_{\mathfrak m}\)后 Frobenius 固定的类恰为常数\(\Z/p^m(1)\)的像。
+这些断言由对\(m\)个坐标作 Artin--Schreier--Witt 递推得到。
+若\((\varphi-1)v\)落入小理想，可依次推出各坐标为整，因为\(x\)的赋值为负时，\(x^p-x\)的赋值也为负。
+其剩余坐标便由 Frobenius 固定。
+常数到\(M/M_{\mathfrak m}\)的包含映射是单射。
+
+记两个整余循环为\(r(g),s(g)\)，并在其中计入分配给各自提升的\(p\)幂。
+设两个扩张中常数的提升具有核分量\(x,y\)，再对第一个常数另取一个核分量为\(w\)的提升。
+因此两个扩张中 Galois 差的分量为
+\[
+  X(g)=gx-x+r(g),\quad
+  X_w(g)=gw-w+r(g),\quad
+  Y(g)=gy-y+s(g).
+\]
+Frobenius 固定余循环的常数。
+假设在坐标图子群上，对所有\(g,h\)，下列四个值均属于\(M_{\mathfrak m}\)：
+\[
+ \begin{gathered}
+   B(X(g),gY(h)),\qquad B(w-x,Y(g)),\\
+   B(X_w(g),g(\varphi y-y)),\qquad
+   B(\varphi x-w,(\varphi Y)(g)).
+ \end{gathered}
+\]
+选取满足\((\varphi-1)U=B(w,\varphi y-y)\)的\(U\in M\)，定义
+\[
+  F(g)=B(r(g),gy)-B(x,Y(g))+gU-U.
+\]
+为计算\((\varphi-1)F(g)\)，将含\(g(\varphi y-y)\)的各项合并成\(B(X_w(g),g(\varphi y-y))\)，余项为\(-B(w-x,Y(g))-B(\varphi x-w,(\varphi Y)(g))\)。
+因此\(F(g)\)模\(M_{\mathfrak m}\)后被固定，并且在\(\Z/p^m(1)\)中有唯一代表元\(F_0(g)\)。
+由\(r\)和\(Y\)的余循环方程得
+\[
+   dF(g,h)=B(r(g),g s(h))-B(X(g),gY(h)).
+\]
+取约化并使用第一个小性条件，可知\(dF_0\)就是经缩放的杯积。
+由于有限长 Witt 向量的运算连续，且小理想在这些坐标中是开的，此余链连续。
+当坐标图子群的指数与\(p\)互素时，由限制和余限制，原群上也有同样的消失结论。
+
+商映射的核上的滤过正是原核格上的滤过。
+为证严格性，考虑核格上一个不变泛函，其在相关标号上的取值属于指定的滤过层。
+先将它与到该标号的投影预合成。
+在晶体扩张中，为平凡商的一组\(\Z_p\)基选取不变的\(B\)提升\((v_j,c_j)\)。
+记此泛函为\(\lambda\)，则\(\lambda(v_j)\)的差均落入指定滤过层，因为它们是余循环在\(c_j\)上的值。
+选取\(b_j\in K'\)，使\(\lambda(v_j)-b_j\)属于该滤过层，令\(\lambda\)在\((0,c_j)\)上的值为\(b_j-\lambda(v_j)\)，由此将其延拓。
+这个延拓不变，且在原整格上具有相同的界。
+对每个检验应用此法，包括不带滤过约束的检验，即证局部化的格、其取值域上的点以及所规定的指数均满足严格性。
+
+对四个小性检验，用\(b_0\)表示原整配对，并用双线性形式格上的余循环\((g b_0-b_0)/p^m\)给出第三个扩张。
+从该扩张及前两个原核格到 Tate 格的映射
+\[
+ ((b,c),x,y)\longmapsto p^m b(x,y)+c b_0(x,y)
+\]
+是等变的。
+模\(p^m\)后，在第三侧取位于\(p^\kappa\)之上的点求值，得到乘以\(p^\kappa\)的配对。
+固定一个标号，对三个输入和 Tate 目标均采用不变 Hodge 标架。
+将此映射作用于三个跳跃分别为\(u,v,w\)的标架列，所得系数在不变 Tate 标架中属于\(K'\)。
+由于三线性映射为整，且 Tate 跳跃为\(-1\)，此系数的阶至少为\(u+v+w+1\)。
+因此，非零系数必满足\(w\le-u-v-1\)。
+若第三个指数\(z_a(w)\)关于\(w\)单调不增，则各非零项的阶至少为\(o_a(u)+o'_a(v)+z_a(-u-v-1)\)。
+所以，只要在每个标号及滤过位置都有
+\[
+  o_a(u)+o'_a(v)+z_a(-u-v-1)>0
+\]
+Tate 输出就具有标准指数。
+输出属于局部化周期格。
+它在有限处的分母来自各输入的分母，而将等变映射在不变标架下展开（其中标量系数属于\(K'\)），便得输出的正向 Frobenius 检验。
+清除 Eisenstein 分母保持这些检验，因为在正向 Frobenius 作用后它们是 de Rham 单位。
+因此标准指数保证输出属于第零层 Tate 格。
+因 Tate 跳跃的绝对值为\(1\)，乘以\(\tau\)后即落在原\(A_{\inf}\)格中。
+于是，在一个 Galois 差中含有因子\(z\tau\)，就足以使配对在模\(p^m\)约化后落入小 Witt 理想。
+三个乘子对杯积指数的贡献相加。
+
+单步 Frobenius 传送使\(a=0\)处的内在阶为\(0\)，并将其余内在界平移一个位置。
+对深度而言，在\(a=0\)处的新界为\(1\)：先将原 Galois 差除以\(z\tau\)，再以新位置的内在界\(0\)传送该商，最后乘以可被\(\mathcal E\)整除的\(\varphi(z\tau)\)。
+在\(a\ge1\)处，原界平移一位。
+对第三个提升，只有其内在指数进入检验。
+
+在指数之间存在空隙时，局部杯积判据如下。
+设三个余核乘子均为\(p^\kappa\mathcal E^A\)，并且在每个标号处，距\(0\)及两个带符号中心中任何一个不超过\(n=6(A+\eta_*+V_*)\)的非零整数都不被\(p\)整除。
+设两侧的跳跃均避开\([-A,0)\)。
+另一种允许的情形是使用\(p\ge5\)的非分歧坐标图，且全部对偶跳跃均在\([-\eta_*,0]\)中，其中\(\eta_*\ge1\)。
+通常的提升先将\(p^\kappa\mathcal E^A c_i\)的一个第零层提升除以\(\mathcal E^A\)，仅在位置零把其指数减去\(A\)。
+置\(D=2A+\eta_*\)，在\(\mathcal E\)处将各通常提升的深度从\(-u-A\)提高到\(D-u\)，其余位置均保留标准界。
+每一步都在\(\mathcal E\)处进行，阈值为\(-u+j\)，其中\(-A\le j<D\)。
+对低跳跃，该阈值的绝对值至多为\(2A+2\eta_*\)。
+对大跳跃，它到相反符号中心的距离至多为\(2A+\eta_*+V_*\)。
+因此，各步均在以\(0\)和某个带符号中心为中心、半径为\(n\)的相应区间的并内。
+合计四个区间，整数阈值至多有\(8n+4\)个。
+每个阈值的代价至多为此坐标图的\(\mathfrak d\)，阈值为零时亦然。
+通常提升的指数至多为\(\kappa+(8n+4)\mathfrak d\)。
+所得的内在界\(I_a(u)\)及深度\(d_a(u)\)为
+\[
+ \begin{gathered}
+ I_0(u)=
+ \begin{cases}
+   D-u,&u<-A,\\
+   \min(D-u,0),&u\ge-A,
+ \end{cases}
+ \qquad d_0(u)=D-u,\\
+ I_a(u)=d_a(u)=-u\quad(a\ge1).
+ \end{gathered}
+\]
+事实上，内在阶为正的周期从其各差继承更深的界。
+第三个提升直接取在\(p^\kappa\)之上，其内在指数为\(z_a(w)=-w-A\mathbf1_{\{a=0\}}\)。
+
+对四个杯积检验，在每个标号\(i\)处，以\(x_i,y_i\)表示第一和第二侧的提升，记\(\bar x_i=\varphi x_{i-1}\)及\(\bar y_i=\varphi y_{i-1}\)。
+带横线的点与不带横线的点具有同一标号，且位于同一常数之上。
+指定的一侧具有至少为第一层标准值的内在指数。
+如果指定第一侧，取\(w_i=x_i\)，否则取\(w_i=\bar x_i\)。
+将各标号上作出的这些选择求和。
+不同标号之间的配对为零，因为由\(O\)双线性，两个因子上的 Teichmüller 特征值必须相同，而互异的特征值之差是单位。
+
+对第一个杯积检验，采用未经平移的第三个提升、\(x_i\)的深度，以及控制\(y_i\)的 Galois 差的内在界。
+对第二个检验，若\(w_i=x_i\)，其贡献为零，否则用\(y_i\)的深度和\(x_i,\bar x_i\)二者内在界的最小值，并将第三个提升从\(i-r\)处传送过来，其中\(r\)如下选定。
+对第三个检验，在\(w_i=x_i\)时，使用\(x_i\)的深度及\(y_i,\bar y_i\)二者内在界的最小值，同时采用未经平移的第三个提升。
+在\(w_i=\bar x_i\)时，使用\(x_{i-1}\)经传送的深度和差\(\bar y_i-y_i\)。
+在\(a\ge1\)处所需的界，来自\(i-1\)处未经平移的不等式，并在第二侧取内在界\(\min(-v,o'_{i-1,a-1}(v))\)，其中\(o'_{j,b}\)表示\(y_j\)在位置\(b\)的内在界。
+该界适用于\(\bar y_i-y_i\)，因为指定的一侧\(y_i\)具有第一层的标准指数。
+也将来自\(i-1\)的第三个提升传送过来。
+在\(a=0\)处，新传送的深度为\(1\)，而另外两个界均为\(0\)。
+当\(w_i=\bar x_i\)时，第四个检验为零。
+否则，将两侧互换，同样的传送计算适用于\(\bar x_i-x_i\)和\(y_{i-1}\)经传送的 Galois 差。
+由此可见，对于未经平移的比较，只须检验第二侧的内在界与其第零层标准界的最小值，两侧的次序可以互换。
+另需进行的比较，是指定侧的深度与另一侧的两个内在界的最小值之间的比较。
+
+当两组跳跃都避开\([-A,0)\)时，两侧均使用通常提升。
+此时\(I_0(u)\ge-u\)：若\(u<-A\)，用\(D-u\)，若\(u\ge0\)，则\(\min(D-u,0)\)中的两项均至少为\(-u\)。
+故未经平移的比较在\(a=0\)处给出\(D-A+1\)，在\(a\ge1\)处给出\(1\)。
+将具有负号大窗口的一侧指定为所需的一侧。
+它在\(a=0\)处的跳跃至多为\(\eta_*\)，故其界\(I_0\)非负。
+另一侧在该处的跳跃\(v_0\)满足\(v_0\ge-\eta_*\)。
+对于额外的比较，取\(r=0\)。
+在\(a=0\)处，其下界为
+\[
+ D-A+1+v_0+\min(I_0(v_0),0)\ \ge\ A+1 ,
+\]
+因为\(I_0(v_0)\ge-v_0\)。
+在\(a=1\)处，另一侧两内在界的最小值至少为标准界，因为传送所得的界为\(I_0\)。
+在\(a\ge2\)处，两个界都取标准值。
+因此在每个\(a\ge1\)处，额外比较的结果都至少为\(1\)。
+
+在对偶跳跃全为低跳跃的情形，第一侧仍取通常提升。
+在非分歧余核估计中取零指数，即在\(i-1\)处得到具有标准内在界和深度界的第二个提升，因为它的跳跃都非正。
+先把其 Eisenstein 处的深度提高到\(D-v\)并传送一步，再把新的 Eisenstein 处深度提高到\(D-v\)。
+两组阈值都在\([0,2A+2\eta_*]\)内，由空隙条件及\(\mathfrak d=0\)，代价为零。
+将提升按所需\(p\)幂作缩放。
+其在\(a=0\)处的内在界为\(0\)，在\(a=1\)处则当\(v<0\)时为\(D-v\)，在\(v=0\)时为\(0\)，再往后为\(-v\)。
+其深度在位置\(0,1\)为\(D-v\)，以后为\(-v\)。
+特别地，它在每个标号处都是指定侧。
+
+在\(a=0\)处的第一个未经平移的比较中，第二侧的内在最小值为\(0\)，故其和为\(D-A+1+v\ge A+1\)。
+反向比较中使用\(I_0(u)\ge-u-A\)，由前面所列公式知，这在\(-A\le u<0\)时也成立。
+因此其和至少为\(D-2A+1=\eta_*+1\)。
+在\(a\ge1\)处内在最小值均为标准界，各和至少为\(1\)。
+用\(\epsilon_i\)表示第二侧在标号\(i\)处规定的窗口符号。
+对额外的比较，若\(\epsilon_i=-1\)取\(r=0\)，若\(\epsilon_i=1\)取\(r=1\)。
+当\(r=0\)时，第一侧在\(a=0\)处满足\(u\ge-\eta_*\)，对于\(u<0\)有\(I_0(u)\ge0\)，对于\(u\ge0\)有\(I_0(u)\ge-u\)，故\(D-A+1+u+\min(I_0(u),0)\ge A+1\)。
+当\(r=1\)时，第一侧在\(a=0\)处满足\(u\le\eta_*\)，故\(I_0(u)\ge0\)。
+于是第三个界为\(0\)，其和为\(D-v\ge1\)。
+在\(a=1\)处，第一侧的内在最小值至少为\(-u-A\)，而深度为\(D-v\)，故其和至少为\(D+1-A-A\mathbf1_{\{r=1\}}\ge\eta_*+1\)。
+在\(a\ge2\)处其和为\(1\)。
+
+四项检验现在均给出经缩放的余边界，其指数至多为\(3(\kappa+(48(A+\eta_*+V_*)+4)\mathfrak d)\)。
+
+\subsection*{低跳跃较少时的余长度}
+
+采用非分歧坐标图，在此次计算中记\(W_*=V_*\)。
+由上面的构造，在\(\mathcal E_a\)处将深度从\(n\)提高到\(n+1\)的一步，其代价为\(v_p(n)+3a\)。
+
+在标号\(i\)处固定深度系\(c\ge -u\)，令\(c'\)仅提高\((a,u)\)处的界，其中\(u\)是\(i-a\)处的跳跃。
+若对任一跳跃\(v\)，开区间\((c_0(v),c_0(v)+p^a)\)内均不含\(p\)的倍数，则此增量的余长度至多为其代价乘以\(f_v m_{i-a}(u)\)。
+从其界尚待提高的跳跃中选取最小者。
+所需各界关于跳跃单调不增，故对每个\(v<u\)有\(c_a(v)>c_a(u)\)。
+
+分别以\(K_c\)、\(K_{c'}\)表示内在界为\(c\)、\(c'\)的核中的点。
+将一个\(u\)型不变泛函乘以\(t^u\)再取剩余类，即得该标号处的 Hodge--Tate 泛函。
+模去较低型的泛函，由 Hodge--Tate 分解，这些剩余类张成的空间的维数至多为\(m_{i-a}(u)\)。
+将另一个这样的剩余类按此空间的一组基展开，由于各泛函按同一扭曲变换，坐标图群固定其系数。
+在不出现在跳跃集中的型上，此剩余类空间为零。
+因此，低型误差或者可在容许的更低跳跃处检验，或者在该标号上为零。
+无论哪种情况，它在指数检验中的阶都严格较高。
+
+任取\(K_c\)的\(f_vm_{i-a}(u)+1\)个元素，将它们在所选基上的取值除以\(\iota_a(\mathcal E_a)^{c_a(u)}\)，再取剩余类。
+由标量滤过，这些项均属于\(\operatorname{Frac}(\theta_a(\mathfrak S))\)。
+选用绝对值最大的满秩子式，依 Cramer 法则可将每一行写成所选行的整线性组合。
+通过\(\theta_a\)将系数提升至\(\mathfrak S\)。
+提升后的组合与原来的点模\(K_{c'}\)相同，因为相应差值属于核，且首项的剩余类为零。
+模\(\mathcal E\)后，各系数向量属于秩至多为\(f_vm_{i-a}(u)\)的自由\(\Z_p\)模，它由非分歧坐标图的整数环的至多\(m_{i-a}(u)\)个副本构成。
+因此存在一个系数等于\(1\)的关系。
+对原来的点作相应线性组合，结果属于\(\mathcal E K_c+K_{c'}\)。
+
+令\(L_c\)为位于常数之上、具有标准内在界及深度\(c\)的提升所成的模，类似地定义\(L_{c'}\)。
+商\(L_c/(L_{c'}+K_c)\)满射到相应的两个可提升常数模之商。
+因为深度递进算子的修正项属于\(K_c\)，前一商被\(p\)的以该步代价为指数的幂零化。
+对\(L_c/(L_{c'}+K_c)\)中被\(p\)零化的类，选取代表元\(x_j\)，写作\(p x_j=x_j'+r_j\)，其中\(x_j'\in L_{c'}\)且\(r_j\in K_c\)。
+对各\(r_j\)选取上述本原关系。
+对于相应的线性组合\(x\)，存在\(y\in K_c\)，使\(p x-\mathcal E y\)具有深度\(c'\)。
+
+在这些开区间内，将\(\mathcal E\)处所有零代价的步骤复合，所得算子记为\(D_0\)。
+它保持先前各界，并在商中的常数上作用为恒等。
+由于\(\mathcal E y\)在\(\mathcal E\)处多出一阶，\(D_0(\mathcal E y)\)在该处的深度至少为\(c_0(v)+p^a\)。
+这也是一个内在界。
+在初始阶为正的地方使用不动域代表元论证。
+否则，由于开区间避开\(0\)，目标阶非正。
+在局部化的核中置\(y'=\mathcal E^{-p^a}D_0(\mathcal E y)\)。
+这一操作在\(\theta_0\)处恢复界\(c_0(v)\)，且对\(b\ge1\)保持\(\theta_b\)处的各界，因为\(p+\theta_b(z)\)的两个加数具有不同的赋值。
+由第零层的刻画得\(y'\in K_c\)。
+在非分歧坐标图中写\(\mathcal E^{p^a}=\mathcal E_a+p r\)，则
+\[
+ p(D_0(x)-r y')=D_0(p x-\mathcal E y)+\mathcal E_a y'
+\]
+具有深度\(c'\)。
+在各周期检验中约去\(p\)，可知该组合能提升到深度\(c'\)，因为其修正项均在\(K_c\)中。
+由于\(D_0(x)-x\in K_c\)，这就将\(p\)挠子群的维数控制在\(f_v m_{i-a}(u)\)以内。
+按\(p\)的各次幂的核作逐次滤过，得长度至多为该步代价乘以\(f_v m_{i-a}(u)\)。
+最后对跳跃与深度的逐次改变把各界相加。
+
+在标号\(i\)处，对\(i\)处各系数嵌入的对偶跳跃按重数计数，以\(n_i\)、\(r_i\)分别表示低跳跃数及全部跳跃数乘以\(f_v\)。
+对\(0\le s\le A\)，采用非分歧余核乘子\(p^s\mathcal E^{A-s}\)。
+空隙条件允许在\(\mathcal E\)处无代价地将深度增至\(2A+\eta_*-u\)，其余各处保持标准界。
+对整数\(t\in[-\eta_*,0]\)，要求\(\mathcal E\)处的内在指数至少为\(t-u\)。
+取\(s=0\)时，在\(t=-\eta_*\)处每个常数都可提升。
+取\(s=A\)时，对任一\(t\)，相应商均被\(p^A\)零化。
+将\(t\)提高到\(t+1\)时，只有\(u=t\)这一个位置可能产生损失。
+若\(u<t\)，已有内在指数为正，深度条件强制此指数相应提高。
+若\(u>t\)，新界至多为零，同样由深度和旧界得出。
+在\(u=t\)处，旧内在阶为零。
+在\(a=0\)处由首项关系可从各代表元的\(p\)倍选出一个本原组合，使它在新阶下可提升，相差至多为一项\(\mathcal E y\)，其中\(y\)属于原核。
+该项的阶至少为一，故约去\(p\)后，可将\(p\)挠子群的维数控制在\(f_v m_i(t)\)以内。
+由于\(p^A\)零化该商，故余长度至多为\(A f_v m_i(t)\)。
+因此，施加标准内在指数\(-u\)的总代价至多为\(A n_i\)。
+
+当对偶侧的大窗口在正侧时，这已是所需的深度。
+若其大窗口在负侧，以\(C_i\)表示它的中心，以\(M_i\)表示不小于\(C_i+W_*+2A\)的最小\(p\)的倍数。
+由空隙条件必有\(M_i>C_i+W_*+2A+\eta_*\)，故\(M_i\)大于当前每个深度\(2A+\eta_*-u\)。
+在\(\mathcal E\)处将所有深度提高到\(M_i\)。
+对低跳跃，每个跳跃的代价至多为\(v_p((M_i-1)!)\le A+1\)，因为\(C_i+W_*+\eta_*\le(p-3)A\)。
+对负的大跳跃，递进步骤的区间始于\(2A+\eta_*-u\)，并在\(M_i\)之前严格终止。
+如果其中存在倍数，它必落在\(C_i+2A+\eta_*\)与\(M_i-p<C_i+W_*+2A\)之间，这与空隙条件矛盾。
+因此，这些大跳跃的步骤都没有代价。
+现在将\(\varphi\mathcal E\)处的深度提高到
+\[
+   -u+W_*+1+2A\,\mathbf1_{\{|u|\le\eta_*\}} .
+\]
+由于\(\mathcal E\)处的深度已是\(M_i\)，所需的宽为\(p\)的开区间内不含\(p\)的倍数。
+在\(\varphi\mathcal E\)处，所有步骤都落在给定的空隙中，每步代价至多为\(3\)。
+因此，标号\(i\)处的常数余长度至多为
+\[
+   (2A+1)n_i+3(W_*+1)r_{i-1}+6A n_{i-1}.
+\]
+
+将所有标号处的这些常数子格的逆像取交。
+固定交中的一个对偶常数，再任取带相反窗口的检验格和一个检验常数。
+检验侧的提升具有前面的通常界\(I_a(u)\)及深度\(d_a(u)\)，其中\(D=2A+\eta_*\)。
+对偶侧的提升的内在指数至少为\(-v\)，因为其初始内在指数已达标准，而深度只作了提高。
+在负侧大窗口中，它的 Eisenstein 深度满足\(M_i\ge2A-v\)：对大跳跃有\(-v\le C_i+W_*\)，对低跳跃有\(-v\le\eta_*<C_i\)。
+因此无论何种符号，对偶深度在\(a=0\)处至少为\(2A-v\)，在其他位置至少为\(-v\)。
+
+对第三个提升，以乘子\(\mathcal E^A\)为起点，利用同一空隙在\(\mathcal E\)处无代价地把深度增至\(A-w\)。
+置\(x=-w\)，则该处的内在界为
+\[
+ Z(x)=
+ \begin{cases}
+ x+A,&x>A,\\
+ \min(x+A,0),&x\le A.
+ \end{cases}
+\]
+其余各界为\(-w\)。
+特别地，\(Z(x)\ge x-A\)且\(Z(x)\ge\min(x,0)\)。
+这些提升全部位于原常数之上。
+
+使用上述四个检验，并将具有负侧大窗口的一侧指定为所需的一侧。
+对\(a=0\)处的两个未经平移的检验，第三个界为\(Z(u+v+1)\)。
+第一侧或者提供深度\(D-u\)，或者其内在最小值至少为\(-u-A\)。
+对偶侧或者具有内在最小值\(-v\)，或者提供至少为\(2A-v\)的深度。
+所得的两个和分别至少为\(D-A+1\)和\(1\)。
+在\(a\ge1\)处，这两个和都至少为\(1\)。
+
+若指定第一侧，则在额外检验中使用\(r=0\)。
+第一侧满足\(I_0(u)\ge0\)，而对偶侧有\(v\ge-\eta_*\)。
+在\(a=0\)处，和至少为\(D-A+1+v+\min(-v,0)\ge A+1\)。
+在\(a\ge1\)处，另一因子上的两个内在界均至少为标准值，所以和至少为\(1\)。
+
+若指定对偶侧，其 Eisenstein 深度至少为\(M_i\)，故改进后的内在界在该处非负。
+取\(r=1\)。
+在\(a=0\)处经传送的第三个界为零。
+另一内在最小值为\(\min(I_0(u),0)\)，且\(u\le C_i+W_*\)，因而有\(M_i+\min(I_0(u),0)>0\)。
+在\(a=1\)处，\(u,v\)在\(i-1\)标号上具有相反的窗口。
+第一侧提供\(-u\)与\(I_0(u)\)的最小值，传送后的第三侧提供\(Z(u+v+1)\)。
+若\(v\)为低跳跃，它的额外深度\(2A\)抵消上述两界中各至多为\(A\)的损失，所得和至少为\(W_*+2\)。
+若\(v\)为大跳跃而\(u\)为低跳跃，则由对中心的估计，有\(u+v+1>A\)或\(u+v+1\le-A\)，因此\(Z(u+v+1)=u+v+1+A\)，所得和仍至少为\(W_*+2\)。
+若二者均为大跳跃，则\(|u+v|\le W_*\)，第一侧的内在最小值为\(-u\)。
+此时有
+\[
+ W_*+1-u-v+\min(u+v+1,0)\ge1.
+\]
+在\(a\ge2\)处，第三个界及两个内在界均为标准值，和为\(1\)。
+在新的 Eisenstein 处，经传送的检验具有上面已证的额外深度\(1\)。
+这就对每个相配的检验格和常数证明了杯积断言，且在该交上没有标量损失。
+
+交的余长度至多为各余长度之和。
+对\(i\)求和后，\(\sum_i n_i\)的系数为\(8A+1\)，\(\sum_i r_i\)的系数为\(3(W_*+1)\)。
+除以\([\operatorname{Frac}(O):\Q_p]\)将\(\Z_p\)长度换算为归一化长度。
+\(n_i\)及\(r_i\)的和分别除以该次数后，至多为\(f_v\mu\)和\(f_v\operatorname{rank}_O P\)。
+从而得到所断言的界，其系数为\(11\)。
+若两组跳跃均避开\([-A,0)\)，或对偶跳跃全在\([-\eta_*,0]\)内，则可对乘子\(\mathcal E^A\)应用空隙判据并取\(d_v=\kappa=0\)，由此得到缺陷为零的各项断言。
+
+\subsection*{分离标号处的余核与深度估计}
+
+在前两个估计中，我们使用如下形式的提升计算。
+本段中，以\(\beta_i=B_*\)或\(G_*\)表示\(i\)处的中心，以\(W_*\ge V_*+4\eta_*\)表示扩大的宽度，并取正整数\(j\)。
+对每个选定的标号配置一个非负整数\(s_i\)，称该选定标号为截点。
+取整数\(n,G,X_0,\kappa\)满足
+\[
+ \begin{gathered}
+   W_*\le n,\qquad W_*\le G\le(p-1)n,\\
+   s_i+W_*\le pn,\qquad \beta_i+s_i+W_*\le2B_*,\\
+   2e_v B_*\le p^{j+1}X_0,\\
+   X_0\ge(j+1+d_v+\lfloor\log_p(2B_*)\rfloor)n+d_vG,\\
+   \kappa>12(j+1)X_0 .
+ \end{gathered}
+\]
+当\(p\ge5\)时，还选择\(s_0\)使得在全部标号上有\(\beta_i+W_*\le(p-3)s_0\)。
+对第一类截点，取\(s_i=0\)，并对\(1\le a\le j\)要求\(\beta_{i+a}+W_*\le G\)，其中\(i+a\)表示沿 Frobenius 向前的位置。
+再要求\(8e_v\le p^{j+1}\)。
+第二类截点使用非分歧坐标图，其中\(p\ge5\)、\(s_i<\beta_i\)且\(s_0\le\kappa+s_i\)。
+
+\(\beta_i+W_*\)这些界也适用于第三个扩张，因为两侧的大窗口符号相反，而且\(W_*\ge V_*+4\eta_*\)。
+在截点处的共同乘子为\(p^\kappa\mathcal E^{s_i}\)。
+对第二类截点，这是非分歧余核界，因为\(\beta_i+W_*\le (p-3)(\kappa+s_i)\)。
+对第一类，在\(H_+=2B_*\)处由式~\eqref{eq:crys-defect-seed}取模\(p^{\kappa+1}\)的初始项\(z^\nu\)。
+只要\(p\nu\le p^{j+1}a\)，后继的\(j\)个薄标号就在\(i\)处给出\(p^{jX_0}z^{a+n}\)。
+事实上，先从向后\(j\)个标号的位置以\(z^{p^j a+n}\)为起点。
+在中间的每个标号处，乘以\(\mathcal E^G\)转到第一层，以代价\(d_v G+v_p(G!)\le X_0\)把该因子换成\(z^G\)，再用\(n+G\le pn\)，然后沿 Frobenius 把乘子传回。
+取\(a=2X_0+\lfloor\kappa/4\rfloor+1\)。
+关于\(e_v\)的界保证\(p\nu\le p^{j+1}a\)。
+在第一层作最后一次降阶使指数为零，代价至多为\(v_p((p(a+n))!)<2(a+n)\)。
+因\(jX_0+2(a+n)\le\kappa\)，结果模\(p^{\kappa+1}\)为\(p^\kappa\)。
+由单位元论证，这给出一个精确的乘子。
+
+假设从每个标号\(i\)向后回溯至多\(2j+1\)步总能遇到一个严格较早的截点。
+以\(L_i\)表示向后回溯到最近一个此类截点的正距离。
+对于\(0\le a<L_i\)，计算中用到下面两种情形。
+\begin{enumerate}\item 这一段上所有满足\(\beta_{i-a}+V_*>\eta_*\)的窗口符号相同。
+\item 坐标图非分歧且\(p\ge5\)。
+存在一个特定的位置\(t\)，满足\(t+j+1=L_i\)、\(s_{i-L_i}=0\)，并且\(s_i=0\)或\(t=0\)。
+它还满足
+\[
+    s_0+G\sum_{a=0}^j p^a<\beta_{i-t}.
+  \]
+这一段上的其余每个大窗口均取相反符号，且对\(t<a<L_i\)有\(\beta_{i-a}+W_*\le G\)。
+\end{enumerate}在这些条件下，可以用指数\(51\kappa\)将余循环配对。
+现给出这一计算所用的提升界。
+当\(a\le2j\)时令\(A_a=\eta_*\)，其余情形令\(A_a=0\)。
+对于在特定位置所规定的大窗口符号为负的一侧，取至少为\(\max(-u-A_a,S_{L_i}(a,u))\)的内在指数，其中当\(a<L\)时\(S_L(a,u)\)取\(0\)，当\(a\ge L\)时取\(-u\)。
+另一侧使用\(-u-A_a\)。
+第三侧的起始指数为\(-w-s_i\mathbf1_{\{a=0\}}\)。
+对截点处的普通提升，将其深度提高到
+\[
+ -u+s_i\mathbf1_{\{a=0\}}+A_{\lfloor a/2\rfloor}.
+\]
+在第二种情形中，特定的一侧改用非分歧的长间隔提升。
+它始于位置\(t\)，在\(\mathcal E\)处的深度为\(2B_*\)。
+将其向前传送\(t\)步之前，它在该处的内在指数至少为\(\min(2B_*,-u-N)\)，其中\(N=s_0+G\sum_{a=0}^j p^a\)。
+其常数的指数为\(\kappa+4X_0\)。
+传送后，在其他位置可将其深度提高到\(S_{L_i}(a,u)+3A_{\lfloor a/2\rfloor}\)。
+有关不动域代表元的论证给出所断言的内在界。
+在普通截点处，负的大跳跃在\(a=0\)处满足\(-u-s_i>0\)，其后满足\(-u>0\)，故其内在界提高到新的深度。
+在其他跳跃处，取该深度与零的最小值即得所需之界。
+对指定的普通侧，当\(a<L_i\)时这一最小值为零，因为此时\(u\le\eta_*\)。
+对于\(a=t\)处的长间隔提升，负的大跳跃满足\(-u\ge\beta_{i-t}>N\)，故其内在界提高到\(2B_*\ge-u\)。
+对低跳跃，此界至少为零。
+当\(a<L_i\)且\(a\ne t\)时，传送所得的界为零，且\(u\ge-\eta_*\)。
+当\(a\ge L_i\)时，它保有界\(-u\)。
+
+这一提升所用的周期断言如下。
+在非分歧坐标图中，假设\(p^\kappa\)在较早\(l>0\)个位置处提升常数，\(\mathcal E^s\)在当前位置提升常数，向后各位置\(0\le a<l\)处的跳跃至多为\(g\)，并且
+\[
+ N=s+g\sum_{a=0}^{l-1}p^a < A',\qquad
+ 3\le p^l,\qquad A'\le p^l\delta,
+\]
+则常数的\(p^{\kappa+4\delta}\)倍具有一个第\(l\)层提升，其在\(\mathcal E\)处的深度为\(A'\)，该处的内在指数为\(\min(A',-u-N)\)，其他各处则满足标准界。
+在应用中，\(l=j+1\)、\(s=s_0\)、\(g=G\)、\(A'=2B_*\)且\(\delta=X_0\)。
+以\(\pi\)表示商映射，令\(y\)为\(\mathcal E^s c_i\)的一个零层提升在局部化格中除以\(\mathcal E^s\)所得的元素。
+它的指数为\(-u-s\mathbf1_{\{a=0\}}\)。
+采用次数为\(N\)的首一多项式
+\[
+ F(\mathcal E)=\mathcal E^s\prod_{a=0}^{l-1}
+             \big((\mathcal E-p)^{p^a}+p\big)^g
+\]
+于是\(F(\mathcal E)y\)的指数为\(g\mathbf1_{\{a<l\}}-u\)。
+因此它是第\(l\)层格的一个取值域上的点。
+在半径\(A'\)处应用滤过标架的张成估计，再投影到标号\(i\)，便得到
+\[
+ p^{4\delta}F(\mathcal E)y=\sum_b r_b v_b,\qquad
+ r_b\in\mathfrak S,
+\]
+其中每个\(v_b\)均在第\(l\)层，其伽罗瓦差在\(\mathcal E\)处的深度为\(A'\)，在其他各处满足标准界。
+拉回不变检验泛函可知，它们在商中的像也具有这些性质。
+
+为提取系数，将\(r=w(r)+\mathcal E T(r)\)中的\(w(r)\)取为非分歧系数环中的常数项，\(T(r)\)为余下的级数。
+考虑和\(\sum_b r_b v_b-f(\mathcal E)c\)，其在\(\mathcal E\)处的内在指数至少为\(o(u)\le A'\)，其中\(c\)满足与各\(v_b\)相同的界。
+把\(r_b\)和\(f\)换成各自的常数项会保持深度\(A'\)，因为坐标图群固定这些标量。
+在每个满足\(o(u)>0\)的检验处，内在阶仍为正，因为舍去的项均被\(\mathcal E\)整除且\(l>0\)。
+若正阶周期的伽罗瓦差的阶至少为\(A'\)，则该周期本身的阶也至少为\(A'\)。
+事实上，它模第\(A'\)级滤过与某个不动域中的标量同余，而不动域中的每个非零标量的阶均为零。
+减去用常数项写成的表达式，再除以\(\mathcal E\)。
+内在界在该处降低一，在其他各处仍为标准界。
+迭代可知，次数为\(n\)的表达式在\(o(u)>n\)时内在阶至少为\(A'\)，其余情形至少为零，并始终具有深度\(A'\)。
+
+对扩张在次数\(N\)处应用上述结论，取目标多项式为零，并令\(o(u)=\min(A',g-u)\)。
+所得系数向量\(b_N\)的内在阶至少为\(\min(A',-u-N)\)，深度为\(A'\)。
+在商上使用精确的多项式\(p^{4\delta}F(\mathcal E)c_i\)，并取\(o(u)=A'\)。
+因\(N<A'\)且\(F\)为首一多项式，有\(\pi b_N-p^{4\delta}c_i=\mathcal E^{A'}d\)，其中\(d\)为同一标号下局部化后的第\(l\)层商中的点。
+用 Frobenius 传送较早位置处的精确余核乘子\(p^\kappa\)。
+坐标投影能以同一乘子提升任意这样的商中的点，故取\(p^\kappa d\)的一个第\(l\)层提升\(v\)。
+于是\(p^\kappa b_N-\mathcal E^{A'}v\)投影到\(p^{\kappa+4\delta}c_i\)。
+修正项在\(\mathcal E\)处的内在阶和深度均至少为\(A'\)，并保有其他各界。
+
+在两种情形中，所有增量均出现于位置\(a\le4j+1\)，分布在两个整数区间中，区间的中心分别为零及一个带符号的中心，半径至多为\(W_*+s_i\mathbf1_{\{a=0\}}\)。
+在长间隔提升中，\(t\)处的深度已经为\(2B_*\)。
+对两个区间中\(p\)的倍数计数，可知在一个位置处赋值各项的和不超过\((4n+2)\lfloor\log_p(2B_*)\rfloor\)。
+余下的代价为步数乘以\(d_v+3a\)。
+在\(a=0\)处有\(s_i=0\)或\(d_v=0\)。
+当\(1\le a\le4j+1\)时至多有\(4W_*+2\)步。
+因此每个位置的代价至多为\(72X_0\)。
+计入初始指数及长间隔提升的\(4X_0\)，前两个提升各自的代价至多为\(25\kappa\)，第三个提升的代价为\(\kappa\)。
+
+在未平移的小性比较中，第二个输入的指数至少为\(\min(-v,o_i'(a,v))\)，其中\(o_i'\)为其内在界。
+该最小值至少为\(-v-A_a\)。
+第三个指数为\(u+v+1-s_i\mathbf1_{\{a=0\}}\)。
+故对普通提升，三个指数之和至少为\(1+A_{\lfloor a/2\rfloor}-A_a\)。
+
+对截点处的附加比较，取\(i\)处对侧的点与从\(i-L_i\)传来的点的内在界之最小值。
+在第一种情形中，使用来自\(i\)的第三个提升。
+若\(a<L_i\)，则传来的点的内在界为零，\(v\ge-\eta_*\)，且\(A_{\lfloor a/2\rfloor}=A_a=\eta_*\)。
+三个指数之和至少为
+\[
+  1+v+\eta_*+\min(-v-\eta_*,0)=1.
+\]
+若\(a\ge L_i\)，则内在界的最小值至少为\(-v-\max(A_a,A_{a-L_i})\)。
+由\(L_i\le2j+1\)可知，\(A_{\lfloor a/2\rfloor}\)同时大于或等于\(A_a\)和\(A_{a-L_i}\)，故该和仍至少为\(1\)。
+
+在第二种情形中，特定的一侧使用长间隔提升。
+当\(a<L_i\)且\(a\ne t\)时，有\(u\ge-\eta_*\)、\(v\le\eta_*\)和\(s_i\mathbf1_{\{a=0\}}=0\)。
+故未平移时的和至少为\(2\eta_*+u+1\ge\eta_*+1\)。
+附加比较使用从\(i-L_i\)传来的第三个提升。
+当\(a<L_i\)时，其指数为零。
+对\(a\ne t\)，对侧内在界的最小值至少为\(\min(-v-\eta_*,0)\ge-2\eta_*\)，故附加比较中的和至少为\(\eta_*\)。
+在\(a=t\)处，两个和的下界依次为
+\[
+ 2B_*+u+1-s_i\mathbf1_{\{t=0\}}-\eta_*,
+ \qquad
+ 2B_*+\min(-v-\eta_*,0),
+\]
+当\(t=0\)时，截点处的界给出\(\beta_i+s_i+W_*\le2B_*\)。
+当\(t>0\)时有\(s_i=0\)和\(W_*\le G<\beta_{i-t}\le B_*\)，故\(\beta_{i-t}+W_*\le2B_*\)。
+在这两种情形中，\(W_*\ge V_*+4\eta_*\)与规定的窗口均保证两个和皆为正。
+当\(a\ge L_i\)时，前一截点满足\(s_{i-L_i}=0\)，故附加比较中的和至少为\(1+3A_{\lfloor a/2\rfloor}-\max(A_a,A_{a-L_i})\ge1\)。
+在这里，未平移时的和至少为\(1+3A_{\lfloor a/2\rfloor}-A_a\ge1\)。
+
+为将这些提升合在一起，在每个标号处，若该标号为截点，则使用它自身的点，否则将前一截点的点向前传送\(L_i\)步。
+所得和的 Frobenius 像等于在每个标号处向前传送\(L_i\)步所得的和。
+这可以通过对标号重新编号看出，因为当前一标号为截点时有\(L_i=1\)，其他情形有\(L_i=L_{i-1}+1\)。
+在第一侧的第二个提升\(w\)中，依据哪一侧具有特定的符号，选用该标号自身的点或前一截点的点。
+因此，杯积检验中的一个差要么是同一标号下满足刚刚核实的界的差，要么是其满足平移后各界的 Frobenius 平移。
+由 Teichmüller 幂等元可知，不同标号的配对为零。
+于是有限模数下的杯积下降使用上述三个指数之和，即\(51\kappa\)。
+
+\paragraph{在彼此分离的厚标号上的应用。
+}取\(j=J\)、\(n=G=2W_*\)、\(s_i=0\)、\(s_0=\lfloor3B_*/5\rfloor\)、\(X_0=X\)和\(\kappa=12(J+1)X+1\)。
+若某位置之后的\(J\)个标号均为薄标号，则称该位置为截点。
+一个不为截点的厚标号之前必有\(J\)个薄标号，因为若该区间内有较早的厚标号，便会出现三个具有所禁止间隔的厚标号。
+因此，在其之前\(J+1\)步处的位置为截点。
+若在向后距离\(1,\ldots,2J+1\)内没有截点，则向后距离\(J+1\)处的位置在此范围中有一个厚的后继标号，由此将得到这样一个截点。
+在最近的前一截点与\(i\)之间，任何严格位于\(i\)之前的厚位置到它的距离必为\(L_i-J-1\)。
+事实上，向后\(J+1\)步处的第一个截点必为最近的截点，因为若在该厚位置之前还有更近的截点，则它之后的\(J\)个标号中将含有该厚位置。
+因此，这一段上若有符号变化，必发生在这个位置和\(i\)之间。
+较早的那个厚位置与前一截点之间只有薄位置，故符号相异时可应用第二种情形。
+其最后一个大小条件来自
+\[
+  s_0+2W_*\sum_{a=0}^Jp^a
+       <\tfrac35 B_*+4W_*p^J<B_* .
+\]
+此处假设的界为\(11(p^J+1)W_*\le B_*\)。
+其他截点处的不等式由估计中的大小假设推出，且\(51\kappa\le10^4X(J+1)\)。
+
+\paragraph{对两种窗口大小的应用。
+}令\(q_0'=\lfloor B_*/p\rfloor\)，若后继标号为厚标号则取\(s_i=(q_0'-7X)_+\)，否则取零。
+取\(j=1\)、\(n=X\)、\(G=G_*+W_*\)、\(s_0=q_0'+12X\)以及
+\[
+ X_0=(\lfloor\log_p(2B_*)\rfloor+2)X,\qquad
+ \kappa=24X_0+1 .
+\]
+满足\(s_i<\beta_i\)的位置为截点。
+不是截点的位置为薄位置，其后继标号为厚标号，其前一位置为满足\(s_i=0\)的截点。
+因此\(L_i\le2\)。
+若两个位置符号不同且\(L_i=2\)，则取\(t=0\)并使用第二种情形。
+事实上，此时\(q_0'\ge G_*+7X\)，且由\(2G_*<pX\)和\(W_*\le X\)有
+\[
+ \begin{aligned}
+ p q_0' - \bigl(s_0+(G_*+W_*)(1+p)\bigr)
+   &\ge -2G_*+(7p-19)X-(p+1)W_*\\
+   &>0
+ \end{aligned}
+\]
+对后继标号为厚的截点，利用\(q_0'<pX\)和\(p\ge7\)可得\(s_0-s_i\le19X\)和\(B_*+W_*\le(p-3)s_0\)。
+对后继标号为薄的截点，因\(2B_*<p^2X_0\)，使用第一类。
+此外\(G\le(p-1)n\)且\(s_i+W_*\le pn\)。
+因此各大小条件成立，且\(51\kappa\le10^4X(\lfloor\log_p(2B_*)\rfloor+1)\)。
+
+\section{局部损失界}
+
+我们利用刚刚陈述的周期估计证明局部损失估计。
+在行上取\(x_b=1\)，在串块上取\(x_b=t_{\max}\)。
+则有
+\begin{equation}\label{eq:crys-defect-one-place}
+ \operatorname{len}_\ell\bigl(Z_f(T_b^\dagger)/H_v(T_b^\dagger)\bigr)
+ \le D_v n_b\,\frac{L_\ell}{x_b}.
+\end{equation}
+取充分大的\(x\)，使得
+\begin{equation}\label{eq:crys-defect-size}
+ \begin{gathered}
+  99(Q_*^2+(W+1)Q_*+Q_*+W+m)\le h_2,\\
+  99h_2^3\le b_2,\qquad 99b_2(h_2^3+1)\le b_1,\\
+  2\log(4b_1)<m,\qquad
+  99((\eta+W)Q_*+\eta+h_2)\le h_2^3 .
+ \end{gathered}
+\end{equation}
+事实上，在第~\ref{sec:parameter-choice}~节所用的尺度下，有\(k\asymp r\asymp x^5\)、\(h_2=r^8\)、\(m\asymp x^{1/2}\)、\(b_1\sim b\)以及\(b_2\sim xb/x_1\)。
+因此也有\(0\le\delta_j<\eta\)、\(\delta_j+W\le b_2\)和\(e_v\le D_v\le2f\le h_2\)。
+
+\paragraph{驯分歧水平素数。
+}若\(\ell=g_i\)，则\(F_v=\Q_\ell\)，故\(v\)处的符号和中心均固定。
+有限标号给出一个至多含\(r+t_{\max}\)个惯性根的表，其中每个根均被某个满足\(1\le i\le r\)的\(X^{\ell^i-1}-1\)零化。
+这里使用的是经平移的标号带串因子时所指定的根表，其中包括在对侧素位处所取的逆共轭根表。
+表内这样的根位于次数为\(i\)的非分歧扩张中，因为其阶与\(\ell\)互素，且整除\(\ell^i-1\)。
+因此，对表中各根取其首一极小多项式之积，便得到一个次数至多为\(N_0'=(r+t_{\max})r\)的公共整系数零化多项式。
+另一个公共零化多项式为\(X^{E_0}-1\)，同驯分歧情形的估计。
+对选定的直和作限制可得行块与特征标块的这些零化多项式。
+在 Tate 对偶中，某惯性元素的零化多项式由该元素的逆在原块上的作用读出。
+
+取\(V_*=W\)与\(\eta_*=\eta\)即可应用驯分歧估计，因为中心至多为\(B_j\)，\(\ell\ge b^{10}\)，且\(\kappa,\eta,W\)关于\(x\)均为多项式量。
+所得指数\(3\kappa+150(\eta+W+1)\)关于\(x\)同样为多项式量。
+因\(v_\ell(g)\ge1\)，对充分大的\(x\)，有
+\[
+ 2\bigl(3\kappa+150(\eta+W+1)\bigr)
+ \le 10^6\frac{m}{k t_{\max}}\,b_1 v_\ell(g)
+ \le \frac{L_\ell}{x_b}
+\]
+由式~\eqref{eq:crys-defect-power}即得\eqref{eq:crys-defect-one-place}。
+
+\paragraph{晶体素数。
+}设\(\ell\nmid g\)。
+令
+\[
+ \lambda=\lambda_\ell,\qquad X=\left\lfloor
+                          \frac{2\lambda}{Q_*}\right\rfloor,
+ \qquad \mu=\left\lfloor\frac{n_bm}{kx_b}\right\rfloor .
+\]
+由\(\lambda\)中的阶乘项可得\(2b_1<\ell(\lambda+1)\)。
+此外，由\eqref{eq:crys-defect-size}有\(\lfloor\log_\ell(2B_j)\rfloor+1\le m\)。
+
+若\(\ell\le Q_*\)，如前取\(J=\lfloor\log_\ell
+h_2^3\rfloor\)。
+使用\(\eta_*=2b_2\)、\(V_*=W\)和\(W_*=9b_2\)。
+由先前的大小界可得不等式\(W_*\ge V_*+4\eta_*\)与\(G_j+W\le2b_2\)。
+在这一范围中，\(\lambda\ge Q_*\)，故\(X\ge\lambda/Q_*\)。
+因此
+\[
+  2B_j\le4b_1<4Q_*\lambda\le4Q_*^2X\le h_2^2X .
+\]
+由此得到\(2e_vB_j\le\ell^{J+1}X\)，而\(8e_v\le\ell^{J+1}\)由\(8h_2<h_2^3<\ell^{J+1}\)推出。
+此外，\(11(\ell^J+1)9b_2\le b_1\)。
+利用\(e_v\le h_2\)和\(m=o(h_2)\)，和\(J+1+d_v+\lfloor\log_\ell(2B_j)\rfloor\)至多为\(h_2\)。
+由\(h_2^2X>2b_1\ge198b_2h_2^3\)得到余下的界\(4(J+1+d_v+\lfloor\log_\ell(2B_j)\rfloor)9b_2\le X\)。
+厚标号稀疏情形的界给出一个起零化作用的幂，其指数至多为\(10^4 Xm\)。
+
+若\(\ell>Q_*\)且\(\lambda\ge h_2^3\)，则取\(V_*=W\)、\(\eta_*=\eta\)及\(W_*=W+4\eta\)，使用两种窗口大小情形的界。
+坐标图非分歧。
+由\eqref{eq:crys-defect-size}可得\(5W_*\le G_j\)和\(W_*\le X\)。
+因\(\lambda\ge2Q_*\)，有\(X\ge3\lambda/(2Q_*)\)，从而
+\[
+ X\ell^2>\ell(\lambda+1)>2b_1\ge B_j,\qquad
+ X\ell\ge\frac{\ell(\lambda+1)}{2Q_*}>
+             \frac{b_1}{Q_*}>2G_j.
+\]
+所得指数仍至多为\(10^4 Xm\)。
+在这两种情形中，由\eqref{eq:crys-defect-power}得到归一化长度的上界\(2\cdot10^4D_v n_b Xm\)。
+
+最后设\(\ell>Q_*\)且\(\lambda<h_2^3\)。
+在第三个估计中取\(A=2(\lambda+1)\)。
+于是\(A\le2h_2^3\)且\(\ell>2b_1/h_2^3\ge198b_2\)。
+对两个中心中的任一个\(C\in\{B_j,G_j\}\)，有
+\[
+ C+W+\eta\le2b_1
+   <2\ell(\lambda+1)-6(\lambda+1)=(\ell-3)A.
+\]
+其中，中间的不等式用到了\(2\ell(\lambda+1)>4b_1\)和\(6h_2^3<2b_1\)。
+禁止区间的半径\(6(A+\eta+W)\)至多为\(18h_2^3<C\)。
+在零及薄中心附近，各绝对值均小于\(\ell\)。
+在厚中心附近，若存在\(\ell\)的非零倍数，其绝对值便在\((b_1-30h_2^3,b_1+30h_2^3]\)中，由\(\lambda_\ell\)定义中的乘积即得\(\lambda\ge h_2^3\)。
+因此，所需的空隙存在。
+由串块的对偶跳跃集可知，串块上的缺陷为零。
+当\(\lambda<\lfloor h_2/5\rfloor\)时，行上的缺陷也为零，因为这时\(A<h_2/2\)，而且两侧均避开\([-A,0)\)。
+否则，由\eqref{eq:crys-defect-size}中的第一个不等式有\(W+1\le X\)，且\(A+1\le6\lambda\)。
+在非分歧情形有\(D_v=f_v\)，因此第三个估计给出的归一化长度上界为\(11D_v(6\mu\lambda+n_b X)\)。
+
+在全部三种晶体情形中，归一化长度均至多为
+\[
+ 10^5D_v(n_bXm+\mu\lambda)
+ \le 3\cdot10^5D_v\frac{n_bm}{kx_b}\lambda
+ \le D_v n_b\frac{L_\ell}{x_b}.
+\]
+这里第一项用到了\(X\le2\lambda/(kt_{\max})\)及\(x_b\le t_{\max}\)。
+这就证明了\eqref{eq:crys-defect-one-place}。
+
+\section{损失之和}
+
+对\(\ell\)上方各素位的有限条件，通过取各原像的交来施加相应的关系。
+模掉此交所得的商单射到各个商的直和中。
+在每一块及每一素位，对原来的整行格或特征标格应用\eqref{eq:local-loss}。
+行上所用的辅助伽罗瓦扭转在\(\ell\)上方的分解群上平凡，因此参考行与扭转行在这些格上的限制相同。
+这正是比较各块损失时所用的局部等同。
+以\(n\)表示实际行的秩，则各归一化损失之和至多为
+\begin{equation}\label{eq:crys-defect-all-blocks}
+ \sum_{v\mid\ell}D_v\left(n+\frac{t}{t_{\max}}\right)L_\ell
+ =2f\left(n+\frac{t}{t_{\max}}\right)L_\ell
+ \le4rfL_\ell .
+\end{equation}
+这对每一块上的任意模数均成立。
+若选定的行为秩一的比较行，算术比较亦相同，此时该式中取\(n=1\)。
+这便是第~\ref{sec:denominators}~节中所用的项。
+
+对有理素数的求和估计见第~\ref{sec:fit-summation}~节。
+其中\(t=5r=t_{\max}\)，故相同的\(M_g\)与涵盖所有小于\(t_{\max}\)的指数的奇因子，连同相同的\(b_1,\lambda_\ell,L_\ell\)，在此仍然适用。
+对所有有限素数集一致地，当\(x\)充分大时，各\(4fL_\ell\log\ell\)项之和与各\(h_2^{27}(c_\ell+v_\ell(X_{\rm odd}))\log\ell\)项之和都至多为\(\calB/(2mk)\)。
+因此\(\sum_\ell B_\ell\log\ell\le\calB/(mk)\)。

@@ -1,0 +1,120 @@
+\chapter{局部比较}\label{app:local}
+
+\section{主层级上的两个矩}
+
+令 \(A^\flat\) 使用引理 \ref{lem:real-cutoff} 中的截断 Bessel 函数。由推论 \ref{cor:real-absolute-tail}，对每个 \(c,s\)，各核之差的范数积分关于 \(c'\) 的和至多为 \(\nu b^{-k^3 f}/2\)。各项的平方和以其总和的平方为界，从而
+\[
+ \mathcal E(A_T-A_T^\flat,\Omega)
+ \le \tfrac14|\GG|\cdot\#\{c\}\, b^{-2k^3 f}
+ \le b^{-30}E_1 .
+\]
+这里 \(|\GG|\le g^{fr^2}\)、 \(g\le b^{23}\)、 \(d_c\ge\#\{c\}\)、 \(r<2k\) 且 \(2k^3 f-23fr^2\ge30\)。
+
+使用有理判别式 \(D_n\bar D_n-N^2D_\varrho\bar D_\varrho\) 及第 \ref{sec:open-cell-coordinates} 节的链节。在判别式非零处，令 \(w\) 为所保留的各单链节项的平方和除以 \(\nu^2\) 所得之量的上界。取 \(C_0\ge E_1\)；若例外的旗标位置可以出现，还要求 \(C_0\ge\tau^{20}E_1\)。若省去了某些链节，则要求 \(C_0\ge\tau^{12}E_0/X_0^k\)，其中 \(X_0\) 为各标记处固定向量的约束的范数之积。对层 \(j\)，令 \(d_j=j-\min(j,\varrho)\)，并置
+\[
+ V_j=
+ \begin{cases}
+ E_0& j=\varrho+1,\\
+ \tau^{13-32j}E_1&0\le j\le\varrho .
+ \end{cases}
+\]
+非零判别式的项位于层 \(j=\varrho+1\)。对两种振幅，只有满足第 \ref{sec:spanning} 节有限处特征匹配条件的剩余类 \(s\) 才有贡献。在每个链节内也有同样的相消，因为左、右两个独立的幺幂平移都保持该链节。在退化部分，展开类截断函数，得到共同幺幂子群模其格所得商空间上的积分。除非相对特征在其上平凡，否则积分为零。若相对特征平凡，则乘积公式表明有限处特征在共同的有理子群上一致。于是由第 \ref{sec:link-discriminant} 节可得层 \(0\le j\le\varrho\)，其第 \(j\) 个顺序主子式非零，此后每个位置的首系数均为一个共同的范数一元素。
+
+模去两个固定标架的幺幂格，选择实标架坐标有界的代表元。记 \(F_\gamma\) 为层 \(j\) 上此类一项的规范量。其分子是标架不变量的各实绝对值之积与 \(N^f|N_{E/\Q}(D_j)|/N^{2fd_j}\) 两者中的较大者。其分母是两个有限指数之积，分别是前 \(\min(j,\varrho)\) 个共轭行的张成格在相应全迷向行张成格中的指数。命题 \ref{prop:real-large-class}、 \ref{prop:real-thin-class} 给出截断振幅除以 \(\nu\) 后的上界。在大类的估计中，第 \ref{sec:finite-cell-energy} 节的归一化使用 \(\prod_a c_a=v_E^n/S_0^2\)，其中 \(S_0=\prod_{v,a}l_{v,a}\) 且 \(S_1=F_{\rm sc}\)。于是
+\[
+ r_0^2=\frac{c_G^f S_1^2}{B_\infty^2 S_0^2},\qquad
+ C_*=M_0N^{kf}g^{f\varrho(2k+2\varrho+1)}c_* .
+\]
+再取 \(d_I=B_\infty\) 和 \(v_E=m_E^f\)，就得到大类的归一化。两种情形下的上界均为
+\[
+ \alpha_j(\gamma)=\tau^2\left(
+  \frac{V_j}{M_0 g^{2kf\min(j,\varrho)} F_\gamma^{k+1}}
+                        \right)^{1/2},\qquad
+ M_0=|\overline{\mathsf S}|\,\#\{c\}\,N^{-kf}.
+\]
+对同一组 \(c,s,c'\) 取两个代表元。规定两个分量均与中间的负向量正交，记 \(T^\circ\) 为共同链节在正的中间空间中的像。记 \(c_T=k-\dim T^\circ\)，以 \(D_T\) 表示该像与类格之交的判别式。对 \(\gamma\)，以 \(o_\gamma\) 表示标架配对在此交格上的取值所成的指数，以 \(s_\gamma\) 表示把两个迷向标架合在一起所得的饱和指数。置 \(P_\gamma=D_To_\gamma s_\gamma\)。附录 \ref{sec:link-discriminant} 中的格比较给出
+\begin{equation}\label{eq:pair-input}
+  P_\gamma P_{\gamma'} X'^{\,2}
+       \le (2/g)^{2if} F_\gamma F_{\gamma'},\qquad
+  c_T\le i+d_j .
+\end{equation}
+整数 \(i\ge0\) 只有在两个链节相同时才能为零。因子 \(X'\) 在 \(j=\varrho+1,\ i=0\) 时等于 \(X_0\)，其余情形等于一。
+
+两项所对应的可求和权为
+\[
+ w_{\gamma,\gamma'}=
+ \frac{D_T^{-k-1}
+     (g^{2f\min(j,\varrho)}o_\gamma s_{\gamma'})^{-k}}
+      {M_0(2\tau^2)^{c_T}} .
+\]
+根据附录 \ref{sec:link-count}，该权在层 \(j\) 上对所有有序对的总和至多为 \(2\tau^2\)。在类大小的乘积中，对指数为 \(-1/2\) 的因子用 \(F_\gamma F_{\gamma'}\ge D_T^2\)，对指数为 \(-k/2\) 的因子用式 \eqref{eq:pair-input}，得到
+\[
+ \alpha_j(\gamma)\alpha_j(\gamma')
+ \le \frac{\tau^4 V_j(2\tau^2)^{d_j}c_{\rm ind}^{\,i}}{X'^{\,k}}
+             (w_{\gamma,\gamma'}w_{\gamma',\gamma})^{1/2}.
+\]
+其中 \((2\tau^2)^{c_T}(2/g)^{ikf}\le
+(2\tau^2)^{d_j}c_{\rm ind}^{\,i}\)。前面的系数至多为 \(C_0/\tau^3\)：若 \(j=\varrho+1,\ i>0\)，用 \(\tau^{18}c_{\rm ind} E_0\le E_1\) 及 \(c_{\rm ind}\le1\)；若 \(j=\varrho+1,\ i=0\)，两个相同的链节只有在被省去时才计入误差，且这时 \(\tau^{12}E_0/X_0^k\le C_0\)。当 \(1\le j\le\varrho\) 时，前面的系数至多为 \(\tau^{17-32j}E_1\)；对 \(j=0\)，例外位置的假设给出上界 \(C_0/\tau^3\)。去掉保留的平方项后，由算术–几何平均不等式和上述权的总和可得，层 \(j\) 上的误差至多为
+\[
+           2C_0/\tau\le C_0 b^{-30}4^{-(\varrho+1-j)}.
+\]
+这里使用了 \(kf/4\ge31+\varrho+1-j\) 及 \(b\ge1000\)。从振幅零开始，按顺序加入退化的各层。每一步中，较低层之和与下一层各自的能量都不超过上述界，故加入后的能量至多为该界的四倍。对整个退化振幅由此得到界 \(C_0b^{-30}\)。
+
+取 \(\epsilon=b^{-4}\)，对范数平方使用加权三角不等式，先用于截断，再用于退化部分。最高层的误差给出
+\begin{align*}
+ \mathcal E(A_T,\Omega)&\le (1+\epsilon)^2 w+
+ b^{-30}C_0\bigl((1+\epsilon)^2+(2+\epsilon)(1+\epsilon^{-1})\bigr)\\
+ &\le (1+b^{-4})^2w+b^{-12}C_0 ,
+\end{align*}
+因为括号内的量至多为 \(8+4b^4\)。为得到式 \eqref{eq:off-energy}，取 \(w=0\)。
+
+关于式 \eqref{eq:total-energy}，考虑 \(g_0\) 上方标记处组成的一个集合 \(\Sigma\)。对每个 \(w\in\Sigma\)，在标准作用或对偶作用中固定一个非零标架向量。令 \(\Omega_\Sigma\) 由固定所有这些向量的元素组成，并附加如下条件：在 \(g_0\) 上方的某一个选定处，标架的全部顺序主子式都非零。若 \(\Sigma\) 恰由 \(g_0\) 上方的全部选定处组成，则省去该附加条件。置 \(Y_\Sigma=b^{-6k|\Sigma|}E_0\)。在同一组标记向量条件下，由式 \eqref{eq:finite-cell-single-link}，此集合上的单链节二次和以 \((1+b^{-4})Y_\Sigma\) 为界。为用 \(C_0=Y_\Sigma\) 应用粗略估计，注意 \(\tau^{20}E_1\le \tau^{-24}E_0\le Y_\Sigma\)。只有 \(|\Sigma|=f\) 时才省去链节，此时 \(X_0=g_0^f\) 且 \(\tau^{12}g_0^{-kf}\le b^{-7kf}\le
+b^{-6kf}\)。因而粗略估计给出
+\begin{equation}\label{eq:fixingset}
+ \mathcal E(A,\Omega_\Sigma)
+ \le (1-b^{-4})(1+9b^{-4})Y_\Sigma .
+\end{equation}
+事实上，当 \(0\le t=b^{-4}\le10^{-12}\) 时有 \((1+t)^3+t^3\le(1-t)(1+9t)\)。
+
+对缺失处的数目归纳，去掉对顺序主子式的限制。设 \(\Theta\ge0\) 为群 \(\GG\) 上的正型函数，其在任意子集上的质量不超过该处的能量，且支集中的元素固定 \(\Sigma\) 所指定的各向量。当全部 \(f\) 个处都已固定时，由式 \eqref{eq:fixingset}，总质量 \(M\) 满足 \(M\le(1+9b^{-4})Y_\Sigma\)。假设结论已对更大的 \(\Sigma\) 成立，并设 \(M>(1+9b^{-4})Y_\Sigma\)。在一个缺失处 \(w\)，任取一个非零向量，把函数乘以该向量稳定子的示性函数，后者是一个置换表示的矩阵系数。这保持正型性，归纳假设遂表明，无论取标准作用还是对偶作用，所得质量都以 \(b^{-6k}M\) 为界。
+
+设 \(w\) 处的剩余域有 \(q\) 个元素，并设 \(U,V\) 为定义一个首部 \(m'\) 行子式 \(V^{\mathsf t}s_w U\) 的两个矩形矩阵。取 \(x=Ua\)、 \(y=Vb\)，并令 \(\psi\) 为有限域的非平凡加法特征。若 \(a,b\ne0\)，两条固定向量估计给出
+\[
+ \left|\sum_s\Theta(s)\psi(y^{\mathsf t}s_w x)\right|
+      \le q^{r/2}b^{-6k}M .
+\]
+将 \(\Theta\) 写为向量 \(v\) 的矩阵系数。在相应表示与剩余类置换表示的张量积中，对 \(v\otimes\delta_x\) 及 \(v\otimes\widehat\delta_y\) 在 \(\GG\) 上取平均，其中 Fourier 向量按单位长度归一化。这两个平均的内积给出上述和除以 \(|\GG|q^{r/2}\) 的值，至多相差复共轭。它们的范数平方分别是两个稳定子的质量除以 \(|\GG|\)，故由 Cauchy--Schwarz 不等式得到所述上界。若 \(a=0\) 或 \(b=0\)，使用界 \(M\)。
+
+对 \(a\) 求和并对 \(b\) 取平均，利用 \(\psi\) 的正交性，即得到该子式矩阵之核的计数。 \(a=0\) 和 \(b=0\) 两种情形的贡献合计至多为 \(2M\)。奇异子式对这个计数的贡献至少为 \(q\)，故子式奇异的集合的质量至多为
+\[
+ q^{-1}\bigl(2+q^{m'+r/2}b^{-6k}\bigr)M\le3b^{-10}M .
+\]
+这里 \(q\le b^{11}\)、 \(m'\le\varrho+1\) 和 \(11(m'+r/2)\le6k\) 均由先前的秩界推出。因而落在 \(\Omega_\Sigma\) 之外的质量至多为 \(3(\varrho+1)b^{-10}M<b^{-4}M\)，因为其外的每个元素在 \(w\) 处都有一个奇异的顺序主子式。在 \(\Omega_\Sigma\) 之内，质量至多为 \((1-b^{-4})(1+9b^{-4})Y_\Sigma<(1-b^{-4})M\)。这就得到了矛盾，归纳完成。
+
+最后取 \(\Sigma=\varnothing\) 与 \(\Theta(s)=\|P^*\rho(s)P\|_{\rm HS}^2\)。这个函数是正型的，因为它是作用 \(A\mapsto\rho(s)A\rho(s)^*\) 下向量 \(PP^*\) 的 Hilbert--Schmidt 矩阵系数。由式 \eqref{eq:unfold}，它在任意集合上的质量就等于该集合上的能量。所得结论恰为式 \eqref{eq:total-energy}。
+
+\section{层级素数处的共轭平均}
+
+令 \(K\) 为各对标记处的有限处整群， \(K_1=K(g)\) 为其在这些处的约化核， \(M\) 为有限处比较所用的 Haar 测度。幺幂相位 \(\chi_g\) 支撑在 \(\mathsf U K_1\) 上；在此集合上它是指定的幺幂特征，对于 \(K_1\) 的右作用不变。置
+\[
+ \kappa(K)=\int\left|\int_K\chi_g(yxy^{-1})\,dy\right|^2 dx.
+\]
+在式 \eqref{eq:finite-cell-conjugacy} 中取 \(Z=K\) 和 \(t=0\)，得到
+\[
+ \kappa(K)\le M(K)M(K_1)
+          \bigl(M(K)+2^{-\varrho-1}v_{\rm nu}\bigr),
+\]
+其中 \(v_{\rm nu}\) 为各标记处整数环的乘积中非单位元集合的加法体积。对这些环有 \(v_{\rm nu}\le 2f/g_0+2f/g_1\le b^{-9}\)，而归一化的 Haar 测度界给出 \(2^{-\varrho-1}\le M(K)\)，故 \(\kappa(K)\le2M(K_1)M(K)^2\)。不同的剩余类元素 \(t\in\GG_j\) 所对应的陪集 \(k_tK_1\) 两两不交。由于 \(K_1\) 是 \(K\) 中的正规子群，内层的共轭平均在每个陪集上为常数。将外层积分限制到这些陪集，再除以 \(M(K_1)M(K)^2\)，即得投影估计中所用的 \(\sum_t|\phi_t|^2\le2\)。
+
+\section{阿基米德处的迹匹配}\label{sec:infinite-tests}
+
+在 \(G=U(p_+,p_-)\) 上使用第 \ref{sec:hermitian-spaces} 节的 Haar 测度。相对于此测度，Harish-Chandra 参数为 \(\lambda\) 的离散系列表示的形式次数，等于同一参数对应的紧群表示的维数\cite[推论~5.2]{OlbrichDegree}。为了应用半单群的公式，使用覆盖 \(U(1)\times SU(p_+,p_-)\to U(p_+,p_-)\)。矩阵系数的模平方仅依赖于 \(SU\) 因子，且此覆盖保持紧群上的概率测度与对称空间上的密度。紧群表示限制到 \(SU(r)\) 时维数也不变。因此 \(v\) 处的形式次数为
+\[
+ \frac{\prod_{i<j}|\lambda_i-\lambda_j|}
+      {\prod_{i=0}^{r-1}i!}.
+\]
+
+
+使用文献\cite[\S5.2]{ClozelDelorme}中的迹为一的伪系数 \(\phi_\lambda\)。除指定的离散系列外，它在其余基本标准模上的迹均为零。特别地，由特征标按标准模的展开，在具有其他无穷小特征的表示上，其迹也为零。由文献\cite[定理~1.2]{SalamancaRiba}，在同一个正则整无穷小特征处，每个不可约酉表示均形如 \(A_{\mathfrak q}(\nu)\)。由于中心圆群按标量作用，作限制后即可应用关于 \(SU\) 的定理，并用原来的中心特征延拓诱导特征。在基本 Cartan 公式\cite[命题~6.4]{VoganZuckerman}中，对 Levi 子群的 Weyl 群以及紧 Weyl 群的陪集作交替求和，得到分子。每个 Levi 块中的参数是 \(\nu+\rho\) 的若干连续分量，因为 \(\nu\) 在块上为常数，且正根系的次序与抛物子群相容。因而这些参数的直径至多为 \(r-1\)。一个同时含有两种符号的块只能给出这样的离散系列交替和：某对异号参数之差的绝对值至多为 \(r-1\)，即使作紧 Weyl 置换也仍然如此。它不能对指定的离散系列作出贡献，因为该系列所有异号间距均大于 \(r-1\)。若所有块都是紧的，它们的 Weyl 群均包含于紧 Weyl 群，此时公式只给出具有这些参数的离散系列特征标。由此可知，在酉谱上取迹同样只提取指定的特征标。这里用到了伪系数的迹只依赖于椭圆特征标，因为它在正则非椭圆元上的轨道积分为零。
+
+将环面体积归一为一时， \(\phi_\lambda\) 在正则椭圆元上的轨道积分等于离散系列特征标在逆元处的值\cite[\S2.2]{LabesseEndoscopy}。两边都按 \(\lambda\) 的同一次序选取正根。在紧 Cartan 子群上的特征标公式中，符号为 \((-1)^{p_+p_-}\)，分子是关于 \(S_{p_+}\times S_{p_-}\) 的交替和，分母取完整的根分母\cite[定理~16]{HarishChandraDSII}。在稳定共轭类内，对 \(p_-\) 条负特征线的所有分配求和。置换特征值会使分母乘以该置换的符号。因而这些交替和的总和是整个 \(S_r\) 上的交替和，给出逆元处的紧群特征标并带有符号 \((-1)^{p_+p_-}\)。这就是文献\cite[\S\S7.1--7.2]{LabesseEndoscopy}中的 Weyl 和，其归一化与文献\cite[引理~4.6]{LabesseCM}相同。特别地，没有剩余的 Weyl 群因子。因此 \((-1)^{p_+p_-}\phi_\lambda\) 与紧群上迹为一的特征标投影算子匹配。

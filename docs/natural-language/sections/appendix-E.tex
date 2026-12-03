@@ -1,0 +1,363 @@
+\chapter{一阶返回原层级}
+\label{app:first-order-return}
+
+令 \(\mathcal O=\OO_{\overline{\Q}_\ell}\)，在形式上的作用中默认采用所选的嵌入。固定一个截取的有限处标签和辅助主层级。在本附录中，\(t=t_{\rm in}\) 是这个截取的实际串长。令 \(\mathcal H\) 为其整对角 Hecke 代数，它作用在形式的环境空间上。再令 \(\mathcal R\) 为保持整类值格的这些形式的自同态环。\(\mathcal H\) 的作用落在 \(\mathcal R\) 中。记 \(m_\nu=\ell^\nu\)、\(c=M_g\) 及 \(\Delta=\prod_{j\in J}\Delta_j\)，其中 \(\Delta_j=\mathrm{GL}_{n'}(\F_{w_j})\)，而 \(n'\) 是列表示的秩。在写算子的和与积时，将剩余群元素与其算子 \(\rho(g)\) 等同。对每个新添的紧子群作约化可知，原层级的形式恰是 \(\Delta\) 不变形式。辅助层级的类值格与这一子空间的交是原格。事实上，辅助层级把类集进一步细分，同一原代表元的不同提升之间只差支撑在 \(\ell\) 以外的层级平移，因而给出相同的局部 Weyl 检验。
+
+对 \(\Delta\) 的每个子群 \(D\)，都有整算子 \(\Psi_D\) 满足
+\begin{equation}\label{eq:fo-higman}
+           \sum_{g\in D}\rho(g^{-1})\Psi_D\rho(g)=c\,1 .
+\end{equation}
+事实上，在辅助处取主层级，在其他素位取完整的整紧子群，由此构造标量类集。在每条 \(D\) 轨道上选取一个代表元。它的稳定子是某个原类稳定子在辅助剩余群中的像的子群，所以其阶 \(s\) 整除 \(c\)。给所选代表元赋权 \(c/s\)，其余各点赋权零。将此标量乘子拉回标记类集，它与标记层级的作用可交换并保持类值格。在轨道的每一点，式~\eqref{eq:fo-higman} 中恰有 \(s\) 个和项使用非零权，纤维上由平移给出的作用在共轭中抵消。
+
+\section{分裂辅助素位处的局部算子}
+\label{subsec:fo-local-operator}
+
+记 \(Q_j=\#\F_{w_j}\)，在指定的局部群中选取驯惯性生成元和几何 Frobenius 元 \(\tau_j,\phi_j\)。于是 \(Q_j\equiv1\pmod{m_\nu}\)。设 \(U_x\) 为特征系统 \(x\) 的归一化 Galois 表示，即用取单位值的特征 \(a\) 对其所附表示归一化所得。在这些素位有 \(a(\tau_j)=1\)。对 Galois 群中的 \(g\)，令
+\begin{align*}
+ R_j(g)(x)&=\tr\bigl((U_x(\tau_j)-1)U_x(g)\bigr),\\
+ S_j(g)(x)&=\tr\bigl((U_x(\phi_j)-1)e_j(U_x(\phi_j))U_x(g)\bigr).
+\end{align*}
+这里 \(e_j\in\mathcal O[X]\) 满足 \(e_j(1)=1\)。由第~\ref{sec:fit-galois} 节的 Frobenius 逼近及连续性，在 \(g\) 处的特征多项式系数是归一化球形 Hecke 系数的极限。在所用素位，各归一化因子均为单位。对于有限多个对角特征值，保持类值格是闭条件，所以这些极限属于 \(\mathcal H\)。特别地，将 \(R_j(g)\) 和 \(S_j(g)\) 展开为群元素的迹的线性组合，可知两者也属于该代数。
+
+取 \(T\in\mathcal H\)。为进行此局部构造，假设对于每个满足 \(T(x)\ne0\) 的原层级系统 \(x\)，其首一球形 Hecke 多项式 \(P_{j,x}\) 满足
+\begin{equation}\label{eq:fo-root-string}
+ P_{j,x}(\iota^{-1}(a(\phi_j))^{-1}X)
+   = \prod_{i=0}^{t-1}(X-Q_j^i)\,C_{j,x}(X),
+ \qquad C_{j,x}\mid \iota^{-1}(e_j)(X) .
+\end{equation}
+商多项式 \(C_{j,x}\) 中包括换元产生的首项标量。置 \(N_j=\sum_{g\in\Delta_j}\rho(g)\)、\(N_J=\prod_{j\in J}N_j\) 及 \(\kappa=2n'!\)。
+
+供下文使用，考虑满足以下条件的系统：其归一化列矩阵总有特征值一，且其特征多项式的各系数模极大理想均与 \(\pi\) 处的归一化列的相应系数同余。在分裂的球形素位 \(w\nmid\ell\)，引理~\ref{lem:denominator-hecke-string} 给出完整的首一 Hecke 根串，其首项为归一化特征在几何 Frobenius 处的值的倒数。
+
+选取辅助 Frobenius 元，使 \(\pi\) 处的归一化行的特征多项式在一处的值为单位。这是一个开条件。在任一 Galois 元素附近，可通过左乘 \(\delta^{m_\nu}\) 而达到具有此性质的剩余类，其中 \(\delta\) 的分圆特征值为一。事实上，使用在所选行上按标量作用的惯性元素的各幂。该标量的剩余类的阶大于行秩，取 \(m_\nu\) 次幂保持其阶。多项式 \(\det(1-ZU_{\rm row}(g))\) 在这些互异的剩余标量中的根数不超过它的次数。施加的 Frobenius 限制也可一并包含球形局部相容性和避开原有素位的条件。在所选素位，将每个此类系统的归一化首一多项式除以 \(\prod_{i<t}(X-Q_w^i)\)，根串保证这是整除。参数 \(\eta<1\) 的逼近以及行与根串之和的迹恒等式给出归一化多项式与所选提升上的特征多项式的同余。分圆串相同，因为几何 Frobenius 满足 \(\epsilon(\phi_w)^{-1}=Q_w\)。因此，对首一多项式作除法可知，余下的因子与选定的行多项式同余。它在一处的值为单位。把每个剩余因子除以其在一处的值，再取所得各因子的乘积作为 \(e_j\)。这就在所有上述系统上验证了式~\eqref{eq:fo-root-string}，且 \(e_j(1)=1\)。
+
+\paragraph{直线算子的正交性}
+设 \(q\) 为局部剩余域的基数，并置 \(N=n'\)，\(n=N-1\)。设 \(\varphi\) 为 Hecke 特征值为 \(t_i\) 的球形特征向量，其中第 \(i\) 个算子对介于 \(\varpi\OO_w^N\) 与 \(\OO_w^N\) 之间、指数为 \(q^i\) 的格求和。以 \(v_i\) 表示 \(\varphi\) 在其中含有第一个基向量的那些格上的相应平移之和。因此 \(v_0=\varphi\) 且 \(v_N=0\)。在 pro-\(p\) Iwahori 不变向量上，\(U\) 等于 \(\beta=\diag(\varpi,1,\ldots,1)\) 的作用在紧群上的平均乘以 \(q^n\)。事实上，它的双陪集中的各陪集由 \(q^n\) 个上幺幂矩阵代表，它们首行的剩余类条目可自由选取。以 \(U^*\) 表示其伴随，由 \(\beta^{-1}\) 的作用取相同的紧群平均得到。
+
+先乘以 \(\beta\)，再作首行平移，所得格的剩余子空间不包含第一个基向量。一个指数为 \(q^{i+1}\) 的格上方的纤维由在其剩余子空间上为零、在第一个基向量上取值为一的泛函组成，共有 \(q^i\) 个。利用对偶性可得伴随算子的计数，所用约定见下式。
+\begin{equation}\label{eq:fo-line-recurrences}
+\begin{aligned}
+ Uv_i &=q^i(t_{i+1}\varphi-v_{i+1}) &&(0\le i\le n),\\
+ U^*v_i&=q^{-i}t_i U^*\varphi-q^{n-i}v_{i-1} &&(1\le i\le n),\\
+ U^*\varphi&=(q^n/t_N)v_n .
+\end{aligned}
+\end{equation}
+事实上，\(D=\diag(1,\varpi^{-1},\ldots,\varpi^{-1})\) 将一个含有第一个基向量的指数为 \(q^{n-i}\) 的格，映为一个同样含该基向量、指数为 \(q^i\) 的格的对偶格。由标量 \(\varpi^{-1}1\) 的作用，对偶的完整球形和的特征值为 \(t_{N-i}/t_N\)。按 \(D^{-1}\) 作共轭后，转置的首行幺幂元在主对角线下方多出因子 \(\varpi\)，因而在 pro-\(p\) Iwahori 平均中不再起作用。结合 \(D^{-1}=\varpi\beta^{-1}\) 得到第二个恒等式。最后一个恒等式使用 \(v_n=\rho(D^{-1})\varphi\)（它是单个平移）以及 \(t_N\ne0\)。
+
+记 \(a_i=(-1)^iq^{i(i-1)/2}\)，\(P_0=1\)，并令 \(P_{i+1}(X)=XP_i(X)+a_{i+1}t_{i+1}\)。首一 Hecke 多项式为 \(P_N\)。第一条递推式给出 \(P_i(U)\varphi=a_i v_i\) 和 \(P_N(U)\varphi=0\)。由另外两条递推式，\(\varphi\) 生成的循环 \(U\) 空间在 \(U^*\) 的作用下稳定。对 \(P_N\) 的任一根 \(\alpha\ne0\)，置 \(D_\alpha=P_N/(X-\alpha)\)。先用恒等式 \(D_\alpha=\sum_{i=0}^{N-1}\alpha^{N-1-i}P_i\)，再用式~\eqref{eq:fo-line-recurrences}，得到
+\[
+ \alpha U^*D_\alpha(U)\varphi
+   =q^{-N}P_N(q\alpha)U^*\varphi
+             +q^{n-1}D_\alpha(U)\varphi .
+\]
+假设 \(q\alpha\) 也是根，并令 \(z=D_\alpha(U)\varphi\)。若 \(z\ne0\)，则 \(Uz=\alpha z\) 且 \(U^*z=q^{n-1}z/\alpha\)。将这两个恒等式与 \(z\) 作内积，得 \(|\alpha|^2=q^{n-1}\)，从而 \(U^*z=\bar\alpha z\)。将 \(U^*\varphi\) 与 \(z\) 配对，并使用 \(P_N(\alpha)=0\)，可得
+\[
+ \alpha\langle\varphi,z\rangle
+  =\overline{\frac{q^nP_n(\alpha)}{t_N a_n}}\,
+       \langle\varphi,z\rangle
+  =\frac{q^{2n}}{\bar\alpha}\,\langle\varphi,z\rangle ,
+\]
+由于两个标量不同，\(z\) 与 \(\varphi\) 正交。它是 \(U^*\) 的特征向量，故与整个循环 \(U\) 空间正交，而它又属于该空间，矛盾。因此 \(D_\alpha(U)\varphi=0\)。对于长度为 \(t\) 的根串，对每个非末根都作此消去。所得多项式的最大公因式，是从 Hecke 多项式中将每一个非末根各去掉一次后的多项式。它零化循环空间。由于该空间的正交补在 \(U\) 作用下稳定，于是，只要 \(P_N(d^{-1}X)=\prod_{i<t}(X-q^i)C(X)\) 且 \(y\) 为 pro-\(p\) Iwahori 不变向量，\(\varphi\) 就与 \(((dU-q^{t-1})C(dU))y\) 正交。在 \(t=1\) 时使用 \(P_N(U)\varphi=0\)。
+
+\begin{lemma}\label{lem:fo-aux-local}
+对每个 \(j\)，在 \(w_j\) 处的局部群代数中存在一个保格算子 \(F_j\)。它与 \(\mathcal H\) 以及在其他辅助素位构造的算子均可交换。对每个 \(u\in\Delta_j\)，都存在 \(Z_{j,u}\in\mathcal R\)，使得
+\begin{equation}\label{eq:fo-local-tie}
+\begin{aligned}
+ cF_j(\rho(u)-1)&\equiv N_j Z_{j,u}\pmod{m_\nu},&
+                 T N_J Z_{j,u}&=0,\\
+ \kappa F_j R_j(g)&\equiv\kappa N_j S_j(g)\pmod{m_\nu},&
+                 N_jR_j(g)&=0 .
+\end{aligned}
+\end{equation}
+同余是在整自同态环中的同余。两个等式在特征零的形式空间上成立。
+\end{lemma}
+
+\begin{proof}
+固定 \(j\)，分别将 \(\Delta_j\) 简记为 \(D\)，\(N_j\) 简记为 \(N\)。取 \(H\le D\) 为第一条坐标直线的稳定子。在 \(H\) 上，对第一个对角元取离散对数，底取其 Artin 像为 \(\tau_j\) 的剩余域乘法群生成元，便得到特征 \(b_H\colon H\to\Z/m_\nu\)。\(b_H\) 及其转移 \(b_D\colon D\to\Z/m_\nu\) 在上单位三角群上均为零。对于转移，这是因为它经过行列式分解。事实上，特殊线性群由错切变换生成，而这些变换的阶与 \(\ell\) 互素。以 \(\gamma\) 表示第一个对角元为上述生成元、其余对角元均为一的对角矩阵。矩阵 \(\gamma^{n'}\) 与用该生成元组成的标量矩阵有相同的行列式。在这一标量矩阵上，转移的值为 \([D:H]\) 个 \(1\) 之和。该指数是 \(1+Q_j+\cdots+Q_j^{n'-1}\equiv n'\pmod{m_\nu}\)。因此
+\begin{equation}\label{eq:fo-transfer-scale}
+              n'!\,b_D(\gamma)=n'!\quad\text{in }\Z/m_\nu .
+\end{equation}
+
+对 \(\Z/m_\nu\) 上的整值函数 \(f\)，记
+\[
+                W_H(f)=\sum_{h\in H}f(b_H(h))\rho(h),
+\]
+并用 \(b_D\) 定义 \(W_D(f)\)。令 \(U\) 为未归一化的 pro-\(p\) Iwahori 算子，对应于首个对角元为 \(\varpi_j\)、其余对角元为一的对角矩阵。该算子对双陪集中的右陪集求和。这里 \(p\) 是 \(w_j\) 的剩余特征。置
+\[
+   E_j(X)=(X-Q_j^{t-1})e_j(X),\qquad
+   B(f)=\iota^{-1}(E_j)(\iota^{-1}(a(\phi_j))U) W_H(f).
+\]
+\(W_H(f)\) 的像在 pro-\(p\) Iwahori 下不变，因为其剩余子群上有 \(b_H=0\)。关于 \(U\) 的上述多项式在此像上作用，是局部平移的整线性组合。结果仍是 pro-\(p\) Iwahori 不变的，因而属于主层级空间。另外，\(U\) 保持如下子空间：直线的抛物型整子群在该子空间上通过首个对角元的一个特征作用。要看出这一点，可先用一个 pro-\(p\) Iwahori 元将第一行除对角元外的其他条目消去，再按 \(\diag(\varpi_j,1,\ldots,1)^{-1}\) 作共轭。在这样处理过的矩阵上，此共轭保持抛物型整子群及首对角元的特征。在 pro-\(p\) Iwahori 上取紧群平均即得所述等变性。特别地，对 \(h\in H\) 有 \(\rho(h)B(1)=B(1)\)，重新编排求和指标又得 \(B(f)\rho(h)=B(f(\cdot-b_H(h)))\)。
+
+对满足 \(T\ne0\) 的原层级系统，由根串式~\eqref{eq:fo-root-string} 和刚才的直线算子计算，可得与将缩放后的算子代入 \(E_j\) 所得算子的像的正交性。事实上，余下的因子 \(C_{j,x}\) 整除 \(e_j\)，且关于 \(U\) 的一切多项式均保持 pro-\(p\) Iwahori 不变向量。由于 \(N_J\) 自伴且其像属于原层级，这就给出 \(T N_J B(1)=0\)。
+
+为 \(D/H\) 选取左陪集代表元 \(x_i\)，写 \(u x_i=x_{ui}h_{u,i}\)，其中 \(h_{u,i}\in H\)。令 \(C_+=\sum_i\rho(x_i)\)、\(C_-=\sum_i\rho(x_i^{-1})\)，并选一个将恒等映射提升到整数的函数 \(v\colon \Z/m_\nu\to\Z\)。定义
+\begin{equation}\label{eq:fo-explicit-F}
+                      F_j=C_+ B(-v) C_- .
+\end{equation}
+对 \(u\in D\)，在定义 \(C_-\) 的求和中右乘 \(\rho(u)\)，会将指标 \(i\) 处的 \(B(-v)\) 替换为 \(B(-v(\cdot-b_H(h_{u,i})))\)。这两个权之差同余于常数 \(v(b_H(h_{u,i}))\)。由 \(H\) 的式~\eqref{eq:fo-higman} 以及 \(B(1)\) 在 \(H\) 下的左不变性，有 \(N\Psi_H B(1)=cC_+B(1)\)。因此可取
+\[
+          Z_{j,u}=\Psi_H B(1)\sum_i v(b_H(h_{u,i}))\rho(x_i^{-1}).
+\]
+在关于 \(N\Psi_H B(1)\) 的恒等式左侧乘以 \(T N_J\)。等式右端消失，从而得到 \(|D|T N_J\Psi_H B(1)=0\)。在特征零下消去 \(|D|\) 即得精确的零化等式。
+
+对迹恒等式，使用
+\begin{align*}
+ R'_j(g)(x)&=\tr\bigl((U_x(\tau_j)-1)E_j(U_x(\phi_j))U_x(g)\bigr),\\
+ S'_j(g)(x)&=\tr\bigl(E_j(U_x(\phi_j))U_x(g)\bigr).
+\end{align*}
+下面说明对两种特征的求值。考虑特征为 \(\chi\circ b_H\) 且满足 \(\chi(n'!)\ne1\) 的直线抛物型整子群型。取扭曲之前所附的表示，以 \(M\) 表示其驯惯性矩阵减去 \(1\)，\(P_\phi\) 表示其 Frobenius 矩阵，并令 \(\zeta=\iota(\chi(1))\)。对该型的每个非零向量，抛物型整子群相容性给出在此向量上非零的指数泛函 \(\Lambda\)。其在 \(\varpi_j\) 处的第一个值 \(\theta_0\) 由 \(\Lambda(Uz)=\theta_0\Lambda(z)\) 刻画。多项式 \((X-1)(X-\zeta)\) 零化驯惯性矩阵，而该矩阵与 \(P_\phi\) 交换。\(\phi_j\tau_j^d\) 的零化多项式的根是 \(\iota(\theta_0)\zeta^d\) 及 \(i>0\) 时的各个 \(\iota(\theta_i)\)。因此，若 \(Q(X)=\prod_{i>0}(X-\iota(\theta_i))\)，则
+\[
+       \bigl(P_\phi-\iota(\theta_0)\bigr)
+                            Q(\zeta^d P_\phi)M=0 .
+\]
+取 \(d=0,\ldots,n'-1\)。由 \(\chi(n'!)\ne1\)，\(\zeta\) 的相应各幂互异。借助 Vandermonde 矩阵比较各系数，再用 \(Q(0)\ne0\)，可得 \(P_\phi M=\iota(\theta_0)M\)。为得到一次算子恒等式，将标量转移到形式空间，然后将上述论证应用于 \(R_j(g)\,a(\phi_j)Uz\) 与 \(\tr(U_x(\phi_j)M U_x(g))z\) 的差。若该差非零，为它选取的泛函在其上非零，但关于 \(P_\phi M\) 的关系连同 \(\Lambda(Uz)=\theta_0\Lambda(z)\) 却给出零。由于 \(U\) 保持该型，迭代即证明多项式恒等式。在整个剩余群的行列式型 \(\chi\circ b_D\) 上，各对角元给出相同的抛物型整子群特征。因此驯惯性矩阵按标量 \(\iota(\chi(b_D(\gamma)))\) 作用。
+
+令 \(k_0=n'!\)。在权上用按 \(k_0\) 的平移减去恒等作用，只留下满足 \(\chi(k_0)\ne1\) 的直线特征。先作第一种求值，再作行列式型的求值，得到
+\[
+\begin{split}
+ B(f(\cdot-k_0)-f)R_j(g)&=W_H(f(\cdot-k_0)-f)R'_j(g),\\
+ W_D(f)R'_j(g)&=(\rho(\gamma)-1)W_D(f)S'_j(g).
+\end{split}
+\]
+在第二个等式中，若取多项式 \(1\) 和常数权，右端为零，由此得 \(NR_j(g)=0\)。在 \(C_+W_H(v)C_-\) 中，\(u\) 的系数是 \(\sum_i v(b_H(h_{u,i}))\)。由转移的陪集公式，它模 \(m_\nu\) 同余于 \(v(b_D(u))\)。取 \(f(x)=-v(x)(v(x)+k_0)\)，其平移差模 \(m_\nu\) 等于 \(2k_0 v(x)\)，因此 \(\kappa F_jR_j(g)\) 同余于 \(-\kappa(\rho(\gamma)-1)W_D(v)S'_j(g)\)。将 \(W_D(v)\) 按 \(\gamma\) 平移，使每一个权都改变 \(-b_D(\gamma)\)。因此式~\eqref{eq:fo-transfer-scale} 给出 \(\kappa N S'_j(g)\)。最后，模 \(m_\nu\) 有 \(E_j(X)\equiv(X-1)e_j(X)\)，遂得所需同余。所有局部因子都支撑在指定的分裂素位对上。不同素位的支集不交，因而相应算子交换。
+\end{proof}
+
+\section{有序辅助素位的使用}
+\label{subsec:fo-ordered-places}
+
+先明确有序选取素位所需的互反律。对 \(m_\nu=\ell^\nu\)，在 \(E\) 的 Galois 群中置 \(K_\nu=\ker(\epsilon\bmod m_\nu)\)。固定一个正类型 \(e<t\)、此前在 \(K_\nu\) 中选取的一列剩余次数为一的 Frobenius 元（其下的实数域素位两两不同），并在 \(K_\nu\) 中指定不超过同样数目的点。本原互反律断言存在局部常值函数 \(z\colon G_E\to\Z/m_\nu\) 和实数域素位的有限集 \(D_z\)。在 \(K_\nu\) 上，此函数为加性的，关于复共轭为奇，并在 \(g\) 的共轭作用下按 \(\epsilon(g)^{e+1}\) 变换。它在各指定点为零，且在 \(K_\nu\) 的某一点取单位值。
+现任取 \(K_\nu\) 中一列新的剩余次数为一的 Frobenius 元，要求在 \(D_z\) 以外，且下方的实数域素位各异。考虑扭曲为 \(-e\) 的偶上闭链，允许它在该列素位、它们的共轭及 \(\ell\) 处分歧。要求它在此前的 Frobenius 元上为零，且在 \(\ell\) 上方各分解群的分圆核上为零。若 \(z\) 在新列中除某个 Frobenius 元外均为零，则其在该元处的值的两倍零化上闭链在该素位的驯惯性值。此断言对循环系数成立，再由加法对偶性推广到任意有限系数扩张。
+
+为在实子域 \(K=E^+\) 上应用分裂素位的对偶性，将分圆特征从 \(G_E\) 延拓至 \(G_K\)，使延拓特征在复共轭处取值一。该延拓为乘积 \(\epsilon\eta_{E/K}\)，其中 \(\eta_{E/K}\) 是二次特征。使用模 \(M=(\Z/m_\nu)((\epsilon\eta_{E/K})^{-e})\)，在各无穷处其作用平凡。令 \(S_K\) 包含 \(\ell\) 上方的素位及此前的实数域素位，并以 \(s_\ell\) 和 \(s_0\) 分别表示 \(S_K\) 的这两部分的素位数。在此前的素位施加零局部条件。在 \(\ell\) 上方，要求上闭链在各分解群中延拓分圆特征的核上为零。两种条件都包含局部上边界。对于第二种条件，在延拓特征的前循环像的一个生成元上求值，可知允许的 \(\ell\) 挠局部上闭链的个数至多为 \(\ell\)。
+
+令 \(F=E(\mu_{m_\nu})\)，\(G=\operatorname{Gal}(F/K)\)。将 \(S_K\) 扩大为有限集 \(S^+\)，使其包含在 \(F\) 中分歧的素位，并使各中间域中位于 \(S^+\) 上方的素理想足以生成该中间域的类群。这是可能的，因为中间域只有有限多个，且每个类群都有限。本段中，Selmer 群在原 \(S_K\) 处的条件仍然有效。添入 \(F\) 的各 \(S^+\) 单位的 \(m_\nu\) 次根。由单位定理，得到 \(K\) 的有限 Galois 扩张。对其在 \(F\) 上的 Galois 群的每个元素，选取一个算术 Frobenius 作用为该元素的分裂检验素位，并选一个驯惯性生成元。由 Chebotarev 定理，这些素位可取成两两不同且位于 \(S^+\) 以外。将其数目记为 \(d\)，以 \(i(u)\) 表示在这些根上的作用与 \(u\in G_F\) 相同的那个检验指标。第 \(i\) 个检验素位的算术 Frobenius 给出 \(F\) 的 \(S^+\) 单位上的幂剩余同态 \(b_i\)。
+
+设 \(Y\) 是 \(M\) 的上闭链群，要求满足 \(S_K\) 处的局部条件，在实共轭元上取零，并允许在检验素位处分歧。限制到分裂域后，应用固定分歧集和有界指数的特征的类域论，可知该群有限。对 \(F\) 上的上闭链，假设它在 \(S^+\) 上方的分解群上平凡，在各检验素位以外不分歧，则类域互反律给出其驯惯性值的如下刻画。取检验生成元的各共轭 \(\sigma^{-1}\tau_i\sigma\)，其中 \(\sigma\in G\)，相应的符号也用同一元素共轭。一组值 \(f_{i,\sigma}\in\Z/m_\nu\) 能由 \(F\) 上的同态给出，当且仅当
+\begin{equation}\label{eq:fo-sunit-annihilator}
+            \sum_{i,\sigma} f_{i,\sigma}\, b_i(\sigma u)=0
+                \qquad (u\in\OO_{F,S^+}^{\times}).
+\end{equation}
+事实上，在伊代尔上，对 \(S^+\) 上方的整个局部乘法群取平凡特征，在检验素位的单位群上取上述幂剩余特征，在其余单位群上取平凡特征。因为 \(S^+\) 类群平凡，这些子群与主伊代尔一起生成整个伊代尔群。这些局部子群的乘积与主伊代尔的交恰好是 \(S^+\) 单位。因此，当且仅当式~\eqref{eq:fo-sunit-annihilator} 成立时，所取局部特征可延拓至伊代尔类群。Artin 互反律实现该延拓特征。按幂剩余符号确定驯惯性生成元的方向，就得到式中的符号。增添其他分裂检验素位后，这一论证仍然适用。
+
+给定式~\eqref{eq:fo-sunit-annihilator}，用任意 \(a'\in M\) 乘以相应的 \(F\) 上的同态，再余限制到 \(K\)。所得上闭链在第 \(i\) 个检验素位处的驯惯性值为 \(\sum_{\sigma}\sigma(f_{i,\sigma}a')\)。由局部余限制公式，在 \(S^+\) 上方每一处的限制都是上边界，故所得上闭链满足 \(S_K\) 处的条件。在实共轭元上也为零，因为该处的限制是上边界，而系数作用平凡。由此构造了比较检验指标所需的平衡上闭链。如果在单位的各个根上，一个 Frobenius 作用是另外两个作用的乘积，就在式~\eqref{eq:fo-sunit-annihilator} 中使用相应的幂剩余等式。平衡向量在三个指标处的条目是 \(a',-a',-a'\)。对于经过共轭的作用，单位的各根上的恒等式 \(b_{gug^{-1}}(y)=\epsilon(g)b_u(g^{-1}y)\) 将第三个条目改为 \(-\epsilon(g)g^{-1}a'\)。因此，\(Y\) 上驯惯性求值的任何零化向量 \(n=(n_i)\) 都在 \(G_F\) 上给出取值于 \(M^*(1)\) 的加性等变映射 \(u\mapsto n_{i(u)}\)。
+对于例外集以外的一个新分裂素位，将其符号与原来在 \(i(u)\) 处的相同符号比较。在扩大的集合上，平衡上闭链在新素位具有指定的驯惯性值，而在旧素位取其相反数。从给定的 Selmer 上闭链中减去所有新素位上的这些平衡上闭链，结果在新素位均不分歧，因为这些素位的驯惯性值已消失。在原检验集上应用 \(n\)，便得到所断言的 Frobenius 与驯惯性值的配对之和关系。
+
+为了计数，置 \(W=M[\ell]\)，令 \(G_{F'}\) 为同时固定 \(W\) 和 \(\mu_\ell\) 的子群。它包含 \(G_F\)，且 \([F':K]\) 与 \(\ell\) 互素，因为这两个作用的值都在 \(\F_\ell^\times\) 中。至多再加入两个素位，使它们的 Frobenius 元代表 \(\operatorname{Gal}(F/F')\) 的生成元。该商群至多需要两个生成元，因为它可嵌入由模 \(m_\nu\) 的修正分圆特征的像与二次符号群组成的直积中。修正分圆特征的像是循环群。在 \(\ell=2\) 时，这用到了 \(E=K(\mathrm i)\)：二次符号就是分圆特征模 \(4\) 的符号，故两者的乘积落在 \(1+4\Z_2\) 中。对于 \(F'\) 的一个 \(S^+\) 单位的 \(\ell\) 次根，原有检验 Frobenius 元能检测 \(G_F\) 的作用，因为 \(m_\nu\) 被 \(\ell\) 整除。新的 Frobenius 元进而检测 \(G_{F'}\) 的其余作用。因此，\(F'\) 的 \(S^+\) 单位模 \(\ell\) 后的联合幂剩余映射是单射。利用各素位所有共轭上的符号，它的目标包含在至多 \(d+2\) 个正则 \(\F_\ell[\operatorname{Gal}(F'/K)]\) 模的直和中。
+
+记 \(G'=\operatorname{Gal}(F'/K)\)，并以 \(U_{S^+}\) 表示相应的单位模。在 \(S^+\) 及无穷处选定局部上边界平凡化以后，一个上闭链给出 \(W^{d+2}\) 中的驯惯性向量。由式~\eqref{eq:fo-sunit-annihilator} 的必要性，它与单位符号的联合配对为零。这些配对以及在 \(\Z\) 这一份直和项上的值给出的映射
+\[
+ W^{d+2}\oplus W^{G'}\longrightarrow
+ \operatorname{Hom}_{G'}(U_{S^+}\oplus\Z,W)
+\]
+是满射。事实上，对单位模上的任意等变泛函，先作线性延拓，再在阶与 \(\ell\) 互素的群 \(G'\) 上取平均，即可等变地延拓到正则模上。因此，可能的驯惯性向量的个数至多是该映射核的大小。若驯惯性向量为零，则上闭链在 \(F'\) 上的限制为零：限制所得的特征处处不分歧，且在 \(S^+\) 上方各处为零，而这些素位生成类群。于是它下降到 \(G'\) 并为上边界。这些上边界共有 \(\#W/\#W^{G'}\) 个。对其中每一个，局部平凡化的选择由 \(\operatorname{Hom}_{G'}(\Z[\mathcal P],W)\) 计数，其中 \(\mathcal P\) 为 \(F'\) 中位于 \(S^+\) 及无穷处上方的素位的集合。等变 Dirichlet 单位定理表明 \(U_{S^+}\oplus\Z\) 和 \(\Z[\mathcal P]\) 有相同的有理特征标。利用分母为 \(|G'|\) 的特征幂等元，在 \(\ell\) 处约化后，它们的自由部分中 \(W\) 的特征重数相同。单位模的挠部分只会增加同态的个数。将上述三个界相乘，得到配备平凡化的上闭链至多有 \(\#W^{d+3}\) 个。
+
+为进行局部计数，给 \(Y[\ell]\) 的上闭链在所有 \(S^+\) 中的素位及无穷处各配上 \(W\) 中的任意常数。将此数据映为以下各值：在 \(S_K\) 的各素位取局部限制减去指定的上边界，在 \(S^+\setminus S_K\) 中各处则取调整后的 Frobenius 值。核正由刚才计数的带平凡化的上闭链组成。这是因为在 \(S_K\) 以外，所取 \(S^+\) 中的各处均不分歧，只需一个 Frobenius 值就能决定相应的调整后的限制。在实处，上闭链按定义为零。由局部界，像中至多有 \(\ell^{s_\ell+|S^+\setminus S_K|}\) 个元素。在此次计数中允许那两个新增素位发生分歧，所得上界仍控制原有的 \(\ell\) 挠部分。约去 \(S^+\setminus S_K\) 中各处可任意选择的常数的个数，得到
+\begin{equation}\label{eq:fo-split-count}
+    \#Y[\ell]\;\ell^{s_0+s_\ell+[K:\Q]}
+       \le \ell^{d+3+s_\ell}.
+\end{equation}
+
+由于 \([K:\Q]\ge4\)，式~\eqref{eq:fo-split-count} 给出 \(\#Y[\ell]\ell^{s_0+1}\le\ell^d\)。要求同时零化驯惯性求值以及至多 \(s_0\) 个指定点规定的坐标，所得零化子中仍有一个本原向量。否则，该共同零化子包含在 \(\ell(\Z/m_\nu)^d\) 中，因而到 \(Y^\vee\times(\Z/m_\nu)^{s_0}\) 的相应映射的像模 \(\ell\) 的商的大小为 \(\ell^d\)。但它的 \(\ell\) 挠子群的大小至多为 \(\#Y[\ell]\ell^{s_0}<\ell^d\)，矛盾。该向量的一个单位坐标可在某个检验 Frobenius 元上实现。把对偶同态限制到 \(G_E\)，并取逆以改用几何 Frobenius 元。对偶特征 \(\epsilon(\epsilon\eta_{E/K})^e\) 的限制为 \(\epsilon^{e+1}\)，且关于复共轭为奇。
+
+在复共轭元处赋值为零即可将 \(G_E\) 上的偶上闭链延拓到 \(G_K\)。由偶性及延拓分圆特征的选取，可知上闭链恒等式成立。将延拓乘以二，它就在实共轭元和 \(\ell\) 上方的分圆核上消失。事实上，此类核中不在 \(G_E\) 内的元素的平方属于 \(E\) 上相应的核，而在其平方处的值为其本身取值的两倍。在先前选取的素位，由不分歧性和对 Frobenius 元的条件，延拓本来就已为零。在分裂素位，对 \(E\) 上所选生成元的驯惯性值是对 \(K\) 上所用生成元的值的倍数。对倍增的延拓应用驯互反律。当只有一个 Frobenius 项留下时，它的系数乘以原驯惯性值的两倍为零，正是本原互反律断言的结论。
+
+为有序选取辅助素位，先取分圆分离元 \(\gamma\)，使对每个 \(0<d<t\) 都有 \(\epsilon(\gamma)^d-1\) 整除 \(\ell^h\)，其中 \(h\le v_\ell(c)\)。当 \(\ell>h_2^2\) 时，在 \(G_E\) 上选取一个本原剩余分圆值，这可行是因为 \(E\) 的分圆导子小于 \(h_2\)。此时 \(h=0\)。在其余情形，取两个原标记分裂素位中任一不在 \(\ell\) 上方的素位的 Frobenius 元。每个有关的阶差都整除 \(c\)。令 \(a_0=\gamma^{-1}\)，\(C=\ell^{h_2h}\)。固定一个类型，它与其余各类型的分圆差的乘积再乘以 \((\ell^h)^3\) 后整除 \(C\)。其中已经包含互反律和偶上边界计算中的两个因子 \(2\)。当 \(\ell=2\) 时，原标记素位模四均为一，可以使所取的 \(h\) 至少为 \(2\)。
+
+将指标集 \(J\) 取为一个正类型和检测集 \(S_0\) 中的一个点所成的有序对，按字典序排列。为选取检测集 \(S_0\)，先处理 \(\ell\) 挠部分。在 \(\Q(\zeta_{N_c\ell^2})\) 上，它的各 Tate 扭曲的作用均平凡。在此域上，取指数为 \(\ell\) 且在 \(\ell\) 以外不分歧的极大阿贝尔商的一组生成元的提升，再取相对于 \(E\) 的陪集代表元。它们检测所有所需类型的 \(\ell\) 挠上闭链。对具有 \(\ell\) 幂系数的非零上闭链，乘以适当整数可将其阶降到 \(\ell\)，因此亦可检测。由第~\ref{sec:fit-odd-cocycles} 节的类数和局部单位估计及 \(N_c<h_2\)，当 \(\ell\le h_2^2\) 时，所得列表长度至多为 \(h_2^{20}\)。因此有 \((|J|+|S_0|)v(C)\le h_2^{22}h\)。若 \(h=0\)，则这一损失为零。该列表在选取 \(\nu\) 之前就固定。
+
+在步骤 \(j=(e,s)\) 中，取 \(K_\nu\) 上各互反函数的可能取值的整数提升所成的子群，将它投影至此前类型 \(e\) 的互反函数对应的各坐标。此投影是一个自由阿贝尔群的子群，其中环境自由群的秩等于这些函数的数目。在 \(K_\nu\) 中选择实现该子群一组整基的值的点。对类型 \(e\) 的此前各 Frobenius 元应用本原互反律，选取在这些点上消失的新函数。从新函数取单位值的一点中减去上述整基提升的一个线性组合，此处使用 \(K_\nu\) 上的加性。所有此前类型 \(e\) 的函数现在都在所得点为零。将模 \(m_\nu\) 的标量提升到整数，在 \(K_\nu\) 的阿贝尔化上施加算子
+\[
+        \prod_{b\ne e}\bigl(\operatorname{Ad}(\gamma)
+                              -\epsilon(\gamma)^{b+1}\bigr).
+\]
+它零化此前的其他类型的函数，并使新函数的值在相差一个单位的意义下乘以规定的分圆差的乘积。为结果选取代表元 \(u\in K_\nu\)。令 \(g_s=(a_0s)^{-1}(sa_0)\)。在 \(\delta^{m_\nu}g_s g_s^c u(u^c)^{-1}\) 附近选择下一个几何 Frobenius 元，仍可像上面那样借助 \(\delta\) 满足规定的限制。这个 Frobenius 元可避开先前的例外集及实素位。所有此前的互反函数均在其上为零，而新函数在其上的值是在 \(u\) 处的值的两倍。因此，新函数值的两倍在 \(\Z/m_\nu\) 中整除 \(C\)。在同一点，任意类型为 \(e\) 的非分歧偶上闭链的取值是它在 \(g_s\) 处的值的两倍。这有限个循环系数条件可纳入 Frobenius 邻域的选取，再由加法对偶性推广至任意有限系数扩张。
+
+此前的各驯惯性值消失后，即可从允许分歧的集合中删去那些较早的素位。将步骤 \(j\) 所选的互反函数用于剩余的列表。由构造，较晚的 Frobenius 元都使该函数为零，这就证明所需的三角形驯惯性零化关系。如果偶上闭链 \(z\) 在这些素位都不分歧，并在其所属类型的 Frobenius 元上消失，那么对每个检测点 \(s\) 都有 \(2z(g_s)=0\)。令 \(d(g)=\xi_e(g)-1\)，则映射 \(g\mapsto d(a_0)\,2z(g)-d(g)\,2z(a_0)\) 是在 \(\ell\) 以外不分歧的上闭链。考察上闭链在 \(g_s\) 处的值，可知此映射在检测集上为零，因而处处为零。这就是计算系数时所用的偶上边界关系。
+
+\section{一阶系数}
+\label{subsec:fo-first-order-coefficient}
+
+使用一个有限系数环 \(O\subset\mathcal O\)，使上述有限多个表示的系数和稳定格都可在其上定义。为说明这样的环足够，先注意到，由 Krasner 引理，用一个在 \(\Q\) 上代数的元素逼近本原元可知，\(\overline{\Q}_\ell\) 的有限子扩张只有可数多个。在这些域上取矩阵群，所得均为闭集。对紧像应用 Baire 定理，其某个开子群便落在其中一个域上的矩阵群中。再添入有限多个陪集代表元的条目，即得整个像的一个定义域。一组 \(O\) 基的所有平移所张成的格，介于原格和原格的某个有界倍数之间，且在群作用下不变。必要时再扩大 \(O\)，以包含有限多个分离系数和多项式。取 \(v(\ell)=1\)，长度按第~\ref{sec:fit-galois} 节归一化。令 \(\Lambda=O[X_j:j\in J]\)，\(\mathcal A=\Lambda[\operatorname{Gal}(\overline E/E)]\)，群元素记为 \([g]\)。记 \(\chi_x\) 为从整列表示得到的 \(\mathcal A\) 的表示。在截取上，选择它的格为扭曲行的格与各特征格 \(\xi_e=\epsilon^{-e}\)（\(0\le e<t\)）的直和。提升的特征标等式及迹配对的非退化性保证可作此选择。以 \(\psi_x\) 和 \(\eta_e\) 分别表示在行及特征 \(\xi_e\) 上求值。令 \(x=\pi\) 为选定的提升。
+
+使用类型为 \(e\) 的有序辅助素位，并使同一类型的素位连续排列。令 \(J_e=\{j:\text{the type of }j
+\text{ is }e\}\)，\(X_I=\prod_{j\in I}X_j\)。没有类型为零的素位。在每一对共轭素位上分别用 \(\tau_j,\tau_j'=(\tau_j^c)^{-1}\) 和 \(\phi_j,\phi_j'=(\phi_j^c)^{-1}\)，每对只用一个变量。两个素位的迹生成元属于同一个迹理想。事实上，由共轭自对偶性，逆共轭处的迹可以用原素位的迹表示，只须将群检验元 \(g\) 替换为 \((g^c)^{-1}\) 并乘以相应的分圆标量。在驯惯性生成元上，这个标量贡献的因子为一。在 Frobenius 的每一幂上，它模 \(m_\nu\) 为一。展开 \((X-1)e_j(X)\) 时，差中只出现迹的 \(m_\nu\) 倍数。两个 Frobenius 元的驯特征值也都模 \(m_\nu\) 为一，故 \(e_j(\xi_e(\phi_j))\) 与 \(e_j(\xi_e(\phi'_j))\) 均模 \(m_\nu\) 为一。
+
+取有序素位构造中的分离元 \(a_0\) 及整数 \(h\le v_\ell(c)\)。置 \(C=\ell^{h_2h}\)。对每个 \(e\)，将 \(b\ne e\) 时的所有 \(\xi_e(a_0)-\xi_b(a_0)\) 相乘，所得整除 \(C\)。以 \(S_0\) 表示检测非分歧 Tate 扭曲上闭链的有限集，取 \(S=S_0\cup\{\tau_j,\tau_j':j\in J\}\)。由构造有 \((|J|+|S_0|)v(C)\le h_2^{22}h\)。在归一化因子中取指数 \(m_0+h_2h\)，其中 \(m_0=\lfloor rB_\ell\rfloor+1\)。更明确地说，假设 \(\gamma_0\) 在 \(\pi\) 处的行上按 \(y_0\) 作用，其中 \(y_0-1\) 是单位，而它在各特征上的作用平凡。令 \(b_x\) 为下式在 \(x\) 处的行列式：
+\begin{equation}\label{eq:fo-normalizer}
+  U_x(\gamma_0a_0)-1-y_0(U_x(a_0)-1)
+       +\ell^{m_0}C\sum_g\theta_g(U_x(g)-1) .
+\end{equation}
+这里整数 \(\theta_g\) 只有有限多个非零项。由于平凡特征是其中一个直和块，任何这样的行列式在截取上都为零。为作一般位置的系数选择，对于某个 \(U_x(g)-1\) 可逆的系统，变动这个矩阵的系数。将行列式视为该系数的多项式，它的首项非零。对有限多个系统作归纳，每一步避开有限多个整数根，即可同时得到下文所需的支撑条件。
+
+以下给出关系式及其行列式。记 \(\delta_v\) 为 \(\ell\) 以外扭曲处和原层级素位的驯惯性生成元，计入互为逆共轭的两份。选取多项式 \(o_v\in O[X]\)，使得对每个系统，\((X-1)o_v(X)\) 都零化 \(U_x(\delta_v)\)。在扭曲处，除单位因子外可取 \(o_v=\psi(\delta_v)-X\)，其中 \(\psi\) 是扭曲特征的相应实现。在原层级的素位取 \(o_v=1+X+\cdots+X^{c-1}\)，因为驯惯性特征值的阶均整除 \(c\)。列的驯惯性条件给出上述多项式零化关系，而各分圆特征在 \(\delta_v\) 处均取值一。
+以 \(S_1\) 表示生成诸元组 \((U_x(g)-1)_x\) 的 \(O\) 张成空间的一个有限列表，并将坐标列表取为 \(\delta_v\)、\(S_1\) 及 \(S\) 的不交并。对于每个群元素 \(g\)，在这一列表上取一个表示对应元组的常向量 \(z_g\)。以 \(V\) 表示将第 \(i\) 个基向量送到 \([g_i]-1\) 的左 \(\mathcal A\) 线性映射。以式~\eqref{eq:fo-normalizer} 的系数对向量 \(z_g\) 作线性组合来定义 \(\omega\)，使 \(V(\omega)\) 在每个系统上求值时均为该式中的矩阵。
+
+令 \(L_{\rm tr}\) 为如下元素 \(A\in\mathcal A\) 组成的左理想：它同每一个 \([g]\) 相乘所得的迹均属于 \(\mathcal J_\nu\)。迹的循环性和群代数中的线性性给出左理想性质。取关系模
+\[
+       \mathcal N=V^{-1}(L_{\rm tr}+(\ker\eta_0)V(\omega)).
+\]
+其中包含每个向量的 \(m_\nu\) 倍、由基向量恢复 \(z_{g_i}\) 的关系、上闭链关系 \(z_{gg'}-z_g-[g]z_{g'}\)，以及列元组之间的常系数线性关系。它还包含每一素位的两个联结关系，以及所有 \(([g]-1)\omega\)。最后，支撑在每个 \(\delta_v\) 坐标上的关系包括只有一个非零条目 \(o_v([\delta_v])\) 的行。
+
+在 \(X_j=0\) 处所选的行上，令 \(\mathcal Z_{\rm row}\) 由如下上闭链 \(g\mapsto z_g\cdot w\) 组成：其来自被求值后的关系所零化的列元组 \(w=(w_i)_i\)，其中 \(w_i\in T_\pi/\ell^{m_0}T_\pi\)，\(T_\pi\) 是扭曲行格。各 \(z_g\) 间的关系给出上闭链恒等式，并由在 \(V\) 的第 \(i\) 个坐标 \(g_i\) 处的值恢复 \(w_i\)，故此对应为单射。由联结关系，每对辅助素位的两个驯惯性值都为零。由上闭链恒等式以及 \(\gamma_0\) 的标量作用，在 \(\omega\) 上求值即得 \(\gamma_0\) 处的值。由于 \(y_0-1\) 是单位，关系 \(([\gamma_0]-1)\omega\) 零化此值。
+
+以 \(\mathcal Z_{\rm row}^f\) 表示在该模数下满足 \(\ell\) 上方所有有限局部条件的子模，并置
+\[
+ \lambda_{\rm row}=\operatorname{len}_\ell
+        (\mathcal Z_{\rm row}/\mathcal Z_{\rm row}^f),
+ \qquad
+ b_0=(10f r_{\rm in}+1)c_\ell+\lambda_{\rm row}.
+\]
+由第~\ref{sec:denominators} 节，\(\mathcal Z_{\rm row}^f\) 的归一化长度至多为 \((10f r_{\rm in}+1)c_\ell\)，而附录~\ref{app:crystalline-defect} 给出 \(\lambda_{\rm row}\le 2fr_{\rm in}L_\ell\)。因此 \(\operatorname{len}_\ell\mathcal Z_{\rm row}\le b_0
+ \le r_{\rm in}B_\ell<m_0\)。
+
+求值后的关系在矩阵单位的左乘下稳定，因为各行矩阵张成 \(O\) 上的全矩阵代数。利用矩阵单位可以抽取并重新组合普通的行，故求值后的关系恰由这样的分块行组成：其 \(r_{\rm in}\) 个普通行均属于同一格 \(M_\pi\)。上述列元组组成它模 \(\ell^{m_0}\) 的零化子。记归一化 Smith 长度为 \(u_i\)，对缺失的主元赋值 \(+\infty\)，则 \(\sum_i\min(u_i,m_0)\le b_0<m_0\)。因此每个主元均存在，且 \(\sum_i u_i\le b_0\)。将 \(M_\pi\) 的一组基按每块 \(r_{\rm in}\) 行分组，并把每块提升至 \(\mathcal N\)，所得分块方阵 \(B_0\) 满足
+\begin{equation}\label{eq:fo-row-bound}
+ v(\det\psi_\pi(B_0)(0))\le b_0 ,
+\end{equation}
+这里取行列式前，先将分块展开为普通矩阵。
+
+对于特征 \(\xi_e\)，将 \(\eta_e\) 作用于各关系，保留由 \(S_1\) 和 \(S\) 指标化的坐标。在剩余常向量上，取值于 \(O/m_\nu\) 并零化求值后的关系的线性形式，通过在 \(z_g\) 上求值得到以 \(O(\xi_e)/m_\nu\) 为系数的上闭链。它们在各 \(\delta_v\) 处均为零。若 \(e>0\)，一个上边界 \((\xi_e(g)-1)b'\) 在 \(\omega\) 上的值是一个单位乘以 \((\xi_e(a_0)-1)b'\)。事实上，\(\xi_e(\gamma_0)=1\) 且 \(\xi_e(a_0)-1\mid C\)，故在式~\eqref{eq:fo-normalizer} 中提取此差后，余下的因子模 \(\ell^{m_0}\) 等于 \(1-y_0\)。于是，\(\omega\) 上的关系表明 \(\xi_e(a_0)-1\) 零化该上边界。若 \(e=0\)，则每个上边界都为零。在 \(S\) 上消失意味着相应的驯惯性值为零，从而消除了辅助分歧。再要求在 \(S_0\) 上消失，就迫使上闭链为零。增添关系后，同一论证依然成立。
+
+在特征 \(e\) 上，常关系向 \(S_1\) 坐标的投影为满射。该投影的零化子由还在 \(S\) 上消失的上闭链构成，故为零，而投影已包含所有 \(m_\nu\) 倍数。
+
+对每个标准 \(S_1\) 行，在各个特征上分别取其在 \(\mathcal N\) 中的提升。利用归纳让这些提升同时有效。若 \(w\) 在此前的特征上已有规定的值，则在 \(\mathcal A\) 中，从所需的标准坐标减去它的 \(S_1\) 坐标。以各差作为当前特征上的标准行提升的系数。这些差在此前的特征上均为零，所以这一修正保持此前的求值不变。将得到的同时提升记为 \(\nu_i\)。
+
+应用 \(\eta_e\) 后，去掉 \(\delta_v\) 坐标，再用 \(\nu_i\) 各行消去 \(S_1\) 坐标。以 \(K_e\subset\Lambda^S\) 表示由此得到的关系的像，以 \(\Phi_e\) 表示限制到常行的复合映射。原像 \(\Phi_e^{-1}(K_e)\) 包含所有 \(m_\nu\) 倍数。由于 \(e_j(\xi_e(\phi))\equiv1\pmod{m_\nu}\)，对 \(j\) 的每一份 \((\tau,\phi)\)，联结关系行给出 \(\Phi_e(z_\tau)-X_j\Phi_e(z_\phi)\in K_e\)。
+
+为估计 \(K_e\) 的 Fitting 理想，置 \(\mathfrak q=(X_j^2:j\in J)\)，暂用 \(K_e'=K_e+(\mathfrak q:X_{\cup_{b<e}J_b})\Lambda^S\) 代替 \(K_e\)。在这个商中，先前各类型的变量按零作用。对于关系模 \(K\subset\Lambda^S\)，以 \(\operatorname{Fitt}(K)\) 表示由 \(K\) 中 \(|S|\) 行构成的行列式生成的理想。若 \(r w\in K\)，则添加行 \(w\) 的代价是因子 \(r\)，即 \(r\operatorname{Fitt}(K+\Lambda w)\subset
+\operatorname{Fitt}(K)\)。这由对含新行的行列式作展开得到。又对任何理想 \(\mathfrak a\) 都有 \(\operatorname{Fitt}(K+\mathfrak a\Lambda^S)\subset
+\operatorname{Fitt}(K)+\mathfrak a\)，因为可将每个行列式模 \(\mathfrak a\) 约化。
+
+令 \(\mathcal Z_e\) 由如下上闭链 \(g\mapsto\Psi(z_g)\) 构成：取常行上以 \(O/m_\nu\) 为值的 \(O\) 线性映射，要求它零化 \(\Phi_e^{-1}(K_e')\)。对所有 \(v\mid\ell\) 取并集：当 \(e=0\) 时取各惯性群，当 \(e>0\) 时取各分解群中的分圆核，将所得并集记为 \(L_e\)。以限制映射作下式中的映射，令
+\[
+ \lambda_e=\operatorname{len}_\ell
+               \operatorname{im}(\mathcal Z_e\longrightarrow
+                                  (O/m_\nu)^{L_e}),
+ \qquad b_e=\lambda_e+v_\ell(X_{\rm odd}),
+\]
+满足有限局部条件的上闭链在 \(L_e\) 上消失。对于平凡特征，它们不分歧。对于负 Tate 扭曲，由有限局部条件的维数公式，有理系数的有限类为零，而有理上边界在分圆核上消失。因此，由式~\eqref{eq:local-loss}，\(\lambda_e\) 至多为该特征块模 \(m_\nu\) 后各局部损失的总和。
+
+对于在 \(L_e\) 上消失的上闭链 \(c\)，如果此前各对驯惯性值相等，并且此前属于该类型的各对 Frobenius 值相等，则对 \(j\in J_e\) 有 \(C(c(\tau_j)-c(\tau'_j))=0\)。事实上，在选定的较早生成元上，模 \(m_\nu\) 有 \(\xi_e=1\)，因此在取逆共轭的约定下，\(c+c\circ\mathrm{conj}\) 取相应的差。可对这一偶上闭链应用有序互反律。
+
+一旦所有驯惯性值均为零，且该类型的各对 Frobenius 值均相等，模掉 \(C\) 挠部分所得的商的归一化长度便至多为 \(v_\ell(X_{\rm odd})\)。若 \(e>0\)，映射 \(c\mapsto c^c-c\) 将它送入第~\ref{sec:fit-odd-cocycles} 节的奇上闭链模。在核上，偶上边界关系给出
+\[
+ 4(\xi_e(a_0)-1)c(g)=4(\xi_e(g)-1)c(a_0).
+\]
+左侧的上闭链是同一模中的上边界，故由归一化，再乘一个 \(\xi_e(a_0)-1\) 就把它零化。由于 \(4(\xi_e(a_0)-1)^2\mid C\)，核是 \(C\) 挠的。若 \(e=0\)，该上闭链处处不分歧，可直接应用类群的界。合并起来，式~\eqref{eq:fo-character-bound} 中的两项损失之和至多为 \(b_e\)。
+
+向对偶线性形式施加条件，相应的损失至多为它们模该条件的像的长度。将缺少的关系行逐个添入，每次都使新行的 \(\varpi_O\) 倍已在关系格中。这里 \(\varpi_O\) 是 \(O\) 的素元。每一步在行列式理想中带来因子 \(\varpi_O\)，并使像的归一化长度至少减少 \(v_\ell(\varpi_O)\)。事实上，由于当前关系在 \(\Phi_e\) 下的原像包含所有 \(m_\nu\) 倍数，可对其使用取两次零化子的性质。新行与某个尚余的对偶形式配对非零，而所有满足所加条件的形式均在新行上消失。各 \(z_g\) 处的求值决定每一个对偶形式。依次进行，即得所述损失界。
+
+先依此规则使对偶形式在 \(L_e\) 上消失。按顺序遍历 \(J_e\)，在每个素位添入两条 Frobenius 行之差。在添入之前，有序驯惯性关系及双零化子性质已经说明，驯惯性行之差的 \(C\) 倍是一条关系。联结关系将这个差与 Frobenius 行之差的 \(X_j\) 倍等同。因此，新行的代价为 \(CX_j\)。依此构造，较早的成对取值均已相等，而不同类型的较早变量在 \(K'_e\) 中为零。令 \(K\) 表示由此得到的特化前关系。在对偶问题中，模去各变量以后，所有驯惯性值都为零。再要求剩余的对偶形式都是 \(C\) 挠的，由第二个长度界，这一步的代价是一个标量因子 \(c_4\)。现在每个标准行的 \(C\) 倍都是关系。因此，在最后一次扩张之前，特化所得的子式理想包含 \(c_4C^{|S|}\)。形成该理想与模去各变量的操作可交换，故 \(K\) 的子式理想包含一个常数项为 \(c_4C^{|S|}\) 的多项式。将最先施加的标量条件以及有序的 Frobenius 行的代价相乘，得到一个多项式 \(\Gamma_e\) 满足
+\begin{equation}\label{eq:fo-character-bound}
+ X_{J_e}\Gamma_e\in\operatorname{Fitt}(K'_e),\qquad
+ v(\Gamma_e(0))\le b_e+(|J_e|+|S|)v(C).
+\end{equation}
+
+写 \(X_{J_e}\Gamma_e=d_e+\zeta_e\)，其中 \(d_e\in\operatorname{Fitt}(K_e)\) 且 \(\zeta_e\in(\mathfrak q:X_{\cup_{b<e}J_b})\)。把 \(d_e\) 展开为带多项式权的关系矩阵行列式的有限和。有序乘积的展开给出
+\begin{equation}\label{eq:fo-squarefree-product}
+                        \prod_e d_e\equiv X_J\prod_e\Gamma_e
+                                  \pmod{\mathfrak q}.
+\end{equation}
+具体地说，按递增顺序将 \(d_e\) 替换为 \(X_{J_e}\Gamma_e\)。处理指标 \(e\) 时，在先的因子给出了 \(X_{\cup_{b<e}J_b}\)，而它与 \(\zeta_e\) 的乘积属于 \(\mathfrak q\)。
+
+将 \(\mathcal A\) 上的分块矩阵展开为普通矩阵后，其特征多项式的系数属于带多项式变量的整 Hecke 代数。为此，使用循环字形式的 Amitsur 行列式公式~\cite[Theorem and equation~(6)]{ReutenauerSchutzenberger}。将矩阵展开为一些字母的和，每个字母只支撑在一个块上，在该块上等于一个标量乘以一个群元素。字母的乘积只有三种可能：为零，仅支撑在非对角块上（相应的行列式因子为 \(1\)），或仅支撑在对角块上且其特征系数等于某个标量乘以某个群元素的特征系数。因此，每一个由字给出的因子都有整 Hecke 系数。由 Cayley--Hamilton 定理，原分块矩阵展开后的伴随矩阵可由群代数上的矩阵表示，系数即取自上述代数。
+
+设 \(M\) 为条目在 \(\mathcal A\) 中的方形关系矩阵，写 \(M\alpha=L+A V(\omega)\)，其中 \(\alpha\) 是由 \(V\) 在各基向量上的值组成的列，\(L\) 是条目在 \(L_{\rm tr}\) 中的一列，\(A\) 是条目在 \(\ker\eta_0\) 中的一列。在每个表示中，令 \(D_M\) 和 \(U_M\) 分别为展开 \(M\) 后的行列式和伴随矩阵。将群代数上的行 \(\omega\) 按同一组基写出，则 \(V(\omega)=\omega\alpha\)。乘以伴随矩阵得到
+\[
+            (D_M-\omega U_M A)V(\omega)=\omega U_M L .
+\]
+此式中的乘积均在相应表示中理解。在右边乘以 \(V(\omega)\) 的伴随矩阵，再乘以群代数中的任意元素 \(h'\) 并取迹，得到一个 Hecke 多项式 \(f_{M,h'}\)，满足 \(b f_{M,h'}\in\mathcal J_\nu\)。若对 \(A\) 的所有条目均有 \(\chi_x(A_i h')=0\)，则 \(f_{M,h'}(x)=D_M(x)\tr\chi_x(h')\)。
+
+选择 \(k_1\in\mathcal A\)，使得在截取上 \(\psi_x(k_1)=0\)，且对所有 \(e\) 均有 \(\eta_e(k_1)=1\)。在截取的所有系统上对 \((y_x-1)^{-1}(y_x-[\gamma_x])\) 取乘积即可做到这一点。对 \([a_0]\) 取 Lagrange 插值多项式，乘以 \(C\) 除以相应差值乘积所得的整商，便得到 \(q_e\in\mathcal A\)，使得在 \(b=e\) 时有 \(\eta_b(q_e)=C\)，在其他情形则取值零。
+在每个 \(d_e\) 中各选取一个和项。对每组选择构造如下矩阵：起首的各行取对角块 \(o_v([\delta_v])\)，随后取各行 \(\nu_i\)，末尾各行取 \(q_e\) 乘以 \(K_e\) 中所选行的提升，再对相应指标求和。在特征 \(e\) 上，用单位矩阵块消去 \(S_1\) 坐标。所得行列式等于在 \(e\) 上所选的行列式乘以 \(a_* = C^{|S|}\prod_v o_v(1)\)。将整个矩阵替换为 \(B_0+k_1(M-B_0)\)，便可保持所有特征上的行列式不变，并在截取上得到行部分 \(\psi_x(B_0)\)。取 \(h'=k_1q_0\) 再乘以各选定和项的多项式权的乘积。它与 \(\ker\eta_0\) 中任一元素的乘积在所取表示中于截取上为零。将由此得到的各 \(f_{M,h'}\) 相加，得到 Hecke 多项式 \(f\)，满足 \(bf\in\mathcal J_\nu\) 且
+\[
+    f(x)\equiv\det\psi_x(B_0)\, C a_*^t X_J\prod_e\Gamma_e
+                     \pmod{\mathfrak q}\quad(x\in\mathcal X).
+\]
+模去 \(\mathfrak q\) 后，无平方因子的单项式构成一组基，且 \(X_J\) 零化其中的每个非常数单项式。因此，对应于指标集真子集的所有无平方因子单项式的系数在截取上都为零，而在选定系统上有
+\[
+ d_\pi=C a_*^t\det\psi_\pi(B_0)(0)\prod_e\Gamma_e(0).
+\]
+与式~\eqref{eq:fo-row-bound} 及式~\eqref{eq:fo-character-bound} 合并，得到
+\begin{equation}\label{eq:fo-raw-coefficient}
+ v_\ell(d_\pi)\le b_0+\sum_e b_e
+       +t\biggl(\sum_v v(o_v(1))+2|S|v(C)\biggr)
+       +( |J|+1 )v(C).
+\end{equation}
+这里所有标量界都使用同一个归一化赋值。
+
+在行上模 \(\ell^{m_0}\)、在每个特征上模 \(m_\nu\) 应用式~\eqref{eq:crys-defect-one-place}。其界关于模数一致，故可对所有块求和，并使用 \(\sum_{v\mid\ell}D_v=2f\)，其中 \(D_v=[E_v:\Q_\ell]\)，得到
+\[
+ \lambda_{\rm row}+\sum_e\lambda_e
+ \le \sum_{v\mid\ell}D_v
+       \bigl(r_{\rm in}+t/t_{\max}\bigr)L_\ell
+ \le 4r_{\rm in}fL_\ell.
+\]
+最后一个不等式用到了 \(t\le t_{\max}\) 及 \(r_{\rm in}\ge1\)，因此也包括秩一的截取。由此，式~\eqref{eq:fo-raw-coefficient} 中的 \(b_0+\sum_e b_e\) 至多为 \((10f r_{\rm in}+1)c_\ell+t\,v_\ell(X_{\rm odd})
++4r_{\rm in}fL_\ell\)。
+
+由引理~\ref{lem:fit-strict-selmer}，在扭曲素位处取互为逆共轭的两份驯惯性生成元，对 \(\sum_v v(o_v(1))\) 的贡献至多为 \(2c_\ell\)。在两个原标记素位上方至多有 \(4f\) 个素位，每一处均有 \(o_v(1)=c\)。两份生成元总共贡献至多 \(8f c_\ell\)。利用 \(|S|\le |S_0|+2|J|\) 及 \((|J|+|S_0|)v(C)\le h_2^{22}c_\ell\)，并结合 \(10r_{\rm in}+8t\le 10t_{\max}\) 和 \(3v_\ell(c)\le3c_\ell\)，式~\eqref{eq:fo-raw-coefficient} 给出
+\[
+\begin{split}
+ v_\ell(c^3d_\pi)\le{}&
+  \bigl(4+t_{\max}(2+10f+6h_2^{22})+h_2^{22}+h_2\bigr)c_\ell\\
+ &+t_{\max}v_\ell(X_{\rm odd})+4r_{\rm in}fL_\ell .
+\end{split}
+\]
+这里 \(t\le t_{\max}\) 且 \(1\le r_{\rm in}\le r\)。由于 \(t_{\max},f\le h_2\) 及 \(h_2\ge2\)，上式的括号项与 \(t_{\max}\) 都至多为 \(h_2^{27}\)。因此
+\[
+                     v_\ell(c^3d_\pi)\le r_{\rm in}B_\ell .
+\]
+特别地，即使对秩一的截取，该系数估计仍使用源端的秩。
+
+\section{原格上的精确算子}
+\label{subsec:fo-exact-return}
+
+令 \(b\in\mathcal H\) 为归一化因子，\(P_{\mathrm{supp}}\in\mathcal O[X]\) 为满足 \(P_{\mathrm{supp}}(0)\ne0\) 的支撑多项式。以 \(\mathcal X\) 表示所取的截取，以 \(\pi\in\mathcal X\) 表示选定的系统。取满足下列性质的多项式 \(f\in\mathcal H[X_j:j\in J]\)：
+\begin{equation}\label{eq:fo-coefficient-requirements}
+\begin{aligned}
+ bf&\in\mathcal J_\nu=(m_\nu\tr U(g),\ R_j(g)-X_jS_j(g): j,g),\\
+ b|_{\mathcal X}&=0,\qquad (f_I)|_{\mathcal X}=0\quad(I\subsetneq J),\\
+ f_J(\pi)&=d_\pi,\qquad f_I=\left[\prod_{i\in I}X_i\right]f .
+\end{aligned}
+\end{equation}
+迹关系应用于 \(bf\)。在原层级上要用的是 \(f\) 中包含所有变量的无平方因子单项式的系数。
+
+对于每个满足下述条件的系统，选取一个相应的整 Hecke 元素。该元素在此系统取零值，而在 \(\pi\) 处为单位。以 \(A\) 表示这些元素的乘积，并令
+\[
+ k=|J|+1,\qquad T=A P_{\mathrm{supp}}(b),\qquad P=c^2 T,\qquad s=A^k f_J .
+\]
+对于满足 \(T\ne0\) 的原层级系统，用来推出式~\eqref{eq:fo-root-string} 的逐系数同余成立。任取一个特征多项式的系数，减去它在该系统处的值，所得是一个在该系统处消失的整 Hecke 元素。由 \(A\) 的定义性质，该差在 \(\pi\) 处的范数小于一，而且 \(A(\pi)\) 是单位。在给定模数 \(m_\nu\) 下选取辅助素位之前，归一化因子、支撑多项式以及指标集 \(J\) 的大小已经固定。因此可选取 \(m_\nu\)，使它在 \(\mathcal O\) 中能被 \(\kappa(c^2P_{\mathrm{supp}}(0))^k\) 整除。记 \(w_0=m_\nu/(\kappa(c^2P_{\mathrm{supp}}(0))^k)\in\mathcal O\)。
+
+\begin{proposition}\label{prop:fo-lattice-return}
+设 \(l,y\) 是原层级的形式。假设 \(y\) 支撑在 \(\mathcal X\) 上，且在满足 \(P_{\mathrm{supp}}(b)\ne0\) 的各系统上 \(l,y\) 的分量相等。则存在一个整自同态 \(V'\in\mathcal R\)，使
+\begin{equation}\label{eq:fo-exact-identity}
+                           V'l = c\,s y .
+\end{equation}
+因此，若存在正整数 \(d\) 使 \(d l\) 为整，则 \(d c\,s y\) 在原层级上为整。此外，\(v_\ell(s(\pi))=v_\ell(d_\pi)\)。
+\end{proposition}
+
+\begin{proof}
+在模 \(\mathcal R l/m_\nu\mathcal R l\) 中，置 \(z=[\Psi_\Delta l]\)。由式~\eqref{eq:fo-higman} 以及 \(l\) 的不变性，有 \(N_Jz=[cl]\)。对于每个能被 \(T\) 整除的 \(D\in\mathcal H\)，均有 \(Dl=Dy\)。因此
+\begin{equation}\label{eq:fo-cyclic-test}
+ D N_Jz=0\quad\Longleftrightarrow\quad
+ c D y=m_\nu V l\text{ for some }V\in\mathcal R .
+\end{equation}
+这是在循环模中作的等价判定，其右端是特征零的形式之间的等式。
+
+对 \(I\subseteq J\)，令 \(\Theta_I=\prod_{j\notin I}F_j\prod_{j\in I}N_j\)，并规定含平方因子的单项式对应于零算子。对于该模中的所有 \(u\)，下面证明
+\begin{equation}\label{eq:fo-kernel-induction}
+ N_JT u=0,\qquad a+|I|>|J|\quad\Longrightarrow\quad
+ P^a\Theta_I u=0 .
+\end{equation}
+当 \(a=0\) 时，不存在满足条件的无平方因子指标集 \(I\)。归纳时设 \(W=cP^{a-1}\Theta_I\)。若 \(j\in I\)，则在右边乘以 \(j\) 对应的剩余群算子保持 \(W\) 不变。若 \(j\notin I\)，由式~\eqref{eq:fo-local-tie}，右乘该算子所引起的差为 \(P^{a-1}\Theta_{I\cup\{j\}}Z_{j,u'}\)，其中 \(u'\in\Delta_j\)。由于 \(N_JT Z_{j,u'}=0\)，归纳假设给出该差的作用为零。因此 \(W\) 在 \(\Delta\) 的右乘下不变。在式~\eqref{eq:fo-higman} 左边乘以 \(W\) 得到在该模上成立的等式 \(cW=W\Psi_\Delta N_J\)。将它用于 \(Tu\) 便得式~\eqref{eq:fo-kernel-induction}。
+
+代入运算 \(\mathcal L(f)=\sum_I\Theta_I f_I\) 是加性的。在该模上，任一迹生成元与任一单项式的乘积均被 \(\kappa\mathcal L\) 零化。由该模的定义，被 \(m_\nu\) 整除的迹生成元消失。对于一个联结生成元，在其相应素位处作零次代入时各项由式~\eqref{eq:fo-local-tie} 抵消。在一次情形使用 \(N_j R_j(g)=0\) 以及二次代入为零这一规定。再高的次数其代入结果始终为零。因为 Hecke 系数与每个 \(\Theta_I\) 可交换，这就证明了 \(\kappa\mathcal L(bf)=0\)。将 \(P^k\) 展开为
+\[
+            P^k=(c^2P_{\mathrm{supp}}(0))^k A^k+b B\qquad (B\in\mathcal H).
+\]
+其中 \(w_0\kappa(c^2P_{\mathrm{supp}}(0))^k=m_\nu\) 零化该模，因此 \(w_0\kappa P^k\mathcal L(f)=0\)。
+
+将上式用于 \(z\)。若 \(I\subsetneq J\)，则 \(f_I y=0\)，且在式~\eqref{eq:fo-cyclic-test} 中取 \(D=T f_I\) 得到 \(N_J T f_I z=0\)。式~\eqref{eq:fo-kernel-induction} 零化此项。由于 \(\Theta_J=N_J\)，唯一余下的等式为 \(w_0\kappa P^k f_J N_J z=0\)。其中 Hecke 因子可被 \(T\) 整除。再次应用式~\eqref{eq:fo-cyclic-test}，得到 \(m_\nu V'l=cw_0\kappa P^k f_J y\)。由于 \(by=0\)，右端等于 \(m_\nu c A^k f_J y\)。消去 \(m_\nu\) 即证式~\eqref{eq:fo-exact-identity}。由与右端的相等性，左端仍为原层级形式，而且整性就是这个形式本身的类值为整的条件。最后，\(A(\pi)\) 是单位且 \(f_J(\pi)=d_\pi\)，这证明了关于赋值的断言。
+\end{proof}

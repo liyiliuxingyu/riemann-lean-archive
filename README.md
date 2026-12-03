@@ -2,7 +2,7 @@
 
 黎曼猜想相关 Lean 源码、中文数学说明、可恢复的源码单文件汇编，以及 `solution.ndjson.zst` 逐行中文注释的工程归档。
 
-本仓库整理文件、保存出处并提供恢复与核验方法。**紧凑版工程已在本仓库的 GitHub Actions 中完成完整构建、五个公开定理的类型检查和公理依赖检查**，实际运行与原始报告见下方。原始 Lean 4.33.1 大工程尚未完整重编；独立内核重放和数学同行评议尚未执行。中文数学稿仍有明确标出的上游论证未完全展开。
+本仓库保存黎曼猜想相关工程及其可复查的证据。**紧凑版已在本仓库的 GitHub Actions 中完整构建，五个公开定理的类型和公理依赖均通过检查。** 2026 年 12 月 3 日，又在本地使用独立 Rust 检查器 con-ron 验证了 MIT 发布的题面与紧凑版解答导出，五个目标均获接受。该次检查没有从本仓库源码重新生成导出。原始 Lean 4.33.1 大工程的本仓重编和自然语言证明的独立数学审阅仍待完成。[命令、哈希及原始日志](docs/verification-20261203/README.md)
 
 ## 已验证的 Lean 紧凑版（2026-11-26）
 
@@ -135,7 +135,7 @@ python3 tools/extract_one_module.py --bundle lean/RH_AllSources.lean --index lea
 
 Olga Holtz《写给人类的黎曼猜想》中文全译本（9 页）。论文证明，有限处的带符号估计（A）若成立，即可推出黎曼猜想。该估计在文中作为待证条件。[中文 PDF](docs/holtz-2612.03144v1/holtz-zh.pdf) · [LaTeX 源码](docs/holtz-2612.03144v1/holtz-zh.tex) · [arXiv 原文](https://arxiv.org/abs/2612.03144v1)。
 
-**2026-12-02 更新**：[337 页英文修订稿的中文稿（译至第 11.6 节）](docs/natural-language/README.md)，含默认 `ctexbook` PDF、可编辑源码、英文节号与 Lean 声明对照、分节续作状态。它从英文稿的同族余体积比较出发，单列固定模数素数定理与紧凑 Lean 窗口法的差异。原 31 页中文稿仍独立保存。
+**2026-12-03 更新**　337 页英文修订稿的中文全译本共 396 页，含摘要、正文第 1–11 节、附录 A–F 和 42 条参考文献。已逐项核对 210 个公式标签和 43 个定理类陈述的编号。旧 31 页稿另附五组关键依赖的阅读对照。[中文全译 PDF](docs/natural-language/GRH-natural-language-zh.pdf) · [可编辑源码与构建入口](docs/natural-language/README.md) · [旧稿阅读对照](docs/natural-language/READING_CROSSWALK.md)
 
 `黎曼猜想_人类可读证明主线.pdf` 为 31 页中文稿，源文件采用 `ctexbook` 的默认正文字号和默认中文 Fandol 字体；目录采用正常字号，图形由 TikZ 生成。随包保存可编辑 TeX、分章、CTeX/xeCJK/zhnumber 资源、Fandol 字体及其许可证。
 

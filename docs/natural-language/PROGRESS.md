@@ -15,15 +15,13 @@
 | §8 整除性与短向量族 | 45 | `short-comparison.tex`、`marked-scale.tex` | 已译，含 §8.1–8.6 |
 | §9 适用于下界的同时扭曲 | 72 | `fit-twists.tex` | 已译，含 §9.1–9.7 |
 | §10 整关系与提升投影的分母 | 99 | `denominators.tex` | 已译，含 §10.1–10.3 |
-| §11 高度和余体积下界 | 106 | `volumes.tex`及其 Rallis、rank-one、exchange、comparison、completion 子文件 | 已译至 §11.6 末尾；§11.7–11.17 待译 |
-| 附录 A 耦合 theta 导数 | 204 | `derivatives.tex`、`theta-products.tex` | 待译 |
-| 附录 B 开胞腔和局部估计 | 218 | `sieve.tex`、`finite-cell.tex`、`real-cell.tex` | 待译 |
-| 附录 C 局部比较 | 273 | `local.tex` | 待译 |
-| 附录 D 行格上的晶体上闭链 | 278 | `crystalline-defect.tex` | 待译 |
-| 附录 E 一阶返回原层级 | 309 | `first-order-return.tex` | 待译 |
-| 附录 F 行列系统的 Galois 表示 | 326 | `galois-rows.tex` | 待译 |
-| 参考文献 | 336 | `references.bib` | 本批引用的文献已列，余项随正文补入 |
+| §11 高度和余体积下界 | 106 | `volumes.tex`及其 Rallis、rank-one、exchange、comparison、completion 子文件 | 已译，含 §11.1–11.17 及补全原向量族 |
+| 附录 A 耦合 theta 导数 | 204 | `derivatives.tex`、`theta-products.tex` | 已译，含 A.1–A.6 |
+| 附录 B 开胞腔和局部估计 | 218 | `sieve.tex`、`finite-cell.tex`、`real-cell.tex` | 已译，含 B.1–B.14 |
+| 附录 C 局部比较 | 273 | `local.tex` | 已译，含 C.1–C.3 |
+| 附录 D 行格上的晶体余循环 | 278 | `crystalline-defect.tex` | 已译，含 D.1–D.4 |
+| 附录 E 一阶返回原层级 | 309 | `first-order-return.tex` | 已译，含 E.1–E.4 |
+| 附录 F 行系统与列系统的 Galois 表示 | 326 | `galois-rows.tex` | 已译，含 F.1–F.5 |
+| 参考文献 | 336 | `references.bib` | 已收录原书目全部 42 条，按英文底本顺序排列 |
 
-下次从固定英文 PDF 第 141 页 §11.7 的首段继续，文件 `sections/comparison-exchange-top.tex` 第 1 行。§11.6 后两段的有限处归一化也已译入。[本批校对记录](REVIEW-11-1-6.md)列出覆盖内容与核验范围。
-
-已实际做了英文固定版本与页码核对、第一批术语和主线依赖对照、中文 PDF 构建与版面检查。完整的独立自然语言审阅、Yui NL0 / Audit A、针对英文稿另行形式化、全稿翻译均未完成。
+英文 PDF 第 2–3 页是目录，中文目录依照译文页码生成。本次从第 141 页 §11.7 接续至第 337 页书目末。见[全稿校核与构建记录](REVIEW-COMPLETE.md)。数学审稿和 Lean 独立核验另行记录。

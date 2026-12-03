@@ -1,0 +1,1854 @@
+\chapter{开胞腔及其局部估计}
+\label{app:poisson}
+
+\section{标架坐标与局部测度分解}
+\label{sec:open-cell-coordinates}
+
+记\(n=\varrho+1\)及\(F=(e_0,\ldots,e_{\varrho-1},z)\)，其中在有理标架下有\(h(z,z)=-N\)。
+以\(J\)表示 Hermitian 矩阵，以\(D_j\)表示\(Z=F^*J\gamma F\)的\(j\)阶顺序主子式，约定\(D_0=1\)。
+在开胞腔上作消元，得到
+\[
+ Z=L_-^*\diag(p_0,\ldots,p_{\varrho-1},t)L_+,
+ \qquad p_a=D_{a+1}/D_a,\qquad t=D_n/D_\varrho,
+\]
+其中\(L_-,L_+\)为对角元全为一的三角矩阵。
+令\(w_a(c)\)按\(e_a\mapsto ce_a^*\)、\(e_a^*\mapsto e_a/\bar c\)交换第\(a\)个双曲对。
+对长度为\(j\)的主元前缀\(p\)，置\(w_p=\prod_{a<j}w_a(p_a)\)。
+在每个双曲步骤，非零主元确定该次交换。
+以幺幂变换消去其所在行和列的其余元素，留下正交剩余空间。
+因此，整个主元前缀在模去两侧的幺幂群后给出相对元素\(w_p\sigma\)，其中\(\sigma\)属于固定所有双曲对的群。
+由于相反的幺幂子群与\(\mathsf U G^{(\varrho)}\)仅交于单位元，剩余元素唯一。
+令\(X=\langle e_0,\ldots,e_{\varrho-1}\rangle\)，则链节是\((X+\gamma X)^\perp\)经\(y\mapsto([y],[\gamma^{-1}y])\)在\((X^\perp/X)^2\)中的像。
+对\(w_p\sigma\)而言，由于\(w_p X\)是对面的迷向张成空间，该链节正是剩余空间上\(\sigma^{-1}\)的图像。
+幺幂因子在\(X^\perp/X\)上的作用平凡。
+最后一个配对是\(t=h(z,\sigma z)\)。
+由\(X_0\oplus Ez\)中的范数方程可知，只要\(\sigma z\)的正定分量非零，\(t\bar t-N^2\)在每个无穷处都为正。
+
+在无穷处，用满足\(|(S_v)_{aa}|^2=l_{v,a}\)的对角矩阵\(S_v\)缩放标架，其中\(l_{v,a}=|\kappa_v|^{2(\varrho-a)}/N\)。
+于是\(Z_v=S_v^*v(Z)S_v\)的主元为\(l_{v,a}v(p_a)\)及\(v(t)/N\)，并且
+\[
+ |\det Z_v|^2-|D_\varrho(Z_v)|^2
+   =\Bigl(\prod_a l_{v,a}^2\Bigr)v(D_n\bar D_n-N^2D_\varrho\bar D_\varrho).
+\]
+在有限处使用经传送的整标架。
+各类对应的传送固定\(z\)，且与前缀对应的元素可交换，故中间元素在该标架下有相同的最终配对\(t\)。
+
+下面的局部测度分解适用于上述两种标架。
+以\(G^{(a)}\)表示固定前\(a\)个双曲对的群，记\(G^{(n)}=H_0\)、\(\mathsf Q_a=\mathsf U_{<a}G^{(a)}\)，其中\(\mathsf U_{<n}=\mathsf U_{<\varrho}=\mathsf U\)。
+在第\(a<\varrho\)个双曲对之后，剩余空间的维数为\(d_a=k-1+2(\varrho-a)\)。
+在与该对相应的 Heisenberg 群中，此空间的向量\(v\)和斜标量\(\beta\)按下式作用：
+\begin{equation}\label{eq:real-heis}
+ n_a(v,\beta)w=w+c v+
+            ((\beta-h(v,v)/2)c-h(v,w))e_a,\qquad c=h(e_a,w).
+\end{equation}
+其 Haar 测度\(\eta_a=dv\,d\beta\)在无穷处取 Lebesgue 测度，在有限处则使整坐标部分的体积为一。
+这些坐标的乘法呈三角形，Jacobian 为一，故按指标递增次序所取的乘积\(\eta_{<a}\)是\(\mathsf U_{<a}\)上的 Haar 测度。
+在\(a\ge\varrho\)时取\(\eta_a=\delta_1\)。
+
+用\(\operatorname{md}(c)\)表示加法模，即在\(\C\)上取\(|c|^2\)。
+对\(a<\varrho\)，令\(\theta_a\)为\(w_a(c)^{-1}u\)在测度\(\operatorname{md}(c)^{d_a}\,dc\,d\eta_a(u)\)下的分布。
+轨道映射\(s\mapsto s^{-1}e_a\)将它推送为迷向二次曲面上的测度。
+在此坐标图中，中部坐标为\(cv\)，范数方程中的迹导数与对面坐标的 Jacobian 抵消，恰剩下\(\operatorname{md}(c)^{d_a}\)。
+主元为零的集合是零测集，在分裂处也是如此。
+当\(a=\varrho\)时，令\(\theta_\varrho\)沿轨道映射\(s\mapsto s^{-1}z\)提升\(z\)的等范数纤维上的测度，并令\(\theta_n\)为\(H_0\)上的 Haar 测度。
+剩余群的 Haar 测度为\(M^{\rm mid}=\theta_n*\theta_\varrho\)。
+在指定的指标范围内按降序取卷积\(\theta_{<j}\)和\(\theta_{\ge j}\)，置\(M_j=\eta_{<j}*\theta_{<j}\)及\(M=M_{n+1}\)。
+剩余等距变换正规化较低的幺幂子群，并保持其坐标测度，因此\(M_{j+1}=(\eta_j*\theta_j)*M_j\)。
+每一步的右平移保持轨道测度，并只使截面相差下一个稳定子中的一个元素。
+再对该稳定子积分即得\(M\)的右不变性。
+该测度与紧对偶 Haar 测度之间的实标量因子在式~\eqref{eq:real-haar-ratio}中计算。
+
+为在对角项中换元，取局部 Bessel 向量\(V\)，令\(K_l^d(y,y')\)为\[\langle V(\sigma y),V(d\sigma y')\rangle\]关于\(\theta_{\ge l}\)的平均，并记\(d=w_q^{-1}w_p\)。
+配对在第二个变元中线性。
+对\(j\le\varrho\)置
+\begin{equation}\label{eq:open-cell-floor-form}
+\begin{aligned}
+ \mathcal F_j^\phi(x,y)
+  &=\iint \phi(\sigma\tau^{-1})K_{j+1}^1(\sigma y,\sigma yx)\\
+ &\hspace{3em}\times
+ \overline{K_{j+1}^d(\tau w_p^{-1}y,\tau w_p^{-1}yx)}
+ \,d\theta_j(\sigma)d\theta_j(\tau),\\
+ \mathcal I_j^{\rm loc}(p,q;\phi)
+  &=\prod_{a<j}\operatorname{md}(p_aq_a)^{d_a/2}
+       \iint\mathcal F_j^\phi(x,y)\,dM_j(y)dM(x).
+\end{aligned}
+\end{equation}
+取\(\phi(s)=\psi(\xi h(e_j,s e_j))\)，其中\(e_\varrho=z\)。
+在一个双曲步骤中，关于\(\tau\)的被积函数在\(G^{(j)}\)中固定\(e_j\)的稳定子的左作用下不变。
+对应的轨道测度右不变，故可写\(\tau=w_j(c)^{-1}u\sigma\)。
+由于\(u\)固定\(e_j\)，相位变为\(\psi(\xi c)\)。
+同时用\(u\)作用于第一对向量，由协变性可知，其内积不变。
+此时\(u\sigma y\)的分布为\(M_{j+1}\)，两个主元前缀变成\((p,c),(q,c)\)，它们仍有同一相对元素\(d\)，新旧前缀因子之比为\(\operatorname{md}(c)^{d_j}\)。
+这就得到下一形式对公共主元带特征\(\psi(\xi c)\)的积分。
+
+在最后一步过渡中，置
+\[
+ C_p(l)=\prod_{a<\varrho}\operatorname{md}(p_a)^{d_a/2}
+ \int V(y)\otimes\overline{V(lw_p^{-1}y)}\,dM(y).
+\]
+将\(\langle C_p(l),C_q(l)\rangle\)展开，把两个变量写成\(h\sigma y,h\sigma yx\)，分别使用测度\(\theta_n,\theta_\varrho,M_\varrho,M\)。
+关于\(l\)的积分作代换\(lh\sigma=h'\tau\)，其中\((h',\tau)\)取测度\(\theta_n,\theta_\varrho\)。
+中间群与两个前缀对应的元素可交换，且\(h,h'\)固定\(z\)，故相位由\(\psi(\xi h(z,l^{-1}z))\)变为\(\psi(\xi h(z,\sigma\tau^{-1}z))\)。
+两个稳定子上的积分给出式~\eqref{eq:open-cell-floor-form}中的两个\(K_n\)。
+因此，\(\mathcal I_\varrho^{\rm loc}\)是关于\(M^{\rm mid}\)并带有此相位的相关 Gram 积分。
+这些换元适用于绝对可积的形式。
+下文的有限处和实处估计保证了这种可积性，也明确给出了最后一个主元的测度。
+
+\section{沿旗的加性求和}
+
+在\(\C^\Phi\)上用 Lebesgue 测度，在\(\widehat{\OO}_E\)上令有限处加法体积为\(v_E=2^f/\sqrt{|D_E|}\)。
+在有限处应用逼近后，无穷处余下的格\(\OO_E\)的余体积为\(v_E^{-1}\)，故\(\A_E/E\)的体积为一。
+取其特征为
+\[
+ \psi_E(z)=e^{-4\pi i\sum_{v\in\Phi}\Re z_v}\,\psi_f(z_f),
+ \qquad \psi_f(a+\widehat{\OO}_E)=e^{2\pi i\operatorname{Tr}_{E/\Q} a}
+ \quad(a\in E).
+\]
+有限处分量的定义是在清除分母后应用中国剩余定理得到的，由于整元的迹为整，该定义与\(a\)的选择无关。
+各特征\(\psi_E(y\,\cdot)\)（\(y\in E\)）分离点。
+事实上，减去一个有理点可使有限处分量为整。
+若所有配对都平凡，以\(\OO_E\)作检验便知无穷处分量落在逆不同理想中。
+也减去这个分量。
+再由\(E\)在有限阿代尔中的稠密性及局部迹对偶可知，有限处分量只能为零。
+
+假设\(F\ge0\)在\(\A_E\)上可积，在有限集\(V\subset E\)的各点下半连续，且\(\widehat F(y)=\int F(z)\psi_E(-yz)\,dz\)在\(E\)上的绝对值之和收敛。
+展开积分可知，周期化所得函数的 Fourier 系数正是上述系数。
+由诸特征的分点性质及其生成的代数的稠密性，周期化与其 Fourier 级数的连续和几乎处处相等。
+由下半连续性，在单位元附近，周期化的值至少为\(\sum_{t\in V}F(t)-\delta\)。
+令\(\delta\downarrow0\)，得到
+\begin{equation}\label{eq:one-sided-poisson}
+ \sum_{t\in V}F(t)\le \sum_{y\in E}|\widehat F(y)|.
+\end{equation}
+
+设\(S_f\)包含\(g\)上方的全部有限处，置\(\mathcal P=\C^\Phi\times\prod_{w\in S_f}E_w\)，并将有限处整数环的体积归一为一。
+将\(z_{S_f}\)在其他有限处分量上延拓为零，并取\(\eta(z)=\prod_v e^{z_v-\overline{z_v}}\psi_f(-z_{S_f}/\varpi)\)。
+令\(i_{\max}\)为最后一个主元的指标，\(A_f\)为一个由非零\(S_f\)单位组成的有限集。
+对\(0\le i\le i_{\max}\)，在\(p\in A_f^i\)末尾添上\(t\)，再以一补至长度\(i_{\max}+1\)，得到\(h_i(p,t)\)。
+在无穷处，将第\(a\)项乘以\(l_{v,a}>0\)，保留原来的有限处坐标。
+记\(c_i=v_E/\prod_v l_{v,i}^2\)。
+
+将\(J_{i+1}\)的第\(i\)个公共分量积分后得到核\(J_i\)，在某个坐标为零的零测集上可任意赋值。
+假设连续的顶层核\(J_{i_{\max}+1}\)在取定任一公共末项后都是半正定的。
+因此在第\(i\)步，固定公共分量并对各对前缀求和，所得非负；对被积的顶层二次型使用 Fatou 引理，可知该和在单位取样点处下半连续。
+假设\(|J_0|\le E_*\)，并且在非零频率处积分收敛且满足
+\[
+ \left|\int_{\mathcal P}\eta(\xi z)
+ J_{i+1}\bigl(P[i\leftarrow z],Q[i\leftarrow z]\bigr)\,dz\right|
+ \le \beta(\xi)\Lambda_i(P)\Lambda_i(Q).
+\]
+这里\([i\leftarrow z]\)表示替换第\(i\)项，前缀权\(\Lambda_i\)与控制函数\(\beta\)均非负。
+还假设在\(i<i_{\max}\)时，对不同的\(t,u\in A_f\)有
+\[
+ |J_{i+1}(h_i(p,t),h_i(q,u))|
+ \le \varepsilon_0\Lambda_{i+1}(h_i(p,t))\Lambda_{i+1}(h_i(q,u)).
+\]
+对不相等的主元所作的局部计算，使用同一个 Fourier 控制函数在\(g^{-1}(t^{-1}-u^{-1})\)处的值，无穷处尺度为\(g/l_{v,i}\)。
+
+为应用式~\eqref{eq:one-sided-poisson}，用\(z_v\mapsto l_{v,i}z_v\)拉回公共分量的函数，且在\(S_f\)以外各处均为整的有限阿代尔所成集合之外将其置零。
+其积分因此乘上\(c_i\)，因为受限的有限处测度给整数环之积赋予体积\(v_E\)。
+在 Fourier 和中，以\(y/\varpi\)（\(y\in E\)）标记各特征。
+由于在\(S_f\)外整平移不改变函数，且\(\varpi\)生成不同理想，可知\(y\)在这些处必须为整。
+在\(S_f\)处特征为\(\psi_f(-y z_{S_f}/\varpi)\)，在无穷处为\(\exp(\xi_v z_v-\overline{\xi_v z_v})\)，其中\(\xi_v=2\pi i\,v(y)/(v(\varpi)l_{v,i})\)；这来自复迹\(2\Re\)。
+
+假设对每个\(i\)，\(\beta\)在这些非零频率上的和至多为\(\varepsilon_0\)。
+若
+\[
+ H_i=\sum_{p\in A_f^i}\Lambda_i(h_i(p,1)),\qquad
+                  H_i^2\le\Gamma\prod_{a<i}c_a ,
+\]
+则对\(V\subset A_f\)有估计
+\begin{equation}\label{eq:iterated-poisson}
+ \Re\sum_{t\in V}\sum_{p,q\in A_f^i}
+       J_{i+1}(h_i(p,t),h_i(q,t))
+ \le\left(\prod_{a\le i}c_a\right)
+          \bigl(E_*+(2i+1)\Gamma\varepsilon_0\bigr).
+\end{equation}
+事实上，对前缀之和应用式~\eqref{eq:one-sided-poisson}。
+非零频率的贡献至多为\(c_i\varepsilon_0 H_i^2\)。
+零频率项为\(c_i\sum_{p,q}J_i(P,Q)\)，其中\(P=h_i(p,1)\)、\(Q=h_i(q,1)\)。
+在\(i=0\)时它至多为\(c_0 E_*\)。
+在\(i>0\)时，末项相等的各项给出\(V=A_f\)时第\(i-1\)步的和。
+末项不等的各项至多贡献\(c_i\varepsilon_0 H_i^2\)，于是系数为\(2(i-1)+1+2=2i+1\)。
+
+\section{频率的加权计数}
+
+对在\(S_f\)以外为整的\(y\ne0\)，记
+\begin{align*}
+ I(y)&=\prod_{w\in S_f}|y|_w^{-1},&
+ D(y)&=N\bigl(\OO_E\cap y^{-1}\OO_E\bigr),\\
+ \mathcal H(y)&=D(y)\prod_{v\in\Phi}(1+|v(y)|^2).
+\end{align*}
+有限处绝对值用剩余域的基数归一化，并置\(D(0)=1\)。
+直线\(E(1,y)\)中的整向量构成实维数为\(2f\)、余体积为\(2^{-f}\sqrt{|D_E|}\mathcal H(y)\)的格；其参数格为\(\OO_E\cap y^{-1}\OO_E\)，复处\(v\)的长度因子为\((1+|v(y)|^2)^{1/2}\)。
+若一个球的体积超过这一余体积的\(2^{2f}\)倍，则将半径减半的球模格堆积可知，原球内含有非零格点。
+单位球体积为\(\pi^f/f!\)，故存在非零向量\(X_y\)，满足\(\|X_y\|^{2f}\le (8f\operatorname{rd}_E)^f\mathcal H(y)\)。
+各个\(X_y\)彼此不同，且由乘积公式，\(\OO_E^2\)中的非零向量的范数至少为一。
+作半径为\(1/2\)的球堆积可见，对\(j\ge0\)，范数小于\(2^{j+1}\)的向量至多有\((5\cdot 2^j)^{4f}\)个。
+于是分二进区间求和给出
+\[
+ \sum_{y\in E}\mathcal H(y)^{-3}
+ \le (8f\operatorname{rd}_E)^{3f}
+       \sum_{X\in\OO_E^2\setminus\{0\}}\|X\|^{-6f}
+ \le (200f\operatorname{rd}_E)^{3f}.
+\]
+
+对\(u>0\)置\(\ell_K(u)=u^K\min(1,u)^6\)，其中\(K\ge0\)。
+若\(B_0\ge1\)，且非零复数\(c_v\ne0\)与实数\(x_v\)满足\(|c_v|^{-1}\le|x_v|\le B_0\)，则
+\begin{equation}\label{eq:weighted-frequency}
+ \sum_{\substack{0\ne y\in E\\y\ {\rm integral\ off}\ S_f}}
+   \frac{I(y)^{K/2}}{D(y)^6}
+               \prod_{v\in\Phi}\ell_K\bigl(|c_v v(y)|^{-1}\bigr)
+ \le (b\operatorname{rd}_E)^{3f}
+            \prod_{v\in\Phi}\bigl(|x_v|^K(bB_0^2)^3\bigr) .
+\end{equation}
+事实上，因\(y\)在\(S_f\)之外为整，有\(I(y)^{1/2}\le\prod_v |v(y)|\)。
+又对\(u\ge0\)有\(\min(1,B_0/u)^6\le(2B_0^2/(1+u^2))^3\)，其中当\(u=0\)时左端按\(1\)理解。
+因此每个求和项至多为\(\mathcal H(y)^{-3}(2B_0^2)^{3f}\prod_v|x_v|^K\)。
+将上述高度估计求和，再利用\(400f\le b^2\)，即得式~\eqref{eq:weighted-frequency}。
+
+\section{幺幂商空间的测度}
+\label{app:unipotent-measure}
+
+取标架尺度的平方\(l_{v,a}=|\kappa_v|^{2(\varrho-a)}/N\)，令\(d_U=\varrho(k+\varrho)\)。
+对于用实、复自由坐标给出的 Haar 测度，\(h_c\)所在类的余体积为
+\begin{equation}\label{eq:unipotent-covolume}
+ \nu=\frac{(g^{2d_U+\varrho}/N^k)^f\,v_E^{-d_U}
+                |D_E|^{\varrho/4}}
+              {\displaystyle\prod_{v\in\Phi}\prod_{a=0}^{\varrho}
+                  l_{v,a}^{\,k+2(\varrho-a)}}.
+\end{equation}
+从第一条迷向直线开始，逐次去掉双曲对。
+其幺幂根基在较小的中间空间上有一个自由行，在对面位置还有一项。
+后一项的斜部是自由的，其迹则由该行的 Hermitian 平方给定。
+在整格坐标下，乘以一个迹为一的元素便得到迹方程的一个整特解。
+因\(E/E^+\)非分歧，每个局部处都存在这样的元素，从而迹理想为单位理想。
+这些坐标的平移是 Jacobian 为一的三角变换。
+它们给出乘积 Haar 测度。
+逐行约化，再按次序约化每行的斜项，即得一个基本盒。
+
+对第\(a\)个双曲对（\(0\le a<\varrho\)），自由行具有\(d_a=k+1+2(\varrho-a-1)\)个坐标。
+若\(B_c\)表示较小中间空间的有限处基，则主层级中的有理行正是满足\(xB_c\in g\widehat{\OO}_E^{d_a}\)的那些行。
+事实上，整 Eichler 变换给出这些行，而对面项由迹方程选定。
+\(B_c\)的行列式的有限处绝对值为\(N^f\)。
+该格中一个定号向量被\(\bar\pi_N^{-1}e+N^{-1}u_0z\)替代，而范数为一的标架变换和类传送的行列式的绝对值均为一。
+因此未经缩放的行格的余体积为\(N^f g^{2fd_a}v_E^{-d_a}\)。
+实处缩放将其乘以\(\prod_v N^{-1}l_{v,a}^{-d_a}\)，因为后续双曲对的两个尺度互为倒数，正定空间的尺度为一，负向量的尺度为\(N^{-1/2}\)。
+
+对斜项而言，缩放前的格是\(g\OO_E\)的迹零部分，其在虚坐标中的余体积为\(g^f|D_E|^{1/4}\)。
+事实上，取\(E/E^+\)的纯虚生成元\(u\)，则\(\OO_E\)的迹零格为\(u\mathfrak a\)，其中的理想是\(E^+\)的一个分式理想。
+由非分歧性，每个有限处的迹零格都由一个纯虚单位生成（剩余特征为二时亦然），故\(\mathfrak a^2=(u^2)^{-1}\OO_{E^+}\)。
+以此理想的余体积乘以\(\prod_v|v(u)|\)，得到\(|D_{E^+}|^{1/2}=|D_E|^{1/4}\)。
+第\(a\)个双曲对中的斜项还贡献因子\(\prod_v l_{v,a}^{-1}\)。
+最后，\(\sum_a d_a=d_U\)且\(d_a+1=k+2(\varrho-a)\)。
+在分母中计入因子\(l_{v,\varrho}^k
+=N^{-k}\)，便得式~\eqref{eq:unipotent-covolume}。
+
+\section{子空间计数与同余计数}
+
+在秩为\(k\)的全定 Hermitian 空间中，取自对偶\(\OO_E\)格\(\Lambda\)，采用无穷处各 Hermitian 平方之和所给的欧氏范数。
+对任一非零向量，将乘积公式用于其 Hermitian 平方，即知范数至少为一。
+对\(E\)子空间\(T\)置
+\[
+ d(T)=[(\Lambda\cap T)^\vee:\Lambda\cap T]^{1/2}.
+\]
+这里的对偶取自限制在该子空间上的 Hermitian 形式。
+若\(T\)的余维为\(s\)，则
+\begin{equation}\label{eq:subspace-sum}
+ \sum_{\operatorname{codim}_E T=s}d(T)^{-k-1}
+ \le (200fk\operatorname{rd}_E)^{fs(k+1)} .
+\end{equation}
+
+将\(\Lambda\)投影到\(T\)所得为\((\Lambda\cap T)^\vee\)。
+这一点可在各有限处验证，因为饱和格\(\Lambda\cap T\)是全空间格的直和项，其上的每个线性泛函都可延拓。
+因此，\(\Lambda/((\Lambda\cap T)\oplus(\Lambda\cap T^\perp))\)同时同构于两个对偶格商，并且\(d(T)=d(T^\perp)\)。
+对维数为\(s\)的子空间\(U\)，格\(\Lambda\cap U\)的实余体积为\(v_E^{-s}d(U)\)。
+在一组\(E\)基下，一个复处的欧氏面积因子等于 Hermitian Gram 矩阵的行列式。
+由乘积公式，这些因子的乘积再乘以有限处换格的行列式因子即给出\([\left(\Lambda\cap U\right)^\vee:\Lambda\cap U]^{1/2}\)。
+
+对\(\Lambda\cap T^\perp\)的实张成空间中的欧氏球应用 Minkowski 第二定理~\cite[Chapter~VIII, \S2, Theorem~I]{CasselsGeometry}。
+由逐次极小值\(\lambda_i\)，依次在已选向量的\(E\)线性张成空间以外选取共\(s\)个向量，满足\(\|v_a\|\le\lambda_{2f(a-1)+1}\)。
+这总是可行的，因为此前的张成空间的实维数为\(2f(a-1)\)。
+这些向量的范数乘积的\(2f\)次幂至多为\(\prod_{i=1}^{2fs}\lambda_i\)，因而至多为\((8fs\operatorname{rd}_E)^{fs}d(T)\)。
+此有序向量组确定\(T\)，因为它们张成\(T^\perp\)。
+对最短向量长度至少为一的格应用球计数，可得
+\[
+ \sum_{v\in\Lambda\setminus\{0\}}\|v\|^{-2f(k+1)}
+ \le 5^{2f(k+1)} .
+\]
+事实上，壳层\([2^j,2^{j+1})\)中的点数至多为\((5\cdot2^j)^{2fk}\)，而余下关于\(2^{-2fj}\)的级数收敛。
+对全部有序\(s\)元组求和，得到\(\sum_T d(T)^{-k-1}\)的上界\((8fs\operatorname{rd}_E)^{fs(k+1)}5^{2fs(k+1)}\)，这就证明了式~\eqref{eq:subspace-sum}。
+当\(s=0\)时只有一项，其值为一。
+
+为作同余计数，令\(O=\widehat{\OO}_E\)，并取\(c\in O\cap\A_{E,f}^\times\)。
+设\(A_\gamma\)是一族大小为\(u\times(v+s)\)的整矩阵，并固定\(O\)上一个大小为\((v+s)\times v\)的本原矩阵\(m\)。
+这里本原指各列能扩充为\(O\)上的一组基。
+令\(K\supset cO^u\)为\(O^u\)的子模，并令\(M_\gamma=A_\gamma m O^v\)。
+若\([M_\gamma:M_\gamma\cap K]\mid n_\gamma\)，且完整矩阵\(A_\gamma\)模\(K\)的每个同余类至多含\(X\)个指标\(\gamma\)，则
+\begin{equation}\label{eq:matrix-count}
+ \sum_\gamma n_\gamma^{-l}\le[O:cO]^{u(u+s)}X
+ \qquad(l\ge v,\ n_\gamma\ge1).
+\end{equation}
+为证此式，将\(m\)补成一组基，再对每个\(\gamma\)选取\(M_\gamma\)的\(u\)个生成元，必要时以零元补足。
+对各个局部离散赋值环作对角化即可得这样的生成元。
+先固定它们模\(cO^u\)的剩余类，并固定补基的\(s\)个像列的剩余类。
+这样的选择至多有\([O:cO]^{u(u+s)}\)种。
+固定选择后，这些\(M_\gamma\)在\(O^u/K\)中的像均相同，设其阶为\(d'\)。
+矩阵\(A_\gamma m\)的\(v\)列模\(K\)至多有\((d')^v\)种可能。
+余下\(s\)列的剩余类已固定，因而这些可能取值确定\(A_\gamma\bmod K\)。
+又每个权至多为\((d')^{-l}\)，故每个固定选择的总贡献至多为\((d')^{v-l}X\le X\)。
+\smallskip
+
+\section{一对链节的判别式}
+\label{sec:link-discriminant}
+
+记\(F=(f_0,\ldots,f_\varrho)\)。
+假设\(F\)与\(\gamma F\)的幺幂群的交集上两特征一致。
+若它们的第\(a\)级旗有一个公共向量，且该向量在位置\(a\)处的两个坐标系数为\(c,c'\)，则在此后每个位置上也都有相应系数为\(c,c'\)的公共向量。
+当\(a<\varrho\)时，取由该迷向向量\(u\)和同时正交于两列第\(a\)级旗的向量\(v\)给出的 Eichler 横截变换。
+在任一标架上，该变换在单根上唯一非平凡的项是\((a,a+1)\)项。
+它在第一个标架上为\(c\langle v,f_{a+1}\rangle\)，在第二个标架上为\(c'\langle v,\gamma f_{a+1}\rangle\)。
+这是因为，对正交于\(u\)的标架向量\(w\)，该变换的增量为\(u\langle v,w\rangle\)。
+改变加法参数并利用加性特征的非退化性，得
+\[
+ c f_{a+1}-c'\gamma f_{a+1}
+           \in \operatorname{span}(F_{\le a},\gamma F_{\le a}).
+\]
+这给出了下一位置处的公共向量。
+在最后一个位置，由范数恒等式得\(c\bar c=c'\bar c'\)，因为标架中只有负向量的范数非零。
+
+取满足下列条件的最小\(j\le\varrho+1\)：在每个\(\ge j\)的位置，两旗都有公共向量，且其相应系数之比为同一个范数为一的常数。
+若某公共向量的第二列系数仅支撑在\(<j\)的位置，则该向量必为零。
+为证此断言，先用降序归纳消去第一列系数中的更高位置。
+如果最高处的非零系数仅在一侧出现，这与上段论证中的范数恒等式矛盾。
+若仍余下某个非零系数，则两侧最高位置相同，该公共向量会在以后所有位置上给出公共向量。
+这与\(j\)的极小性矛盾。
+
+对\(Z=F^*J\gamma F\)，若\(Zy=D e_\varrho\)，且\(v=\gamma Fy\)，则\(v\)正交于迷向标架。
+它的\(z\)坐标为\(-D/N\)，其\(X_0\)分量\(v_0\)在每个实处满足
+\[
+ N\|v_0\|^2=|D|^2-N^2|y_\varrho|^2
+\]
+取\(Z\)的伴随矩阵的最后一列，便得到\(D=\det Z\)、\(y_\varrho=D_\varrho\)。
+因此\(\Delta_\gamma\)在每一处都非负。
+当\(\Delta_\gamma=0\)且\(\det Z\ne0\)时，由\(v_0=0\)可知这给出一个非零公共向量。
+若\(\det Z=0\)，则在同一恒等式中取非零的\(y\in\ker Z\)，并置\(D=0\)。
+此时\(v\)属于迷向标架张成的空间，仍是一个非零公共向量。
+两种情形都得到\(j\le\varrho\)。
+顺序\(j\)阶主子式非零。
+否则存在支撑于\(<j\)各位置的非零\(y\)，使\(Zy\)的前\(j\)行全为零。
+位置\(\ge j\)上的公共向量与\(\gamma Fy\)正交，后者在\(\gamma z\)上的系数为零。
+这些公共向量的三角形系数列迫使\(Zy\)的其余各行也都为零。
+由范数恒等式，\(\gamma Fy\)是一个公共向量，其第二列系数仅支撑在前\(j\)个位置，这与上段结论矛盾。
+当\(\Delta_\gamma\)非零时，取\(j=\varrho+1\)，由同一个非负性恒等式可知，该顺序主子式非零。
+
+使用全空间的自对偶类格\(\Lambda_c\)及其正定部分\(L_c=\Lambda_c\cap X_0\)。
+置\(F=(F_X,z)\)，其中\(F_X\)是迷向标架，并置\(Z=F^*J\gamma F\)。
+用\(D_j\)表示第\(j\)层的顺序主子式，置\(j_0=\min(j,\varrho)\)，以及
+\begin{align*}
+ d_\gamma&=\frac{|N_{E/\Q}D_j|}{N^{2f(j-\varrho)_+}},
+ &
+ B_\gamma&=\max\left(\prod_v |v(\Delta_\gamma)|,\ N^f d_\gamma\right),\\
+ \Delta_\gamma&=D_{\varrho+1}\bar D_{\varrho+1}-N^2D_\varrho\bar D_\varrho .
+\end{align*}
+令\(R_\gamma\)表示在有限处整坐标下\((\gamma F)^*JF_X\)各列所张成的模，令\(i_\gamma\)为其前\(j_0\)个生成元所生成的子模在\(R_\gamma\)中的指数。
+于是\(F_\gamma=B_\gamma/(i_\gamma i_{\gamma^{-1}})\)是附录~\ref{app:local}的尺度量，计算\(i_{\gamma^{-1}}\)时将两个类对调。
+
+令\(\mathcal L_\gamma\)为\(\Lambda_c\cap(X+\gamma X)^\perp\)在链节中的像。
+其核为\(X\cap\gamma X\)，因为两个中间坐标都消失的提升同时属于两个迷向空间。
+在两个中间空间上取正定形式\(Q=\tfrac12\diag(1_k,N,1_k,N)\)。
+以\(\delta_Q\)表示带形式\(Q\)的格的行列式指数的平方根；对非整 Gram 矩阵使用有限余体积之比。
+先证明
+\begin{equation}\label{eq:link-disc}
+ \delta_Q(\mathcal L_\gamma)\,i_\gamma i_{\gamma^{-1}}s_\gamma
+ \le d_\gamma .
+\end{equation}
+置\(d'=\varrho-j_0\)。
+以原迷向标架后接传送所得迷向列的前\(j_0\)列，构成列组\(U\)。
+在公共旗中消去较早的公共列，便得到\(X\cap\gamma X\)的一组基，其最后\(d'\)个迷向坐标组成单位矩阵。
+当\(j\le\varrho\)时的非零顺序主块保证这些列给出全部公共迷向方向。
+在完整层上，由\(Z\)可逆得\(X\cap\gamma X=0\)。
+故\(U\)张成\(X+\gamma X\)。
+令\(p\)为由最后\(d'\)个对偶迷向列后接\(z,\gamma z\)所成的列组。
+
+选取链节的一组有理基的提升，并借助减去核向量使最后\(d'\)个迷向坐标为零。
+在这组有理标架下，正交格的有限处基呈分块三角形，其在核上的对角块为\(a\)，在链节上的对角块为\(e\)。
+以\(I\)表示\(U\)所张成的格在其饱和格中的指数。
+将两标架的整张成空间与\(F\)配对，把它映满反向的行模，并把\(U\)映到前\(j_0\)个生成元所生成的子模。
+因此\(s_\gamma i_{\gamma^{-1}}\)整除\(I\)。
+整核格与\(\gamma F\)配对为零。
+由于该格最后\(d'\)个坐标遍历\(a\widehat{\OO}_E^{d'}\)，而较早坐标在类基中为整，首段生成元的指数\(i_\gamma\)整除最后这些坐标的指数\([a]\)。
+
+在\(\operatorname{Gram}(U,p)\)的\(p\)块上加上\(N1_{d'+2}\)。
+按原迷向列和\(z\)在前的次序排列，左上对角块为零。
+忽略符号，行列式为\(\det B\,\overline{\det B}\)，其中\(B\)由\(Z\)中被略去的迷向列换成相应的单位列而得。
+若\(j\le\varrho\)，取公共的末标架向量，使其在传送标架和原标架中的首项系数分别为\(1,c\)，其中\(c\bar c=1\)。
+通过减去公共迷向向量，可使它在传送坐标中被略去的位置上为零。
+以这一组合作为最后一列，就将\(B\)的最后一列换为最后一个单位列的\(-Nc\)倍，因此\(\det B=-NcD_j\)。
+若\(j=\varrho+1\)，则\(B=Z\)。
+故加边矩阵的行列式指数为\((N^{2f}d_\gamma)^2\)。
+
+为计算同一个行列式，取\(U\)的饱和格的一组有限处基\(U_0\)，以及其正交格的一组基\(m_0\)。
+由幺模性可取列组\(a_0\)，满足\(U_0^*Ja_0=1\)，从而\(C_0'=(a_0,m_0)\)是整基。
+置\(A_0'=(C_0')^*JC_0'\)与\(p_0=(C_0')^{-1}p\)。
+分块矩阵
+\[
+ \begin{pmatrix}
+ (A_0')^{-1}&p_0\\ p_0^*&p_0^*A_0'p_0+N1
+ \end{pmatrix}
+\]
+的行列式为\(N^{d'+2}/\det A_0'\)，其逆矩阵的左上块为\(A_0'+N^{-1}A_0'p_0p_0^*A_0'\)。
+由互补子式恒等式，\(U_0,p\)的加边行列式等于\(N^{d'+2}/\det A_0'\)乘以\(m_0^*(J+N^{-1}Jpp^*J)m_0\)的行列式。
+在有理核及所选提升上，新形式为\(N^{-1}1_{d'}\oplus Q\)。
+对偶向量给出核的最后\(d'\)个坐标，而与\(z,\gamma z\)的配对使两个原中间形式的平均值中的两个负平方项反号。
+它在\(m_0\)上的行列式指数为\(N^{-2fd'}[a]^2\delta_Q(\mathcal L_\gamma)^2\)。
+从\(U_0\)回到\(U\)引入因子\(I^2\)，而\(\det A_0'\)是单位。
+令两种算法的指数相等，得到
+\[
+ (N^{2f}d_\gamma)^2
+     =N^{4f}I^2[a]^2\delta_Q(\mathcal L_\gamma)^2 ,
+\]
+由此证得式~\eqref{eq:link-disc}。
+
+对第二个求和项\(\gamma'\)，记两链节之交为\(H\)，并以\(H_0\subset H\)表示其上两个负坐标均为零的子空间。
+由于两个正定平方在链节上相等，第一投影给出关于\(Q\)的等距同构，将\(H_0\)对应到\(T^\circ\)。
+取\(H_0\)在\(H\)中的\(Q\)正交补\(A_1\)，并取\(H\)在第一个链节中的正交补\(B_1\)。
+取适应该格滤过的基，得到判别式\(\delta_0,\delta_A,\delta_B\)，其乘积为\(\delta_Q(\mathcal L_\gamma)\)，其中后两个取在投影格上。
+任一\(\mathcal L_\gamma\cap H_0\)中元素的整提升均形如\(F_X\beta+x\)，其中\(x\in L_c\cap T^\circ\)，且\(\beta\)在迷向坐标中为整。
+因为该提升正交于\(\gamma X\)且第二个负坐标为零，故\((\gamma F)^*Jx\in R_\gamma\)，从而\(\delta_0\ge D_T o_\gamma\)。
+
+链节中含有两个向量\(\epsilon_1=(u,-1;0,a)\)与\(\epsilon_2=(0,\bar a;u',-1)\)，其中\(\Delta_\gamma=D_j\bar D_j(1-a\bar a)\)。
+当旗退化时，取公共的末向量，此时\(u=0\)且\(a\bar a=1\)；在完整层上，取提升\(\gamma F(NZ^{-1}e_\varrho)\)，其中\(a=ND_\varrho/D_j\)。
+交换两个投影就得到第二个向量。
+由链节关于两个形式之差的迷向性可得\(\epsilon_i^*Qw=-N z_i(w)\)，其中\(z_i(w)\)是两个负坐标。
+特别地，\(\epsilon_1,\epsilon_2\)的 Gram 矩阵的对角元均为\(N\)，非对角元为\(-N\bar a,-Na\)。
+负坐标映射在\(j\le\varrho\)时秩为一，在\(j=\varrho+1\)时秩为二。
+其在\(H\)上的限制以\(H_0\)为核。
+若以\(i\)表示\(H\)在\(\gamma\)的链节中的余维，便得\(k-\dim T^\circ\le i+(j-\varrho)_+\)。
+
+在\(A_1\)的投影格上，与\(\epsilon_1,\epsilon_2\)的配对等于整提升的负坐标乘以\(-N\)。
+这些配对均为整，因为它们等于投影前与\(z,\gamma z\)的配对。
+若\(A_1\)的秩为零，则\(\delta_A=1\)；若秩为一，则一个非零配对与 Cauchy--Schwarz 不等式给出\(\delta_A\ge N^{-f}\)。
+秩为二时，两个比较向量的判别式为\(\prod_v|v(\Delta_\gamma)|/d_\gamma\)。
+行列式形式的 Cauchy--Schwarz 不等式给出\(\delta_A\ge d_\gamma/\prod_v|v(\Delta_\gamma)|\)。
+当\(i=0,\ j=\varrho+1\)时，有限处特征的一致性另给出因子\(X_0\)，它等于所有标记素理想的范数之积。
+
+在标记的剩余域因子\(w\)处，以\(k_w\)表示有限处位置的约化。
+从整提升得到的两个余向量零化两个标架的所有迷向列。
+如果这两个余向量在\(z,k_wz\)上的\(2\times2\)行列式可逆，则任何公共关系\(Fx=k_wFy\)在两侧的末坐标均为零。
+对标架指标\(a\)作降序归纳，设在每个关系中，对\(b>a\)均有\(x_b=0\)。
+令\(m\)为任一同时零化原标架中直至第\(a\)个的诸列及传送标架所有迷向列的行向量。
+将这些行和系数提升至整阿代尔，并使剩余类支撑在\(w\)。
+对\(w\)处任一标量\(r\)，与\((rFx,m)\)、\((rFy,mk_w)\)相联系的 Eichler 变换分别约化为\(1+rFx\,m\)、\(1+rFy\,mk_w\)。
+在 Eichler 公式中，含共轭标架系数的项在\(w\)处为零，并在其共轭因子处给出逆伴随。
+前缀上的零化条件使两个变换均落在相应幺幂群中。
+由于\(Fx=k_wFy\)，它们由\(k_w\)交织。
+这两个变换的单根项之和，分别是将上述向量的标架系数向末坐标移动一位后在所得向量上的取值。
+利用剩余域上完备的加法配对及对所有\(r\)成立的有限处特征一致性，得到\(m(Fx^+-k_wFy^+)=0\)。
+移位后的差落在那两个被零化的前缀张成空间之和中。
+减去前缀项后得到一个新关系，其左侧第\(a+1\)个坐标为\(x_a\)。
+由归纳假设，它也必须为零。
+因此标架不可能有非零的公共向量，这与标记条件矛盾。
+在共轭因子处使用逆伴随作同样的论证，便能证明每个标记因子处的行列式整除性。
+这些因子的乘积给出所断言的额外因子\(X_0\)。
+
+因此在一切情形都有\(\delta_A\ge X'd_\gamma/B_\gamma\)，其中在完整层且\(i=0\)时取\(X'=X_0\)，其余情形取一。
+结合式~\eqref{eq:link-disc}可得\(P_\gamma X'\delta_B\le F_\gamma\)。
+由于两个链节均为极大迷向子空间，两个中间形式的不定差在互补空间\(B_1,B_1'\)之间给出非退化配对。
+在整提升\(t,t'\)上的配对为\(t^*J(1-\gamma(\gamma')^{-1})t'\)，由于两项有相同的约化，它被\(g\)整除。
+投影去掉\(H\)的分量不改变该配对。
+它相对于\(Q\)的算子范数至多为二。
+将此配对除以\(g\)，所得配对的行列式为非零整元，故
+\[
+       1\le (2/g)^{2if}\delta_B\delta'_B .
+\]
+将两个界相乘即证式~\eqref{eq:pair-input}。
+又因为两个标架指数与\(X'\)均至少为一，且\(g\ge2\)，还得\(F_\gamma F_{\gamma'}\ge D_T^2\)。
+
+\section{双链节和中的类格}
+\label{sec:link-count}
+
+附录~\ref{app:local}中用于链节对权重的正定格，是与中间空间上 Eichler 格的交，故其判别式无需等于只用自对偶类格计算的判别式。
+以\(K_X\)表示\(X_0\)上的全稳定子，\(K_\pi\subset K_X\)表示模\(\pi_N\)的末行稳定子，以\(K_g\)表示它与标记层级的交。
+第~\ref{sec:hermitian-spaces}节的基\(e'\)表明，传送之前，中间格的正定部分为
+\[
+ \{x\in\widehat{\OO}_E^{\,k}:x_k\in
+          \pi_N\widehat{\OO}_E\}.
+\]
+在以\(u\)为代表、层级为\(K_X\)的一个粗类上，由\(ua\)（\(a\in K_X\)）代表的细类所对应的格是此格经\(ua\)传送的像。
+给定子空间\(T\subset X_0\)，其细判别式等于粗判别式\(d(T)\)乘以如下像的基数：将行向量\(e_k^{\mathsf t}a^{-1}u^{-1}\)作用于\(T\)中的饱和粗格，再模\(\pi_N\)取像。
+这是因为转到该行映射的核时，实余体积乘以该像的阶。
+
+行向量\(e_k^{\mathsf t}a^{-1}\bmod\pi_N\)单射地标记陪集\(aK_\pi\)。
+由于在这些分裂处的约化为满射，它们遍历\(\pi_N\)上方\(f\)个剩余域上所有由非零行向量组成的元组。
+特别地，\([K_X:K_\pi]=(N^k-1)^f\)。
+在式~\eqref{eq:matrix-count}中取一个行向量、粗格中\(T\)的本原格基、与\(\operatorname{codim}T=s\)相应的\(s\)个互补方向，并令\(K=\pi_N O\)。
+由行向量计数可知，细判别式的相应负幂在\(K_X/K_\pi\)上的和至多为\(N^{f(s+1)}d(T)^{-k-1}\)。
+由标记层级的自由性，粗类的有理稳定子在\(K_X/K_g\)上自由作用。
+因此，对属于该粗类的细类作判别式求和，所得等于用\([K_\pi:K_g]\)乘以上述行向量和，再除以该稳定子的阶。
+对\(T\)重新编号时，使用在同一粗类内将所选代表元彼此对应的有理等距变换。
+这样计入全部细类并应用式~\eqref{eq:subspace-sum}，得
+\begin{align*}
+ \sum_c\sum_{\operatorname{codim}T=s} d_c(T)^{-k-1}
+ &\le \frac{\#\{c\}}{(N^k-1)^f}
+              N^{f(s+1)}(200fk\operatorname{rd}_E)^{fs(k+1)}
+ \\
+ &\le \#\{c\}N^{-kf}\tau^{s+1}.
+\end{align*}
+最后一个不等式利用了\(\tau=b^{kf/4}\)、\(\log N\le30m\log b\)及\(\log(200fk\operatorname{rd}_E)=O(\log x)\)。
+因\((1-N^{-k})^{-f}\)的对数为\(O(f/N^k)\)，这一因子可吸收到\(\tau^{s+1}\)内。
+
+链节对求和中的两个矩阵指数有如下关系。
+令\(X\)为迷向标架\(F_X\)的张成空间，记\(F=(F_X,z)\)及\(F_\gamma=\gamma F\)。
+在整个空间的公共类格\(\Lambda_c\)中工作，并在计算\(d_c(T)\)时使用它与\(X_0\)的交。
+由标架配对值构成的格\(R_\gamma=F_\gamma^*J F_X O^\varrho\)在第\(j\)层的秩为\(\min(j,\varrho)\)。
+在有限处坐标中，若\(M=F_\gamma^*J(T\cap\Lambda_c)\)，则
+\[
+ [M:M\cap gR_\gamma]\ \mid\
+    [M:M\cap R_\gamma]\,g^{2f\min(j,\varrho)}.
+\]
+这是因为\((M\cap R_\gamma)/(M\cap gR_\gamma)\)单射到\(R_\gamma/gR_\gamma\)。
+
+对剩余类数据相同的第二项\(\gamma'\)，如附录~\ref{app:local}，取公共链节的正定投影\(T\)，并令\(T_0=\{x\in T:F_\gamma^*Jx=0\}\)。
+该子空间的余维至多为\(s+n\)，其中\(n=\varrho+1\)。
+对两个分量都在\(X_0\)内的链节向量对，由定义这两个中间商空间之间对应的等距性，两分量的 Hermitian 长度相等。
+特别地，给定左坐标后，这样的一对的右坐标唯一确定。
+对\(x\in T_0\)，右坐标是\(\gamma^{-1}x\)的中间投影：由条件\(F_\gamma^*Jx=0\)，施加\(\gamma^{-1}\)后\(z\)坐标为零，且所得向量与\(X\)正交。
+该对也出现在\(\gamma'\)的链节中，意味着\(\delta=\gamma'\gamma^{-1}x-x\in X+\gamma'X\)。
+事实上，存在\(a,a'\in X\)，使\((\gamma')^{-1}(x+a)\)等于该右坐标加\(a'\)，而\(\gamma^{-1}x\)与同一坐标相差\(X\)中的向量。
+若\(x\in\Lambda_c\)，则层级\(g\)处的同余给出\(\delta/g\in\Lambda_c\)。
+又有\(F_{\gamma'}^*J\gamma'\gamma^{-1}x=0\)，故
+\[
+ F_{\gamma'}^*Jx=-g F_{\gamma'}^*J(\delta/g).
+\]
+在两个迷向标架\(F_X,\gamma'F_X\)的整张成空间上，右侧配对取值于\(gR_{\gamma'}\)，因为\(F_{\gamma'}^*J\gamma'F_X=F^*JF_X=0\)。
+因此，\(F_{\gamma'}^*J(T_0\cap\Lambda_c)\)模\(gR_{\gamma'}\)所得像的指数整除上述整张成空间的饱和指数\(s_{\gamma'}\)。
+
+对单和，固定\(c\)、约化后的 Bessel 子群分量，以及余维至多为\(l\)的子空间\(U\)。
+以下计数针对近代表元，并模去两个类幺幂群中逐点固定标架的子群。
+置\(Z=F^*J\gamma F\)。
+其各项均为整，因为相应项在两个类标架中的矩阵为整，且标架列在这些标架下的坐标也为整。
+用\(P\)表示\(Z\)的前\(\varrho\)行；以其前\(j\)行后接\(1_n\)的其余各行组成\(Y\)。
+对第\(j\)层的项，有\(D'=\det Y\ne0\)，且当\(b\ge j\)时\(\gamma F Y^{-1}e_b\)属于\(F\)的张成空间。
+当\(j=n\)时没有公共列的条件。
+固定\(Z\)，置
+\[
+ M'=g_0^{n^4},\qquad d'=M'gD'\overline{D'}.
+\]
+
+在左侧类的原中间格中，考虑\(\gamma F\)的中间坐标矩阵，计数这些矩阵的伴随。
+在式~\eqref{eq:matrix-count}中，输出秩为\(n\)，本原列取为\(U\)与该格之交的一组基。
+其余列数至多为\(l+1\)，其中包括中间的负方向。
+选择同余子模\(g(P^*O^\varrho+Y^*O^n)\)，由伴随矩阵恒等式，它包含\(d'O^n\)。
+对于该同余关系，像的指数整除模\(gR_\gamma\)的标架取值指数。
+
+为估计中间同余映射的一个纤维，固定其中一个代表元。
+任取另一个代表元，二者的伴随矩阵模上述子模相等，意味着中间矩阵之差除以\(g\)后可写成\(B'P+C'Y\)，其中\(B',C'\)在中间格中取整值。
+由于\(Z\)已固定，\(z\)坐标已经相等。
+中间格与\(X_0\)之交是饱和的，故利用到该交的局部整投影，可令\(B',C'\)取值于正定格。
+用一个有理矩阵\(B''\)逼近\(B'\)，同时在一切有限处让\(B''\)及\(L'=(\Delta_{X_0}/g-B''P)Y^{-1}\)均取值于正定格。
+这是可行的，因为有限阿代尔上的整性条件是开的，可用加法逼近。
+对\(b\ge j\)，有\(PY^{-1}e_b=0\)，且这两个公共列的正定部分均为零。
+故\(L'e_b=0\)。
+在头\(\varrho\)列之外，\(L'\)中唯一可能非零的另一列出现在\(b=\varrho<j=n\)。
+对该列，\(ZY^{-1}e_\varrho=e_\varrho\)，故向量\(\gamma FY^{-1}e_\varrho\)没有对面的迷向分量，其\(z\)坐标为\(-1/N\)。
+它的 Hermitian 平方等于\(FY^{-1}e_\varrho\)的 Hermitian 平方，后者非正。
+因此，在各实处，它的正定部分的长度平方至多为\(1/N\)。
+另一项也满足同样的界。
+因此，两者的正定部分之差除以\(g\)，即\(L'e_\varrho\)，具有全实整的 Hermitian 平方，其值在每个实处至多为\(4/(Ng^2)<1\)。
+乘积公式迫使它为零。
+由此可知\(\Delta_{X_0}=gU'P\)，其中\(U'\)取值于原正定格。
+事实上，\(L'Y\)是\(Z\)的前\(\min(j,\varrho)\)行的线性组合。
+
+一个整 Eichler 变换即可消去上述差。
+以\(F_X\)表示迷向列，置\(S'=(U')^*JU'\)，取满足\(\eta+\bar\eta=1\)的整元\(\eta\)。
+矩阵为
+\[
+ 1+g(F_X(U')^*J-U'F_X^*J)-g^2\eta F_XS'F_X^*J
+\]
+的变换保持\(J\)；展开乘积并利用\(F_X\)与\(U'\)及其自身正交即可验证。
+该变换固定\(F\)，在类格上模\(g\)为恒等，且从传送标架的正定部分中减去\(gU'P\)，同时保持其\(z\)坐标和对面迷向坐标不变。
+施加这类变换，使纤维中所有代表元的中间部分相同。
+这些变换属于固定\(F\)的左侧类幺幂群。
+
+余下的顶块均为整，以其模\(d'\)的剩余类作为颜色。
+同色的两个块之差为\(d'B\)。
+由标架 Gram 矩阵相等，得\(B^*P=-P^*B\)。
+为证每种颜色至多对应一项，先考察实处的原近标架。
+记\(\Lambda=\diag(\kappa_v^{\varrho-a}/\sqrt N)_a\)，并使用第~\ref{sec:spanning}节的实处缩放基。
+由近邻条件得\(y,y'=\gamma_v^{-1}y\)，其逆标架的各列长度至多为\(b^{2n^2}\)。
+由于\(y\)属于截取区域，可选取实幺幂元素\(u\)，使\(\|uy\|\le b^{6n+2}\)。
+对\(x=y,y'\)，\(n\)行矩阵\(\Lambda F^{\mathsf t}uy x^{-1}F\Lambda^{-1}\)各项的绝对值至多为\(b^{5n^2}\)，因为尺度比至多为\(b^{23\varrho}\)。
+当\(x=y\)时该矩阵为单位三角矩阵。
+若\(\gamma FY^{-1}e_b=Fw\)且\(b\ge j\)，则这两个矩阵分别在\(y,y'\)的坐标下将\(w\)与\(Y^{-1}e_b\)映为同一向量。
+对所得\(2n\)个方程的方程组应用 Cramer 法则，得\(D'w\)的各项的绝对值至多为\((\sqrt{2n}b^{5n^2})^{2n}\)。
+当\(x\)充分大时，此量的两倍小于\(g_0^{n^4}\)。
+上述左侧变换固定\(Fw\)，所以变换之后该界仍成立。
+对\(b\ge j\)，差矩阵右乘\(\operatorname{adj}Y\)后的相应列再除以\(M'\)，其坐标为整，因为\(d'/M'=gD'\overline{D'}\)。
+各实嵌入下其共轭的绝对值均小于一，故该列为零。
+因此\(B\operatorname{adj}Y\)从第\(j\)列开始均为零列。
+
+令\(\alpha'\)为\(\operatorname{adj}Y\)的前\(\varrho\)列，并置\(Q'=B\alpha'\)。
+由\(B^*P=-P^*B\)，矩阵
+\[
+ S''=M'\bigl(\overline{D'}Q'-D'(Q')^*
+                      -(P\alpha')^*Q'\bigr)
+\]
+为整且为斜 Hermitian 矩阵。
+又有\(gS''P=d'B\)。
+事实上，若\(j\le\varrho\)，则由刚刚证明的零列性质得\(Q'P=D'B\)；若\(j=n\)，则\(P\alpha'=D'1_\varrho\)。
+在两种情形下代入均得所需等式。
+具有斜块\(gS''\)的幺幂元素使两个顶块相同，同时仍属于主层级。
+如此调整后，两项的标架相同。
+其右侧商属于逐点固定\(F\)的稳定子，而该稳定子包含在 Bessel 子群内。
+两者的约化相差右乘该子群的一个约化元素。
+由于在固定的陪集分解中所选的子群分量相同，两个约化必须相等。
+在主层级，由标记层级稳定子的论证，它们的商的定号分量平凡，且其右侧类一致。
+故该商属于固定\(F\)的右侧类幺幂群。
+所选的双陪集代表元相同。
+
+因而纤维至多有\(|N_{E/\Q}(d')|^{\varrho n}\)个元素，每种顶块颜色至多对应一个。
+式~\eqref{eq:matrix-count}至多另给出因子\(|N_{E/\Q}(d')|^{n(n+l+1)}\)。
+将两个逆标架列配对，再撤去正尺度，可知\(Z\)的各项在每个实处的绝对值至多为\(N b^{4n^2}\le b^{5n^2}\)。
+故由球堆积，整矩阵\(Z\)的可能数至多为\(b^{12fn^4}\)。
+Hadamard 估计给出\(|v(D')|^2\le b^{11n^3}\)。
+结合\(g_0\le b^{11}\)和\(g\le b^{23}\)，得到
+\[
+ |N_{E/\Q}(d')|\le b^{2f(11n^4+23+11n^3)} .
+\]
+总上界以\(b\)为底的对数至多为\(12fn^4+2f(11n^4+23+11n^3)n(2n+l)\)，后者至多为\(2000n^6(l+1)f\)。
+
+依据上述整除关系，可以确定分别对\(\gamma\)与\(\gamma'\)求和时应使用哪些模。
+固定\(c\)及\(\overline{\mathsf S}\)中的分量，在一个余维至多为\(l\)的子空间上，所需的单和上界为\(b^{2000 n^6(l+1)f}\)；求和权是模\(gR_\gamma\)的相应标架取值指数的任一正整数倍的负\(k\)次幂。
+先对\(l=s\)再对\(l=s+n\)应用此界，总因子至多为\(\tau^{s+1}\)，因为在\(x\)充分大时有\(2000n^6(2s+n+2)\le k(s+1)/4\)。
+类判别式之和给出第二个因子\(\tau^{s+1}\)，而其中的\(\#\{c\}N^{-kf}\)与\(\overline{\mathsf S}\)的基数约去链节对权的归一化因子\(M_0\)。
+因此，由单和估计，余维为\(s\)的链节对之和至多为\(2^{-s}\tau^2\)，这就给出了附录~\ref{app:local}所用的界\(2\tau^2\)。
+
+\section{开胞腔估计的尺度}
+
+取标架尺度\(l_{v,i}=|\kappa_v|^{2(\varrho-i)}/N\)（\(0\le i\le\varrho\)），令\(n=\varrho+1=m/2\)、\(K_*=k-n^7\)及\(K_h=n^6\)。
+记
+\[
+ c_{\rm b}=\frac{\prod_{a=1}^k(2\pi^a/(a-1)!)}
+                 {\prod_{a=1}^r(2\pi^a/(a-1)!)}\pi^{(r-k)k}.
+\]
+对实处控制函数为\(c_{\rm b} b^{2000 n^9}\ell_{K_*}(|\xi_v|^{-1})\)且有限处控制函数为\[b^{n^9f}I(\xi_f)^{K_*/2}/D(\xi_f)^6\]的局部估计，我们计算式~\eqref{eq:iterated-poisson}中的误差。
+这里\(I\)是各局部绝对值之积的倒数，而\(D\)是清除有限处分母的理想的指数。
+对\(p=(p_a)_{a<i}\)，所用的前缀权是将实处权\(\prod_v\ell_{K_h}(|L_{v,j}v(P_j)|^{-1})\)和有限处权\(I(P_j)^{K_h/2}\mathbf 1_{P_j\in\OO_E}\)在所有\(j<i\)上连乘，其中\(P_j=\prod_{a\le j}p_a\)、\(L_{v,j}=\prod_{a\le j}l_{v,a}\)。
+
+关于\(v\)一致地有\(\log|v(\varpi)|=O(\log x)\)。
+事实上，置\(R_0=\operatorname{rad}(N_1)\)，则\(\Phi_{N_1}(z)=\Phi_{R_0}(z^{N_1/R_0})\)；由于\(R_0\)固定，\(\Phi'_{R_0}\)在相应各根处的绝对值有统一上界及严格正的下界。
+因此\(\log|\kappa_v|=G+O(\log x)\)。
+利用\(\overline w=(1+o(1))\log b\)及\(N\)的选取可知，当\(x\)充分大时有\(N^{-1}\le l_{v,i}\le b^{-m/2}\)。
+特别地，\(c_i\ge1\)。
+在非零频率处，\(v(y)\)在实处的系数的绝对值的倒数，在 Fourier 和中为\(|\kappa_v|l_{v,i}/g\)，在主元不等的项中为\(l_{v,i}/g\)，二者都不超过\(X_v=|\kappa_v|^{m-1}/(gN)\le1\)。
+由\(\prod_v|v(\varpi)|=\operatorname{rd}_E^f\)及\(g\ge b^{20}\)，得
+\[
+ \sum_v\log X_v=f((m-1)G-\log N-\log g)
+ \le -mf\overline w-\tfrac{25}{2}f\log b.
+\]
+而且\(|\log X_v|=O(m\log b)\)。
+在式~\eqref{eq:weighted-frequency}中取\(B_0=1\)、\(x_v=X_v\)。
+非零频率和以及在单个不等主元频率处的控制函数值，均至多为\(c_{\rm b}^f b^{O(fn^9)}\prod_v X_v^{K_*}\)。
+
+各部分积\(P_j\)确定元组\(p\)。
+略去这些部分积之间的全部约束，可用\(i\)个指数为\(K_h\)的频率和的乘积控制前缀和\(H_i\)。
+在式~\eqref{eq:weighted-frequency}中取\(x_v=L_{v,j}^{-1}\)和\(B_0=\max_v L_{v,j}^{-1}\)。
+由于\(P_j\)为整，其分母指数为一。
+在每个和中，\(B_0\le N^i\le b^{30mi}\)给出\(B_0^{6f}\le b^{180fmi}\)。
+余下的各因子，包括\(\prod_v L_{v,j}^{-K_h}\)，其乘积至多为\(b^{O(fmiK_h+f)}\)。
+由于\(i<n=m/2\)且\(K_h=n^6\)，对\(j<i\)的乘积取平方给出\(H_i^2\le b^{O(fn^9)}\)。
+因\(c_i\ge1\)，可在式~\eqref{eq:iterated-poisson}中取\(\Gamma=b^{O(fn^9)}\)。
+
+在紧对偶测度归一化下，离散系列的形式次数为\(d_v=\prod_{a<b}|\lambda_v(a)-\lambda_v(b)|
+/\prod_{a=0}^{r-1}a!\)，其中前\(k-1\)项内部的各差贡献\(\prod_{a=0}^{k-2}a!\)。
+这些阶乘与\(c_{\rm b}d_v\)中的阶乘抵消，只留下\(1/(k-1)!\)与\(\pi\)的某个非正次幂。
+末尾\(m\)项内部的各差至多为\(mh\)，两块之间的\(m(k-1)\)个差至多为\(w(v)+O(mh+N_1+k)\)。
+由于\(w(v)\)的增长快于\(x\)的任一固定幂，有
+\[
+ \log(c_{\rm b}^f d_\infty)
+ \le m(k-1)f\overline w+o(fk\log b),
+ \qquad d_\infty=\prod_v d_v .
+\]
+其中末块贡献\(O(fm^2\log x)\)。
+将\(\prod_v X_v^k\)中的\(k\)换成\(K_*\)，在对数估计中引入的代价为\(O(fmn^7\log b)=o(fk\log b)\)。
+前缀及控制函数常数的贡献为\(O(fn^9\log b)=o(fk\log b)\)。
+因此将式~\eqref{eq:iterated-poisson}中的误差因子除以\(\prod_{a\le i}c_a\)再乘以\(d_\infty\)，结果至多为\(b^{-(25/2-o(1))fk}\)。
+对充分大的\(x\)，这至多为\(b^{-6kf-10}\)。
+此结论用到了局部核估计以及在所规定测度下的形式次数公式。
+
+\label{page:finite-cell}
+\section{开胞腔上的有限处测度}
+\label{sec:finite-cell-measures}
+
+置 \(n=\varrho+1\)。本节及下一节中记 \(A_f^0=\prod_{w\in S_f}E_w\)，其中 \(S_f\) 在共轭下封闭，且包含 \(g\) 上方的所有处。可以扩大这个集合，使所考察的有限多个有理主元在 \(S_f\) 外均为单位，并使所有指定的格基变换在 \(S_f\) 外均为整。记 \(R=\prod_{w\in S_f}\OO_w\)，用 \(I(a)=\operatorname{md}(a)^{-1}\) 表示 \(A_f^0\) 上加法模数的倒数，并置
+\[
+ D(a)=[R:R\cap a^{-1}R].
+\]
+在 \(A_f^0\) 及其反对称子空间上，Haar 测度均取为使各自的整元部分体积等于一。在有限处格标架下，特征 \(\psi(z)=\psi_f(-z/\varpi)\) 与此测度自对偶，其中 \(z\) 在其余处分量以零延拓。事实上，\(\varpi\) 生成不同理想。局部整数环上的迹配对是满射，在素数二上方的各处也是如此，因为 \(E/E^+\) 在这些处不分歧。
+
+使用第~\ref{sec:open-cell-coordinates} 节的测度分解，其中 \(\theta_n=\lambda\) 按 \(\lambda(H_0\cap K)=1\) 归一化，\(K\) 是 \(S_f\) 处的整稳定子。记 \(\Theta_l=\theta_{\ge l}\)、\(\Theta=\Theta_0\)，并在 \(a<\varrho\) 时记 \(m_a(u)=\operatorname{md}(u)^{d_a+1/2}\)。
+若 \(u=\bar u\)，则深度为 \(u\) 的同余球的 \(\eta_a\)-质量为 \(m_a(u)\)，其中指数 \(1/2\) 来自反对称坐标。因此 \(m_g=\prod_{a<\varrho}m_a(g)\) 是 \(\mathsf U\cap K(g)\) 的质量。
+
+对 \(m_f=3n+2\) 和 \(k=\iota+2m_f+3\)，较小的幺模中间格有一组整基，其中至少含有 \(m_f+1\) 个双曲平面。剩余域上的迹配对给出一个范数为单位的向量，沿该向量的正交投影可在整格上将其分拆出来。不动环中的单位都是范数，因此反复分拆便得到由范数为单位的向量组成的对角基以及上述双曲平面。
+在最后一层，由迹为一的构造，指定的定号向量与 \(z\) 张成的平面中有一个迷向向量，它与 \(x\) 的配对给出后者的 \(z\)-坐标。
+
+考虑这些平面上的第一组坐标 \(u\in R^{m_f+1}\)，设其坐标生成的理想（内容理想）为 \(J\)。让互补坐标 \(v\) 变化，得到范数项 \(\operatorname{Tr}(\bar u\cdot v)\)，其密度至多为 \([R:J]\)。它的像为 \(\operatorname{Tr}(J)\)，在不动整数环中的指数至多为 \([R:J]\)。这些 \(u\) 的测度至多为 \([R:J]^{-m_f-1}\)，从而得到一致的范数密度上界 \(\zeta_R(m_f)=\sum_{J\ne0}[R:J]^{-m_f}\)。此论证适用于各局部环的直积。
+
+\(\mathsf U\cap K\) 的质量等于一，且 \([\mathsf U\cap K:\mathsf U\cap K_1]=1/m_g\)，其中 \(K_1=K(g)\)。沿此子群展开，\(M(K)\) 的表达式化为 \(\Theta(\mathsf U K)\)。最后一级稳定子的非空纤维都是 \(H_0\cap K\) 的一个陪集，质量为一。在此前的每一级商中，利用稳定子平移使起点落在 \(K\) 中，则轨道上的点为整，故将积分范围扩大为整个整范数纤维，所需因子至多为 \(\zeta_R(m_f)\)。反过来，主元为单位、其余坐标为整的部分质量至少为 \(\vol(R^\times)\)，且在 \(K\) 中有代表元。
+对于最后一步，若 \(u\) 迷向，\(h(u,x)\) 是其自变量的 \(z\)-坐标，且 \(\beta=h(u,e)\in R^\times\)，则映射
+\[
+ x\longmapsto x+u h(e-z,x)
+   -\beta^{-1}\bigl(e-z+h(e-z,e)u\bigr)h(u,x)
+\]
+在 \(h(e,e)=h(z,z)\) 时保持该型，并将 \(e\) 映到 \(z\)。由幺模性，其逆也为整。因此
+\begin{equation}\label{eq:finite-cell-haar}
+ \vol(R^\times)^n\le M(K)\le\zeta_R(m_f)^n\le 1+2^{-n}.
+\end{equation}
+最后一个界用到了 \(\zeta_R(s)\le\zeta_E(s)\le
+\zeta(s)^{[E:\Q]}\)、在 \(s\ge3\) 时成立的 \(\log\zeta(s)\le2^{1-s}\)，以及 \(n[E:\Q]\le2^{2\varrho}\) 和 \(m_f=n+2\varrho+4\)。
+
+在这个有限处群中取 \(K_1=K(g)\)。对 \(u\in\mathsf U\) 和 \(x\in K_1\) 定义 \(\chi_g(ux)=\psi(g^{-1}\sigma(u))\)，并在其余地方取零。这里 \(\sigma\) 是指定的简单根所对应矩阵元之和。对满足 \(K_1Z=Z\) 的 \(K_1\subseteq Z\subseteq K\)，定义
+\[
+ W_Z(y)_a=\chi_g(ya^{-1}),\quad a\in K_1\backslash Z,
+ \qquad
+ R_Z=\frac{M(Z)M(K_1)}{m_g^2}.
+\]
+该特征在 \(\mathsf U\cap K_1\) 上平凡，因此这些公式与代表元的选择无关。使用对第二个变元线性的 Hermitian 配对。对 \(a\in K_1\backslash Z\)，若 \(\chi_g(ya^{-1})=0\)，则满足 \(uy\in K_1a\) 的 \(u\in\mathsf U\) 所成的集合为空。否则，选定一个这样的 \(u_a\) 后，该集合即为 \((\mathsf U\cap K_1)u_a\)，其 Haar 质量为 \(m_g\)。在此陪集上有 \(1_Z(uy)=1\)，再由左 \(\mathsf U\)-协变性和右 \(K_1\)-不变性得到 \(\chi_g(uyx(uy)^{-1})=\overline{\chi_g(ya^{-1})}\chi_g(yxa^{-1})\)。对 \(K_1\backslash Z\) 求和便得
+\begin{equation}\label{eq:finite-cell-phase-pair}
+ m_g\pa{W_Z(y)}{W_Z(yx)}
+   =\int_{\mathsf U}1_Z(uy)\chi_g(uyx(uy)^{-1})\,du .
+\end{equation}
+记 \(P_Z=\iint|\pa{W_Z(y)}{W_Z(y')}|^2\,d\Theta(y)\,d\Theta(y')\)。固定满足 \(u_0y\in K\) 的 \(y\)，除非 \(y'\in\mathsf U K_1u_0y\)，否则内积为零。这些幺幂陪集所成集合的测度为 \(M(K_1)/m_g\)。此外，\(m_g|\pa{W_Z(y)}{W_Z(y')}|\le\int_{\mathsf U}1_Z(uy)\,du\le1\)。取平方并展开一次，得到
+\begin{equation}\label{eq:finite-cell-pairing-norm}
+                m_g P_Z\le R_Z .
+\end{equation}
+
+\section{有限处的 Fourier 估计}
+\label{sec:finite-cell-fourier}
+
+在式~\eqref{eq:open-cell-floor-form} 中取 \(V=W_Z\)。记 \(\gamma_j(p,q)\) 为其首段因子，并把 \(K_l^\Delta\) 简记为 \(k_l^\Delta\)，其中 \(\Delta=w_q^{-1}w_p\)。对 \(\phi=1\) 或 \(\phi(s)=\psi(\xi h(e_j,s e_j))\)，置
+\begin{equation}\label{eq:finite-cell-form}
+                 \mathcal I_j(p,q;\phi)=\mathcal I_j^{\rm loc}(p,q;\phi).
+\end{equation}
+仅前 \(j\) 对带有对角变换 \(\Delta\)。记 \(k^\Delta(y,y')=\pa{W_Z(y)}{W_Z(\Delta y')}\)。
+
+固定深度 \(\alpha\)，其中 \(\alpha=\bar\alpha\in R\cap(A_f^0)^\times\)。称大小指标为 \(i\)，是指每个矩阵元都属于 \(\alpha^{-i}R\)。置 \(L_\alpha=2/\operatorname{md}(\alpha)\)。在此深度下，两个首段中各自所有初始乘积的逆的大小指标均为一。在该型的支撑上，\(x\) 属于 \(\mathsf U\) 的某个共轭子群与 \(K_1\) 的乘积。记 \(B_x=(x-1)/g\)。对点对 \((y,yx)\)，令 \(\mathfrak a_a(y,x)\) 为下述向量的 \(e_a^*\)-坐标所成的理想：向量 \(u\) 较早的对偶坐标都为零，并且满足
+\[
+          y^{-1}u\in R^r,\qquad
+          y^{-1}u-(yx)^{-1}u\in gR^r .
+\]
+这些理想都是紧开的。令 \(s_0=\iota-(3n+2+m_f)\)，并令 \(P_l(y,x)=\prod_{a<l}\vol(\mathfrak a_a(y,x))^{s_0}\)。对两种配对中的任一种 \(k\)，非负函数 \(Z_j(k;x)\) 是将下式对 \(j\le l\le\varrho\) 求和所得的结果：
+\[
+  \int P_l(y,x)|k_{l+1}(y,yx)|^2
+           \ d(\theta_l*\cdots*\theta_0)(y).
+\]
+置
+\[
+ \mathcal D_j(x)=
+ L_\alpha^{3\cdot10^6n^3}
+ \prod_{a<j}m_a(p_a^{-1})^2
+ Z_0(k^1;x)Z_j(k^\Delta;x).
+\]
+估计 \(\mathcal I_j\) 的绝对值时，将依次对 \(y,\sigma,\tau\) 积分后得到的被积函数记为 \(F(x)\)，于是上界为 \(\gamma_j\int F\,dM\)。将绝对值移入这三个积分之内，即得到无权的控制函数。
+
+下面使用三个估计。对于第一个估计，设 \(B_x\) 在第二个深度 \(\alpha'\) 下的大小指标为一。对于第二个估计，假设在对无权控制函数有贡献的每一对点上，都存在某个 \(a\ge j\)，使理想 \(\mathfrak a_a\) 的体积至多为 \(v^2\)，其中 \(v<1\)。对于第三个估计，假设 \(k\ge t+10^8n^4\)，并且当 \(j>0\) 时还有 \(g^{-1}\in\alpha^{-1}R\)。则
+\begin{align}
+ \gamma_j\int F(x)\,dM(x)&\le
+   e R_Z L_\alpha^{1500000n^3+1}L_{\alpha'}^{50000n^2}
+   &&\text{若 } F^2\le e^2\mathcal D_j ,
+                       \label{eq:finite-cell-weighted-l2}\\
+ F^2&\le v^{2s_0}L_\alpha^{19998n}\mathcal D_j
+   &&\text{对加截断上界的控制函数},\label{eq:finite-cell-floor-cap}\\
+ \gamma_j\int F\,dM &\le
+    e^t R_Z L_\alpha^{10^9n^4}
+   &&\text{若 }F^2\le e^{2s_0}\mathcal D_j,
+                         \quad 0<e\le1 .
+                       \label{eq:finite-cell-shell}
+\end{align}
+在式~\eqref{eq:finite-cell-shell} 中，\(F\) 也以无权控制函数为上界。当 \(e=1\) 时，即使不另设截断上界，估计也适用。
+
+近邻点对条件所确定的集合在正交归一的秩 \(\iota\) 空间中包含一个秩至少为 \(\iota-3\varrho\) 的饱和子格 \(Y\)，其中已为较早的对偶坐标预留 \(\varrho\) 个附加方程。写 \(x=h^{-1}uhk_1\)，其中 \(u\in\mathsf U\)、\(k_1\in K_1\)，并令 \(B\) 为该坐标空间的嵌入。在 \(y_0\in K\) 处要求 \(hy_0^{-1}Bw\) 的对偶块和 \((u^{-1}-1)hy_0^{-1}Bw\) 的第一个块均为零。这至多给出 \(2\varrho\) 个方程。前一个条件使幺幂差的其余各块也为零，因此 \((y_0x)^{-1}Bw=k_1^{-1}y_0^{-1}Bw\)。将这些方程的公共核与 \(R^\iota\) 相交，得到一个直和项。
+
+在正交归一坐标 \(u_0\) 中，处理逆权时，由 \(Y^*u_0\) 生成的理想包含于 \(\mathfrak a_a\)。对于正权，若 \(c\) 是本层的一个取值，则 \(cu_0\) 与 \(Y\) 的配对均为整，因为对两个整的近邻点对有 \(h(z_1,z'_1)\equiv h(z_2,z'_2)\pmod g\)。本层理想的体积不超过内容理想体积的倒数。在由 \(Y\) 的基扩充而来的整基中，于单位尺度下，内容理想为 \(J\) 的概率至多为 \([R:J]^{-\rank Y}\)。当大小指标为 \(i\) 时，内容理想的指数的 \(s_0\) 次幂的积分至多为
+\[
+ \zeta_R(\rank Y-s_0)\operatorname{md}(\alpha)^{-i(\iota-s_0)},
+ \qquad \rank Y-s_0\ge m_f+5.
+\]
+
+当正交归一坐标的大小指标为 \(i\) 时，先对互补坐标积分，其上方的范数纤维的质量至多为 \(L_\alpha^{99n(i+6)}\)。这正是式~\eqref{eq:finite-cell-haar} 的双曲向量对密度计算，只需在每个非空的缩放后纤维中减去一个点。对体积测度则计入其余坐标。Gram 矩阵和基变换的逆矩阵使大小指标至多增加四。对 \(\theta_a\) 积分处理逆权时，若相应部分与 \(\mathsf Q_{a+1}K\) 相交，则大小指标至多为七，这是因为要将一个盒矩阵及一个盒矩阵的逆作用到这一步的固定向量上。因此，这一积分所需因子为 \(L_\alpha^{10^4n}\)，在同一左 \(\mathsf Q_{a+1}\)-陪集上保持不变。
+
+在 \(u_a(v,\beta)-1\) 的 \(e_a^*\) 所对应的列中，坐标 \(v,\beta-\tau_0 h(v,v)\)（其中 \(\tau_0+\bar\tau_0=1\)）不受较早各幺幂元的影响。这就给出了式~\eqref{eq:real-heis} 的反对称纤维中原点的整选取。
+若将该列除以 \(u\) 后大小指标为 \(i\)，就置 \(v=uv'\)。质量因子为 \(m_a(u)\)；在同一个纤维内将两个反对称坐标相减可知，反对称纤维至多引入因子 \(L_\alpha^{i+2}\)。
+在一对分裂处，\(u\) 的两个分量的赋值中较大者给出反对称模数的上界 \(\operatorname{md}(u)^{1/2}\)；在不分裂处，该模数恰等于此值。对于壳层上的正权，差
+\[
+ g^{-1}\bigl(y_0x(y_0x')^{-1}-1\bigr)
+       =y_0(B_x-B_{x'})(y_0x')^{-1}
+\]
+的大小指标至多为十四。因此，将前述秩、纤维及反对称坐标的估计合在一起，每步引入因子 \(m_a(g)L_{\alpha'}^{4600n}\)。
+
+作 Weyl 变换后，幺幂列乘上 \(-1/\bar p_a\)。选取首段的 \(0,\ldots,a\) 各列，并取前 \(a\) 个对偶行和另一行，所成子式等于 \((p_0\cdots p_a)\) 乘以标架变换的最后一个对偶列中的相应矩阵元。此前各列的三角行列式等于一。在两个盒代表元中，这些子式的大小指标至多为 \(9n\)。于是，用相邻的顺序主子式和首段假设，可将该列、\(p_a\) 和 \(p_a^{-1}\) 的大小指标都控制在 \(10n\) 以内。在每一个这样缩放后的幺幂列上，对内容理想所给的逆权积分。两个盒及反对称坐标的积分使指数在每一步至多增加 \(2\cdot99n(20n+10)+20n+2\)。依次对 \(\eta_{<j}\) 迭代，得到 \(P_j\) 的逆权积分的上界 \(L_\alpha^{10^6n^3}\prod_{a<j}m_a(p_a^{-1})\)。其余因子在 \(\mathsf Q_j\) 的作用下不变。
+
+为求有截断上界时的估计，令 \(B_l(y)\) 为从 \(l\) 层开始的其余加权平方项之和，首次积分所用的测度为 \(\theta_l\)。它由当前项 \(P_l|k_{l+1}|^2\) 和后续项 \(B_{l+1}\) 构成。先插入 \(P_l^{1/2}P_l^{-1/2}\)，再应用 Cauchy--Schwarz 不等式。在第一次遇到截断上界的层上，比例 \(P_{l+1}/P_l=\vol(\mathfrak a_l)^{s_0}\) 在平方估计中给出 \(v^{2s_0}\)。在此前各层使用后续项并对逆权积分，在平方估计中所得因子至多为 \(L_\alpha^{10^4n\varrho}\)。对另一侧配对使用通常的层质量，平方前所需因子至多为 \(L_\alpha^{9999n}\)。在 \(M_j\) 上的乘积中，借助 Cauchy--Schwarz 不等式将每个 \(B_j\) 与另一侧 \(P_j\) 的逆相配。这两个逆权积分给出 \(m_a(p_a^{-1})\) 的各个因子；它们连同截断所引入的因子均在 \(\mathcal D_j\) 中的 \(L_\alpha^{3\cdot10^6 n^3}\) 所容许的范围内。这就证明了式~\eqref{eq:finite-cell-floor-cap}。
+
+为对 \(Z_j\) 积分，在第 \(l\) 个和项中将 \(yx\) 换为 \(y'\)，并作测度分解 \(M=\eta_{<l}*\rho_l\)。\(k_{l+1}\) 的模在此幺幂平移下不变，因此对正权积分所需因子为 \(\prod_{a<l}m_a(g)L_{\alpha'}^{4600n}\)。留下的平方项仅限于与壳层相交的 \(\eta_{<l}\)-陪集。用 \(\rho_l=\eta_l*\rho_{l+1}\) 比较前后相邻的平方项。当 \(l\ge j\) 时，首段扭曲与 \(n_l(v,\beta)\) 交换。分离出 \(\theta_{l+1}\)，得到
+\[
+ k_{l+1}(y,n_l(v,\beta)y')
+ =\int\psi\bigl(-g^{-1}h(v,\sigma^{-1}e_{l+1})\bigr)
+        k_{l+2}(\sigma y,\sigma y')\,d\theta_{l+1}(\sigma).
+\]
+这里 \(e_\varrho=z\)。由于后续的稳定子固定 \(e_{l+1}\)，振幅可下降到该向量的轨道上。在一个有贡献的位置给 \(\eta_l\)-积分定中心。由上面的相对差估计，中心化的列除以 \(g\) 后大小指标至多为十四。
+对一般的频率 \(\xi\)、尺度 \(u\)、轨道大小指标 \(i+6\) 和相对列大小指标 \(j'\)，由 Plancherel 估计引入的因子为 \(m_l(u)L_{\alpha'}^{100n(i+j'+31)}I(\xi u)^\iota\)。使用 Cauchy--Schwarz 不等式后，两项纤维上界为 \(L_{\alpha'}^{99n(j'+6)}\) 和 \(L_{\alpha'}^{99n(i+12)}\)，反对称坐标的界为 \(L_{\alpha'}^{j'+2}\)。取 \(u=g\)、\(\xi=g^{-1}\)、\(i=1\) 和 \(j'\le14\) 时，所需因子为 \(m_l(g)L_{\alpha'}^{4600n}\)。
+同时作 \(\sigma\) 平移，仍可保持 \(\mathsf U_{<l+1}\)-陪集与壳层相交这一条件。由于 \(\sigma\) 规范化 \(\mathsf U_{<l+1}\) 并保持其 Haar 测度，此平移不改变第二个变元的商积分，而在第一个变元中加入 \(\theta_{l+1}\)。
+若 \(h_1y,h_2y\in\mathsf U K\) 且 \(h_1,h_2\in H_0\)，则 \(h_2h_1^{-1}\in H_0\cap\mathsf U K\mathsf U\)。投影到由迷向标架张成空间的正交补模该空间所得的商。在该商上，\(\mathsf U\) 作用平凡，诱导格确定 \(H_0\cap K\)，故 \(H_0\cap\mathsf U K\mathsf U=H_0\cap K\)。因此，有贡献的 \(h\) 均落在一个质量为一的陪集中。对至多 \(n\) 个指标求和，得到
+\[
+ \int Z_j(k;x)\,dM(x)
+ \le L_{\alpha'}^{50000n^2}m_g
+      \iint |k(y,y')|^2\,d\Theta(y)\,d\Theta(y').
+\]
+对扭曲配对，变换 \(y'\mapsto\Delta y'\) 引入因子 \(\prod_{a<j}\operatorname{md}(p_a/q_a)^{d_a+1}\)，这是由 Weyl 密度 \(\operatorname{md}(c)^{d_a}\,dc\) 得到的。取平方根之后，归一化因子为
+\[
+ \gamma_j(p,q)\prod_{a<j}m_a(p_a^{-1})
+       \prod_{a<j}\operatorname{md}(p_a/q_a)^{(d_a+1)/2}
+      =\operatorname{md}\biggl(\prod_{a<j}q_a\biggr)^{-1/2}
+      \le L_\alpha.
+\]
+现在对这两个平方积分使用 Cauchy--Schwarz 不等式，并结合式~\eqref{eq:finite-cell-pairing-norm}，就证明了式~\eqref{eq:finite-cell-weighted-l2}。
+
+为对壳层求和，令 \(J=cR\) 为 \((1,B_x)\) 中所有分量的分母理想。它的模数为 \(\operatorname{md}(c)=[R:J]^{-1}\)。取 \(\alpha'=c\bar c\)，于是 \(L_{\alpha'}=2\operatorname{md}(c)^{-2}\)。
+若 \(d_a\) 生成第 \(a\ge j\) 层上某个非零配对的层理想，置 \(D_0=\prod_{a\ge j}d_a\)。由近邻点对条件和两个首段得到
+\[
+          (\alpha^{10n+1}D_0\bar D_0)^{99n} B_x
+                              \in M_r(R).                 \tag{*}
+\]
+为证 \((*)\)，取 \(W_Z\) 的一个公共非零坐标，它给出整矩阵 \(A=uy,\ B=vyx\)，且 \(A\equiv B\pmod g\)。置 \(u_{21}=vu^{-1}\)。对 \(a<j\)，取 \(w_a=u e_a^*\)。由 \(u e_a^*,v e_a^*\) 的首段估计及 \(g^{-1}\) 的深度，在深度 \(\alpha^{10n+1}\) 下可控制 \(w_a\)、\(u_{21}w_a\) 和 \((u_{21}-1)w_a/g\)。
+对其后的一个对偶列，取 \(w_a=u z_a/d_a\)，其中 \(z_a\) 的第 \(a\) 个对偶坐标为 \(d_a\)，更早的对偶坐标均为零。在除法之前，两列分别为 \(Az'_a,Bz''_a\)，其中 \(z'_a=y^{-1}z_a\equiv (yx)^{-1}z_a=z''_a\pmod g\)。两列均为整，第一列含有分量 \(d_a\)，两列的差属于 \(gR^r\)。因而 \(w_a,u_{21}w_a\) 以及将二者之差除以 \(g\) 所得之列，在深度 \(\alpha^{10n+1}D_0\bar D_0\) 下的大小指标至多为六。
+在非对偶列上，\(u_{21}-1\) 与 \(u_{21}^{-1}-1\) 的中间块行和对偶块行均为零。在这两个三角标架中回代，便可恢复这些行。通过取伴随得到余下的非对偶列，再回代一次，就得到对偶列上的第一个块行。
+因此，\((u_{21}^{-1}-1)/g\) 的大小指标至多为 \(6+4+(2\cdot6+8)\varrho\)。现在
+\(B_x=A^{-1}\bigl((u_{21}^{-1}-1)B/g+(B-A)/g\bigr)\)
+的大小指标至多为 \(99n\)，即得所需结论。
+
+取 \(v^{400n^2}=\operatorname{md}(c)
+L_\alpha^{(10n+1)99n}\)。若 \(v<1\)，则式 \((*)\) 迫使某个层理想的体积至多为 \(v^2\)。否则便有 \(\prod_{a\ge j}\operatorname{md}(d_a)^{198n}
+ >v^{396n^2}\ge v^{400n^2}\)，这与分母理想的极小性矛盾。故式~\eqref{eq:finite-cell-floor-cap} 对这个壳层及上述 \(v\) 适用。
+再结合假设中的截断上界，就能把式~\eqref{eq:finite-cell-weighted-l2} 中的 \(e\) 换成一个至多为 \(L_\alpha^{9999n}\min(1,e,v)^{s_0}\) 的因子。由于 \(s_0\ge t+400n^2\cdot200000n^2\)，该因子至多为
+\[
+ e^t L_\alpha^{9999n+(10n+1)99n\cdot200000n^2}
+           \operatorname{md}(c)^{200000n^2}.
+\]
+计入因子 \(L_{\alpha'}^{50000n^2}\) 后，\(\operatorname{md}(c)\) 的剩余指数为 \(100000n^2\)。对理想的求和至多为二。把因子二也计入后，\(L_\alpha\) 的总指数至多为 \(10^9n^4\)。这就证明了式~\eqref{eq:finite-cell-shell}。
+
+Fourier 估计中引入的因子来自同一个正交归一坐标空间。式~\eqref{eq:finite-cell-form} 中加性因子的相位由 \(\sigma^{-1}e_j\) 与 \(\tau^{-1}e_j\) 的配对给出。在 \(G^{(j)}\) 中为两次与盒的比较选取同一代表元。上述首段列的计算和三角回代给出两个盒代表元的大小指标上界，分别为 \(60n^2\) 和 \(99n^2\)。轨道向量的大小指标至多再增加六，故两者配对的大小指标至多为 \(200n^2\)。
+固定互补坐标，在第二个向量的正交归一坐标中应用 Plancherel 定理。若对大小指标为 \(200n^2\) 的所有 \(z\) 均有 \(\psi(\eta z)=\psi(\xi z)\)，则用 Cauchy--Schwarz 不等式对互补坐标积分后，平方估计中得到因子 \(I(\eta)^\iota\)。两个盒中的纤维因子之积以 \(L_\alpha^{99n(60n^2+12)+99n(99n^2+12)}\) 为界，其余部分仍是给出 \(\mathcal D_j\) 的那两次逆权积分。因此，取绝对值后的被积函数满足 \(F^2\le I(\eta)^\iota\mathcal D_j\)。
+
+若两个首段的最后一个分量不同，且 \(j=a+1\)，则无权型也有同样的结论，其中取
+\[
+                \xi=g^{-1}(p_a^{-1}-q_a^{-1}).
+\]
+事实上，\(\Delta=w_q^{-1}w_p\) 使该步简单根对应的矩阵元乘以 \(p_a/q_a\)，该根上两个相位系数之差为 \(-\xi p_a\)。较早的首段因子固定这一步的根群。用 \(p_a^{-1}\) 缩放 Heisenberg 向量，在相位中产生 \(\bar p_a^{-1}\)，其频率的加法模数为 \(\operatorname{md}(\xi p_a/\bar p_a)=\operatorname{md}(\xi)\)。由列估计，无权积分也满足同一纤维界，在 \(\mathcal D_j\) 中含因子 \(m_a(p_a^{-1})\)。
+在这两个 Fourier 计算中，当 \(e=\min(1,\sqrt{I(\eta)})<1\) 时均有 \(F^2\le e^{2s_0}\mathcal D_j\)，因为 \(s_0\le\iota\)。
+
+在两个计算中，只要控制函数不为零，就迫使所有首段行列式 \(P_l=\prod_{a<l}p_a\)、\(Q_l=\prod_{a<l}q_a\) 在 \(S_f\) 处为整。如首段列的计算所示，它们是相应整位置的顺序主子式。
+置 \(B_p=\prod_{l\le j}P_l\)、\(B_q=\prod_{l\le j}Q_l\) 和 \(\alpha=g B_p B_q\overline{B_p B_q}\)。如此，两个首段以及 \(g^{-1}\) 都具有所需的深度。首段权为
+\[
+ H_j(p)=\prod_{l=1}^j I(P_l)^{K_h/2}1_{R}(P_l),
+ \qquad K_h=n^6.
+\]
+在直接的 Fourier 估计中，令 \(B_0=\alpha^{200n^2}\)。在每个局部因子中，若 \(\xi/B_0\) 在该处不为整，则置 \(\eta=\xi\)，否则置 \(\eta=B_0\)。这样，两个特征在 \(B_0^{-1}R\) 上一致，且 \(\xi/\eta\in R\)。此外，\(w=B_0/\eta\) 和 \(\xi w\) 均属于 \(R\)。两个首段不相等时，取 \(\eta=\xi\) 和 \(w=B_0\)，因为首段估计保证 \(B_0\xi\in R\)。两种情形下均有
+\[
+    \min(1,I(\eta))\le \operatorname{md}(w)
+                            \operatorname{md}(B_0^{-1}),
+      \qquad I(\eta)\le I(\xi).
+\]
+在式~\eqref{eq:finite-cell-shell} 中取指数 \(t+12\)，其中 \(t=K_*=k-n^7\)。由于 \(w\) 消去了 \(\xi\) 的分母，有 \(\operatorname{md}(w)\le D(\xi)^{-1}\)。由此得到 \(I(\xi)^{K_*/2}/D(\xi)^6\)。余下的深度因子至多为 \(L_\alpha^{2\cdot10^9n^4}\)。对 \(4E\le K_h\)，从 \(\alpha\) 的公式得到
+\[
+ L_\alpha^E
+ \le (2/\operatorname{md}(g))^{K_h}H_j(p)H_j(q),
+\]
+这里有 \(n^6\ge8\cdot10^9n^4\) 与 \((2/\operatorname{md}(g))^{K_h}\le b^{fn^9}\)，因为 \(\operatorname{md}(g)=g^{-2f}\) 且 \(g\le b^{23}\)。所以两种情形下均有
+\begin{equation}\label{eq:finite-cell-frequency}
+        |\mathcal I_j|
+       \le R_Z\,\frac{b^{fn^9}I(\xi)^{K_*/2}}{D(\xi)^6}
+                      H_j(p)H_j(q).
+\end{equation}
+在壳层估计中取 \(e=1\)，便得到积分绝对值的控制函数的上界，因而上述积分次序交换均有依据。
+
+\section{标记向量的底层项}
+\label{sec:finite-cell-bottom}
+
+在上述测度 \(M\) 下，令
+\[
+ \mathcal K(Z)=\int\left|\int_Z\chi_g(yxy^{-1})\,dM(y)\right|^2
+                                                        dM(x),
+ \qquad v_0=\vol(R\setminus R^\times).
+\]
+由正规性及 \(\chi_g\) 在 \(K_1\) 上的取值，\(x\in K_1\) 上的积分恰为 \(M(Z)^2M(K_1)\)。对于 \(x\notin K_1\)，我们断言，对每个非零的无扭曲核配对，总有某一层的理想体积至多为 \(e_0=\min(v_0,1/2)\)。
+
+为证此断言，利用 \(W_Z\) 中的一个公共非零坐标，取 \(u,v\in\mathsf U\)，使 \(A=uy\)、\(B=vyx\) 落在 \(K\) 中，并且 \(A\equiv B\pmod g\)。
+第 \(a\) 层的取值属于 \(R\)，因为乘以 \(u\) 保持更早的对偶坐标为零，也保持第 \(a\) 个对偶坐标，并将满足近邻点对条件的向量映入 \(R^r\)。若该理想不含单位，就包含于 \(R\setminus R^\times\) 且指数至少为二。
+若所有层的理想都含有单位，就在每个层理想中选取一个对应向量，归一化使指定的对偶坐标等于一。乘以 \(u\) 后，这些向量构成整的三角对偶标架 \(w_a\)，且有
+\[
+                      (V-1)w_a\in gR^r,
+                   \qquad V=vu^{-1}.
+\]
+这由近邻点对的同余关系以及 \(A\equiv B\pmod g\) 得到。向量 \(Vw_a\) 构成另一整三角对偶标架，其中 \((V^{-1}-1)Vw_a\) 属于 \(gR^r\)。在非对偶列上，\(V-1\) 和 \(V^{-1}-1\) 的中间块行与末块行均为零。在这两组三角标架中回代，可知这些行被 \(g\) 整除。
+利用幺模 Gram 矩阵 \(J\) 所满足的伴随恒等式 \(V^{-1}-1=J^{-1}(V-1)^*J\)，得到余下的非对偶列。最后在第一个标架中再次代入，便知其余对偶列也可被同一元素整除。于是 \(V\in K_1\)，进而 \(x=A^{-1}V^{-1}B\in K_1\)。断言得证。
+
+由式~\eqref{eq:finite-cell-phase-pair} 及 Haar 测度分解，共轭平均为 \(m_g k_0^1(1,x)\)。将刚得到的截断上界与第一次遇到该界的层上所用的 Cauchy--Schwarz 不等式结合，得到 \(1_{G\setminus K_1}|k_0^1(1,x)|^4\le
+ e_0^{2s_0}\mathcal D_0(x)\)。在深度 \(1\) 处应用式~\eqref{eq:finite-cell-shell}，此时 \(L_\alpha=2\)，并取指数 \(t+1+n+10^9n^4\)。当 \(k\ge t+10^{10}n^4\) 时便得
+\[
+ \int_{G\setminus K_1}|k_0^1(1,x)|^2\,dM(x)
+    \le R_Z e_0^{t+1+n+10^9n^4}2^{10^9n^4}
+    \le R_Z v_0^{t+1}2^{-n}.
+\]
+与 \(K_1\) 上的精确积分合并，得到
+\begin{equation}\label{eq:finite-cell-conjugacy}
+    \mathcal K(Z)\le M(Z)M(K_1)
+                   \bigl(M(Z)+2^{-n}v_0^{t+1}\bigr).
+\end{equation}
+
+对于满足 \(w\in\Sigma\) 的每一对处 \(w,\bar w\)，取 \(K\) 中在指定作用下固定给定非零剩余向量的子群。在 \(\bar w\) 处，这是逆伴随作用。在其他处取整个 \(K\)，将所得的乘积记为 \(Z\)。它包含 \(\Omega_\Sigma\) 中每个剩余元素的投影。在 \(g_i\) 上方的一个标记处对，约化所得的群 \(\mathrm{GL}_r(\F_{g_i})\) 在非零向量上传递作用，因此就这个因子而言有 \(M(Z)/M(K)=(g_i^r-1)^{-1}\)。此外，此处 \(v_0\le 2/g_i\le b^{-9}\)，且由式~\eqref{eq:finite-cell-haar} 得 \(M(K)\ge2^{-n}\)。
+取 \(t=k-10^{10}n^4\)，由 \(g_i\ge b^{10}\)、\(r>k\) 以及一直采用的 \(k/n^9\) 的下界可知，式~\eqref{eq:finite-cell-conjugacy} 的两项贡献在除以 \(M(K)\) 后各自至多为 \(\tfrac12 b^{-6k}\)。下界 \(\mathcal K(K)\ge M(K)^2M(K_1)\) 来自在 \(K_1\) 上的积分。因此，在这个标记处对上有不等式
+\[
+       \frac{\mathcal K(Z)}{M(Z)}
+         \le b^{-6k}\frac{\mathcal K(K)}{M(K)} .
+\]
+对各个处对取乘积，同一不等式仍成立，因子相应成为 \(b^{-6k|\Sigma|}\)，这是因为特征和 Haar 积分都可分解为各对处的因子。在比较中，每对处上 Haar 测度的任何公共标量因子都消去。
+对整个有限处的 \(K\)，在式~\eqref{eq:finite-cell-conjugacy} 中取 \(t=0\) 并使用式~\eqref{eq:finite-cell-haar}。由于 \(2^{1-n}\le b^{-6}\)，归一化的底层项满足
+\begin{equation}\label{eq:finite-cell-bottom}
+       \frac{\mathcal I_0(1)}{R_Z}
+       =\frac{\mathcal K(Z)}{M(Z)M(K_1)}
+       \le (1+b^{-6})b^{-6k|\Sigma|}.
+\end{equation}
+附录~\ref{app:local} 中用来估计共轭平均的界，正是仅在标记处对上取 \(Z=K\) 所得的上述共轭估计。
+
+
+\section{顶层核与属平均}
+\label{sec:finite-cell-packets}
+
+取第~\ref{sec:open-cell-coordinates} 节中 \(V=W_Z\) 时的相关函数 \(C_p(l)\)，其中 \(M^{\rm top}=M^{\rm mid}=\lambda*\theta_\varrho\)。设 \(L\) 是 \(A_f^0\) 的一个紧开加法子群。对末分量同为 \(t\) 的各个首段，定义有限处的顶层核为
+\[
+ J_n(p,q;t,L)=\frac{1}{R_Z\vol(L)}
+       \int_{h(z,l^{-1}z)-t\in L}
+          \pa{C_p(l)}{C_q(l)}\,dM^{\rm top}(l).
+\]
+它在这些首段上给出一个半正定矩阵。在定义相关函数的积分中，两个自变量都属于 \(\mathsf U K\)，二者相差一个完整的 Weyl 元以及一个中间群的元素。利用顺序主子式的界和三角回代，可知对 \(p\) 附近各首段，\(y\) 一致地限于某个紧集。因此，由右 \(K_1\)-不变性，\(C_p(l)\) 在首段作充分小的变动或 \(l\) 作充分小的右平移时局部常值，且此性质对 \(l\) 一致。结合薄层条件是开条件这一点，还可得顶层核的连续性。
+
+当 \(j\le\varrho\) 时，置 \(J_j=\mathcal I_j(p,q;1)/R_Z\)。第~\ref{sec:open-cell-coordinates} 节的公共主元恒等式适用于这些型。在最后一个恒等式中，对薄层取平均相当于给 Fourier 积分乘上 \(\vol(L)^{-1}\int_L\psi(-\xi u)\,du\)，其模至多为一，在 \(\xi=0\) 时等于一。两个相关变量都限于上文对完整首段给出的紧集内，且各层相继满足的质量界保证绝对可积。结合式~\eqref{eq:finite-cell-frequency} 和式~\eqref{eq:finite-cell-bottom}，这就给出了式~\eqref{eq:iterated-poisson} 所需的有限处因子。
+
+下面给出有理包的有限和所满足的精细估计。固定 \(t\in E^\times\)，使在所有无穷处都有 \(|v(t)|>N\)，并记
+\[
+        \beta=(t\bar t-N^2)/N,\qquad
+        G_t=\prod_{v\in\Phi}(|v(t)|^2-N^2)^{k-1}.
+\]
+为计算属平均，设有有限多个点对 \((c,y)\)，其中 \(y\in E^k\) 的范数为 \(\beta\)，且 \(h_c^{-1}y\) 在 \(S_f\) 外为整，并给定下界权 \(a_{c,y}\ge0\)。
+所谓下界权有效，指在 \(S_f\) 处相应的范数为 \(-N\) 的向量有一个经 \(H_0\cap K_1\) 饱和的邻域，使被积的非负函数在该邻域上处处至少为 \(a_{c,y}\)。记此函数为 \(F\)。在这些饱和紧开邻域上对各下界权取最大值，便得到一个不变的、紧支撑的局部常值函数 \(0\le\Psi\le F\)。
+
+在收敛范围 \(k>2\) 内，对 \(E^k\) 上的范数型，使用 Weil 的单向量属恒等式。这里取 Hermitian 情形，型为 (I\(_2\))，并且 \(\epsilon=1/2\)，见~\cite[\S52 定理~5、\S44 定理~2]{WeilSiegel}。由于该群是定号的，其阿代尔商是紧的。
+列所实际使用的层级是 \(K_1\) 在 \(H_0\) 中的原像。相应各类的稳定子都是平凡群。事实上，稳定子是有限的，而在一个分裂标记处，由 \(1+g_0 M_k(\Z_{g_0})\) 上的对数可知，\(\mathrm{GL}_k(\Z_{g_0})\) 的约化映射的核无挠。因此，以概率 Haar 测度计算的属积分，就是对 \(\#\{c\}\) 个类的平均。
+
+在这个恒等式中，范数纤维上的测度由 \(E^k\) 上的加法体积除以 \(E^+\) 上的加法体积得到。在无穷处坐标下，欧氏体积在范数为 \(v(\beta)>0\) 的纤维上诱导的测度，当作对范数变量的密度时为 \(\pi^k v(\beta)^{k-1}/(k-1)!\)。可以在无穷处取径向 Gaussian 函数作为检验函数，再约去它在该纤维上的常值。
+在 \(E^k\) 的有限处坐标下，取整数环体积为一，并按附录~\ref{app:poisson} 配以公共因子 \(v_E^k\)。在共轭不动的 Fourier 变量中，取逆不同理想的体积为一。另一方面，\(E^+\) 上余体积为一的加法测度的 Fourier 对偶测度赋予该逆不同理想质量 \(|D_{E^+}|^{1/2}=|D_E|^{1/4}\)。这就解释了纤维公式中的公共因子 \(|D_E|^{1/4}\)。此公式使用的特征为 \(\psi_f(a(Q(y)-\beta)/2)\)，其中 \(a=\bar a\)，并且 \(Q(y)=\sum_i y_i\bar y_i\)。由于两个共轭处的贡献相同，这就是 \(E^+\) 的迹特征。
+
+现在估计 \(S_f\) 外各有限处的密度之积。在这些处取整向量作为检验条件。设 \(J_a\) 是整数环上配对 \((u,v)\mapsto\psi_f(a\bar u v)\) 的零化理想，将两个向量相减，得到
+\[
+ \left|\int_{\OO} \psi_f(a y\bar y/2)\,dy\right|
+                                  \le[\OO:J_a]^{-1/2}.
+\]
+事实上，作代换 \(y'=y-u\) 后，除非 \(u\in J_a\)，否则关于 \(y\) 的积分为零。对给定理想 \(J\)，由 \(\OO/J\) 上的特征可知，可能的 \(a\) 至多落在实子域的逆不同理想的 \([\OO:J]\) 个陪集中。
+因此，对支撑在 \(S_f\) 外的理想求和，便知 \(k\) 个独立变量的绝对 Fourier 积分以 \(\zeta_E(m_f)\le1+2^{-n}\) 为界。这里 \(k\ge 2(m_f+1)\)，而且此论证也证明了各密度积分绝对收敛。
+
+在 \(S_f\) 处，将一点的标准中间坐标写成 \((y,-\tau/N)\)，于是 \(h(z,e)=\tau\)，并且在范数为 \(-N\) 的二次曲面上有 \(Q(y)=\tau\bar\tau/N-N\)。
+转到整中间坐标时，将一个正向量替换为 \(\bar\pi^{-1}e+N^{-1}z\)，其中 \(\pi\bar\pi=N\)。逆基变换矩阵的行列式为 \(\bar\pi\)。在 \((y,\tau)\) 变量中计入 \(-\tau/N\) 后，完整的 Jacobian 因子为 \(\operatorname{md}(\bar\pi/N)=\operatorname{md}(\pi)^{-1}\)。
+基变换不改变范数变量，故余面积密度也乘上同一因子。特别地，\(\Psi\) 在薄层上的积分等于 \(\operatorname{md}(\pi)^{-1}\) 乘以如下积分：对 \(y\) 坐标下范数纤维上的 \(\Psi\)-检验积分，再就 \(\tau\in t+L\) 积分。
+由非零范数纤维上的隐函数定理及紧支撑性，当 \(\tau\) 位于 \(t\) 附近时，这些纤维积分连续。这里 \(\operatorname{md}(\pi)=N^{-f}\)，因为 \(\pi\) 在 \(S_f\) 外是整单位，且 \(\pi\bar\pi=N\)。取 \(L\) 充分小以后，将 \(t\) 处的纤维值改为邻域平均值所引入的误差，可以吸收到严格不等式 \(1+2^{-n}<1+b^{-6}\) 所留的余量中。于是得到
+\begin{equation}\label{eq:finite-cell-genus}
+  \sum_{c,y}a_{c,y}\vol(L)
+     \le (1+b^{-6})\#\{c\}\,c_* G_t
+         \int_{h(z,e)-t\in L}F(e)\,d\theta_\varrho(e),
+\end{equation}
+其中 \(c_*=(\pi^k/((k-1)!N^k))^f |D_E|^{1/4}v_E^k\)。这里积分中的 \(\theta_\varrho\) 表示推前到二次曲面上的测度。\(N\) 的各次幂来自无穷处的 \(\beta_v^{k-1}\) 和 \(S_f\) 处的 \(\operatorname{md}(\pi)\)。
+
+将式~\eqref{eq:finite-cell-genus} 用于第~\ref{sec:open-cell-coordinates} 节中的非退化包 \(w_p\sigma\)。它们的末分量 \(t=h(z,\sigma z)\) 满足 \(|v(t)|>N\)。用 \(\mathcal A_i(p)\) 表示此包在下列条件下的截断振幅：首段给定为 \(p\)，左、右类为 \(c,c'\)，约化为 \(\bar k_i\)，并且左侧幺幂平移在左类格中于 \(S_f\) 外为整。
+取有限多个互不相同、具有相同 \(t=h(z,\sigma_i z)\) 的包。扩大 \(S_f\)，使对于所考察的有限多个首段，\(h_c^{-1}w_p\sigma_i h_{c'}\) 均在 \(S_f\) 外为整。设给定约化的一个提升满足 \(k_{i,S_f}\in Z\)。只需 \(\bar k_i\) 出现在 \(\Omega_\Sigma\) 中即可。
+
+置 \(l_i=(h_c^{-1}\sigma_i h_{c'})_{S_f}^{-1}\)。对每个 \(b\in K_1\backslash Z\)，存在唯一的 \(a\) 使 \(ab^{-1}\equiv k_i\pmod{K_1}\)。\(C_p(l_i)\) 的 \((a,b)\) 坐标等于 \(\gamma_\varrho(p,1)\) 乘以
+\[
+ \int \chi_g(x)
+   \overline{\chi_g((h_c^{-1}w_p\sigma_i h_{c'})_{S_f}^{-1}
+                              x k_{i,S_f})}\,dM(x).
+\]
+这是在相关函数的定义式中作代换 \(y=xa\) 的结果。将此坐标乘以 \(w_p\sigma_i\) 处的阿基米德截断 Bessel 相关函数，结果为 \(\gamma_\varrho(p,1)M(K_1)\mathcal A_i(p)\)。为说明这一点，在实处积分中插入左、右两类的幺幂单位分解。在一个有限处点 \(x\)，每个非零相位都对相应类中的幺幂平移确定一个同余条件。左侧条件为 \(h_c^{-1}u h_c x\in K_1\)。右侧条件同样作用于 \((h_c^{-1}w_p\sigma_i h_{c'})^{-1}x k_i\)。将这两个同余式相乘，就得到 \(uw_p\sigma_i v^{-1}\) 原来的约化。
+由于在式~\eqref{eq:unipotent-covolume} 的各级自由行坐标和反对称坐标中可以进行加法逼近，存在所需的有限处幺幂元的有理平移。由 \(\psi_E\) 的乘积公式，乘积两侧的因子使用相同的简单根特征，因而相位相消。每个留下的第一重同余条件都贡献一个质量为 \(M(K_1)\) 的陪集。
+
+给定半正定矩阵 \(R_{pq}\)，在 \(e=l^{-1}z\) 上定义纤维函数
+\[
+ F(e)=\int_{H_0}\sum_{a,b}\sum_{p,q}R_{pq}
+    \overline{C_p(hl)_{a,b}}C_q(hl)_{a,b}\,d\lambda(h).
+\]
+它非负，且由 \(H_0\) 上 Haar 测度的不变性可知，它与提升 \(l\) 的选择无关。对 \(F\) 在薄层上积分，恰好得到各未归一化顶层核的相应 Gram 组合。
+\(\sigma_i z\) 的正坐标 \(y_i\) 的范数为 \(\beta\)。由位置条件及相应各处基变换的整性，向量 \(h_c^{-1}y_i\) 在 \(S_f\) 外为整。固定 \((c,y_i)\) 时，局部二次曲面上的点 \(l_i^{-1}z\) 相同。
+若 \(l_i l_{i'}^{-1}\) 位于 \(K_1\) 中，则 \(\sigma_i^{-1}\sigma_{i'}\) 属于 \(H_0(E)\)，并且模原来的列层级，该元素将两个右类代表元共轭起来。这里需要 \(S_f\) 外的整性，才能从局部属于 \(K_1\) 推出在整个阿代尔群中属于相应的层级。因此两个右类相同，又由于它们的稳定子平凡，必有 \(\sigma_i=\sigma_{i'}\)。若进一步固定 \((a,b)\)，则约化 \(k_i\) 也相同。
+由此，对每个坐标 \((a,b)\)，纤维内相应的 \(H_0\cap K_1\)-陪集两两不交，每个陪集的测度都是 \(\lambda(H_0\cap K_1)\)。由于用 \(H_0\cap K_1\) 的元素左乘 \(l_i\) 不改变相关函数，它们给出纤维上非负 Gram 二次型的下界。
+这些下界在二次曲面上该点的邻域内仍成立。利用轨道映射的一个局部截面，对各 \(l_i\) 作同一个微小右平移，再用 \(C_p\) 在有限多个首段上的局部常值性即可。这给出了式~\eqref{eq:finite-cell-genus} 所需的邻域。
+
+为确定精确因子，令 \(R_{pq}=\pa{\rho_{p}B_{p,i}}{\rho_q B_{q,i}}\)，其中 \(B_{p,i}\) 为实处截断相关函数，并假设给定 \(t\) 后，这些 Gram 矩阵与中间矩阵 \(\sigma_i\) 无关。下文在实处的应用只使用这一 Gram 恒等式。若 \(\rho_p\gamma_\varrho(p,1)=r_0\sqrt{G_t}\)，则上文每个 \((a,b)\) 的贡献为 \(G_t M(K_1)^2 r_0^2\|\sum_p\mathcal A_i(p)\|^2\)。
+对 \(b\) 求和，再乘以稳定子的测度，所得系数为
+\[
+        \lambda(H_0\cap K_1)[Z:K_1]M(K_1)^2
+           =\frac{R_Z}{|\overline{\mathsf S}|\,|\bar U|},
+       \qquad |\bar U|=1/m_g .
+\]
+事实上，\(\lambda(H_0\cap K_1)=1/|\bar H_0|\)，且 \(|\overline{\mathsf S}|=|\bar H_0||\bar U|\)。在式~\eqref{eq:finite-cell-genus} 中积分逐纤维的下界，所用的测度分解与 \(J_n\) 的定义中相同，于是得到
+\begin{equation}\label{eq:finite-cell-packet}
+ r_0^2\sum_i\left\|\sum_p\mathcal A_i(p)\right\|^2
+   \le (1+b^{-6})C_*\Re\sum_{p,q}R_{pq}J_n(p,q;t,L),
+\end{equation}
+其中 \(C_*=|\overline{\mathsf S}|\,|\bar U|\,\#\{c\}\,c_*\)。
+
+\section{能量中的有限处因子与实处因子}
+\label{sec:finite-cell-energy}
+
+用 \(B_v\) 表示 \(v\) 处实 Bessel 坐标的数目，并记 \(B_\infty=\prod_v B_v\)，于是 \(d_c=\#\{c\}B_\infty\)。置 \(V(j)=\prod_{a=1}^j 2\pi^a/(a-1)!\)，这是按紧对偶上的 Haar 测度归一化之前的体积。则
+\[
+ c_G=\frac{V(k)}{V(r)}
+                      \frac{2\pi^k}{(k-1)!},\qquad
+ F_{\rm sc}=\prod_{v,a\le\varrho}
+                       l_{v,a}^{k+2(\varrho-a)},\qquad
+ r_0=\frac{c_G^{f/2}}{B_\infty}\,
+                \frac{F_{\rm sc}}{\prod_{v,a\le\varrho}l_{v,a}} .
+\]
+对缩放后的主元 \(l_{v,a}v(p_a)\) 和 \(N^{-1}v(t)\)，式~\eqref{eq:real-top-vector} 中 \(v\) 处的因子为
+\[
+ \frac{\sqrt{c_G}}{B_v}
+ \bigl(|v(t)/N|^2-1\bigr)^{(k-1)/2}
+           \prod_{a<\varrho}|l_{v,a}v(p_a)|^{d_a}.
+\]
+将它对 \(v\) 取乘积，便得到式~\eqref{eq:finite-cell-packet} 中的 \(\rho_p\)。再乘以 \(\gamma_\varrho(p,1)\)，由 \(S_f\)-单位 \(p_a\) 的乘积公式即得 \(r_0\sqrt{G_t}\)。如式~\eqref{eq:real-top-vector} 之后所证，给定末主元 \(t\) 后，Gram 型与中间等距映射的选择无关。它的递推关系、频率界和底层界分别见式~\eqref{eq:real-pivot-recurrence}、式~\eqref{eq:real-band-bound} 与式~\eqref{eq:real-band-bottom}。
+
+扩大后的格在 \(N\) 处的稳定子作用于对偶剩余表示中指定的非零向量。第~\ref{sec:hermitian-spaces} 章已将其定义同余条件刻画为固定该向量。在 \(f\) 个因子中，每个都给出指数 \(N^k-1\)。标记层级又给出指数 \(|\bar H_0|\)，它与 \(N\) 处的条件无关。由上述各类稳定子的平凡性，得到
+\[
+             \#\{c\}=|\bar H_0|(N^k-1)^f M_k .
+\]
+在同一属恒等式中，对维数 \(j+1\) 用范数为一的整向量作检验，可求得相邻两个标准质量之比。由轨道的稳定子得到维数 \(j\) 的质量。事实上，一个范数为一的整向量分拆出一条正交单位线，且其正交补幺模。由上述整 Hermitian 基的论证，各个局部幺模补格都属于标准属。
+在不动域有限阿代尔的逆不同理想上积分，贡献恰为 \(v_E^{j+1}\)。事实上，在当前约定下，对每个整向量，作用于 \((\langle x,x\rangle-1)/2\) 的特征在该理想上均为平凡特征。在其补集上的绝对值积分至多是该项的 \(2^{-\varrho-1}\) 倍，这由指数为 \(2\varrho+5\) 时对理想求和得到。事实上，\(8f\le2^\varrho\) 且 \(j\ge4\varrho+12\)，故可用式~\eqref{eq:finite-cell-haar} 之后关于 zeta 函数的论证。由此得到
+\[
+ \log\frac{M_{j+1}}{M_j}
+  = f\log\left(
+        \frac{\operatorname{rd}_E^{j+1/2} j!}{(2\pi)^{j+1}}
+           \right)+\delta_j,\qquad
+                         |\delta_j|\le2^{1-\varrho}.
+\]
+在所选尺度上，此处各界均成立，因为 \(f\) 关于 \(x\) 至多按多项式增长，而 \(\varrho\) 至少按 \(x^{1/2}\) 的一个正常数倍增长。
+
+对 \(c_a=v_E/(\prod_v l_{v,a}^2)\) 和 \(E_0=d_c^2/(d_\infty M_r)\)，将式~\eqref{eq:unipotent-covolume} 以及 \(C_*\) 的公式代入式~\eqref{eq:finite-cell-packet}。置 \(d_U=\varrho(k+\varrho)\)，得到比值
+\[
+ \begin{split}
+ \frac{C_*\prod_a c_a}{r_0^2\nu^2 E_0d_\infty}
+  ={}&(1-N^{-k})^{-f}\frac{M_r}{M_k}
+     \left(\frac{V(r)}{2V(k)}\right)^f
+       v_E^{k+n+2d_U}|D_E|^{1/4-\varrho/2} \\
+  ={}&(1-N^{-k})^{-f}\exp\left(\sum_{j=k}^{r-1}\delta_j\right).
+ \end{split}
+\]
+这里使用了相邻两个紧群体积之比 \(V(j+1)/V(j)=2\pi^{j+1}/j!\) 和等式 \(v_E=(2/\operatorname{rd}_E)^f\)。\(v_E\) 的总指数比 \(\sum_{j=k}^{r-1}j=k+n+2d_U-1\) 多一。在选定的尺度上，最后一行中的两项对数误差均为 \(o(b^{-9})\)。特别地，当 \(x\) 充分大时，该比值至多为 \(1+b^{-9}\)。
+
+对一个有限有理包集，在 \(t\) 的每个取值处应用式~\eqref{eq:finite-cell-packet}，选择同一个足够小的 \(L\)，使之适用于所有选定的包。在 \(i=i_{\max}=\varrho\) 时对顶层型的乘积应用式~\eqref{eq:iterated-poisson}，以式~\eqref{eq:finite-cell-frequency} 作为有限处的控制估计。
+由式~\eqref{eq:finite-cell-bottom} 得有限处的底层界 \((1+b^{-6})b^{-6k|\Sigma|}\)。各实处底层项的乘积至多为 \((1+b^{-9})/d_\infty\)，因为 \(f\le b/1000\)。
+附录~\ref{app:poisson} 末尾对频率误差除以 \(\prod_a c_a\) 后所得的界为 \(b^{-6kf-10}/d_\infty\)。先在每个有限首段集和包集上利用绝对收敛性去掉 \(S_f\) 外的截断，再令首段集穷尽全体首段。所得界对于这些选择是一致的，故亦适用于非退化开胞腔中所保留的单链节平方项之和。
+除以 \(r_0^2\nu^2\) 后，这些项的和由下式控制：
+\begin{equation}\label{eq:finite-cell-single-link}
+ \begin{split}
+  &(1+b^{-6})(1+b^{-9})E_0
+     \left((1+b^{-6})(1+b^{-9})b^{-6k|\Sigma|}
+                          +b^{-6kf-10}\right)\\
+  &\hspace{24mm}\le (1+b^{-4})b^{-6k|\Sigma|}E_0 .
+ \end{split}
+\end{equation}
+这就是式~\eqref{eq:fixingset} 所使用的单链节估计。后续的粗估计及正型论证都在原来的有限商 \(\GG\) 上进行。
+
+\label{page:real-cell}
+\section{实处的 Bessel 积分}\label{app:real-cell}
+
+固定一个无穷处，使用第~\ref{sec:open-cell-coordinates} 节经尺度变换的标架及其 Hermitian 对合 \(J\)。逐点固定该标架的子群为 \(\mathsf U^0H_0\)，其中 \(H_0=U(k)\)。采用紧对偶归一化，故归一化前的体积为 \(\vol U(d)=\prod_{a=1}^d2\pi^a/(a-1)!\)，而 \(H_0\) 上取概率测度。商测度 \(d\dot y\) 定义在 \(\mathsf U\backslash G\) 上，取两类坐标上的 Lebesgue 测度，即 \(\mathsf U^0\) 的自由矩阵元和 \(\mathsf U/\mathsf U^0\) 的上三角矩阵元。置
+\[
+ R_c=b^{6n+2},\qquad R_B=b^{2n^2},\qquad
+ \sigma(y)=\min_{s\in\mathsf U H_0}(1+\|sy\|).
+\]
+由闭性和恰当性知最小值存在。标架盒记为 \(\mathcal B_R=\{y:\|y^{-1}F_a\|\le R\text{ 对每个 }a\}\)。
+
+\subsection{实 Bessel 函数}\label{sec:real-bessel-existence}
+
+设 \(\lambda\) 是指定离散系列的 Harish--Chandra 参数，记 \(l=2\lambda\)。按 \(\lambda\) 的递减次序排列各根，并以 \(\rho\) 和 \(\rho_c\) 分别表示正根之和与紧正根之和的一半。置 \(\mu=\lambda+\rho\)，\(\Lambda=\mu-2\rho_c\)。在正号块 \(X\)（维数为 \(k-1\)）上，最低型的权为零。在其余 \(2n\) 个坐标上，符号为 \((-1)^i\)，权 \(\Lambda_i\) 在区间 \([-3B,-B]\) 中严格递减。紧型在 \(H_0\) 上的权为 \((a,0,\ldots,0)\)，其中 \(a\ge0\)。以下使用 \(B\ge1\)、\(3B+a\le2b^2\)、\(b\ge8n\) 及 \(|l_i|\le L\)，并对紧型的二倍 Harish--Chandra 参数使用同一上界 \(L\)。记 \(\beta=b^3\) 和 \(T_0=(r+k)^2\log\beta\)。假定异号时有 \(|\lambda_i-\lambda_j|\ge500r^3+A\)，其中
+\begin{equation}\label{eq:real-gap}
+                  A\ge\max(3r^3 f,10^{30} T_0^3).
+\end{equation}
+下文用到 \(r\ge348\)、\(r+k+L+1\le b^3\) 及 \(b^3\ge10^{12}\)。这些不等式规定了实处构造的参数范围。
+
+\paragraph{系数公式。}
+给定整权 \(w\)，令 \(m_w(A)\) 为如下乘积：对每个整数阈值 \(t\)，取指标满足 \(w_i\ge t\) 的主子式作因子；还要将相应因子除以 \(\det A\)，条件是 \(t\le0\)。权值范围之外的因子彼此抵消。对一个最低型的单位向量，其对角矩阵系数为
+\begin{equation}\label{eq:real-FJ}
+ \psi_0(pzq^{-1})=
+ c_\Lambda^{-1}\int_K
+ \frac{m_\Lambda(pk)\overline{m_\Lambda(qk)}}
+      {m_{-\mu}(k^*zk)}\,dk,\qquad
+ c_\Lambda=\int_K|m_\Lambda(k)|^2\,dk .
+\end{equation}
+这里 \(p,q\in K\)，\(z>0\) 是群中的正定元，\(dk\) 是 Haar 概率测度。在文献 \cite[定理~6.3 及式~(26)]{SunMatrixCoefficients} 中，取与上述根序相应的 \(\theta\)-稳定 Borel 子群及环面特征 \(\lambda-\rho\)。加上 \(2(\rho-\rho_c)\) 给出最低权 \(\Lambda\)，加上 \(2\rho\) 则给出积分中的环面指数 \(\mu\)。将式 (26) 用于 \(z^{1/2}\)，再将紧群变量取逆。在复 Iwasawa 分解 \(k^*z^{1/2}=n a u\) 中，由 \(k^*zk=n aa^*n^*\) 的尾部主子式得到环面因子 \(m_{-\mu}(k^*zk)^{-1}\)。两个紧因子作用于最高权向量给出分子，而 Schur 正交关系给出维数因子 \(c_\Lambda^{-1}\)。对 \(v_0=x_0^{\otimes a}\)，其紧群矩阵系数为 \(h_{00}^a\)。
+
+为在单位元附近使用，置
+\[
+ \Phi(d,z)=c_\Lambda^{-1}\int_K
+ \frac{m_\Lambda(dk)\overline{m_\Lambda(k)}}{m_{-\mu}(k^*zk)}\,dk .
+\]
+对分块对角矩阵 \(d\)，函数 \(\Phi(d,d^{-1}g)\) 与 \(d\) 无关，其定义域由 \(d^{-1}g\) 的 Hermitian 部分正定这一条件给出。由互补子式恒等式，其被积函数为
+\[
+ \frac{m_\Lambda(dk)m_\Lambda(k^{-1})}
+      {m_\mu(k^{-1}g^{-1}dk)}.
+\]
+对分块对角导数方向 \(d Z\)，置 \(A=k^{-1}Zk\)。在 \(\lambda_i\ge\lambda_j\) 的方向上，三角协变性给出的贡献为 \(\sum_i(\Lambda_i-\mu_i)A_{ii}\) 乘以被积函数。对同号且满足 \(\lambda_i<\lambda_j\) 的指标对，沿 \(E_{ij}\) 方向的变分等于对 \(k\) 作右微分，因为额外引入的左乘初等矩阵都是对角元为一的三角矩阵。对 Haar 测度作分部积分，把导数转移到 \(A_{ij}\) 上，其导数为 \(A_{ii}-A_{jj}\)。计入分部积分的负号，所得总和为 \(\sum_i(2\rho_c)_i A_{ii}\)，恰抵消对角部分的贡献。定义域对 \(d\) 是凸的，因为等价条件是 \(g^{-1}d\) 的 Hermitian 部分正定，而该部分对所考察的变量是线性的。因此，等式 \(\psi_0(g)=\Phi(1,g)\) 在 \(1\) 的一个邻域内成立。以 \(d=1-u\) 作同样的分解，可得 \(\Phi(1,(1-u)g)=\Phi(1,g)\)，其中 \(u\) 在各符号块内严格呈三角形，支撑在 \(\lambda_i<\lambda_j\) 处；这里用到 \(m_\Lambda\) 的左三角协变性。由 \(\Phi(1,z^*)=\overline{\Phi(1,z)}\)，右平移使用相反的三角方向。
+
+\paragraph{衰减与局部高斯估计。}
+令 \(D_z\) 表示正定因子 \(z\) 的同号对角块所成的矩阵，这里正定因子取自式~\eqref{eq:real-FJ}。由 \(z^{-1}=JzJ\)、\(\det z=1\) 以及 Jacobi 恒等式和 Fischer 不等式，得 \(\Delta_{S^c}(z)=\Delta_S(z)\ge1\)。按符号相同的连续段分割权的有序列，以 \(S_i\) 记前若干段的并。Fischer 不等式给出 \(\det D_z\) 的一个上界，即各段子式的乘积。对某段的补集应用这一不等式，得到该段子式的上界 \(\Delta_{S_{i-1}}\Delta_{S_i}\)。在相邻两段的边界，\(\mu\) 的权之差至少为 \(500r^3+A\)，因为两个 \(\rho\) 分量按递减顺序排列。因此，当 \(0\le c\le500r^3+A\) 时，有
+\[
+           m_{-\mu}(z)^2=m_\mu(z)^2\ge(\det D_z)^c .
+\]
+上述不等式对 \(k^* z k\) 也成立，其中 \(\det D_z\) 的值不变。于是对式~\eqref{eq:real-FJ} 应用 Cauchy--Schwarz 不等式，得 \(|\psi_0(g)|^2\le(\det D_z)^{-c}\)。在参数为 \(t_i\ge0\) 的正定 Cartan 块中，有 \(\det D_z=\prod_i\cosh^2(t_i)\)，最大奇异值为 \(\exp(\max t_i)\)，而 \(g\) 的异号块的 Hilbert--Schmidt 范数平方为 \(2\sum_i\sinh^2(t_i)\)。故
+\begin{equation}\label{eq:real-coefficient-decay}
+ |\psi_0(g)|\le(2/\|g\|)^c,\qquad
+ |\psi_0(g)|^4\le(1+\|g-D_g\|_{\rm HS}^2)^{-c}.
+\end{equation}
+这里 \(D_g\) 表示 \(g\) 本身的同号对角块所成的矩阵。
+
+对非紧群或紧群的矩阵系数，若 \(\|g-1\|_{\rm HS}=\delta\) 且 \(\delta T_0\le10^{-12}\)，则对某个 \(0\le u_g\le1\) 有
+\begin{equation}\label{eq:real-gaussian-coeff}
+ \left|\psi_0(g)
+       e^{-\tr(\diag(\Lambda)\log g)}-u_g\right|
+ \le u_g/10+e^{-100T_0}.
+\end{equation}
+交换子使用 Hilbert--Schmidt 范数。令 \(X=g-1\)，置 \(y=(1-u)g(1-v)\)，其中 \(u,v\) 是 \(X\) 在同号块内的两个严格三角部分，而 \(u\) 支撑在 \(\lambda_i<\lambda_j\) 处。由上述平移可知 \(\psi_0(g)=\Phi(1,y)\)。对投到参数列下段的投影算子 \(P\)，置 \(A_P=[P,X]\)。有
+\begin{equation}\label{eq:real-minor-expansion}
+\begin{aligned}
+ \log\Delta_P(k^*yk)&=\tr(P\log g)+\tfrac14\|A_P\|^2+r_P(k),\\
+ |r_P(k)|&\le
+ 2\cdot10^5\delta\bigl(\|A_P\|^2+\|[P,k]\|^2\bigr).
+\end{aligned}
+\end{equation}
+事实上，对任意正交投影 \(Q\) 和满足 \(\|H\|_{\rm HS}\le 1/100\) 的矩阵，利用幂级数可得
+\[
+\begin{aligned}
+ \log\det(1+QH)
+   &=\tr(Q\log(1+H))-\tfrac14\tr([Q,H]^2)+R,\\
+ |R|&\le16\|H\|_{\rm HS}\|[Q,H]\|^2.
+\end{aligned}
+\]
+在两个 \(m\) 次迹之差中，每条路径在 \(Q\) 与 \(1-Q\) 之间至少穿越两次。各路径之和的上界为 \(2^m\|H\|_{\rm HS}^{m-2}\|[Q,H]\|^2\)，适用条件为 \(m\ge3\)；二次项则给出交换子项。当 \(H=y-1\) 时，有 \(\|H\|_{\rm HS}\le4\delta\)，直接作乘法又得 \(\|[P,H]-(A_P)_{\rm off}\|\le7\delta\|A_P\|\)。上述平移保持行列式和上段主子式。将行列式展开减去上段子式展开，得到二次项 \(\tfrac14\tr(A_P^2)-\tfrac12\tr((A_P)_{\rm off}^2)\)。由酉性有 \(\|A_P^*-JA_PJ\|\le3\delta\|A_P\|\)，故该二次项与 \(\|A_P\|^2/4\) 的差至多为 \(1000\delta\|A_P\|^2\)。
+
+对于 \(Q=kPk^*\) 和 \(D=Q-P\)，矩阵 \(D\) 的各对角块的迹范数之和为 \(\|D\|^2\)，因为 \(PDP=-PD^2P\) 且 \((1-P)D(1-P)=(1-P)D^2(1-P)\)。在与 \(\log y\) 相乘所得迹的非对角部分中，\((A_P)_{\rm off}\) 与 \([P,D]\) 的配对为零，因为 \(D\) 保持符号。误差至多为 \(8\delta\|D\|^2+12\delta\|D\|\|A_P\|\)。二次项的变化至多为 \(20\delta(\|D\|^2+\|A_P\|^2)\)，这是由 \([Q,H]-[P,H]=[D,H]\) 得到的。在紧群情形中，这也证明了式~\eqref{eq:real-minor-expansion}。
+
+按 \eqref{eq:real-minor-expansion} 中的展开式，对 \(-\mu\) 的各个阈值求和，可得
+\[
+\begin{aligned}
+ \psi_0(g)e^{-\tr(\diag(\Lambda)\log g)}
+  &=e^{-q}\,c_\Lambda^{-1}\int_K|m_\Lambda(k)|^2
+                                         e^{-r(k)}\,dk,\\
+ |r(k)|&\le10^6\delta\bigl(q+H_\Lambda(k)/2+r^2\bigr),
+\end{aligned}
+\]
+其中 \(H_w(A)=\sum_{i,j}|w_i-w_j||A_{ij}|^2\)，\(q=H_\mu(X)/4\)。求和时利用 \(k\) 保持符号，且在这些同号指标上有 \(|(\mu_i-\mu_j)-(\Lambda_i-\Lambda_j)|\le2r\)。两个线性相位的差至多为 \(2r^2\delta\)。当 \(k\) 为酉矩阵时，每个主子式的模平方等于其像空间上的 \(\det(1-Pk(1-P)k^*P)\)。用负迹的指数函数来估计该行列式，得 \(|m_\Lambda(k)|^2\le e^{-H_\Lambda(k)/2}\)。在紧群的 Weyl 维数公式中，每个分子因子至多为 \(L+r\)。故 \(c_\Lambda^{-1}\le e^{T_0}\)。当 \(|r(k)|\le1/20\) 时，将 \(e^{-r(k)}\) 换为 \(1\) 产生的误差至多为 \(1/10\)。在其补集上，\(q+H_\Lambda(k)/2+r^2\ge5\cdot10^4 T_0\)；因此，即使计入维数因子，由指数上界及前面对 \(|r(k)|\) 的估计，误差仍至多为 \(e^{-100T_0}\)。这就证明了式~\eqref{eq:real-gaussian-coeff}，其中取 \(u_g=e^{-q}\)。
+
+\paragraph{一个 Bessel 积分不相消的点。}
+令 \(x_0\) 表示紧型中指定的正号单位向量，非紧群则采用符号基。置 \(t_0=0\)；再置 \(t_{i+1}=\Lambda_i-a\)，其中 \(0\le i<2n\)，并令
+\[
+ c_i^2=\prod_{j\ne i}|t_i-t_j|,\quad
+ q_0=c_0\sum_{i=0}^{2n-1}c_{i+1}^{-1}e_i,\quad
+ q_j=\sum_{i=0}^{2n-1}
+            c_{i+1}^{-1}t_{i+1}^{\,j}e_i\quad(j\ge1).
+\]
+这里 \(e_i\) 为符号基中对应于陡变权的坐标向量。由于各插值节点是互异整数，得 \(c_i\ge1\)。由 Lagrange 插值公式，\(\sum_i(-1)^i P(t_i)/c_i^2=[t^{2n}]P(t)\) 对所有满足 \(\deg P\le2n\) 的多项式成立。由于 \(e_i\) 的符号是 \(-(-1)^{i+1}\)，所以 \(q_0\) 是正号单位向量，并与 \(q_1,\ldots,q_n\) 正交；而 \(h(q_j,q_l)=-\mathbf1_{j+l=2n}\) 对正指标 \(j,l\) 在满足 \(j+l\le2n\) 时成立。在各节点对多项式求值，便知直到 \(q_n\) 为止的各向量线性无关。由 Witt 延拓定理，存在实等距同构 \(x\)，将 \(X\) 映到其余正号坐标所张成的空间，将 \(q_0\) 映到 \(x_0\)，将 \(q_1,\ldots,q_n\) 映到满足 \(f_n=z\) 的有序标架。
+
+为估计 \(\sigma(x)\)，令 \(M_1=\max_{1\le a<2n}\|q_a\|\)，其中 \(\|q_a\|\le\sqrt{2n}(2b^2)^a\)。对 \(q_1,\ldots,q_n\) 作通常的 Gram--Schmidt 正交化，所得余向量 \(w_j\) 的范数介于 \(M_1^{-1}\) 和 \(M_1\) 之间，因为 \(q_{2n-j}\) 与 \(w_j\) 的配对之绝对值为一，而与在先各列的配对均为零。相应的三角变换由 \(\mathsf U\) 实现。向量 \(Jw_j/\|w_j\|^2\)（对应于迷向向量 \(w_j\)）组成与原向量配对的迷向对偶组，与最后一个标架列正交，且范数至多为 \(M_1\)。再作一次固定标架的 Witt 延拓，便可在定义 \(\sigma\) 的下确界中使用这组对偶向量。所得逆矩阵 \(T\) 满足 \(TT^*=J+T(1-J)T^*\)。这 \(n\) 个负号单位方向分别是成对迷向列之差除以 \(\sqrt2\)，以及最后一个标架列。由成对列之间的正交性，各方向的像的范数至多为 \(M_1\)。因此 \(\|T\|^2\le1+2nM_1^2\) 且 \(\sigma(x)\le8nM_1\le b^{5n}\)。
+
+在原标架下记 \(A=x\diag(\Lambda)x^{-1}\)，其中已计入从符号基出发的固定正交换基。在 \(X\) 上它为零，在 \(x_0\) 上的值为 \(a x_0+c_0 f_1\)，并且 \(A f_j=a f_j+f_{j+1}\) 对 \(j<n\) 成立。它相对于 Hermitian 型自伴。对 Bessel 子群中的 \(s=uh\)，按两个迷向张成空间以及中间空间把矩阵写成三个分块行：
+\[
+ s=\begin{pmatrix} U&B&C\\0&h\oplus1&D\\0&0&U^{-*}\end{pmatrix}.
+\]
+于是
+\begin{equation}\label{eq:real-peak-phase}
+ \tr(A(s-1))-a(h_{00}-1)
+              =\sigma_{\mathsf U}(u)-\overline{\sigma_{\mathsf U}(u)} .
+\end{equation}
+迹中来自两个迷向块的部分给出 \(\sum_{j<\varrho}(U_{j,j+1}-\overline{U_{j,j+1}})\)，中间块给出 \(a(h_{00}-1)\)。其余项为 \(B_{\varrho,z}-D_{z,\varrho}\)，其中 \(D_{z,\varrho}=\overline{B_{\varrho,z}}\)，这是由 \(U^{-*}\) 的最后一列所满足的酉性条件得到的。此外，\(\tr(s-1)=\tr(h-1)\)，而 \(U(X)\) 对角地嵌入各零权块。
+
+\paragraph{非消失性与峰值大小。}
+在符号标架下置 \(g_s=x^{-1}s x\)，并令 \(h_s=h\) 及 \(\phi(s)=\sigma_{\mathsf U}(u)-\overline{\sigma_{\mathsf U}(u)}\)。置 \(\vartheta(s)=\psi_0(g_s)\overline{(h_s)_{00}^a}e^{-\phi(s)}\)。记 \(R_*=(r+k)^2\)，我们将证明
+\begin{equation}\label{eq:real-peak-laplace}
+ ds\{s:\|g_s-1\|\le1\}\le
+               \beta^{20R_*}\left|\int\vartheta(s)\,ds\right|.
+\end{equation}
+置 \(e_*=10^{-13}/T_0\)。若 \(\|g_s-D_{g_s}\|_{\rm HS}\ge e_*\)，则由式~\eqref{eq:real-coefficient-decay} 和式~\eqref{eq:real-gap} 得 \(|\vartheta(s)|\le \beta^{-100R_*}\)。另一方面，无条件地有 \(|\vartheta(s)|\le (2/\|g_s\|)^{16R_*}\)。这两个上界的几何平均值为 \(\beta^{-50R_*}(2/\|g_s\|)^{8R_*}\)。
+
+在补区域内，可将 \(s\) 用公共的 \(U(X)\) 作左平移，使 \(\|g_s-1\|_{\rm HS},\|h_s-1\|_{\rm HS}\le10e_*\)，而 \(\vartheta\) 不变。令 \(Q\) 为符号标架中零权块的等距嵌入，置 \(P=QQ^*\)、\(c=(1-P)(g_s-1)\)。由 \(J\)-酉性的带符号行范数恒等式，以 \(-\Lambda_i\in[B,3B]\) 加权，求和限于 \(X\) 以外的坐标，得到
+\[
+ B\|c\|_{\rm HS}^2 -2\Re\tr(\diag(\Lambda)(g_s-1))
+              \le6B e_*^2 .
+\]
+这个迹的实部等于紧群矩阵 \(h_s\) 对应于非负紧权的迹的实部，因而非正。故 \(\|c\|_{\rm HS}\le\sqrt6 e_*\)。令 \(W_0=(1+c/2)^{-1}\)，\(N_0=(g_s-1)W_0Q\)。两组列 \(W_0Q=Q-(1-P)N_0/2\) 和 \(g_s W_0Q=Q+P N_0+(1-P)N_0/2\) 上的型相同，因此 \(R=1+N_0^*Q\) 在 \(X\) 上为酉算子。在公共紧块中使用 \(R\)。对平移后的矩阵 \(g_s'=1+T\)，异号部分的范数保持不变，有 \((1-P)T=c\) 且 \(PTW_0Q=0\)。乘以 \(Q^*\) 后取迹，得 \(\tr c-\tr T=\tr((T-c)(W_0-1))\)。由范数恒等式可得 \(\|T\|^2+2\Re\tr T\le2e_*^2\) 及 \(-2\Re\tr c\le\|c\|^2\)，这里均取 Hilbert--Schmidt 范数。由于 \(\|W_0-1\|_{\rm HS}\le\|c\|_{\rm HS}\)，上述两式推出 \((\|T\|-\|c\|)^2\le2e_*^2+4\|c\|^2\)。故 \(\|T\|<8e_*\)。再由迹恒等式，得
+\[
+ \|h_s'-1\|^2=-2\Re\tr T
+ \le \|c\|^2+2(\|T\|+\|c\|)\|c\|<100e_*^2 .
+\]
+这次平移同时保持两个系数和相位，因为两个向量在 \(X\) 上的权均为零。
+
+迹之差的恒等式~\eqref{eq:real-peak-phase} 对 \(\log g_s',\log h_s'\) 也成立。事实上，相位是可加的，所以它在 \(m\) 阶的有限差分沿 \(s'\) 的各整数次幂取值时，只要 \(m\ge2\) 即为零。因此，\((g_s'-1)^m\) 和 \((h_s'-1)^m\) 的加权迹相等。将对数级数求和，并对两个系数应用式~\eqref{eq:real-gaussian-coeff}。相位抵消后，它们的乘积在相对误差 \(1/4\) 和绝对误差 \(4e^{-100T_0}\) 内为非负实数。因此在两个区域内都有
+\[
+ 4|\vartheta(s)|\le
+ 8\left(\Re\vartheta(s)+
+           16\beta^{-50R_*}(2/\|g_s\|)^{8R_*}\right).
+\]
+在第二个区域的绝对误差估计中可用 \(\|g_s\|\le2\)，因为所作旋转是酉的。
+
+令 \(\mathfrak b=ds\{\|g_s-1\|\le1\}\)。在两个矩阵空间中，取该集合的极大 \(\beta^{-8}/2\)-分离子集，其基数至多为 \((1+8\beta^8)^{2(r^2+k^2)}\le\beta^{18R_*}\)。每个覆盖球都包含于 \(\max(\|g_s-1\|,\|h_s-1\|)\le\beta^{-8}\) 所定义的小邻域的一个右平移中，因为球心处的逆矩阵范数均至多为二。因此，该小邻域的测度至少为 \(\beta^{-18R_*}\mathfrak b\)。两个系数在其中的模都至少为 \(1/2\)。事实上，当 \(\|g-1\|\le(200(r+L+1)^5)^{-1}\) 时，\(\Phi(1,g)\) 中每个压缩对数的绝对值均以其维数的二倍乘以 \(\|g-1\|\) 为界，所以对逆子式乘积求和所得的值落在半径为 \(1/2\)、中心为 \(1\) 的圆盘内。这也适用于紧群系数，或者直接使用 \(h_{00}^a\)。故 \(\int|\vartheta|\,ds\ge\beta^{-18R_*}\mathfrak b/4\)。用同一填充论证可知 \(ds\{\|g_s\|\le u\}\le(1+4u^2)^{2r^2}\mathfrak b\) 对 \(u\ge1\) 成立，分层积分则给出 \(\int(2/\|g_s\|)^{8R_*}\,ds\) 的上界 \(16^{8R_*}\mathfrak b\)。将前述逐点界积分，得
+\[
+ \Re\int\vartheta\,ds
+ \ge \mathfrak b\bigl(\beta^{-18R_*}/8
+                    -16^{8R_*+1}\beta^{-50R_*}\bigr)
+ \ge\mathfrak b\beta^{-20R_*}>0.
+\]
+这就是式~\eqref{eq:real-peak-laplace}。
+
+\begin{proposition}\label{prop:real-peak-supplier}
+对给定的实处参数与紧型，存在具有再生性质的 \(Y\)，满足 \(\sigma(x)\le b^{5n}\)、\(Y(x)\ne0\) 及引理~\ref{lem:real-cutoff} 中所用的估计，其中 \(\eta=8r^2+1+60(r+k)^2\)。\end{proposition}
+
+\begin{proof}
+在图子群的 Haar 测度 \(ds=du\,dh\) 下，置
+\[
+ Y(y)=\int_{\mathsf U H_0}\psi_0(x^{-1}sy)
+           e^{-\phi(s)}\operatorname{Sym}^{a}(h_s)^{-1}v_0\,ds .
+\]
+对 \(ds\) 作右平移即得规定的变换律。范数由标量矩阵系数绝对值的积分控制，而它在 \(x\) 处与 \(v_0\) 的配对为 \(\int\vartheta\)。为把体积估计写清，若条件 \(\|x^{-1}sy\|\le u\) 有解 \(s_0\)，以 \(s_0^{-1}\) 作右平移，便将这一集合移入 \(\|g_s\|\le u^2\)。因此，刚证明的体积估计给出其体积上界 \(5^{2r^2}u^{8r^2}\mathfrak b\)。取 \(M=8r^2+1\) 作分层积分，得到关于 \(y\) 一致的估计 \(\int(2/\|x^{-1}sy\|)^M\,ds\le16^M\mathfrak b
+\le b^M\beta^{20R_*}\|Y(x)\|\)。取指数 \(M\) 的衰减估计，便得到关于 \(y\) 一致的绝对收敛。在 \(y\) 的任一紧集上，将同一衰减估计与 \(\|x^{-1}sy\|^{-1}\le
+\|y^{-1}x\|\|g_s\|^{-1}\) 结合，利用控制收敛定理可知连续性。该一致上界还允许交换定义积分和与可积矩阵系数 \(d\psi_0\) 的卷积。具体而言，单位向量的 Schur 正交关系给出
+\[
+   d\int_G\psi_0(t^{-1})\psi_0(ut)\,dt=\psi_0(u).
+\]
+在内层积分中使用 \(u=x^{-1}sy\)，得到 \(Y*(d\psi_0)=Y\)。还有 \(2M+j\le500r^3+A\)，其中 \(j=0,3r^3f\)，故式~\eqref{eq:real-coefficient-decay} 给出两个衰减指数。在既定的秩范围内，\(\eta+99r^2\le r^3\) 和 \(b\ge2000\) 均成立。
+\end{proof}
+
+\subsection{Bessel 截断}
+
+截断所用的离散系列矩阵系数满足以下假设。令 \(\psi_0\) 为最低型单位向量的对角矩阵系数，其形式度为 \(d>0\)。相应的卷积再生幂等元为 \(e=d\psi_0\)。假设 \(Y\) 是指定类型的有界连续 Bessel 函数，满足 \(Y*e=Y\)，并存在一点 \(x\) 使得 \(\sigma(x)\le b^{5n}\) 且 \(Y(x)\ne0\)。右卷积为 \((Y*e)(y)=\int_G e(t^{-1})Y(yt)\,dt\)。置 \(M=8r^2+1\)。对每个 \(y\)，峰值估计为
+\begin{equation}\label{eq:real-peak-input}
+\begin{aligned}
+ \|Y(y)\|&\le\int_{\mathsf U H_0}|\psi_0(x^{-1}sy)|\,ds,\\
+ \int_{\mathsf U H_0}(2/\|x^{-1}sy\|)^M\,ds
+       &\le b^\eta\|Y(x)\|.
+\end{aligned}
+\end{equation}
+这里及下文，在酉型和特征的图子群中均取 \(ds=du\,dh\)。再假设
+\begin{equation}\label{eq:real-decay-input}
+ |\psi_0(t)|\le(2/\|t\|)^{2M+j}\quad(j=0,\ 3r^3 f),\qquad
+ \eta+99r^2\le r^3.
+\end{equation}
+命题~\ref{prop:real-peak-supplier} 给出了上述两项输入。
+
+\begin{lemma}\label{lem:real-cutoff}
+设 \(I\) 为 \(Y\) 的坐标指标集。假设式~\eqref{eq:real-peak-input} 至式~\eqref{eq:real-decay-input} 成立，并且矩阵系数的参数在绝对值上以 \(L\) 为界；再设 \(b\ge2000\) 且 \(r+L+1\le b^4\)。则 \(W=|I|^{1/2}Y/\|Y\|_{L^2(d\dot y)}\) 的各坐标函数标准正交，其截断 \(V=\min(1,(R_c-\sigma)_+)W\) 满足
+\[
+ \|W\|_2^2=|I|,\quad
+ \|V\|_2^2\le |I|,\quad
+ \|W-V\|_2^2\le |I|b^{-10r^2}.
+\]
+存在左 \(\mathsf U\)-不变的控制函数 \(A\) 和有限测度 \(\mu_0\)（定义在 \(G\) 上），满足
+\begin{equation}\label{eq:real-majorant}
+\begin{gathered}
+ \max(\|W(y)\|,\|V(y)\|)\le A(y)
+ \le \mu_0\{t:\sigma(yt)\le R_c\},\\
+ \mu_0(G)\int A\,d\dot y\le b^{2r^3}|I|.
+\end{gathered}
+\end{equation}
+在 \(W\ne V\) 的集合上，第一个不等式可加强为 \(\max(\|W\|,\|V\|)\le b^{-3r^3 f}A\)。
+\end{lemma}
+
+\begin{proof}
+置 \(\omega_j(g)=(2/\|g\|)^j\)、\(B=\{g:\|g-1\|\le1\}\)、\(C=16^M\)，并令
+\[
+ \Phi(y)=\int_{\mathsf U H_0}\omega_{2M}(x^{-1}sy)\,ds,\qquad
+ d\mu(g)=\frac{C b^\eta\|Y(x)\|}{\vol B}\omega_M(g)\,dg.
+\]
+对 \(t=x^{-1}sy\)，若一点满足 \(tg\in B\)，则 \(\sigma(yg)\le\sigma(x)\|tg\|\le R_c\) 且 \(\omega_M(g)\ge C^{-1}\omega_M(t)\)。因此 \(\mu\{\sigma(yg)\le R_c\}\ge b^\eta\|Y(x)\|\omega_M(t)\)。两边乘以 \(\omega_M(t)\)，再对 \(s\) 积分，并应用式~\eqref{eq:real-peak-input} 中的第二个不等式。这就给出 \(\Phi(y)\le\mu\{g:\sigma(yg)\le R_c\}\)。为证明其余估计，记 \(I_0=\int_G\omega_{2M}(g)\,dg\)。由 Haar 测度的展开得 \(\int\Phi\,d\dot y=I_0\)，因为 \(dh\) 的总质量为一。置 \(D_0=r+L+1\) 并令 \(\epsilon=(200D_0^5)^{-1}\)。当 \(\|g-1\|\le\epsilon\) 时，式~\eqref{eq:real-peak-laplace} 证明中的小球估计给出 \(|\psi_0(g)|\ge1/2\)。由 Schur 正交关系，这个球的测度至多为 \(4/d\)。用小球的右平移来覆盖范数球 \(\|g\|\le u\)，其中 \(u\ge1\)。任一极大 \(\epsilon/u\)-分离集的基数至多为 \((1+2u^2/\epsilon)^{2r^2}\)，而等式 \(\|g^{-1}\|=\|g\|\) 保证了上述覆盖。当半径不取 \(\epsilon\) 而取一时，同样的论证使用 \(B\) 的各个平移。对这两个体积上界作分层积分，得到
+\begin{equation}\label{eq:real-volume-inputs}
+\int_G\omega_M(g)\,dg\le C\vol B,\qquad
+dI_0\le8\bigl(2000(r+L+1)^6\bigr)^{2r^2}2^{2M}.
+\end{equation}
+所以 \(\mu(G)\le C^2 b^\eta\|Y(x)\|\)。在 \(x\) 处使用再生等式，再应用 Cauchy--Schwarz 不等式并展开，得
+\[
+ \|Y(x)\|^2
+\le d^2 I_0\int_{\mathsf U\backslash G}
+           \|Y(y)\|^2\Phi(y)\,d\dot y
+\le d^2 I_0\mu(G)\|Y\|_2^2 .
+\]
+由式~\eqref{eq:real-peak-input} 中第一个估计和 \(j=0\) 时的式~\eqref{eq:real-decay-input}，可得 \(\|Y\|\le\Phi\)，从而 \(Y\in L^1\cap L^2\)。由于 \(YY^*\) 的积分与该不可约紧型的作用可交换（这是由 \(H_0\) 的左作用保持 \(d\dot y\) 得到的），只需考察其迹。其迹为 \(\|Y\|_2^2>0\)，因为 \(Y\) 连续且 \(Y(x)\ne0\)。适当缩放后便得到所述标准正交性。若 \(W\ne V\)，则 \(\|x^{-1}sy\|>2b\) 对所有 \(s\) 成立，否则会有 \(\sigma(y)+1\le R_c\)。于是取 \(j=3r^3 f\) 即得加强后的控制函数估计。取 \(A=a\Phi\)、\(\mu_0=a\mu\)，其中 \(a=|I|^{1/2}/\|Y\|_2\)。式~\eqref{eq:real-majorant} 中的乘积至多为 \(|I|(dI_0 C^2b^\eta)^2\le |I|b^{2r^3}\)。最后，由 \(\int A^2\le\mu_0(G)\int A\)，误差的平方至多为 \(|I|b^{2r^3-6r^3 f}\le |I|b^{-10r^2}\)。
+\end{proof}
+
+\subsection{按类截断与绝对收敛}
+
+对类 \(c\)，记 \(\mathsf U_c(g)\) 为其有理主水平子群，以 \(\mathsf U^0_c(g)\) 表示逐点固定标架的子群。实群上存在可测函数 \(0\le\omega_c\le1\)，在无穷处对 \(\mathsf U^0H_0\) 不变，在 \(\mathsf U^0_c(g)\backslash\mathsf U_c(g)\) 上求和为一；并且在 \(\sigma\le R_c\) 上，其支集在每一实处均位于 \(\mathcal B_{R_B}\)。为得到此函数，取下述标架界的归一化示性函数：
+\begin{equation}\label{eq:real-frame-indicator}
+ \bigl\|y_v^{-1}u_v F_a\bigr\|
+       \le b^{60\varrho+92}\sigma(y_v)\qquad(v,\ a).
+\end{equation}
+这些界只涉及 \(u\) 的上三角标架矩阵。在有理陪集上，其矩阵元构成离散集，且对固定的 \(y\)，满足这些界的此类矩阵组成紧集。总能找到合乎条件的矩阵。事实上，选取一个实幺幂元将 \(y\) 移入范数盒，再用有理初等幺幂元，自下而上逐行约化其标架矩阵的严格上三角部分。在 \((a,d)\) 元上，主水平初等变换所加的是理想 \(gN\OO_E\) 中某个元素的共轭，并带有实处尺度因子 \(\lambda_{v,d}/\lambda_{v,a}\)。利用迹对偶基可选出一个各实处绝对值至多为 \(b^{60\varrho+91}\) 的代表，这里用到了 \(\varpi\) 的界、不等式 \(g\le b^{23}\) 和 \(N\le b^{60n}\) 以及标架的尺度。在第 \(a\) 行作一次右初等变换，仅影响第 \(a\) 行及其上方各行，且不影响该行任何其他矩阵元，因此约化可以逐步进行，已经约化的矩阵元不再改变。对每列至多 \(n\) 个三角部分的矩阵元求和，即得式~\eqref{eq:real-frame-indicator}。由于 \(n\) 满足既定的秩界，有 \(b^{60\varrho+92}R_c\le R_B\)。不变性来自 \(\mathsf U^0H_0\) 的左乘同时固定各标架列和 \(\sigma\)。将 \(\omega_c\) 与离散群 \(\mathsf U^0_c(g)\) 的可测截断相结合，得到 \(\beta_c\)，即 \(\mathsf U_c(g)\) 的截断。两个截断的取值均在 \([0,1]\) 内。对左幺幂不变函数的乘积 \(\prod_v a_v\)，展开可得
+\begin{equation}\label{eq:real-class-unfold}
+ \int \beta_c(y)\prod_v a_v(y_v)\,dy
+      =\nu\prod_v\int a_v\,d\dot y_v .
+\end{equation}
+
+\begin{lemma}\label{lem:real-near-packing}
+固定 \(c,s\)、实点 \(y,y'\) 和互不相同的标号 \((c'_i,\delta_i)\)。假设对每个具有正权重的标号，都可选取 \(\gamma_i\in\delta_i\mathsf U_{c'_i}(g)\) 位于 \((c,s,c'_i)\) 之上，使 \(\gamma_{i,v}^{-1}y_v\) 在每个无穷处既属于标架盒 \(\mathcal B_{R_B}\) 又满足 \(\sigma\le R_c\)。假设标架 \((y_v^{-1}\gamma_{i,v}F)_v\) 两两之差属于维数为 \(D\) 的实子空间。对 \(0\le w_i\le a\beta_{c'_i}(\delta_i^{-1}y')\) 有
+\begin{equation}\label{eq:real-near-packing}
+                         \sum_iw_i\le a b^{6n^2 D}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+若两副标架按列范数的最大值计算所得距离小于 \((NR_B)^{-1}\)，则二者相同。事实上，将它们与第一副标架取标量积，所得数值与用基准标架所得的相应数值之差，换到有理标架中即成为代数整数。尺度因子至多为 \(N\)，而第一副标架的列范数至多为 \(R_B\)，所以这些差的一切共轭的模都小于一。由乘积公式，它们全为零。因此，这两副有理标架的中间负号坐标及相对一侧的迷向坐标均相等。它们的 Gram 矩阵迫使中间正号坐标之差的长度平方为零。所以二者之差仅落在第一个迷向块中。
+
+为控制这最后一个尚待处理的块，用一个实幺幂元相乘，将第一个相对点移入半径为 \(R_c\) 的范数盒。所得坐标差以 \(R_c/(NR_B)\) 为界。在最后一个迷向行上，实幺幂元的标架矩阵对该差的作用是恒等作用。相应有理矩阵元为整元，标架重新缩放引入的因子至多为 \(b^{23\varrho}\)。因为 \(b^{23\varrho}R_c\le R_B\)，可用乘积公式。去掉这一行后，对在先的一行作相同论证，直至第一行。两标架相等说明相对的有理等距变换属于标架的逐点稳定子。其紧分量给出两个定号类之间的等同，并且由第~\ref{sec:spanning} 节的稳定子计算，此分量在主水平下平凡。故相对等距变换属于 \(\mathsf U^0_{c'_i}(g)\)。
+
+在标架映射的任一固定纤维中，权重之和至多为 \(a\)。这是由截断恒等式得到的，因为元素 \(\gamma_i^{-1}\delta_i\) 属于相应有理幺幂群，而各标号互不相同。标架的不同取值至少相距 \((NR_B)^{-1}\)，且在该平移后的空间中都落在半径为 \(2R_B\) 的球内，其中空间维数为 \(D\)。以各点为心作半径为上述间距之半的不交球，可知点数至多为 \((1+4NR_B^2)^D\le b^{6n^2D}\)。
+\end{proof}
+
+\begin{corollary}\label{cor:real-absolute-tail}
+固定 \(c,s\) 时，展开公式~\eqref{eq:unfold} 中的和绝对收敛。对于任一由有理项组成的稳定集合，将完整核与截断核之差的范数积分后对 \(c'\) 求和，所得值至多为 \(\nu b^{-k^3 f}/2\)。若在实点及有理项上加上任意可测非负权重，只要该权重在每个由相应类的左右幺幂作用形成的轨道上求和为一，同一上界仍成立。
+\end{corollary}
+
+\begin{proof}
+记 \(A_v,\mu_v\) 为式~\eqref{eq:real-majorant} 在 \(v\) 处的对象。固定 \(y\)，应用式~\eqref{eq:real-near-packing} 时，先插入按 \(t=(t_v)\) 作的右平移，其中平移元的分布为 \(\prod_v\mu_v\)。若某项有贡献，则其相对点经 \(t\) 右平移后落在截断区域内；由式~\eqref{eq:real-frame-indicator} 可选其右侧类幺幂群的代表，将它移入标架盒。标架所在空间的维数至多为 \(2rnf\)。由 Tonelli 定理和式~\eqref{eq:real-majorant} 中第二个不等式，得
+\[
+ \sum_{c',\gamma}\beta_{c'}(\gamma^{-1}y)
+       \prod_v A_v((\gamma^{-1}y)_v)
+ \le b^{12rn^3f}\prod_v\mu_v(G).
+\]
+乘以 \(\beta_c(y)\prod_v A_v(y_v)\)，再用式~\eqref{eq:real-class-unfold}。所得控制函数的积分至多为 \(\nu b^{(12rn^3+2r^3)f}\prod_v|I_v|\)。只要核之差非零，就有某一处的完整因子与截断因子不同，因而被积函数多得一个因子 \(2b^{-3r^3 f}\)。使用 \(\prod_v|I_v|\le b^{2kf}\)、\(f\ge k\) 和 \(r\ge20n^2\)。特别地，\(r^3-k^3=(2n-1)(r^2+rk+k^2)\ge
+20rn^3\)，所以 \(2b^{(12rn^3+2r^3)f+2kf-3r^3 f}\le b^{-k^3f}/2\)。若改用另一种轨道截断，先在原积分中插入它给出的单位分解，利用核及 Haar 测度的不变性，再用 Tonelli 定理求和。这就同时证明了积分相等以及核之差的上界保持不变。
+\end{proof}
+
+\subsection{实标架矩阵及其密度}
+
+置 \(Z(g)=F^*JgF\)，记 \(D_\varrho(Z)\) 为左上角的 \(\varrho\) 阶主子式。令
+\[
+ \Delta(Z)=|\det Z|^2-|D_\varrho(Z)|^2,\qquad
+ c_G=\frac{\vol U(k)}{\vol U(r)}\frac{2\pi^k}{(k-1)!}.
+\]
+当 \(\Delta(Z)>0\) 时，令 \(h=e_n^{\mathsf t}Z^{-1}\)，\(d_Z=(1-|h_n|^2)^{1/2}\)，并置 \(D_Z=\diag(1,\ldots,1,d_Z)\)。用 \(F'=(e_1^*,\ldots,e_\varrho^*,x_0)\) 补全标架，其中 \(x_0\) 是固定的正号单位向量。在基 \((F,F')\) 下，取截面 \(\gamma_Z\) 的矩阵为 \(Y_Z X_Z^{-1}\)，并让它在正交补上为恒等变换；其中
+\[
+\begin{gathered}
+ X_Z=\begin{pmatrix} Z^{-1}&B_{Z^*}D_Z^{-1}\\0&1\end{pmatrix},
+ \qquad
+ Y_Z=\begin{pmatrix} B_Z&(Z^*)^{-1}D_Z^{-1}\\D_Z&0\end{pmatrix},\\
+ B_Z=-\begin{pmatrix}h_{<n}^*h_{<n}/2&h_{<n}^*h_n\\0&1\end{pmatrix}.
+\end{gathered}
+\]
+第一块列将 \(F\) 映为 \((FB_Z+F'D_Z)Z\)。代入两个型即得酉性恒等式及 \(Z(\gamma_Z)=Z\)。逆矩阵的后一块列有类似公式
+\begin{equation}\label{eq:real-inverse-section}
+                 \gamma_Z^{-1}F=(FB_{Z^*}+F'D_Z)Z^* .
+\end{equation}
+将 Witt 延拓定理用于两副独立的标架，得 \(g=a_L\gamma_{Z(g)}a_R^{-1}\)，其中 \(a_L,a_R\in\mathsf U^0H_0\)。独立性来自 \((F,gF)\) 的分块 Gram 矩阵：当 \(\Delta(Z(g))>0\) 时，其行列式非零。
+
+\begin{lemma}\label{lem:real-cell-Haar}
+在 \(\Delta(Z)>0\) 的区域，Haar 测度为
+\begin{equation}\label{eq:real-cell-Haar}
+ c_G\Delta(Z)^{k-1}\,dZ\,du_L\,du_R\,dh_R\,d\dot h_L
+\end{equation}
+所用坐标为 \(u_Lh_L\gamma_Z(u_Rh_R)^{-1}\)。这里 \(d\dot h_L\) 是 \(U(k)/U(k-1)\) 上的不变概率测度，代表元取自 \(H_0\)。式~\eqref{eq:real-cell-Haar} 中的测度与这些代表的选择无关。
+\end{lemma}
+
+\begin{proof}
+从 \(G\) 到 \(gF\) 的映射的稳定子是 \(\mathsf U^0H_0\)。在满秩标架所在的区域，Gram 映射 \(C\mapsto C^*JC\) 是浸没，因为 \(C^*J\) 为满射。沿着约束 \(C^*JC=F^*JF\) 取的余面积测度在 \(G\) 下不变，因为该群中元素的复行列式模长均为一。在 \(F\) 处，标架块上独立的斜 Hermitian 坐标给余面积测度带来因子 \(2^{-n}\)，因为对角 Gram 坐标的导数是相应实坐标导数的二倍，而每个非对角块都是行列式为一的剪切变换。剩余坐标是自由的复矩阵元。在全群和稳定子的单位元处，其 Haar 测度在相应斜 Hermitian 坐标中的密度分别为 \((\vol U(r))^{-1}\) 和 \((\vol U(k))^{-1}\)。因此，取商时余面积测度乘以 \(2^n\vol U(k)/\vol U(r)\)。
+
+在坐标表达式 \(CZ^{-1}=F A+E^*(1_\varrho,0)+P B\) 中，将 \(A\) 的最后一行固定为 \(-e_n^{\mathsf t}\)；矩阵 \(P\) 的各列张成正号中间空间，此处 \(E^*\) 表示相对一侧的迷向标架。记 \(A_0\) 为左上角的 \(\varrho\) 阶方块，\(A_1\) 为末列的上部，并写作 \(B=(B_0,B_1)\)。Gram 方程为
+\[
+ \begin{split}
+ A_0+A_0^*+B_0^*B_0&=-h_{<n}^*h_{<n},\\
+ A_1+B_0^* B_1&=-h_{<n}^*h_n,\qquad
+ \|B_1\|^2=1-|h_n|^2 .
+ \end{split}
+\]
+在 \(CZ^{-1}\) 到 \(C\) 的列变换中，\(k+\varrho\) 个自由行贡献 \(|\det Z|^{2(k+\varrho)}\)，对 Hermitian Gram 约束作合同变换则贡献 \(|\det Z|^{-2n}\)。对 \(A_0\) 的对称部分和 \(B_1\) 的径向变量积分，所得因子分别为 \(2^{-\varrho}\) 及 \(d_Z^{2k-2}/2\) 乘以球面面积。这就抵消了 \(2^n\)，余下的幂为 \((|\det Z|^2d_Z^2)^{k-1}\)。变量 \(B_0,\operatorname{skew}A_0\) 具有前述幺幂 Haar 测度：\(B_0\) 受到自由复矩阵块的平移，而 \(\operatorname{skew}A_0\) 所受的平移由自由斜对称块和一项剪切构成。\(B_1\) 的方向服从由 \(H_0\) 给出的球面概率分布，归一化前的球面面积为 \(2\pi^k/(k-1)!\)。这就证明了式~\eqref{eq:real-cell-Haar}。
+\end{proof}
+
+\subsection{单个开胞腔上的均方}
+
+证明中需要对引理~\ref{lem:real-cutoff} 中的同一再生函数使用如下右导数估计。设 \(D_w W\) 是由复化矩阵单位构成的字 \(w\) 所标记的右导数，且 \(|w|\le2n^2\)，则
+\begin{equation}\label{eq:real-derivative-Schur}
+ \int_{\mathsf U\backslash G}
+   \left\|\int a(y)D_wW(ty)\,dy\right\|^2d\dot t
+ \le P^{2|w|}\frac{|I|}{d}\int |a|^2\,dy
+\end{equation}
+其中要求 \(P\ge(r+1)^4(L+r+1+2n^2)\)。事实上，在右平移表示中，幂等元 \(e\) 在离散系列的每个副本上都投影到最低型单位向量 \(v_0\) 张成的直线上，离散系列记为 \(\pi\)。因此，\(W\) 在这一同型 Hilbert 直和中具有形式 \(v_0\otimes u\)，其中 \(\|u\|^2=|I|\)。记 \(v_w=d\pi(w)v_0\)，则相应的导数为 \(v_w\otimes u\)。由 Schur 正交关系和 Cauchy--Schwarz 不等式，对该离散系列中的任意向量 \(h\) 有
+\[
+ \left|\int a(y)\langle\pi(y)v_w,h\rangle\,dy\right|^2
+ \le \frac{\|v_w\|^2\|h\|^2}{d}\int |a|^2\,dy.
+\]
+将两边乘以 \(\|u\|^2\)，便知要证式~\eqref{eq:real-derivative-Schur}，只须证明 \(\|v_w\|^2\le P^{2|w|}\)。在次数 \(j\) 处，各紧权的每个坐标与某一最低型权的相应坐标之差至多为 \(j\)。因此紧 Casimir 算子以 \(r(L+r+j)(L+2r+j)\) 为上界，全 Casimir 算子则以 \(-r^3/4\) 为下界。由 \(E_{ab}^*=\epsilon_a\epsilon_b E_{ba}\)，各矩阵单位导数的范数平方之和至多为紧 Casimir 算子的二倍加 \(r^3/4\)。由 Cauchy--Schwarz 不等式，单个矩阵单位导数的算子范数上界为 \((r+1)^4(L+r+1+j)\)，这里它作用在次数为 \(j\) 的向量上。迭代即得所述结论。
+
+\begin{lemma}\label{lem:real-cell-contraction}
+令 \(R\ge b\)、\(\Delta=\Delta(Z(\gamma))>0\)，并假定 \(y,\gamma^{-1}y\in\mathcal B_R\) 对某个 \(y\) 成立。则存在紧集 \(A_\gamma\)、关于 \(t\in\mathsf U^0H_0\) 的概率分布，以及有限测度 \(m_\gamma\)，其支集包含于 \(A_\gamma\)，使得对任意有界可测标量函数 \(a\) 有
+\begin{equation}\label{eq:real-cell-mass}
+\begin{aligned}
+ {\bf E}_t
+ \left\|\int_{A_\gamma}a(y)W(\gamma t y)\otimes W(t y)^*\,dy
+ \right\|^2&\le\int |a|^2\,dm_\gamma,\\
+ m_\gamma(G)&\le
+ \left(\frac{R^{9n}}{\Delta}\right)^{10^5n^4}
+ \frac{|I|^2}{d\,c_G(\Delta/2)^{k-1}} .
+\end{aligned}
+\end{equation}
+几乎必然地，若 \(y\in\mathcal B_R\) 且 \(\sigma(\gamma t y)\le R\)，则 \(y\in A_\gamma\)。
+\end{lemma}
+
+\begin{proof}
+记 \(M_1=R^{9n}/\Delta\)、\(Q=M_1^{9n}\)、\(T=Q^5\)、\(P=T^n\)。由两副标架的有界性得 \(|Z_{ab}|\le R^2\)；由 Hadamard 不等式，\(\Delta\le R^{6n}\)。特别地，\(M_1\ge R\)。在 \(P^{-6}\) 邻域内（中心为 \(Z=Z(\gamma)\)），由行列式公式和伴随矩阵得 \(\Delta(Z')\ge\Delta/2\) 且 \(\max(\|Z'\|,\|(Z')^{-1}\|,d_{Z'}^{-1})\le P\)。例如，在整个邻域中，最后或倒数第二个子式对任一矩阵元的导数均以 \(n!(2M_1^2)^{n-1}\) 为界。再由 \(Y_{Z'},X_{Z'}^{-1}\) 的公式可知，对每个实坐标均有 \(\|\gamma_{Z'}\|\le P^{12}\) 且 \(\|\partial\gamma_{Z'}\|\le4P^{18}\)。
+
+写成 \(\gamma=a_L\gamma_Za_R^{-1}\)。我们采用紧管状区域 \(A_\gamma=\Omega\{\|z\|\le T\}\)，其中 \(\Omega\subset\mathsf U^0\) 的测度有限且严格为正，并满足
+\[
+ \|y\|\le P^{20}\ (y\in A_\gamma),\qquad
+ \int_{\mathsf U^0}{\bf1}_{A_\gamma}(uy)\,du\le T|\Omega|.
+\]
+在 Witt 标架的迷向块、中间块和相对块中，\(u-1\)（其中 \(u\in\mathsf U^0\)）仅在严格上三角块上有非零矩阵元。令 \(d_0\) 分别以 \(T^6,1,T^{-6}\) 作用在这三个块上。这是等距变换。当 \(\varrho=0\) 时取 \(d_0=1\)。用 \(d_0^{-1}\) 作共轭，各上三角块均按至多 \(T^{-6}\) 的因子收缩。特别地，\(\|d_0\|,\|d_0^{-1}\|\le T^{6\varrho}\) 且 \(\|d_0^{-1}ud_0-1\|\le r^2\|u\|/T^6\)。置 \(\Omega_i=\{u:\|d_0^{-1}ud_0\|\le i+2\}\)。
+
+为比较 Haar 体积，置 \(\mathcal U=d_0^{-1}\mathsf U^0d_0\) 及 \(R_0=10r^2+2\)。在群球上取一个极大 \(R_0^{-1}\)-分离集，其中群球为 \(\{h\in\mathcal U:\|h\|\le R_0\}\)。在整个矩阵空间中，以各点为心、半径为 \((2R_0)^{-1}\) 的球两两不交，且位于半径为 \(R_0+(2R_0)^{-1}\) 的球中。因此球心至多有 \((1+2R_0^2)^{2r^2}\) 个。若某个球心 \(h_c\) 到某点的距离小于等于 \(R_0^{-1}\)，该点记为 \(h\)，则 \(h_c^{-1}h\in\mathcal U\) 且
+\[
+ \|h_c^{-1}h-1\|\le\|h_c^{-1}\|\|h-h_c\|
+                  =\|h_c\|\|h-h_c\|\le1 .
+\]
+因此，该子群球可由 \(\{h\in\mathcal U:\|h\|\le2\}\) 的左平移覆盖。由 \(r\le b^3\) 及 \(T\ge b^{45n}\)，得 \(1+2R_0^2\le T^5\)。将子群的 Haar 测度由共轭映射拉回，得 \(|\Omega_{10r^2}|\le T^{10r^2}|\Omega_0|\)。球 \(\Omega_0\) 含有单位元的一个邻域，故存在某个 \(i<10r^2\)，使 \(|\Omega_{i+1}|\le T|\Omega_i|\)。
+
+取 \(\Omega=\Omega_i\)。在非空的管状区域切片中固定 \(u_0y=s_0z_0\)。对该切片中任意其他的 \(uy=sz\)，有 \(s^{-1}uu_0^{-1}s_0=zz_0^{-1}\)，此元素属于 \(\mathsf U^0\) 且范数至多为 \(T^2\)。用 \(d_0^{-1}\) 作共轭后，所得元素与单位元的距离至多为 \(r^2/T^4\)。故
+\[
+ \|d_0^{-1}uu_0^{-1}s_0d_0\|
+ \le(i+2)(1+r^2/T^4)\le i+3 .
+\]
+该切片包含在 \(\Omega_{i+1}\) 的某个右平移中，其测度由该集的 Haar 体积控制。在管状区域本身上则有 \(\|y\|\le(i+2)T^{12\varrho+1}\le T^{12\varrho+3}\le P^{20}\)。
+
+取 \(t=a_R(uh)^{-1}\)，其中 \(u\) 在 \(\Omega\) 中均匀分布，\(h\) 在 \(H_0\) 中均匀分布。为证明有关支集的陈述，置 \(w=(uh)^{-1}y\)。其逆矩阵作用所得标架以 \(R\) 为界。由截断条件，存在 \(v\in\mathsf U\) 使 \(\|v\gamma_Z w\|\le R\)。标架矩阵 \(L_v\) 在 \(F\) 上为上三角幺矩阵，且
+\[
+ Z'=Z(v\gamma_Z)=L_v^{-*}Z,\quad
+ \Delta(Z')=\Delta,\quad |Z'_{ab}|\le R^2 .
+\]
+因此 \(\|(Z')^{-1}\|\le Q\)。由式~\eqref{eq:real-inverse-section} 及 \(Z\) 的上述变换律，得
+\[
+ w^{-1}F'D_Z
+  =(v\gamma_Z w)^{-1}F\,(Z'^*)^{-1}
+       -w^{-1}F B_{Z^*}.
+\]
+由此，\(w^{-1}\) 的相对一侧迷向列以 \(4\sqrt n RQ^2\) 为界。算子 \(1-J\) 支撑在该标架及其相对标架张成的空间上。由酉性等式 \(w^{-1\,*}Jw^{-1}=J\)，可知 \(\|w\|+1\) 至多为 \(8n\) 乘以上述诸列与各标架列的范数的最大值。所以 \(\|w\|\le Q^5=T\)，且 \(y\in A_\gamma\)。
+
+固定 \(u\in\Omega\)、\(h\in H_0\)，令 \(g(Z')=\gamma_{Z'}(uh)^{-1}\)。取立方体 \(\mathcal Q\)，其基点为 \(Z\)，在每个实坐标上的边长为 \(\epsilon=P^{-8}\)，共有 \(2n^2\) 个实坐标。它位于半径 \(P^{-6}/2\) 的球中，因为从基点到各点的位移范数均至多为 \(2n^2P^{-8}\)。写成
+\[
+ H_w(Z')=\int a_w(y) D_wW(g(Z')y)\,dy ,
+\]
+其中 \(a_w\) 支撑在管状区域内，与 \(Z'\) 无关，且 \(|a_w|\le|a_0|\)。起始时取空字。由于支集紧且函数光滑，可以在积分号下求导。右导数由下式确定：
+\[
+ (y^{-1}g^{-1}\partial g\,y)_{ab}
+   =\sum_{c,d}(y^{-1})_{ac}(g^{-1}\partial g)_{cd}y_{db}.
+\]
+在新的测试函数中使用 \((y^{-1})_{ac}y_{db}/P^{40}\)，这些测试仍满足同样的界。积分外的系数至多为 \(P^{112}\)，因为
+\[
+ P^{40}\|g^{-1}\partial g\|
+ \le P^{40} P^{40} P^{12}(4P^{18}) \le P^{112}.
+\]
+这里由管状区域的界及实处紧群元素的等距性可知 \(\|uh\|,\|(uh)^{-1}\|\le P^{20}\)。
+
+对每个坐标，都应用长度为 \(\epsilon\) 的区间上取值于 Hilbert 空间的不等式
+\[
+ \|H(0)\|^2\le
+   2\epsilon^{-1}\int_0^\epsilon\|H(t)\|^2\,dt
+       +2\epsilon\int_0^\epsilon\|H'(t)\|^2\,dt.
+\]
+它由微积分基本定理和 Cauchy--Schwarz 不等式得到。导数为至多 \(r^4\) 个形如 \(H_{w'}\) 的项之和，其中字长增加一。由 Cauchy--Schwarz 不等式，其范数平方至多为 \(r^4P^{224}\sum_{w'}\|H_{w'}\|^2\)。在转向下一坐标以前，把系数换成这些上界。每步贡献的总权重至多为 \(2P^8+2P^{-8}r^8P^{224}\le P^{241}\)。迭代后，\(Z\) 处范数的平方由 \(\mathcal Q\) 上各积分的非负线性组合控制，系数之和至多为 \(P^{482n^2}\)，且 \(|w|\le2n^2\)。
+
+对每个这样的积分，采用引理~\ref{lem:real-cell-Haar} 中的 Haar 密度，并利用 \(\Delta(Z')\ge\Delta/2\)。按照 \(\mathsf U^0\) 作测度分解可去掉左侧 Haar 因子，等价地说，可在每条纤维上插入一个质量为一的密度。左侧紧群因子作酉作用，其概率质量为一。由 Bessel 协变性和右微分可知，卷积的范数平方对左侧 \(\mathsf U\) 的作用不变。由于被积函数非负，可以将 \(\Omega\) 扩大为整个右侧幺幂坐标域。在每条左三角轨道上，落在 \(\mathcal Q\) 中的矩阵集合的 Haar 测度至多为 \((2P^2)^{2n^2}\)。事实上，若对此类两个矩阵有 \(Z_2=L^{-*}Z_1\)，则 \(L^*=Z_1Z_2^{-1}\) 的各矩阵元以 \(P^2\) 为界。这些上三角矩阵元上的测度就是标架坐标的三角 Haar 测度。因此，转到 \(\mathsf U\backslash G\) 至多引入上述因子。前述权界给出 \(L\le4b^2+4r\)，所以 \((r+1)^4(L+r+1+2n^2)\le b^{19}\le P\)，从而可应用式~\eqref{eq:real-derivative-Schur}。该式的因子至多为 \(P^{4n^2}\)。Sobolev 因子、三角因子和 Schur 因子的乘积至多为 \(P^{492n^2}\)，故特别有
+\[
+\begin{split}
+ &c_G(\Delta/2)^{k-1}\int_{\Omega\times H_0}
+       \left\|\int a_0(y)W(\gamma_Z(uh)^{-1}y)\,dy\right\|^2du\,dh\\
+ &\hspace{4em}\le P^{2000n^2}\frac{|I|}{d}\int |a_0(y)|^2\,dy
+\end{split}
+\]
+其中 \(a_0\) 为任一支撑在管状区域内的有界测试函数。
+
+取 \(a_0=a\,\overline{W_j}\) 应用这一估计，并对 \(j\) 求和。由 Bessel 协变性可知，\(a_L\) 和 \(t\) 的作用可用两个张量分量上的常酉因子来计入。因此，\(m_\gamma\) 相对于 Haar 测度的密度为
+\[
+ \frac{P^{2000n^2}|I|}{|\Omega|d\,c_G(\Delta/2)^{k-1}}
+                   {\bf1}_{A_\gamma}\|W(y)\|^2 .
+\]
+结合管状区域的轨道估计和三角标架上界 \((2P^{40})^{2n^2}\)，可得
+\[
+ \int_{A_\gamma}\|W\|^2\le|\Omega|T(2P^{40})^{2n^2}|I|.
+\]
+由此即得式~\eqref{eq:real-cell-mass}，因为 \(P^{2000n^2}T(2P^{40})^{2n^2}\le M_1^{10^5n^4}\)。
+\end{proof}
+
+\subsection{标架判别式较大的类}
+
+令 \(\delta(\gamma)=\prod_v|\Delta_{\rm rat}(\gamma)_v|\)，其中 \(\Delta_{\rm rat}\) 为附录~\ref{app:local} 中的有理不变量。不变量非零时有 \(\delta(\gamma)\ge1\)，因为此时该数是实子域中一个代数整数的范数。在这一集合上，每个 \(v\) 处的实矩阵判别式均为正，并满足
+\[
+ \Delta_v=
+  \left(\prod_{a=0}^{\varrho}\lambda_{v,a}^2\right)^2
+             |\Delta_{\rm rat}(\gamma)_v|,\qquad
+ \lambda_{v,a}^2=|\kappa_v|^{2(\varrho-a)}/N.
+\]
+对于满足 \(\delta(\gamma)>N^fN_n^{\min}(\gamma)\) 的层级 \(n\) 的项，\(F_\gamma\) 中的行格指数均为一，故 \(F_\gamma=\delta(\gamma)\)。这里 \(N_j^{\min}(\gamma)=
+ |N_{E/\Q}(D_j)|/N^{2f(j-\varrho)_+}\)。
+
+\begin{proposition}\label{prop:real-large-class}
+考虑由层级 \(n\) 的项组成的一个稳定集合，设其各项的判别式都大于 \(N^fN_n^{\min}\)。固定 \(c,s,c'\)，其截断振幅的范数至多为 \(\nu\sum_\gamma\alpha_n(\gamma)\)，其中对附录~\ref{app:local} 中选定的近项代表元求和。
+\end{proposition}
+
+\begin{proof}
+对于 \(\mathsf U_c(g)\) 与 \(\mathsf U^0_{c'}(g)\) 作用下的每个双轨道，选取一个代表元 \(\gamma\)。如果轨道中存在先前选定的近项代表元，就从这些代表元中选取。为选定的项赋予权 \(\omega_{c'}(\gamma^{-1} y)\)，其余项赋权零。在类的整个左右作用下，这些权之和为一。事实上，对模 \(\mathsf U^0_{c'}(g)\) 的每个右陪集，恰有一对平移给出选定的项。可能的不唯一性来自 \(\mathsf U_c(g)\cap\gamma\mathsf U^0_{c'}(g)\gamma^{-1}\)。该交群的每个元素均固定 \(\gamma F\)。\(\gamma F\) 的对侧迷向块的秩为 \(\varrho\)，而固定这些列的单位三角等距变换必为恒等变换，因为在秩为 \(\varrho\) 的对侧投影上，它的中间剪切块与顶部剪切块依次为零。再用 \(\omega_{c'}\) 的截断恒等式，即得所述的单位分解。
+
+若双轨道不含近项，则截断积分为零。利用已有的右侧 \(\omega_{c'}\) 界和左侧截断的构造，可通过类平移将两个截断变元分别移入两个标架盒中。在这样的项上，逐处在积分中作换元 \(y\mapsto\gamma t y\)，其中 \(t\) 如引理~\ref{lem:real-cell-contraction} 在 \(R=R_B\) 时所取。由于 \(\omega_{c'}(ty)=\omega_{c'}(y)\) 且 \(R_B\ge R_c\)，由该引理，截断后的支集仍包含在诸紧集 \(A_\gamma\) 的直积中。由 Fubini 定理，关于积概率测度，各 \(L^2\) 压缩算子可作张量积，即使取单个非乘积型检验函数 \(\omega_{c'}(y)\) 也成立。这个检验函数至多为一。因此，存在一种平移的选择，使完整的紧集积分的范数至多为式~\eqref{eq:real-cell-mass} 中各质量乘积的平方根。用完整函数替换截断函数所产生的误差之和至多为推论~\ref{cor:real-absolute-tail} 给出的界，因为换元的模为一，且沿用同一轨道权。
+
+现在验证所需的两个尺度不等式。记 \(d_I=\prod_v|I_v|\)，\(q=10^5 n^4\)，并置
+\[
+\begin{gathered}
+ S_0=\prod_{v,a}\lambda_{v,a}^2,\quad
+ S_1=\prod_{v,a}(\lambda_{v,a}^2)^{k+2(\varrho-a)},\\
+ m_E=2/\operatorname{rd}_E,\qquad
+ c_*=\left(\frac{\pi^k m_E^k\operatorname{rd}_E^{1/2}}
+                  {(k-1)!N^k}\right)^f .
+\end{gathered}
+\]
+对该数据包的数值假设为
+\[
+ M_0 g^{f\varrho(2k+2\varrho+1)}N^{kf}c_*
+ \le (1+b^{-9})E_0d_\infty c_G^f m_E^{-nf}
+                     (\nu S_1/d_I)^2 .
+\]
+将它代入式~\eqref{eq:real-cell-mass} 中的乘积，得到
+\[
+ \frac{4\prod_v m_{\gamma,v}(G)}
+      {\nu^2\alpha_n(\gamma)^2}
+ \le
+ \frac{4(1+b^{-9})2^{(k-1)f}R_B^{9nqf}\,
+       \delta^{2-q}S_1^2 S_0^{-2(k-1+q)}N^{-kf}}
+      {b^{kf}g^{f\varrho(2\varrho+1)}c_* m_E^{nf}}.
+\]
+这里 \(S_1^2S_0^{-2(k-1+q)}\le b^{120qn^2f}\)，因为 \(\lambda_{v,a}^2\ge N^{-1}\) 且 \(q>2\varrho+1\)。代入 \(c_*\) 后，利用 \((200fk\operatorname{rd}_E)^{1000}\le b\) 和 \(2\le\pi\)，剩余的阶乘因子和判别式因子的乘积至多为 \(b^{(k+n)f/1000}\)。因此该比值至多为 \(8 b^{f(-k+18qn^3+120qn^2+(k+n)/1000)}\le1\)。最后，由标架盒的界和 Hadamard 不等式，\(\delta\le b^{11n^3f}\)。能量比较 \(E_0\ge \tau^{44}E_1\) 给出
+\[
+ \alpha_n(\gamma)^2
+ \ge b^{-46\varrho kf-11n^3f(k+1)}
+ \ge b^{-2k^3f}.
+\]
+因此，对于每个选定项，完整紧集积分的范数至多为 \(\nu\alpha_n/2\)，而总尾项至多为余下各半的和。若没有近项，则截断积分直接为零。
+\end{proof}
+
+\subsection{其余各类的估计}
+
+对 \(y\in G\) 定义标架体积
+\[
+              v(y)=|\det(((1-J)F)^* y^{-1}F)|.
+\]
+它为正，因为 \(y^{-1}F\) 张成空间中的非零向量，其 Hermitian 自配对非正，故它在极大负子空间上的投影非零。这个体积在 \(\mathsf U^0\) 的左乘下不变。我们需要一个可积的实函数来控制比值 \((v(y)/v(\gamma^{-1}y))^{k+n}\)。
+
+\begin{lemma}\label{lem:real-volume-kernel}
+设 \(\sigma(y)\le\theta\)，其中 \(\theta\ge1\)。如附录~\ref{app:local}，固定标架的 Gram 矩阵 \(Z\) 及层级 \(j\) 的一个标准形。记 \(z_0=Z_{\le j,\le j}\)。令 \(E_\sigma\colon \C^a\longrightarrow\C^j\) 为一个坐标嵌入，且令 \(D\in{\rm GL}_a(\C)\)。假设 \(\gamma F\) 的前 \(j\) 列的正号中间块形如 \(V_0 + A D E_\sigma^* z_0\)，其中 \(A\in\C^{k\times a}\)。则有一个关于 \(A\) 的非负函数 \(K\)，对所有这样的 \(\gamma\) 都控制上述体积比，且
+\begin{equation}\label{eq:real-volume-kernel}
+ \int K(A)\,dA\le
+ \left(\frac{(2\theta^2)^j}{|\det z_0|}\right)^{k+n}
+ \left(\frac{\pi^a}{a!\,\theta^{2a}|\det D|^2}\right)^k .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+令 \(F_j\) 为 \(F\) 的前 \(j\) 列，\(E_j\) 为相应的坐标嵌入，并从左边归一化 \(B=((1-J)F)^*y^{-1}\)，使 \(BF=1\)。置
+\[
+  t=\gamma F_j z_0^{-1},\quad P_0=Z_{*,\le j}z_0^{-1},
+  \quad T=\theta L_{\le j,\le j},\quad C=T P_0^* B,
+\]
+其中 \(L\) 是 \(\omega\) 的单位三角标架矩阵，且 \(\|\omega y\|\le\theta\)。由标准形，对 \(b>j\) 有三角列关系 \(\gamma F Y_b=F X_b\)，其两侧的对角系数的模均为一。由与 \(\gamma F_j\) 的正交性可知 \(P_0^*X_b=0\)，把这些关系与前 \(j\) 列合用，得到
+\[
+ |\det(B\gamma F)|
+   =|\det(1+(Bt z_0-E_j)P_0^*)|
+   =|\det z_0|\,\theta^{-2j}|\det(CtT^*)|.
+\]
+若 \(j=n\)，相同的计算只用到前 \(j\) 列。若 \(j=0\)，则体积比为一。
+
+置 \(Y=JtT^*-C^*\)。于是 \(F^*Y=0\)，若以 \(Y_+\) 表示它在正号中间块的投影，就有 \(Y^*JY=Y_+^*Y_+\)。又因 \((1-J)F\) 为负，故 \((Cy)(Cy)^*=-CJC^*\)。矩阵 \(Q_0=\theta^{-1}(\omega y)^{-1}F_j\) 为压缩映射且 \((Cy)Q_0=1\)，从而 \(-CJC^*\succeq1\)。将 \(Y^*JY\) 展开并利用 \(t^*Jt\preceq0\) 得 \(-CtT^*-(CtT^*)^*\succeq1+Y_+^*Y_+\)。若一个复矩阵的 Hermitian 部分正定，其行列式的模至少等于该 Hermitian 部分的行列式。事实上，借助正平方根作合同变换即可化归为斜 Hermitian 矩阵 \(S\) 满足的不等式 \(|\det(1+S)|\ge1\)。因此 \(|\det(CtT^*)|\ge2^{-j}\det(1+G_0^*G_0)\)，其中 \(G_0=Y_+E_\sigma=A D E_\sigma^*T^*E_\sigma+C_0\)，而 \(C_0\) 固定。\(A\) 的系数矩阵的行列式的模为 \(|\det D|\theta^a\)。这就给出了所需的控制函数。
+为估计其积分，对 \(G_0\) 的各行依次积分。若累积所得的正定矩阵为 \(B_0\)，再加入一行便使行列式乘以 \(1+xB_0^{-1}x^*\)。换元为 \(xB_0^{-1/2}\) 产生 Jacobian 因子 \(\det B_0\)。各单行积分的指数依次为 \(k+n,k+n-1,\ldots,n+1\)，均至少为 \(a+1\)。利用极坐标，\((1+\|x\|^2)^{-a-1}\) 在 \(\C^a\) 上的积分为 \(\pi^a/a!\)。将矩阵变元从 \(A\) 换成 \(G_0\) 即给出式~\eqref{eq:real-volume-kernel} 中的行列式因子。
+\end{proof}
+
+\begin{proposition}\label{prop:real-thin-class}
+设 \(\gamma\) 是层级 \(j\) 的一个近项，其判别式至多为 \(N^fN_j^{\min}(\gamma)\)。在 \(\mathsf U^0_c(g),\mathsf U^0_{c'}(g)\) 作用下，它所在的双陪集中各截断积分的绝对值之和至多为附录~\ref{app:local} 的 \(\nu\alpha_j(\gamma)\)。
+\end{proposition}
+
+\begin{proof}
+记 \(\beta_c^0\) 为 \(\beta_c\) 在同时属于标架盒和截断区域的点上的限制。令 \(m=\min(j,\varrho)\)，\(D_j^*=N_j^{\min}(\gamma)\)，又令 \(i_L\) 为前 \(m\) 个共轭行所生成的行格在完整迷向行格中的指数。对该类中的项 \(\delta\)，置
+\[
+ \mathcal S(\delta)=\int
+  \beta_c^0(y)\beta_{c'}^0(\delta^{-1}y)
+  \prod_v\left(
+      \|V_v(y_v)\|^2
+      \left(\frac{v(y_v)}{v(\delta_v^{-1}y_v)}\right)^{k+n}
+          \right)dy.
+\]
+各 \(\mathcal S(\delta)\) 之和至多为
+\begin{equation}\label{eq:real-one-sided-thin}
+ \nu d_I\,\tau^2(b^4g)^{-mkf}
+                       (i_L/\sqrt{D_j^*})^{k+1}.
+\end{equation}
+为证明此式，按中间块对各项分组。它们的 Gram 矩阵和约化均相同，而中间块之差是共同标架矩阵的全部迷向行的线性组合，各系数均为 \(g\) 的整倍数。这可由左乘一个固定标架的幺幂元看出，因为在原类格上，该元的中间剪切量是 \(g\) 的整倍数。右乘则固定所有标架列。将 \(k+1\) 个中间行分别按模前 \(m\) 行张成的行格的剩余类加以着色，至多需要 \(i_L^{k+1}\) 种颜色。在每一种颜色内，中间块之差形如 \(gL P_j\)，其中 \(P_j\) 由前 \(m\) 行组成，\(L\) 的各列的正分量在正号类格中为整。
+
+对固定标架的实幺幂元作左作用，并以此对 Schur 权之和取平均。在 \(v\) 处，其正号剪切量形如 \(A_vD_v\)，其中 \(A_v\) 属于单位多圆盘，\(D_v=\diag(\pi g/(b\lambda_{v,a}))_{a<m}\)。在 \(\mathcal S\) 中，此平均不引入额外因子。事实上，Schur 权之和在 \(\mathsf U_c^0(g)\) 的左作用下不变，且 \(\beta_c=\omega_c\chi_c\)，其中 \(\chi_c\) 为该群的截断函数。在每个实 \(\mathsf U^0\) 轨道上，先插入相应的权和等于一的恒等式，再将 Haar 积分按选定的剪切作右平移。轨道上其余各因子不变，且取平均的多圆盘的测度至少为一。对内层平均取界后，式~\eqref{eq:real-class-unfold} 给出 \(\nu d_I\)。
+
+固定一种颜色，由 Eichler 剪切下中间块的公式，取平均的变量的位移为 \((b/\pi)v(L)\)。标架的缩放抵消了 \(D_v\) 中的 \(\lambda_{v,a}^{-1}\)。平移各积分变量之后，同一种颜色内各项在引理~\ref{lem:real-volume-kernel} 中所用的控制函数相同，其中 \(a=m\)、\(\theta=R_c\) 且 \(D=D_v\)。固定平移后变量的一点，至多有一个正号 \(L\) 作出贡献。事实上，若有两个，则在每个实处，两者之差的每一列的 Hermitian 长度平方都至多为 \(k(2\pi/b)^2<1\)。该长度平方在类格上为整，故必须为零。余下的标架向量之差位于第一个迷向块中，它是维数至多为 \(2\varrho n f\) 的实子空间。因此，由引理~\ref{lem:real-near-packing}，这些向量的权所需的因子至多为 \(b^{12\varrho n^3 f}\le\tau\)。
+
+缩放后各顺序主行列式的局部绝对值之积为
+\[
+                   \sqrt{D_j^*}\prod_{v,a<m}\lambda_{v,a}^2.
+\]
+因此，式~\eqref{eq:real-volume-kernel} 各右端之积至多为
+\[
+ (D_j^*)^{-(k+n)/2}
+ \left(\prod_{v,a<m}\lambda_{v,a}^2\right)^{-n}
+ \left(\frac{(2\theta^2)^{j(k+n)}}{\theta^{2mk}}
+                  \left(\frac{b^2}{\pi g^2}\right)^{mk}\right)^f.
+\]
+使用 \(\lambda_{v,a}^2\ge N^{-1}\)、\(D_j^*\ge N^{-2f(j-m)}\) 及 \(N\le b^{60n}\)。抽出 \((D_j^*)^{-(k+1)/2}\) 后，其余指数与 \(k\) 无关的因子之积至多为 \(b^{140fn^3}\)。若 \(j=m\)，则剩余的 \(2^{jk}\) 可由 \((g/b^6)^{mk}\) 吸收。若 \(j=m+1=n\)，则额外的因子 \(\theta^{2k}=b^{(12n+4)k}\) 亦可吸收，因为 \(g/b^6\ge b^{14}\) 且 \(n\) 满足始终假定的秩界。因子 \(b^{140fn^3}\) 至多为 \(\tau\)。再合并颜色数及装球估计，就证明了式~\eqref{eq:real-one-sided-thin}。
+
+由 Cauchy--Schwarz 不等式，项 \(\delta\) 的截断积分的绝对值平方至多为 \(\mathcal S(\delta)\mathcal S'(\delta^{-1})\)，其中撇号表示互换两个类。在相同变量下，这两个体积权互为倒数。再对和应用一次 Cauchy--Schwarz 不等式，并对两侧均使用式~\eqref{eq:real-one-sided-thin}，另一侧的行格指数取右侧的 \(i_R\)，得到
+\[
+ \nu d_I\tau^2(b^4g)^{-mkf}
+                (i_Li_R/D_j^*)^{(k+1)/2}.
+\]
+这里 \(F_\gamma=N^fD_j^*/(i_Li_R)\)。由于 \(b^{kf}=\tau^4\) 且 \(M_0N^{kf}d_I=E_1\)，代入后，与 \(\nu\alpha_j\) 的比较归结为 \(N^f\tau^{8-32m}E_1\le V_j\)。当 \(j\le\varrho\) 时，这由 \(N^f\le\tau^5\) 得到，而当 \(j=n\) 时则由 \(E_0\ge\tau^{44}E_1\) 得到。命题得证。
+\end{proof}
+
+\subsection{沿实旗的 Fourier 估计}
+
+采用第~\ref{sec:open-cell-coordinates} 节的记号，取 \(G_a=G^{(a)}\)、\(Q_a=\mathsf Q_a\) 及 \(m_j=M_j\)。记 \(N_{<j}=\mathsf U_{<j}\)，并以 \(N_a\) 表示第 \(a\) 对的 Heisenberg 群。实处特征为 \(\psi(z)=\exp(z-\bar z)\)。在对 \(u^{-1}(n_a(v,\beta)-1)e_a^*\) 的估计中，向量变量按 \(u^{-1}\) 缩放，并取半径正比于 \(|u|\) 的圆盘与仿射斜直线的交。其坐标测度因子为
+\[
+                   \operatorname{fl}_a(u)=|u|^{2d_a+1}.
+\]
+对正号 \(k\) 维空间作极坐标积分可知，最后的商测度 \(\theta_\varrho\) 是 \(t(c)^{-1}h\) 的分布，其中 \(h\) 服从紧群的 Haar 概率测度，另一变量相对于 \(dc\) 的密度为 \(2\pi^k(|c|^2-1)_+^{k-1}/(k-1)!\)。
+
+为确定归一化，将各层的乘积测度写成如下乘积的分布：左右两侧的幺幂元、\(\gamma_c=(\prod_{a<\varrho}w_a(c_a))t(c_\varrho)\) 的逆以及按紧群概率测度选取的元素。把这两个幺幂元分解为固定标架的部分与相应的上三角标架矩阵。在 Gauss 坐标 \(Z=L_-^*\diag(c)L_+\) 中，依次消去首行与首列，便得复矩阵条目的 Jacobian 为 \(\prod_{a<\varrho}|c_a|^{4(\varrho-a)}\)，且 \(\Delta(Z)=\prod_{a<\varrho}|c_a|^2(|c_\varrho|^2-1)\)。因此，\((\vol U(k)/\vol U(r))m_{n+1}\) 关于 \(Z\) 的密度就是式~\eqref{eq:real-cell-Haar} 中的密度。为了比较剩余的积分，只需在一个紧范数球上检验，该球双侧 \(H_0\) 不变且在取逆下不变。由 Witt 延拓，可用 \(\gamma_Z\) 代替 Gauss 截面。幺幂平移和 \(H_0\) 的共轭作用都保持逐点稳定子的幺幂 Haar 测度，而紧群概率测度在相应平移下不变。由式~\eqref{eq:real-cell-Haar}，该范数球上的积分乘以 \(\vol U(k)/\vol U(r)\) 后，不超过它的 Haar 测度。因此 \(m_{n+1}\) 局部有限，而且各层密度有正质量，所以该测度非零。由此有 \(m_{n+1}=\lambda\,dg\)，其中 \(\lambda>0\)，且
+\begin{equation}\label{eq:real-haar-ratio}
+                \lambda\frac{\vol U(k)}{\vol U(r)}\le1 .
+\end{equation}
+于是由恒等式 \(m_{n+1}=\eta_{<\varrho}*\theta_{<n+1}\)，对于任何左 \(\mathsf U\) 不变的非负函数 \(f\)，有 \(\int f\,d\theta_{<n+1}=\lambda\int f\,d\dot y\)。
+
+对于截断后的 \(V\)，使用第~\ref{sec:open-cell-coordinates} 节的平均 \(K_l^d\)。在层级 \(j\)，若每当 \(V'(y)\ne0\) 时 \(Q_jy\) 都与范数盒相交，也可以使用具有同一特征的有界 Bessel 函数 \(V'\)。当 \(j=0\) 时，由 \(Q_0=G\)，此条件自动成立。当 \(i\le l\) 且 \(d\) 与 \(G_i\) 交换时，这些平均在 \(Q_l\cap G_i\) 的共同左乘下不变。把相应作用吸收入上层平均，又可知它们在下层幺幂群上按两个 Bessel 特征之差变换。对于第一个变元可经幺幂元移入范数盒的点，下文的二次曲面质量界给出绝对收敛性。若 \(Q_a y\) 与该盒相交，就称点 \(y\) 在第 \(a\) 层是近点。置
+\begin{equation}\label{eq:real-floor-form}
+ \mathcal J_j^\phi(p,q)=
+  \frac{\vol U(k)}{\vol U(r)}\,
+  \frac{\mathcal I_j^{\rm loc}(p,q;\phi)}{(\lambda |I|)^2},
+ \qquad J_j=\mathcal J_j^1.
+\end{equation}
+这里 \(\kappa_j=\prod_{a<j}|p_aq_a|^{d_a}\) 为首部因子，而 \(\mathcal I_j^{\rm loc}\) 中的群变量 \(x\) 赋予测度 \(\lambda\,dx\)。
+
+为证明绝对收敛与振荡估计，在每一层都要给相近的点对赋权。
+
+\paragraph{权与单层估计}
+取 \(L\ge R_c\)，使它控制两个首部的各前缀乘积的绝对值的倒数。尺度指标为 \(i\) 时，使用半径为 \(L^i\) 的圆盘，并令 \(\Lambda=L^2\)。给定点对 \(g,gx\)，记 \(U_a(g,x)\) 为下述向量 \(z'\) 的 \(e_a^*\) 坐标的取值范围：其在先的各 \(e_i^*\) 坐标均为零，且
+\[
+ \|g^{-1}z'\|<1/4,\qquad
+        \|g^{-1}z'-(gx)^{-1}z'\|<1/4.
+\]
+令 \(s=k-3n-2\)，\(P_j(g,x)=\prod_{a<j}|U_a(g,x)|^s\)，其中竖线表示加法体积。每个取值范围都是有界开集，且包含零。对核 \(K\) 置
+\[
+ \begin{split}
+ C_a(g,x)&=P_a(g,x)|K_{a+1}(g,gx)|^2,\\
+ B_a(g,x)&=\int(C_a+B_{a+1})(\sigma g,x)\,d\theta_a(\sigma),
+            \qquad B_{\varrho+1}=0,\\
+ Z_a(K,x)&=\int B_a(g,x)\,d\theta_{<a}(g).
+ \end{split}
+\]
+在这些公式中，内部的双曲层使用 \(U_a,P_j,C_a\)，最后一层使用 \(P_\varrho\)。展开非负项之和可得 \(Z_a\le Z_0\)。又由于在先各层的取值范围在 \(\sigma\in G_a\) 作用下不变，有 \(\int |K_{a+1}(\sigma g,\sigma gx)|^2\,d\theta_a
+ \le B_a(g,x)/P_a(g,x)\)。
+
+现在明确给出实处的纤维估计。在一层上的坐标 \((a,t,u,w,u')\) 中，型写作 \(2\Re(\bar a t+\bar u\cdot u')+\|w\|^2\)，其中 \(w\in\C^{k-1}\)。取 \((p,w)\) 为底变量，其中 \(p=(t,u)\)，并以 \(a,u'\) 为余下变量作测度分解。在二次曲面上，用实数 \(\beta\) 写出解 \(a=\bar t^{-1}(\gamma-h(u,w,u'))/2+it\beta\)，其中 \(\gamma\) 为指定的自配对值。在半径为 \(B\) 的多圆盘上，当 \(|t|,\|u\|_\infty\le B\) 时，纤维质量至多为 \((2B/|t|)(\pi B^2)^d\)，其中 \(d\le\varrho\)。再对 \(p\) 积分，所得至多为 \(4\pi B^2(\pi B^2)^{2d}\)。在定义所用的坐标图中，\(t=0\) 的点集为零测集。对于环境空间的体积，在 \(a\) 的圆盘上积分给出界 \((\pi B^2)^{2d+2}\)。因此，对尺度指标为 \(i\) 的向量，这两种测度的纤维质量在底变量上的积分都至多为 \(\Lambda^{99n(i+6)}\)，其中已经计入换基所产生的至多四次 \(L\) 幂。这个估计的指数与标准正交块的维数无关。
+
+为了使逆体积估计的指数与维数无关，在正号标准正交块 \(e\C^{k-1}\) 中计算。在此施加至多 \(\varrho\) 个指定的线性方程，并要求 \(g^{-1}ew,(gx)^{-1}ew\) 均属于 \(J\) 的正特征子空间。负投影的秩为 \(n\)，所以公共零空间包含一个 \((s+1)\) 维平面。在这个平面上，上述两个范数均恰为 \(\|w\|\)。特别地，平面内所有满足 \(\|w\|\le1/9\) 的向量都给出相近点对。记 \(P\) 为到该平面的正交投影，则 \(v^*w\) 的取值范围包含半径为 \(\|Pv\|/9\) 的圆盘。反过来，若对所有这样的 \(w\)，\(c\,v^*w\) 都是两个相近点对的 Hermitian 配对之差，则 \(|c|\le3/\|Pv\|\)，因为将配对之差展开为两项后，每一项均含有一个相近点对之差。因此，体积的倒数和此受限范围的体积均以 \(\phi(v)=36/\|Pv\|^2\) 为上界。
+对尺度指标 \(i\) 的多圆盘，用半径为 \(L^{i+3/2}\) 的欧氏球包住它。在 \((s+1)\) 维平面上作极坐标积分，得到 \(\int_{\|w\|\le B} (36/\|w\|^2)^s\,dw
+ =36^s\pi^{s+1}B^2/s!\)。其补空间的维数至多为 \(3n\)，且 \((36\pi)^s/s!\le e^{144}\)。因此 \(\int_{\text{大小为 }i}\phi^s\le
+\Lambda^{99n(i+1)}\)。
+
+由这些估计，可得下文所用的三个带权积分的界。首先，在下一层的近点支集上，\(P_a/P_{a+1}\) 对 \(\theta_a\) 的积分至多为 \(\Lambda^{10^4 n}\)。事实上，用 \(\sigma ew\) 检验 \(U_a(\sigma g,x)\)。其第 \(a\) 个对侧坐标是 \(h(\sigma^{-1}e_a,ew)\)，故其逆体积受刚证明的估计控制。把 \(g\) 取在其近点盒中以后，轨道向量 \(\sigma^{-1}e_a\) 的尺度指标至多为 \(7\)。二次曲面纤维贡献 \(\Lambda^{99n(13)}\)，而束上的积分贡献 \(\Lambda^{99n(12)}\)。
+
+其次，固定在第 \(a\) 层为近点的 \(g\)。对于使 \(g^{-1}vy-1\) 的尺度指标为一的 \(v\in N_{<a}\)，对 \(P_a(g,g^{-1}vy)\) 积分，所得至多为 \(\prod_{i<a}( \pi^{2(k-1)}\Lambda^{4600n})\)。取 \(s\in Q_a\)，使 \(sg\) 位于近点盒中，并将 \((g,y,v)\) 替换为 \((sg,sy,svs^{-1})\)。位置 \(g^{-1}vy\) 没有改变。\(Q_a\) 的三角作用在相应的逐次商上保持每个在先的对侧坐标，因而保持 \(P_a\)。下层幺幂元与剩余等距变换在 \(N_{<a}\) 上的共轭都保持 Haar 测度。因此可设 \(g\) 位于盒中。在第 \(i\) 次积分中，由 Haar 测度的右不变性，将一个支集点 \(\nu_0\) 吸收到 \(y_0=\nu_0 y\) 中。把另一点写为 \(\nu n_i(v',\beta)y_0\)，其中 \(\nu\in N_{<i}\)。对于位置 \(x_0=g^{-1}y_0\) 和 \(x'=g^{-1}\nu n_i(v',\beta)y_0\)，相对矩阵 \((gx_0)(gx')^{-1}=n_i(v',\beta)^{-1}\nu^{-1}\) 为一个下层幺幂元乘以 \(n_i(v',\beta)^{-1}\)。取新相近点对中对侧坐标为 \(c\) 的一个向量，并取原相近点对中的一个束向量，式~\eqref{eq:real-heis} 给出两者配对之差等于 \(\bar c (v')^*ew\)。原因是下层幺幂元只给第一个向量加上在先的迷向向量，而这些向量与该束的配对均为零。因此，\(U_i\) 的体积界为 \(\phi(e^*v')\)。两位置间的相对矩阵表明，该位移的相应对侧列的尺度指标至多为 \(14\)。于是中心坐标给出因子 \(\Lambda^{16}\)，体积纤维给出 \(\Lambda^{99n(20)}\)，而束积分给出 \(\Lambda^{99n(19)}\)。迭代即得所述结论，所留余量还可包含因子 \(\pi^{2(k-1)}\)。
+
+第三，取首部 \(w_p\)，且取在第 \(j\) 层为近点的 \(g\)。对所有使 \(w_pvg\) 在第 \(j\) 层为近点的 \(v\in N_{<j}\) 积分，被积函数取 \(P_j(w_p v g,x)^{-1}\)。所得至多为
+\begin{equation}\label{eq:real-inverse-weight}
+ \Lambda^{10^6n^3}\prod_{a<j}\operatorname{fl}_a(p_a^{-1}).
+\end{equation}
+在每一层，把平移后束向量中在先的迷向分量置零。这至多给出 \(\varrho\) 个线性条件。由式~\eqref{eq:real-heis}，经过 Weyl 变换后第 \(a\) 个对侧分量为 \(-p_a(v')^*ew\)。由此得到缩放后的束 \(-\bar p_a e^*v'\) 的逆体积界，以及列测度因子 \(\operatorname{fl}_a(p_a^{-1})\)。
+为控制缩放后的对侧列，先把基点移入盒中。移入近点盒的平移可分解为先作用一个剩余等距变换，再作用一个下层幺幂元。该等距变换与首部交换，其共轭作用也保持下层 Haar 测度，故可以如此改变基点。在第 \(a\) 层，令 \(y=(n_a(v',\beta)\nu)g\)，其中 \(\nu\in N_{<a}\)，并取 \(s=(n_a(v',\beta)\nu)^{-1}\)，于是 \(sy=g\) 位于盒中。记 \(\bar p\) 为截至第 \(a\) 层的共轭首部。第二个盒中点是 \(s'w_{\bar p}^{-1}y\)，其中 \(s'\in Q_{a+1}\)，因为 \(w_{\bar p}^{-1}\) 是截至该层的原首部。置 \(C=(sy)(s'w_{\bar p}^{-1}y)^{-1}\)。其前 \(a+1\) 个标架列由各列 \(s e_i^*\) 先乘以 \(\diag(\bar p_0,\ldots,\bar p_a)\)，再乘一个上单位三角矩阵得到。因此，对于末列的任一行指标 \(u\)，取截至 \(a-1\) 的各对侧行以及第 \(u\) 行所得的子式等于
+\[
+               \left(\prod_{i\le a}\bar p_i\right)(s e_a^*)_u .
+\]
+事实上，各列 \(s e_i^*\) 的前 \(a\) 个对侧行构成下单位三角块，最后一列为零。\(C\) 各条目的尺度指标至多为 \(7\)，故这些子式和各主乘积的尺度指标至多为 \(9n\)。除以上一个主乘积（其倒数的尺度指标为一），即可知 \(\bar p_a s e_a^*\) 与 \(\bar p_a\) 的尺度指标均至多为 \(10n\)。减去单位列，得到 \(-\bar p_a(s-1)e_a^*\) 的尺度指标至多为 \(10n+1\)。此处 \(s=\nu^{-1}n_a(v',\beta)^{-1}\)，它正是列估计中允许使用的在先下层平移。按这个尺度估计中心坐标、体积纤维和束积分，所得指数之和小于 \(10^6n^2\)。在先的各因子在当前剩余群的作用下不变。将各估计相乘，即证式~\eqref{eq:real-inverse-weight}。
+
+\paragraph{Plancherel 公式与两种不同的相位}
+在纤维估计所用的坐标中，考虑
+\[
+             T(v)=\int\psi(\xi h(v+y,z))F(z)\,d\delta(z).
+\]
+测度 \(\delta\) 是该层实际轨道点在二次曲面上的分布。由于平均后的核在此点的稳定子作用下不变，标量振幅 \(F(z)\) 有良好定义。在两份坐标 \((a,t,u,w,u')\) 中，将 \(p=(t,u)\) 和 \(p'\) 固定。在涉及 \(v\) 的剩余变量 \(a,u'\) 的相位项中，来自第二份坐标的依赖只通过 \(p'\) 出现，因此在对 \(p'\) 积分以前，取绝对值时可略去这些相位。对 \(w\) 的其余依赖恰好是在 \(z\) 的标准正交坐标中取欧氏 Fourier 变换。先对 \(z\) 的剩余变量、再对 \(p'\) 使用 Cauchy--Schwarz 不等式，以纤维质量的上界为权，即在相应盒上得到
+\begin{equation}\label{eq:real-floor-Plancherel}
+ \int |T(v)|^2 d\nu_0(v)
+ \le M_{\nu_0}M_\delta
+       (\pi^2/|\xi|^2)^{k-1}\int |F(z)|^2d\delta(z)
+\end{equation}
+这里 \(M_\delta,M_{\nu_0}\) 为对底变量积分后的纤维质量上界。由于 \(\psi(z)=\exp(2i\Im z)\)，且所用测度为通常的 Lebesgue 测度，每个复坐标给出的因子为 \(\pi^2/|\xi|^2\)。若平移后的变元的尺度指标为 \(i\)，则被积函数非零时，相应轨道向量的尺度指标至多为 \(i+6\)。事实上，用下一层近点盒中的代表元表示轨道向量，将该代表元的逆作用于固定标架向量即可。因此，在式~\eqref{eq:real-floor-Plancherel} 中它的纤维质量上界至多为 \(\Lambda^{99n(i+12)}\)。
+
+对于层级 \(a\) 的 Heisenberg 相位，还要用
+\[
+ \sigma_{\mathsf U}(h n_a(v,\beta)h^{-1})
+          =-h_{\rm Herm}(v,h^{-1}f_{a+2})\qquad(h\in G_{a+1}),
+\]
+其中 \(\sigma_{\mathsf U}\) 是紧邻主对角线上方的各简单根条目之和。上式右端来自式~\eqref{eq:real-heis} 中的第 \(a\) 个简单根条目，其余简单根条目均为零。若支集非空，取其中任一点作为中心。设此处经变换的第一个变元的尺度指标为 \(i\)，对侧列之差经 \(u^{-1}\) 缩放后的尺度指标为 \(l\)。则对于特征之差 \(\xi\sigma_{\mathsf U}\)，将支集中心化后，上述配对中的线性变量为 \(-\bar u\xi v\)。中心坐标的积分由对应的列界控制。对其余变量应用式~\eqref{eq:real-floor-Plancherel}，得到下一次上层平均的范数平方对 \(\theta_{a+1}\) 的积分，再乘以至多为
+\begin{equation}\label{eq:real-Heis-Plancherel}
+ (\pi^2/|\xi u|^2)^{k-1}
+ \operatorname{fl}_a(u)\Lambda^{100n(i+l+31)}
+\end{equation}
+的因子。事实上，向量纤维的两个质量上界为 \(\Lambda^{99n(i+12)}\) 和 \(\Lambda^{99n(l+6)}\)，而中心方向的宽度带来因子 \(\Lambda^{l+2}\)。所有用来选取中心的平移都保持 \(\eta_a\)。
+
+对 \(j\le\varrho\) 定义
+\[
+ \mathfrak D_j(x)=
+ \Lambda^{3\cdot10^6 n^3}
+ \left(\prod_{a<j}\operatorname{fl}_a(p_a^{-1})\right)^2
+          Z_0(K^1,x)Z_j(K^{w_q^{-1}w_p},x).
+\]
+给定标量权 \(|\omega|\le1\)，记 \(F_j(x)=\int|\mathcal F_j^\omega(x,g)|\,dm_j(g)\)，并以 \(F_j^+(x)\) 表示将绝对值移入两次分层积分后得到的量。必要时同一记号也用于混合核 \(V,V'\)。所需的不等式为
+\begin{equation}\label{eq:real-two-phases}
+ \begin{array}{ll}
+ F_j(x)^2\le(\pi^2/|\xi|^2)^{k-1}\mathfrak D_j(x)
+   & \omega(z)=\psi(\xi Z(z)_{jj}),\\
+ F_j(x)^2\le(\pi^2/|\xi|^2)^{k-1}\mathfrak D_j(x)
+   & \omega=1,\quad j=i+1,\quad \xi=p_i^{-1}-q_i^{-1}\ne0 .
+ \end{array}
+\end{equation}
+第一种情形下，使用 \(Z(\sigma\tau^{-1})_{jj}=h(\sigma^{-1}f_{j+1},\tau^{-1}f_{j+1})\)。只要两个上层平均都非零，就可以用同一个剩余群元素将 \(g,w_p^{-1}g\) 分别移到尺度指标 \(60n^2,99n^2\) 的范围内。为证明这一点，把近点代表元写成剩余等距变换与下层幺幂元的乘积。展开两个盒中矩阵之积的相应子式，得到各顺序主子式的上界 \(L^{9n}\)。在这些子式中插入另一行，可知每个首部前缀乘积乘以相应对侧列也以 \(L^{9n}\) 为界。再乘以前缀乘积的逆所需的因子为 \(L\)。对各对侧列回代，再使用逆矩阵的伴随恒等式，便得到上述两个尺度指标。剩余群元素在两个二次曲面测度上同时作用且不改变其配对。由二次型估计~\eqref{eq:real-floor-Plancherel} 及 Cauchy--Schwarz 不等式，可以用两个单层范数平方的乘积控制双重平均的平方，相应的平方因子为 \((\pi^2/|\xi|^2)^{k-1}\Lambda^{10^6n^3}\)。对 \(m_j\) 积分时，针对权 \(P_j(g,x)^{-1}\) 和 \(P_j(w_p^{-1}g,x)^{-1}\) 使用 Cauchy--Schwarz 不等式。将第二个因子按首部平移后，对两者均应用式~\eqref{eq:real-inverse-weight}。这个平移保持 \(m_j\) 对剩余群的商测度。事实上，只要将不变 Haar 测度 \(m_{n+1}\) 沿与首部交换的上层因子分解即可。这就证明了第一个不等式。
+
+在第二种情形下，\(d=w_q^{-1}w_p\) 在 \(e_i\) 上的缩放因子为 \(p_i/q_i\)。在 \(N_i\) 上，两特征之差为 \(-\xi p_i\sigma_{\mathsf U}\)。沿 \(\eta_i\) 展开 \(m_j\)，在 \(u=p_i^{-1}\) 时应用式~\eqref{eq:real-Heis-Plancherel}，此时频率的模为 \(|\xi|\)。以 \(w_{p,<i}\) 表示截至第 \(i-1\) 层的首部。在扭曲的一侧保留下式：
+\[
+ {\bf1}_{\{w_pg\ {\rm near\ at}\ j\}}\,
+ \frac{P_j(g,x)}{P_i(w_{p,<i}g,x)}\,
+                 |K_j^{d}(g,gx)|^2.
+\]
+这两个权在当前的 \(N_i\) 作用下均不变。在其支集上，\(g\) 与 \(w_pg\) 在第 \(j\) 层都是近点。对于任选的一个支集点和其余每一点，分别选取上述尺度指标为 \(60n^2\) 的代表元。剩余矩阵固定 \(e_i^*\)，因此比较任意两个代表元即可知，将中心移到该支集点以后，第 \(i\) 个对侧列的尺度指标至多为 \(200n^2\)，其中已经计入首部因子 \(p_i\)。因此式~\eqref{eq:real-Heis-Plancherel} 中的指数至多为 \(10^6n^3\)。应用该不等式后，分子 \(P_j\) 与单层界 \(B_j/P_j\) 中的相应分母抵消。对剩余分母在第 \(i\) 层使用式~\eqref{eq:real-inverse-weight}。在未扭曲的一侧，Cauchy--Schwarz 估计中的被积函数为 \(C_i(g,x)/P_j(w_p^{-1}g,x)\)，其中 \(C_i\) 对 \(\theta_{<j}\) 积分后是 \(Z_0(K^1,x)\) 的一项。在此对第 \(j\) 层应用式~\eqref{eq:real-inverse-weight}。式~\eqref{eq:real-Heis-Plancherel} 给出的因子 \(\operatorname{fl}_i(p_i^{-1})\) 补齐了扭曲一侧对 \(a<j\) 的乘积，这就证明了第二个不等式。
+
+\paragraph{对位置变量积分}
+在位置积分中，扭曲只作用于第 \(j\) 层以下的首部对。对于未经平均的核，令
+\[
+ \mathfrak N(K)=\iint |K(g,y)|^2
+              \,d\theta_{<n+1}(g)d\theta_{<n+1}(y).
+\]
+若 \(x-1\) 的大小受 \(L'\ge R_c\) 控制，且 \(\Lambda'=(L')^2\)，则
+\begin{equation}\label{eq:real-position-self}
+ \int_{\text{大小}(x-1)\le L'} Z_j(K,x)\,d(\lambda x)
+ \le n\,\pi^{2(k-1)\varrho}(\Lambda')^{4600n\varrho}
+                     \mathfrak N(K).
+\end{equation}
+为说明此式，令 \(M=\lambda dg\)，将其分解为 \(M=\eta_{<a}*\rho_a\)，其中 \(\rho_a=\eta_a*\cdots *\eta_{\varrho-1}*
+\theta_{<n+1}\) 的因子顺序取升序 Heisenberg 乘积给出的顺序。在第 \(a\) 个带权平方中作代换 \(y=g x\)，并对第二个变量将 \(M\) 作测度分解。由前面第二个带权积分的估计，这一步的贡献至多为 \(\prod_{i<a}K_i\)，其中 \(K_i=\pi^{2(k-1)}(\Lambda')^{4600n}\)。
+具体而言，当 \(\nu\in N_{<a}\) 时，\(K_{a+1}(g,\nu y)\) 与 \(K_{a+1}(g,y)\) 只差一个酉特征因子。该核非零迫使 \(g\) 在第 \(a+1\) 层为近点，因而在权估计所需的第 \(a\) 层也为近点。余下的积分为
+\[
+ D_a=\iint |K_{a+1}(g,y)|^2\,{\bf1}_{\{m_a(g,y)>0\}}\,
+                    d\rho_a(y)d\theta_{<a+1}(g),
+\]
+其中 \(m_a(g,y)\) 是满足下述条件的 \(v\in N_{<a}\) 的测度：\(g^{-1}vy-1\) 以 \(L'\) 为底的尺度指标为一。若 \(a<\varrho\)，展开 \(\rho_a=\eta_a*\rho_{a+1}\)。其内层积分遍历同时满足 \(m_a(g,n'y)>0\) 和 \(K_{a+1}(g,n'y)\ne0\) 的 \(n'\in N_a\)。固定一个这样的 \(n_0\)，选取 \(\nu_0,\nu'\in N_{<a}\)，使位置 \(x_0=g^{-1}\nu_0n_0y\) 和 \(x'=g^{-1}\nu'n'y\) 都位于盒中。取 \(tq\in Q_{a+1}\) 使 \(g_0=tq g\) 位于盒中，其中 \(t\in Q_{a+1}\cap G_a\)，\(q\in N_{<a}\)。于是
+\[
+ (g_0x_0)(g_0x')^{-1}=\nu\,t n_0(t n')^{-1}
+                   \qquad\text{对某个 }\nu\in N_{<a},
+\]
+因为 \(N_a\) 和 \(G_a\) 均正规化 \(N_{<a}\)。减去单位矩阵所得为 \(g_0(x_0-x')(g_0x')^{-1}\)。做完第一次乘法后，两个因子的尺度指标分别至多是 \(4\) 和 \(8\)，故整个矩阵的尺度指标至多为 \(4+8+1\le14\)。这里对 \((g_0x')^{-1}\) 使用了伴随恒等式。这就给出式~\eqref{eq:real-Heis-Plancherel} 所需的中心化列界。
+为在下一次上层平均中撤销中心平移，写 \(t=n_t r\)，其中 \(n_t\in N_a\)、\(r\in G_{a+1}\)。\(n_t,n_0,q\) 的共轭都属于 \(N_{<a+1}\)，因而在绝对值平方中消失。按 \(r\) 作右平移保持 \(\theta_{a+1}\) 的轨道测度，并将变元还原为 \(g,y\)。因为 \(a\ge j\)，扭曲 \(d\) 与 \(N_a\) 交换。因此，平移第二个变元时两特征之差为 \(\sigma_{\mathsf U}\)，而在 \(\xi=u=1\)、尺度指标为 \(1,14\) 时所需的因子恰为 \(K_a\)。
+
+所得表达式含条件 \(m_{a+1}(g,y)>0\) 的示性函数。只要前一步的 \(N_a\) 支集有正测度，此条件就成立。同时按 \(\sigma\in G_{a+1}\) 作平移保持该示性函数，因为 \(\sigma\) 正规化 \(N_{<a+1}\) 且保持它的 Haar 测度。沿该子群分解 \(M\) 可知，对左 \(N_{<a+1}\) 不变的函数，\(y\mapsto\sigma y\) 保持其 \(\rho_{a+1}\) 积分。这就吸收了它在第二个变元上的作用。它在 \(g\) 上的作用则给 \(\theta_{<a+1}\) 添上 \(\theta_{a+1}\)，从而有 \(D_a\le K_aD_{a+1}\)。在 \(a=\varrho\) 时去掉示性函数，对剩余的紧群平均应用 Jensen 不等式。该群取 Haar 概率测度，第二个变元上的紧群平移可由左不变性吸收，所得界为 \(D_{\varrho}\le\mathfrak N(K)\)。因此，展开所得的至多 \(n\) 个平方项中的每一项，均以右端去掉因子 \(n\) 后的量为上界。式~\eqref{eq:real-position-self} 得证。
+
+设 \(f_0(x)\le F_j^+(x)\)，并假定在 \(x-1\) 中一个给定的大小为 \(L'\) 的带形区域上有 \(f_0^2\le e_0^2\mathfrak D_j\)。应用 Cauchy--Schwarz 不等式及式~\eqref{eq:real-position-self}。在上层测度上，第二个核经 \(w_q^{-1}w_p\) 变换的因子是 \(\prod_{a<j}|p_a/q_a|^{2(k+2(\varrho-a))}\)。在 Weyl 测度公式中，它恰为标量主元在密度和 \(dc\) 中的换元因子。取平方根后，这一因子再乘以 \(\kappa_j\prod_{a<j}\operatorname{fl}_a(p_a^{-1})\) 等于 \(\prod_{a<j}|q_a|^{-1}\le L\)。于是
+
+\begin{equation}\label{eq:real-position-band}
+\begin{split}
+ &\kappa_j\int_{\mathrm{band}}f_0\,d(\lambda x)\\
+ &\qquad
+ \le e_0\pi^{2(k-1)\varrho} L^{3\cdot10^6n^3+2}
+    (L')^{10^5n^2}
+                 \sqrt{\mathfrak N(K^1)\mathfrak N(K^{1}_{V,V'})}.
+\end{split}
+\end{equation}
+右端第二个因子中的核没有扭曲，因为其换元因子已经计入左端。
+
+为了对所有位置给出一个可积的控制函数，令 \(T_i=tL^{11ni}\)，\(t\ge1\)。第 \(i\) 个壳层是满足 \(\max |(x-1)_{ab}|\le T_{i+1}^{99n}\) 的区域扣去前面各壳层的范围。若 \(i\ge1\)，则要使这一壳层上的平均非零，第 \(j\) 层或更高某一层的相近点对坐标范围的面积必须至多为 \(\pi/T_i^2\)。事实上，否则可在每个这样的范围中选取对侧坐标 \(c\)，使其模至少为 \(1/T_i\)。对于盒中变元 \(A=uy,\ B=vyx\)，归一化向量分别为 \(A(y^{-1}z')/c\) 和 \(B((yx)^{-1}z')/c\)。由于括号内向量的范数至多为 \(1/2\)，且 \(|c|^{-1}\le T_i\)，因此，以 \(T_i\) 为底，各列及其差的尺度指标均至多为 \(6\)。对于在先的列，同一断言可由首部子式得到，因为 \(T_i\ge L^{11n}\)。按三角顺序回代，可知相对幺幂元与 \(1\) 之差的尺度指标至多为 \(6+4+(12+8)\varrho\)。利用伴随恒等式，其逆元也满足相应的界。再用两个盒中矩阵，得到 \(x-1\) 的尺度指标至多为 \(99n\)，产生矛盾。
+
+若某一层的面积上界为 \(\sigma_0\)，则对 \(P_a/P_{a+1}\) 以及带权平方 \(C_a\) 积分，并使用带权 Cauchy--Schwarz 不等式，会在平方估计中得到因子 \(\sigma_0^s\)。如果面积限制出现在后面的某一层，则展开 \(B_a\)，在该层应用这一不等式。中间各层的逆体积积分所需的因子至多为 \(\Lambda^{10^4n\varrho}\)，已计入 \(\mathfrak D_j\)。由尺度指标为 \(7\) 的二次曲面估计和 \(k-1\) 个束坐标，不含逆体积时的单层质量至多为 \(R_c^{24(k-1)+2574n}\)。因此在第 \(i\) 个壳层上有 \(F_j^+(x)^2\le e_i^2\mathfrak D_j(x)\)，其中
+\[
+             e_i=(\pi R_c^{24})^k R_c^{9999n}T_i^{-s}.
+\]
+当 \(t=1,i=0\) 时，无须面积限制即可使用同一界。当 \(t>1,i=0\) 时，假定上述界对 \(e_0=(\pi R_c^{24})^k t^{-s}\) 成立。在式~\eqref{eq:real-position-band} 中代入 \(L'=T_{i+1}^{99n}\)，所得几何级数以其首项的两倍为上界，因为 \(s>10^9 n^3\)。若 \(\|V'\|_2\le\epsilon |I|^{1/2}\)，则由商测度恒等式和 Cauchy--Schwarz 不等式得到 \(\sqrt{\mathfrak N(K^1)\mathfrak N(K^{1}_{V,V'})}
+ \le \epsilon(\lambda |I|)^2\)。因此，归一化后的界为
+\begin{equation}\label{eq:real-shell-estimate}
+ \frac{\vol U(k)}{\vol U(r)}
+ \frac{\kappa_j\int f_0\,d(\lambda x)}{(\lambda |I|)^2}
+ \le \Theta L^{10^9n^4} R_c^{24k}
+       t^{9.9\cdot10^6n^3-s}\epsilon.
+\end{equation}
+这里 \(\Theta=(\vol U(k)/\vol U(r))\pi^{(2\varrho+1)k}\)。第一个壳层的半径、单层的质量以及几何级数带来的损失均包含在 \(L^{10^9n^4}\) 中，因为它们的指数至多为 \(3\cdot10^6n^3+2+11n(9.9\cdot10^6n^3)+9999n+1\)。取 \(t=1\)，即证各正控制函数绝对可积，包括混合核所用的控制函数。
+
+取 \(t=\max(1,R_c^{24}|\xi|)\)，将式~\eqref{eq:real-shell-estimate} 应用于式~\eqref{eq:real-two-phases} 中的任一相位。若 \(t>1\)，第一个壳层上的假设由 \((\pi/|\xi|)^{k-1}\le
+(\pi R_c^{24})^k t^{-s}\) 得到。由支集上的子式估计，除非 \(p,q\) 的所有首部前缀乘积的绝对值都至多为 \(R_c^{9n}\)，否则该形式为零。以 \(R_c\) 与这些前缀乘积绝对值的倒数中的最大者作为 \(L\)。置 \(\ell_K(a)=a^K\min(1,a^6)\)，\(H_j(p)=\prod_{i<j}\ell_{n^6}(|p_0\cdots p_i|^{-1})\)。于是 \(L^{10^9n^4}\le L^{n^6}
+\le R_c^{9n(n^6+6)(2j+1)}H_j(p)H_j(q)\)。由于 \(s-9.9\cdot10^6n^3\ge k-n^7+6\) 且 \(R_c^{24}/t\le|\xi|^{-1}\)，上述估计在两种情形下都给出
+\begin{equation}\label{eq:real-band-bound}
+ |\mathcal J_j^\omega(p,q)|\le
+   \Theta b^{2000n^9}\ell_{k-n^7}(|\xi|^{-1})H_j(p)H_j(q)
+\end{equation}
+指数 \(2000n^9\) 足以容纳 \((6n+2)(24n^7+9n(n^6+6)(2j+1))\)，而且与 \(k\) 无关。
+
+\paragraph{共同主元与底层能量}
+对于绝对值大于一的共同末项，令
+\begin{equation}\label{eq:real-top-vector}
+\begin{split}
+ \mathcal C_V(g)&=\int_G V(y)\otimes V(g^{-1}y)^*\,dy,\\
+ \Xi(p)&=
+ \frac{\sqrt{c_G}}{|I|}
+ (|p_\varrho|^2-1)_+^{(k-1)/2}
+ \prod_{a<\varrho}|p_a|^{k-1+2(\varrho-a)}
+                  \mathcal C_V(w_p t(p_\varrho)).
+\end{split}
+\end{equation}
+若 \(|p_\varrho|\le1\)，则置 \(\Xi(p)=0\)。在 \(|c|>1\) 时，使 \(t(c)\) 在 \(x_0,z\) 张成的平面上具有对角元 \(-\bar c,-c\) 以及非对角元 \(\sqrt{|c|^2-1}\)，并在其正交补上作恒等变换。于是它的最后一个标架配对为 \(c\)。顶层形式为 \(J_{\varrho+1}(p,q)=
+\langle\Xi(p),\Xi(q)\rangle\)，故固定最后一个主元时它是半正定的。它也是连续的。
+为验证关于 \(y\) 的局部紧支撑性，通过 Bessel 幺幂元将两个截断点分别移入半径为 \(R_c\) 的范数球。这时两组逆标架的每一列的范数都至多为 \(R_c\)。两者的交叉 Gram 矩阵是 \(L^*\diag(p_0,\ldots,p_{\varrho-1},c)L'\)，其中 \(L,L'\) 为相应的两个上单位三角标架矩阵。在左上角的 \(\varrho\) 阶方块中作消元，就能控制 \(L,L'\) 的左上方块，因为各主元 \(p_a\) 局部一致远离零。交叉 Gram 矩阵的末行与末列又给出两个具有上述主元的三角方程组，由此可控制 \(L,L'\) 的末列。因此，原来的两组逆标架均有界。由于 \(t(c)\) 固定这些坐标，它们的迷向列中包含 \(y^{-1}e_a\) 和 \(y^{-1}e_a^*\) 的非零倍数。第一组标架还包含 \(y^{-1}z\)。利用此前在负方向上得到的范数估计，由这些列即可控制 \(\|y\|\)。
+这一论证只用到前 \(\varrho\) 个主元，因此在 \(|c|\) 趋于一时也能控制各积分，此时前置因子趋于零。若用末标架配对为 \(c\) 的任意 \(t\in G_\varrho\) 代替 \(t(c)\)，顶层内积保持不变。当 \(|c|>1\) 时，由相对于紧子群 \(H_0\) 的 Cartan 分解，可写 \(t=h\,t(c)\,h'\)，其中 \(h,h'\in H_0\)。两因子都与首部交换，由 \(V\) 的协变性及 Haar 换元，内积两个变元中的张量上所受的作用都是酉作用。当 \(|c|\le1\) 时，前置因子为零。
+
+由式~\eqref{eq:real-shell-estimate}，可使用第~\ref{sec:open-cell-coordinates} 节中的各项代换。在最后一步，紧群平移酉地作用于两个相关张量。两者的 Gram 内积中，两个 Haar 因子 \(\lambda\) 抵消了式~\eqref{eq:real-floor-form} 中的 \(\lambda^2\)。最后一个商测度的密度乘以 \(\vol U(k)/\vol U(r)\) 等于 \(c_G(|c|^2-1)_+^{k-1}\)，恰好给出式~\eqref{eq:real-top-vector}。因此，当 \(j\le\varrho\) 时，
+\begin{equation}\label{eq:real-pivot-recurrence}
+ \mathcal J_j^{\,\psi(\xi Z_{jj})}(p,q)
+ =\int_{\C}\psi(\xi c) J_{j+1}((p,c),(q,c))\,dc .
+\end{equation}
+
+还须估计 \(J_0\)。记
+\[
+ \delta_{AB}(x)=\lambda\int_{\mathsf U\backslash G}
+                            \langle A(y),B(yx)\rangle\,d\dot y .
+\]
+由对偶性和空字处的式~\eqref{eq:real-derivative-Schur}，得到 \(\int_G|\delta_{VW}(x)|^2\,dx\le
+ \lambda^2 |I|^2/d\)。乘以式~\eqref{eq:real-floor-form} 的归一化因子以及层级测度中的因子 \(\lambda\)，由式~\eqref{eq:real-haar-ratio}，所得至多为 \(1/d\)。逐点有
+\[
+ |\delta_{VV}|^2\le|\delta_{VW}|^2+
+                    2|\delta_{VV}|\,|\delta_{V,V-W}|.
+\]
+对误差使用式~\eqref{eq:real-shell-estimate} 中的正混合控制函数，取 \(j=0\)、\(t=1\)、\(L=R_c\)，并取引理~\ref{lem:real-cutoff} 给出的 \(\epsilon=b^{-5r^2}\)。其贡献至多为
+\[
+ 2\Theta R_c^{10^9n^4+24k}b^{-5r^2}\le b^{-10}/d,
+\]
+因为 \(d\Theta\le b^{4r^2}\) 且 \((6n+2)(10^9n^4+24k)+11\le r^2\)。这里有关形式次数的条件来自紧对偶的次数公式。在紧对偶体积之比中，阶乘与 \(d\) 中相应的因子抵消，余下的 \(\pi\) 的幂指数非正。在采用双倍参数的约定时，用 \(L\) 控制各权之差，便得到 \(d\Theta\le L^{r(r-1)/2}\le b^{2r^2}\)。综上已证
+\begin{equation}\label{eq:real-band-bottom}
+                         |J_0|\le (1+b^{-10})/d .
+\end{equation}
+式~\eqref{eq:real-band-bound}、\eqref{eq:real-top-vector}、\eqref{eq:real-pivot-recurrence} 和 \eqref{eq:real-band-bottom} 给出了附录~\ref{app:poisson} 中加法求和所需的实处结果。
