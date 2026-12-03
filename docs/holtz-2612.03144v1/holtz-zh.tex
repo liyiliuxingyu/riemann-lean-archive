@@ -1,0 +1,343 @@
+% !TeX program = xelatex
+% 本文件为完整译本，可独立编译。使用 latexmk -xelatex，或重复运行 XeLaTeX 至交叉引用稳定。
+% 原作 Olga Holtz, The Riemann Hypothesis for humans, arXiv:2612.03144v1 (CC BY 4.0).
+\documentclass[UTF8,a4paper,zihao=-4,fontset=fandol]{ctexart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[left=24mm,right=24mm,top=24mm,bottom=23mm,footskip=11mm]{geometry}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={写给人类的黎曼猜想},pdfauthor={Olga Holtz（原作者）},pdfsubject={arXiv:2612.03144v1 中文译本}}
+\urlstyle{same}
+\ctexset{section={name={,},number=\arabic{section},format=\Large\bfseries\centering}}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\raggedbottom
+\newtheoremstyle{zhresult}{7pt}{7pt}{\normalfont}{}{\bfseries}{}{0.65em}{}
+\theoremstyle{zhresult}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{corollary}[theorem]{推论}
+\renewcommand{\proofname}{证明}
+\newcommand{\papertitle}{写给人类的黎曼猜想}
+\title{\bfseries\papertitle\\[0.25em]{\normalfont\large The Riemann Hypothesis for humans}}
+\author{Olga Holtz\\[-0.05em]{\small 加利福尼亚大学伯克利分校}}
+\date{\small 原稿日期：2026 年 11 月 30 日\quad ·\quad \href{https://arxiv.org/abs/2612.03144v1}{arXiv:2612.03144v1}}
+\begin{document}
+\maketitle
+\begin{abstract}
+循着 Alpöge 与 Claude 的 Lean 证明\cite{r1}、Sernau 对该证明的简化\cite{r6}以及 Rubinstein 的阐述\cite{r5}，我们给出一个简短的推导，从加权惰性素数和在整数 $j^4$ 处的单侧平均估计推出黎曼猜想。在半平面 $\Re s>1/2$ 内，采样保留了相应梅林变换的每一个极点。借助二次大筛法，可以选取一个扭曲，使假设存在的黎曼 $\zeta$ 函数零点在该变换中保留下来，成为极点。对于由迭代 $\theta$ 提升给出的构造，我们在同一个列向量空间上，以换基不变的形式写出余下所需的算术估计。本文\textbf{没有推导出}其中带符号的有限处贡献所需的算术界。
+\end{abstract}
+\noindent\textbf{关键词}\quad 黎曼猜想，二次扭曲，素数幂，梅林变换，$\theta$ 提升。\\
+\textbf{2020 年数学主题分类}\quad 主要分类 11M26。次要分类 11M06，11N13，11F27。
+
+\section{引言}\label{sec:1}
+
+我们的目标是利用 2026 年 11 月 20 日以前已有的数学文献，给出一个人能读懂的黎曼猜想（RH）推导，并在表述清楚的前提下尽量简短。这里，黎曼猜想断言，黎曼 $\zeta$ 函数在 $0<\Re\rho<1$ 内的每一个零点 $\rho$ 都满足 $\Re\rho=1/2$。下面的论证证明，由一个特定的素数不等式可以推出黎曼猜想。要证得这个不等式，需要解决一个技术性很强的算术问题，本文没有处理这个问题。
+
+凡对 $j$ 求和，$j$ 均取正整数。固定 $Q=18480$。若素数 $d$ 满足 $d\equiv9239\pmod Q$，就称 $d$ 为\textbf{容许素数}，并记 $\chi_d=(\,\cdot\,/d)$。以 $\Lambda$ 表示冯·曼戈尔特函数。对 $y\geq1$，按下式将加权和中心化。
+\begin{equation}\tag{1}\label{eq:1}
+\begin{aligned}
+R_d(y)
+ &=\sum_{\substack{a\leq y\\a\equiv 1\pmod Q}}
+ \Lambda(a)\bigl(1-\chi_d(a)\bigr)\left(\frac1a-\frac1y\right)
+ -\frac{\log y}{\varphi(Q)}-c_d, \\
+ &\hspace{2em}\lim_{y\to\infty}R_d(y)=0 .
+\end{aligned}
+\end{equation}
+固定算术级数中的素数定理确定了常数 $c_d$。若素数 $p$ 在 $\mathbb Q(\sqrt{-d})$ 中惰性，则其奇数次幂的权为 $2\log p$。分歧素数 $d$ 的各次幂的权为 $\log d$。
+
+\begin{theorem}[四次幂判据]\label{thm:criterion}
+假设对每个 $\epsilon>0$ 和每个容许素数 $d$，都存在常数 $C_{d,\epsilon}$，使得
+\begin{equation}\tag{2}\label{eq:2}
+ \sum_{j\leq T}4j^3 R_d(j^4)\leq C_{d,\epsilon}T^{2+\epsilon}
+ \qquad(T\geq2).
+\end{equation}
+则黎曼猜想成立。对每个 $\epsilon$，只要求式~\eqref{eq:2} 对某个容许素数集 $\mathcal D_\epsilon$ 中的每个 $d$ 成立也已足够，条件是沿着某个无界的 $Z$ 序列，区间 $(Z,2Z]$ 内有 $Z^{1-o(1)}$ 个属于 $\mathcal D_\epsilon$ 的素数。常数和起始尺度均可依赖于 $d$。
+\end{theorem}
+
+偏离临界线的零点会使一个梅林变换出现极点。权 $1/a-1/y$ 在 $y=a$ 处为零，因此四次幂采样仍保留这个极点。未扭曲的零点给出同号的贡献。可以选定同一个 $d$，使相应的各个扭曲 $L$ 函数在这个假定的极点处以及下文用到的实区间上都没有零点。
+
+第~\ref{sec:2} 节和第~\ref{sec:3} 节证明这一判据。随后，第~\ref{sec:4} 节和第~\ref{sec:5} 节明确给出应用该判据所需的有限处估计。所用的权和酉群来自 Alpöge 与 Claude 的工作\cite{r1}。Sernau 的形式化工作\cite{r6}和 Rubinstein 的阐述\cite{r5}为我们的阅读提供了指引。所需的计算超出了本文的范围。本文援引的定理均早于 2026 年 11 月 20 日。
+
+\section{梅林变换的采样}\label{sec:2}
+
+固定 $d$，简记 $w(a)=\Lambda(a)(1-\chi_d(a))$。对于 $l=1,Q$，令
+\[
+\begin{gathered}
+  \Psi_l(y)=\sum_{\substack{a\le y\\ a\equiv1\pmod l}} w(a),
+  \qquad S_l(y)=\int_1^y\frac{\Psi_l(t)}{t^2}\,dt,\\
+  R_l(y)=S_l(y)-\frac{\log y}{\varphi(l)}-c_l .
+\end{gathered}
+\]
+这里 $R_Q=R_d$，$c_Q=c_d$。将 $\Psi_l$ 的各个跳跃对积分的贡献逐一算出，便得到式~\eqref{eq:1} 中的权重。由于 $(d,Q)=1$，在模 $ld$ 的既约剩余类中，取所有模 $l$ 约化为 $1$ 的类，则 $1-\chi_d$ 在这些类上的平均值为 $1$。$d$ 的各次幂对 $\Psi_l$ 的贡献为 $O_d(\log(2y))$。由模 $ld$ 的算术级数素数定理，对每个 $A$ 都有
+\[
+  \Psi_l(y)=\frac{y}{\varphi(l)}
+     +O_{d,A}\!\left(\frac{y}{\log^A(2y)}\right)
+\]
+（见文献~\cite[推论~11.19]{r4}）。将误差项按上述积分的权从 $y$ 积到无穷远，即得到前述唯一确定的常数，以及估计
+\begin{equation}
+  R_l(y)\ll_{d,A}(\log(2y))^{-A}\qquad(A>0).
+  \tag{3}\label{eq:3}
+\end{equation}
+
+记 $R=R_d$，$\Psi=\Psi_Q$，$\phi=\varphi(Q)$。对 $\Re s>1$ 定义
+$\mathcal M(s)=\int_1^\infty R(y)y^{-s}\,dy$。我们需要将它的极点转移到一个仅在四次幂处取样的和式上。
+
+\begin{lemma}[四次幂求积]\label{lem:quadrature}
+下列差函数
+\[
+  \mathcal M(s)-\sum_{j\ge1}4j^{3-4s}R(j^4)
+\]
+可全纯延拓到 $\Re s>1/2$。
+\end{lemma}
+
+\begin{proof}
+令 $f_s(t)=4t^{3-4s}R(t^4)$，将它的积分按单位区间分割。在 $Y\le y\le16Y$ 上，$R=O_d(1)$，且其右导数
+\[
+  R'(y)=\Psi(y)y^{-2}-(\phi y)^{-1}
+\]
+的上确界范数和全变差均为 $O_d(Y^{-1})$。为估计变差，注意到 $\Psi$ 单调不减，总增量为 $O_d(Y)$，而 $y^{-2}$ 的上确界和全变差均为 $O(Y^{-2})$。特别地，$R$ 在该区间上的全变差为 $O_d(1)$。
+
+对 $J\le t\le2J$，取 $Y=J^4$。由恒等式
+\[
+  f_s'(t)=4(3-4s)t^{2-4s}R(t^4)+16t^{6-4s}R'(t^4)
+\]
+可知，当 $s$ 在任意给定的紧集 $\mathcal K$ 中变化时，一致地有
+$\operatorname{Var}_{[J,2J]} f_s'\ll_{d,\mathcal K}J^{2-4\Re s}$。
+事实上，复幂 $t^z$ 在该区间上的模的上确界和全变差均为 $O_{\mathcal K}(J^{\Re z})$。
+在每个单位区间上，$f_s$ 的积分与其两个端点函数值的算术平均数之差的绝对值，至多为 $f_s'$ 在该区间上的全变差。要看出这一点，只需从 $f_s$ 中减去连接其两个端点值的线性函数。这条弦的斜率是 $f_s'$ 的平均值，因此所得差函数的导数之模几乎处处不超过上述全变差。这些误差都是 $s$ 的整函数。按二进分块求和时，所得级数在 $\Re s>1/2$ 内局部一致收敛。当 $\Re s>1$ 时，梯形求积和减去引理中所列级数，恰好只剩一个端点项 $-f_s(1)/2$。所求延拓由此得证。
+\end{proof}
+
+\section{排除零点}\label{sec:3}
+
+为了使用扭曲，必须使扭曲后的函数在假设存在的零点处以及朗道定理所需的整个实区间上都不为零。下面具体给出扭曲的选法。
+
+\begin{lemma}[$d$ 的选取]\label{lem:twist}
+固定 $\rho$，使得 $1/2<\beta=\Re\rho<1$。存在 $\delta>0$，使得在 $(Z,2Z]$ 中的容许素数 $d$ 里，除去至多 $O_\rho(Z^{1-\delta})$ 个以外，其余均满足
+\[
+  L(s,\psi\chi_d)\ne0
+  \qquad\bigl(s\in\{\rho\}\cup[\beta,1],\ \psi\bmod Q\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+令 $H=1+|\Im\rho|$，取 $0<2\eta<\beta-1/2$。置
+$U=\lfloor Z^{\eta/2}\rfloor$，$V=\lfloor Z/U\rfloor$。对固定的 $\psi$，令 $\xi=\psi\chi_d$。在 $\{\rho\}\cup[\beta,1]$ 的 $\eta$-邻域内，由波利亚--维诺格拉多夫不等式和分部求和可得
+\[
+  L(s,\xi)=\sum_{n\le V}\xi(n)n^{-s}
+  +O_{Q,H}\!\left(\sqrt Z\log Z\,V^{-1/2-\eta}\right)
+\]
+（见文献~\cite[定理~9.18]{r4}）。将右端的狄利克雷多项式乘以 $\sum_{m\le U}\mu(m)\xi(m)m^{-s}$，再减去 $1$，把所得结果记作 $P_d(s)$。这个乘子在该邻域内为 $O(U^{1/2-\eta})$。
+若 $s$ 为上述集合中 $L(s,\xi)$ 的一个零点，则
+\[
+  P_d(s)=-1+O_{Q,H}(Z^{-\eta}U\log Z)=-1+o(1).
+\]
+
+由于 $V\ge U$，由莫比乌斯反演可知，所有下标不超过 $U$ 的系数均为零。因此
+\[
+ P_d(s)=\sum_{U<n\le Z} a_n(s)\chi_d(n),\qquad
+ |a_n(s)|\le\tau(n)n^{-1/2-\eta},
+\]
+其中 $a_n(s)$ 与 $d$ 无关。由 Heath-Brown 的二次大筛不等式（文献~\cite[第~238~页，推论~2]{r3}），$P_d(s)$ 在这些素数上的二阶矩至多是下式左端的常数倍：
+\[
+  Z^{1+\varepsilon}\!\sum_{hk=\square}|a_h a_k|
+    \ll_{\eta,\varepsilon} Z^{1+\varepsilon}U^{-\eta}.
+\]
+事实上，将 $h,k$ 写为 $h=lr^2$、$k=lt^2$，其中 $l$ 无平方因子。由于 $lrt=\sqrt{hk}>U$ 且 $\tau(n)\ll_\eta n^{\eta/4}$，每一项的绝对值均 $\ll_\eta U^{-\eta}(lrt)^{-1-\eta/2}$，而这一上界可求和。若一个扭曲后的函数在上述集合中有零点，对 $|P_d|^2$ 运用圆盘上的平均值不等式，即知 $|P_d|^2$ 在该邻域上的积分有一个固定的正下界。对二阶矩的上界积分，再对有限多个 $\psi$ 求和，并取 $\varepsilon<\eta^2/4$，便得所述结论。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:criterion} 的证明]
+假设 $\zeta(\rho)=0$，且 $1/2<\beta=\Re\rho<1$。取 $\epsilon>0$ 使 $\theta=(2+\epsilon)/4<\beta$。沿给定的 $Z$ 序列，当 $Z$ 充分大时有 $Z^{1-o(1)}>CZ^{1-\delta}$，故由引理~\ref{lem:twist}，可在 $\mathcal D_\epsilon$ 中选出一个满足该引理非零条件的 $d$。若允许取所有容许素数，则由该固定算术级数上的素数定理，也能作出这样的选取。
+
+在 $\Re s>1$ 内，对单个素数幂的权函数积分，得到 $a^{-s}/[s(s-1)]$。由特征标的正交性和欧拉乘积，得到
+\begin{equation}
+\begin{split}
+ \mathcal M(s)={}&\frac{1}{\phi s(s-1)}
+  \sum_{\psi\bmod Q}
+  \left(\frac{L'}{L}(s,\psi\chi_d)-\frac{L'}{L}(s,\psi)\right)\\
+ &{}-\frac{1}{\phi(s-1)^2}-\frac{c_d}{s-1}.
+\end{split}
+\tag{4}\label{eq:4}
+\end{equation}
+右端在 $\Re s>0$ 内亚纯（见文献~\cite[第~10~章]{r4}）。由式~\eqref{eq:3}，当实数 $s\downarrow1$ 时该积分保持有界，因此右端在 $s=1$ 处全纯。在 $\rho$ 处，主特征标给出 $\zeta$ 的零点，因为从它的欧拉乘积中略去的那些因子在此处均不为零。其他所有未扭曲的零点都给出同号的贡献，而所选的扭曲在此处均无零点。
+
+令 $B(y)=\sum_{j^4\le y}4j^3 R_d(j^4)$。由假设，将 $C$ 取得适当大后，对所有 $y\ge1$ 都有 $g(y)=Cy^\theta-B(y)\ge0$。当 $\Re s>1$ 时，逐项积分得
+\[
+  \int_1^\infty g(y)y^{-s-1}\,dy
+    =\frac{C}{s-\theta}-\frac{1}{s}\sum_{j\ge1}4j^{3-4s}R_d(j^4).
+\]
+由引理~\ref{lem:quadrature} 和式~\eqref{eq:4}，右端可亚纯延拓到 $\Re s>1/2$，且在 $\rho$ 处有极点。因此该积分的收敛横坐标 $v$ 落在 $[\beta,1]$ 内。由朗道定理，此变换在 $v$ 处有奇点（见文献~\cite[第~463~页，引理~15.1]{r4}）。事实上，若该变换在 $v$ 处全纯，则取足够靠近 $v$ 的实数 $s_0>v$，该变换在 $s_0$ 处的泰勒级数的收敛圆盘将包含某个 $s_0-h<v$。在该点处，级数的各项分别等于非负函数
+\[
+ g(y)y^{-s_0-1}\frac{(h\log y)^k}{k!}
+\]
+的积分。由单调收敛定理，积分在 $v$ 左边的该点也将是有限的。该变换在 $1$ 处全纯，故 $v<1$。每个扭曲后的函数在 $v$ 处均不为零。唯一可能出现的极点是一阶极点，其留数为
+\[
+ -\frac{N}{\phi\,v^2(1-v)}<0,
+\]
+其中 $N$ 是未扭曲的各函数在 $v$ 处零点重数之和。于是，对于从右侧充分靠近 $v$ 的实数 $s$，该变换将取负值，与 $g\ge0$ 矛盾。最后利用 $\Re s=1$ 是无零点直线这一经典结果，以及 $\zeta$ 的函数方程，即完成证明（见文献~\cite[定理~6.6 及推论~10.4]{r4}）。
+\end{proof}
+
+在相同的量词条件下，同一论证还可证明整数平均判据：若
+$\sum_{j\le T}R_d(j)\le C_{d,\epsilon}T^{1/2+\epsilon}$，则黎曼猜想成立。事实上，由于 $R_d'(y)\ll_d y^{-1}$，在每个单位区间上比较积分与取样值，误差为 $O_{d,s}(j^{-1-\Re s})$，故 $\mathcal M(s)$ 与 $\sum_j j^{-s}R_d(j)$ 之差在 $\Re s>0$ 内全纯。在上面的证明中，只须取 $B(y)=\sum_{j\le y}R_d(j)$ 和 $\theta=1/2+\epsilon$。
+
+\section{素数和中的两个截断点}\label{sec:4}
+
+沿用第~\ref{sec:2} 节的记号 $w,\Psi_l,S_l,R_l$。在算术构造中，要对各个嵌入所给出的权重 $w$ 求和。下面写出这一求和的精确换算公式。给定整数 $x\geq 2$，固定 $0<\alpha<1/100$，并选取 $X$ 使得 $\log X\asymp x^{\alpha/6}$。设 $q$ 是 $Q$ 的倍数，且 $q$ 的每个素因子都整除 $Q$。令 $\Phi=(\mathbb Z/q\mathbb Z)^\times$，$f=|\Phi|$。记自然约化映射下 $1\bmod Q$ 的原像为 $\Phi_a$，并在 $-1\bmod Q$ 的原像中选取子集 $\Phi_b$。置 $A_0=|\Phi_a|=f/\varphi(Q)$，$B_0=|\Phi_b|>0$。构造中取 $a=xb$，$B=\log b\asymp x^\alpha$，并要求 $A_0/B_0\leq B$。当 $\tau\in\Phi_b$ 时取权重 $\kappa_\tau=b$，在其余位置取 $\kappa_\tau=a/X$。记所有这些权重的几何平均值为 $\bar\kappa$。定义超额量 $r_x$ 及其归一化值 $u_x$ 为
+\begin{equation}
+\begin{aligned}
+ r_x &=
+ \sum_{\tau\in\Phi_a}\sum_{(h,q)=1}
+ w(h)\bigl(a/h-\kappa_{-h\tau}\bigr)_+
+ -A_0a(\log a+c_1-\log\bar\kappa),\\
+ u_x &=\frac{r_x}{aB_0},
+\end{aligned}
+\tag{5}\label{eq:5}
+\end{equation}
+其中 $z_+=\max(z,0)$。辅助参数对 $x$ 的依赖省略下标不写。
+
+\begin{lemma}[消去辅助尺度]\label{lem:cut}
+对上述数据，有
+\[
+ u_x=R_Q(x)-R_Q(X)+\frac{A_0}{B_0}R_1(X)
+     =R_d(x)+O_{d,\alpha}(x^{-2}).
+\]
+\end{lemma}
+
+\begin{proof}
+$q$ 的每个素因子都在 $\mathbb Q(\sqrt{-d})$ 中分裂。事实上，$-d\equiv1\pmod 8$，而且对 $Q$ 的每个奇素因子 $p$ 都有 $-d\equiv1\pmod p$。因此，只要 $w(h)\ne0$，就有 $(h,q)=1$。乘以 $-h$ 的映射将 $\Phi_a$ 映到 $-h\bmod Q$ 所对应的整个纤维上。当 $h\equiv1\pmod Q$ 时，这个原像中恰有 $B_0$ 个权重把截断点从 $X$ 改为 $x$。在其他情形下，没有权重改变截断点。因此，式~\eqref{eq:5} 中的二重和等于
+\[
+ a\bigl[A_0S_1(X)+B_0\bigl(S_Q(x)-S_Q(X)\bigr)\bigr].
+\]
+代入 $\log(a/\bar\kappa)=\log X+(B_0/f)\log(x/X)$，主项即相互抵消。在式~\eqref{eq:3} 中选取满足 $\alpha A/6>2+\alpha$ 的 $A$，即得所证。
+\end{proof}
+
+由于 $\sum_j j^3(j^4)^{-2}<\infty$，即使乘上采样权重，误差仍然可求和。因此，在 $\theta$ 构造中可以直接使用 $u_{j^4}$。
+
+\section{行列式估计需要证明什么}\label{sec:5}
+
+在尺度 $x$ 上，提升塔共有 $m$ 层，其中 $\sqrt{x}\leq m<2\sqrt{x}$。令 $F=faB^{4}$，用 $h$ 表示共同的主项。下文只用到如下量级换算：
+\begin{equation}
+  \frac{F}{maB_{0}}=\frac{fB^{4}}{mB_{0}}\ll_{d,\alpha}x^{-1/2+5\alpha}.
+  \tag{6}\label{eq:6}
+\end{equation}
+取源空间中 $n>0$ 个线性无关的列向量，排成 $Y$。在各辅助扭曲 $\xi$ 下，它们对应的终端矩阵记为 $X_{\xi}$，其中 $\xi=1$ 表示未扭曲的情形。其在复数处和有限处的范数分别用指定的终端度量和终端格来计算。补充材料\footnote{译注：原文在本节提及补充材料。arXiv 的 v1 版本未给出该材料的独立链接，提交的源码包中也未附入该材料。}利用贝塞尔周期构造这些列向量，在一个定号空间中计算它们的提升，并比较这些列向量在不同扭曲下所确定的体积的平方。下面把所用的线性代数表述成只涉及选定子空间的形式。
+
+\subsection*{同一子空间上的两个估计}
+
+设 $W$ 为 $Y$ 的列向量所张成的空间。取一个包含相关数据的系数域 $K\subset\mathbb C$，它是 $\mathbb Q$ 的有限正规扩张。令 $w_{\xi}=\bigwedge^{n}X_{\xi}$，即各列向量的外积。在每个复嵌入处，使用诱导的厄米范数。对嵌入 $\nu\colon K\hookrightarrow\overline{\mathbb Q}_{p}$，令
+$t_{\nu,\xi}=\log\lVert\nu w_{\xi}\rVert_{p}$，即 $\nu w_{\xi}$ 在外幂格的一组整基下各坐标的 $p$ 进绝对值的最大值的对数，其中 $|p|_{p}=p^{-1}$。
+下文对嵌入取平均时，位于基域的指定素位之上的各个嵌入权重相等。将未扭曲像的高度定义为
+\begin{equation}
+  H(W)=2\operatorname{av}_{\sigma\mid\infty}\log\lVert\sigma w_{1}\rVert
+       +2\sum_{p}\operatorname{av}_{\nu\mid p}t_{\nu,1}.
+  \tag{7}\label{eq:7}
+\end{equation}
+换基 $Y\mapsto YC$ 使每个外积都乘以 $\det C$。由乘积公式，$H(W)$ 与基的选择无关，并且在把 $K$ 换成它的任一有限扩张时保持不变\cite[\S\,1.3]{r2}。
+
+令 $j$ 表示 $K$ 上的复共轭。设代数配对矩阵 $P_{\xi}$ 满足
+\[
+  \Delta_{\xi}=\det\!\bigl(j(X_{\xi})^{t}P_{\xi}X_{\xi}\bigr)
+    =\beta_{\xi}^{n}\Delta_{1},\qquad
+  \Delta_{1}\ne 0,\qquad \beta_{1}=1.
+\]
+在无穷处，假设按两个变元各自的度量计算，$\sigma P_{1}$ 的双线性算子范数至多为 $e^{K_{\infty}}$。对每个 $p$ 及每个 $\nu\mid p$，选取一个在 $p$ 上方不分歧的扭曲 $\xi=\xi_{\nu}$，并要求除有限多个有理素数 $p$ 外都取 $\xi_{\nu}=1$。考虑分别包含 $\nu j$ 和 $\nu$ 处各列向量的两个整格。令 $L_{\nu,n}(\xi)$ 为这两个整格上诱导的外幂配对的范数之对数的一个上界。在整基下，可以取配对矩阵的所有 $n$ 阶子式的绝对值中的最大值的对数。可以取范数给出的自然上界，它在几乎所有素位都为零。也可以取其他具有有限支集的上界。令 $d_{\nu}(\xi)=t_{\nu,\xi}-t_{\nu,1}$，并定义
+\begin{equation}
+  G(W)=\sum_{p}\operatorname{av}_{\nu\mid p}
+    \left(\log|\nu\beta_{\xi}|_{p}
+     -\frac{L_{\nu,n}(\xi)+d_{\nu}(\xi)+d_{\nu j}(\xi)}{n}\right).
+  \tag{8}\label{eq:8}
+\end{equation}
+在每个求和项中，配对的两个变元所用的扭曲相同。式~\eqref{eq:8} 中外积范数的对数之差，在相应的素位上就已与基的选择无关。
+
+\begin{proposition}[体积比较]\label{prop:det}
+对每一种满足上述要求的选择，都有 $G(W)\leq H(W)/n+K_{\infty}$。
+\end{proposition}
+\begin{proof}
+在有限处，由外幂配对可得
+\[
+  \log|\nu\Delta_{\xi}|_{p}
+  \leq L_{\nu,n}(\xi)+t_{\nu,\xi}+t_{\nu j,\xi}.
+\]
+在无穷处，按相应的共轭度量计算，给出 $\sigma\Delta_{1}$ 的配对中的两个向量的长度分别是 $\lVert\sigma w_{1}\rVert$ 和 $\lVert j\sigma j w_{1}\rVert$。由于前 $n$ 个奇异值均至多为 $e^{K_{\infty}}$，外幂配对的范数至多为 $e^{nK_{\infty}}$。因此，行列式的绝对值至多为这两个长度的乘积再乘以 $e^{nK_{\infty}}$。
+
+将 $\Delta_{\xi}=\beta_{\xi}^{n}\Delta_{1}$ 代入有限处的不等式并求和。对 $\Delta_{1}$ 应用乘积公式，可用
+$\operatorname{av}_{\sigma}\log|\sigma\Delta_{1}|$ 替换 $-\sum_{p}\operatorname{av}_{\nu}\log|\nu\Delta_{1}|_{p}$。置换 $\sigma\mapsto j\sigma j$ 和 $\nu\mapsto\nu j$ 分别保持相应的平均值。这样，不等式右侧相应的各项便合成了式~\eqref{eq:7} 中的高度。
+\end{proof}
+
+例如，若在 $\nu$ 处作一次整系数列变换，使得 $X_{1}$ 的各项均为整元，且变换矩阵行列式的绝对值至少为 $e^{-b_{p}}$，则 $t_{\nu,1}\leq b_{p}$。因此，短列向量的长度及其分母的上界给出了 $H(W)$ 的一个上界。命题~\ref{prop:det} 本身只用到选定的扭曲和式~\eqref{eq:8} 中的相对子式。
+
+若 $H(W)/n\leq h-mr_{x}+E_{U}$ 且 $G(W)\geq h-E_{L}$，由该命题得到
+\begin{equation}
+  mr_{x}\leq E_{U}+E_{L}+K_{\infty}.
+  \tag{9}\label{eq:9}
+\end{equation}
+这两个估计必须在选定的同一个子空间上成立。上述比较对任意正秩都有效。
+
+\subsection*{$\theta$ 列向量的有限处之和}
+
+记 $c(Y)=\max_\sigma\log\|\sigma w_1\|^2$。对同一组 $\theta$ 列向量，消去分母的共同代价记为 $\delta_0$。补充材料得出
+\begin{align}
+ c(Y)+2\delta_0 &\leq n(h-mr_x)+o(nF),\tag{10}\label{eq:10}\\
+ c(Y)+2\delta_0 &\geq nh-\mathcal R_n-o(nF).\tag{11}\label{eq:11}
+\end{align}
+其中，有限处的贡献为
+\begin{equation}
+ \mathcal R_n=\sum_p\operatorname{av}_{\nu\mid p}
+ \left(\ell_{\nu,n}(\xi_\nu)+2n\log p\sum_i e_{i,\nu}\right).
+ \tag{12}\label{eq:12}
+\end{equation}
+括号中的第一项按如下方式确定。在所有带标记的列向量所张成的空间中取饱和格，用相应的稳定子整数消去类度量中的分母，再取这些格上终端迹配对的各个 $n$ 阶子式。其中最大的 $p$ 进绝对值的对数就是这一项。选取列向量组之前，这些格便已固定。指标 $i$ 遍历各个主要的秩一代数环面比较。将两个整测试向量投影到相应的环面直线上，把它们的配对值取归一化赋值，再取负号，便得到 $e_{i,\nu}$。
+
+若素数 $p$ 在 $\mathbb Q(\sqrt{-d})$ 中分裂，且与 $2qdM$ 互素（$M$ 为两个整除原有级别的素数之积），则由环面上的范数比较，可取 $e_{i,\nu}=0$。补充材料给出了配对、扭曲和格的具体选择，并说明了它们的归一化。式~\eqref{eq:12} 括号中两项的符号都可以保留。
+
+由式~\eqref{eq:10} 与式~\eqref{eq:11} 相减可得 $mr_x\leq\mathcal R_n/n+o(F)$。于是，余下的算术问题可以精确表述如下。对每个充分小的固定 $\alpha>0$，在每个尺度上选取一组列向量、扭曲及测试向量。这些选择对于一切求和上限 $T$ 都须固定，并须使定理~\ref{thm:criterion} 所要求的容许素数满足
+\begin{equation}
+ \sum_{j_0\leq j\leq T}4j^3\,
+ \frac{\mathcal R_{n_x}}{n_xmaB_0}
+ \leq C_{d,\alpha}T^{2+20\alpha},
+ \qquad x=j^4 .
+ \tag{A}\label{eq:A}
+\end{equation}
+每个求和项中的全部数据均取在该项的尺度 $x=j^4$ 上。由式~\eqref{eq:6} 可知，逐点上界 $\mathcal R_{n_x}\leq C_{d,\alpha}n_xF$ 已经足够。式~\eqref{eq:A} 中的和保留了各项的符号，因而不同处之间以及不同尺度之间的贡献都可以相互抵消。固定扭曲和测试向量后，$\mathcal R_n/n$ 随 $n$ 单调不增，因为其中的子式项等于各初等因子的对数中最大的 $n$ 个的平均值。我们可以从若干平移像中选出 $n$ 个线性无关的列向量，且这些平移像的源空间维数之和为 $O(n)$，由此得到 $\delta_0=o(nfaB^3)$。
+
+在满足相应条件的奇素数 $p$ 处，相应的被 $p^\ell$（$\ell\geq1$）零化的严格 Tate 类可与某些等变同态等同起来。其定义域是这样一个理想类群：在某个显式给定的实阿贝尔数域的整数环中添入 $1/p$ 后，取所得环的理想类群。要把这部分贡献与其余非寻常项（non-ordinary terms）及终端配对一道估计到式~\eqref{eq:A} 所要求的强度，超出了本文的范围。
+
+\begin{corollary}[一个算术充分条件]\label{cor:arith}
+如果保留符号的有限处估计~\eqref{eq:A} 对每个充分小的固定 $\alpha>0$ 和所有容许的 $d$ 都成立，则黎曼猜想成立。若采用定理~\ref{thm:criterion} 中允许的容许素数集，只要取 $20\alpha\leq\epsilon$，同一蕴含关系仍然成立。
+\end{corollary}
+
+\begin{proof}
+将从式~\eqref{eq:10}、\eqref{eq:11} 得出的关于 $mr_x$ 的不等式两边同除以 $maB_0$。在 $x=j^4$ 处，由式~\eqref{eq:6}，各个 $O(F)$ 误差项经上述归一化、加权并累加后，总误差 $\ll\sum_{j\leq T}j^{1+20\alpha}\ll T^{2+20\alpha}$。引理~\ref{lem:cut} 贡献的总误差有界。取任意小的 $\alpha$ 并应用定理~\ref{thm:criterion}，即得结论。
+\end{proof}
+
+\section*{人工智能使用声明}
+本项工作（包括写作）使用了 ChatGPT Astra 6.2 Max。作者对本文所述全部结果的准确性负全责。
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{r1}
+L. Alpöge（与 Claude 合作），《黎曼猜想与狄利克雷广义黎曼猜想的证明公告，附 Lean 形式化》（\emph{Announcement of a proof of the Riemann hypothesis and Dirichlet GRH, with accompanying Lean formalization}），2026 年 11 月 20 日，4 页。
+\url{https://alpo.ge/remark.pdf}
+\bibitem{r2}
+E. Bombieri、W. Gubler，《丢番图几何中的高度》（\emph{Heights in Diophantine Geometry}），剑桥大学出版社，2006 年，第 1.3 节。
+\href{https://doi.org/10.1017/CBO9780511542879}{DOI 10.1017/CBO9780511542879}。
+\bibitem{r3}
+D. R. Heath-Brown，《实特征标和的一个均值估计》（\emph{A mean value estimate for real character sums}），\emph{Acta Arith.}，\textbf{72}（1995），235--275 页，推论 2。
+\href{https://doi.org/10.4064/aa-72-3-235-275}{DOI 10.4064/aa-72-3-235-275}。
+\bibitem{r4}
+H. L. Montgomery、R. C. Vaughan，《乘法数论 I：经典理论》（\emph{Multiplicative Number Theory I. Classical Theory}），剑桥高等数学研究丛书第 97 卷，剑桥大学出版社，2007 年。
+\href{https://doi.org/10.1017/CBO9780511618314}{DOI 10.1017/CBO9780511618314}。
+\bibitem{r5}
+M. O. Rubinstein，《黎曼猜想简化证明纲要》（\emph{An outline of the shortened proof of the Riemann Hypothesis}），讲解性手稿，第 1.5.7 版，2026 年 11 月 29 日，49 页。
+\url{https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf}
+\bibitem{r6}
+L. Sernau，与 Anthropic 的同事及 Claude 合作，《狄利克雷 $L$ 函数的广义黎曼猜想：Lean 4 形式化》（\emph{GRH for Dirichlet $L$-functions, in Lean 4}），GitHub 研究资料，2026 年。
+\href{https://github.com/lsernau/grh-lean/commit/72fead102f663d5c7a407964a13dc0cf9d977207}{\texttt{lsernau/grh-lean}，修订版本 \texttt{72fead1}}。
+\end{thebibliography}
+
+\bigskip
+\begingroup\small\noindent
+\textbf{译本说明}\quad
+据 Olga Holtz 的 \emph{The Riemann Hypothesis for humans}（\href{https://arxiv.org/abs/2612.03144v1}{arXiv:2612.03144v1}，2026 年 12 月 2 日提交）翻译为简体中文并重新排版。原作及本译本采用\href{https://creativecommons.org/licenses/by/4.0/}{知识共享署名 4.0 国际许可协议（CC BY 4.0）}。
+\endgroup
+\end{document}

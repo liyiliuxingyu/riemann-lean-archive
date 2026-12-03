@@ -131,6 +131,8 @@ python3 tools/extract_one_module.py --bundle lean/RH_AllSources.lean --index lea
 
 ## 中文数学稿及其边界
 
+Olga Holtz《写给人类的黎曼猜想》中文全译本（9 页）。论文证明，有限处的带符号估计（A）若成立，即可推出黎曼猜想。该估计在文中作为待证条件。[中文 PDF](docs/holtz-2612.03144v1/holtz-zh.pdf) · [LaTeX 源码](docs/holtz-2612.03144v1/holtz-zh.tex) · [arXiv 原文](https://arxiv.org/abs/2612.03144v1)。
+
 **2026-12-02 更新**：[337 页英文修订稿的中文稿（译至第 11.6 节）](docs/natural-language/README.md)，含默认 `ctexbook` PDF、可编辑源码、英文节号与 Lean 声明对照、分节续作状态。它从英文稿的同族余体积比较出发，单列固定模数素数定理与紧凑 Lean 窗口法的差异。原 31 页中文稿仍独立保存。
 
 `黎曼猜想_人类可读证明主线.pdf` 为 31 页中文稿，源文件采用 `ctexbook` 的默认正文字号和默认中文 Fandol 字体；目录采用正常字号，图形由 TikZ 生成。随包保存可编辑 TeX、分章、CTeX/xeCJK/zhnumber 资源、Fandol 字体及其许可证。
