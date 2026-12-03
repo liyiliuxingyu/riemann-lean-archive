@@ -1,0 +1,69 @@
+{
+  "artifact": "Original Lean project's PR #1 — read-only audit",
+  "checked_on": "2026-12-03",
+  "pull_request": "https://github.com/liyiliuxingyu/riemann-lean-archive/pull/1",
+  "source_baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate_head": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "candidate_branch": "simplify/lean-redundancy-20261125",
+  "source_directory": "project/lean/original/src",
+  "lean_version": "4.33.1",
+  "head_evidence": "https://github.com/liyiliuxingyu/riemann-lean-archive/tree/550ee3100e5b5460da2d373a80a5fffe2c2377f2/audits/lean_simplification_20261125",
+  "github_snapshot": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "submitted_reviews_observed": 0,
+    "issue_comments_observed": 0,
+    "actions_runs_observed_for_head": 0,
+    "commit_statuses_observed_for_head": 0
+  },
+  "local_checks": {
+    "comparison": "Both committed Git trees, with rename detection disabled. Exact source path set equalled the union of duplicate_import_changes.jsonl and proof_changes.json.",
+    "source_paths": {
+      "total": 19902,
+      "modified": 19901,
+      "added": 1,
+      "deleted": 0
+    },
+    "import_manifest": {
+      "files": 19897,
+      "removed_lines_listed": 20058,
+      "removed_bytes_listed": 326844
+    },
+    "proof_refactors": {
+      "files": 5,
+      "existing_files": 4,
+      "added_files": 1,
+      "before_and_after_blobs_rehashed": 9,
+      "all_nine_sha256_match_manifest": true
+    },
+    "selfcheck_import_audit": {
+      "exit": 0,
+      "header_cases_passed": true,
+      "random_dags_compared_with_independent_bfs": 89,
+      "transitive_witnesses_verified": 7641
+    },
+    "test_comment_delimiter_regression": {
+      "exit": 0,
+      "invalid_fixture_rejected": true,
+      "verifier_exit_for_invalid_fixture": 1,
+      "expected_error": "removed_line_is_not_plain_import"
+    }
+  },
+  "reproduce": {
+    "precondition": "Run in a local Git repository containing both commits. Check out the candidate in a separate disposable worktree for the two Python tests. Temporary fixture and result files are local.",
+    "create_worktree": "git worktree add --detach ../pr1-audit 550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+    "source_delta": "git diff --no-renames --name-status b32465bf0a42b702d7834fbb5f983fe413fa5aa6 550ee3100e5b5460da2d373a80a5fffe2c2377f2 -- project/lean/original/src",
+    "manifest_check": "Compare the paths in that delta to the union of the paths in duplicate_import_changes.jsonl and proof_changes.json files[]. For every non-null before_sha256 or after_sha256 in the latter, run git cat-file blob COMMIT:PATH | sha256sum at the baseline or candidate, respectively.",
+    "tests": [
+      "cd ../pr1-audit/audits/lean_simplification_20261125",
+      "python3 selfcheck_import_audit.py",
+      "python3 test_comment_delimiter_regression.py"
+    ]
+  },
+  "boundaries": [
+    "Counts of removed imports and bytes were recomputed from the PR manifest. This local pass did not rehash or rerun the Lean header parser for all 19,897 import-only file pairs.",
+    "The PR records four isolated declaration checks. No full original-project build was performed in the PR report or this local pass.",
+    "The compact Lean 4.35.0 export and its five-root kernel check are separate from this original-project candidate. GitHub state is a dated observation."
+  ]
+}

@@ -289,9 +289,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 6231,
-      "sha256": "f9e94531c35606ec4452825bd901cf8efd559f2b561bcd55ba193c0ec85f761c",
-      "git_blob_sha1": "94192b302011d4400d7355fd4487f17ae8c8197e"
+      "bytes": 6489,
+      "sha256": "a440ca1cd3da59725c7fe778536343e830a5b8afcdb3c0851895319a2477889e",
+      "git_blob_sha1": "f69a8bee6b89a6dcf5e6f50a592e6de454e17078"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -610,6 +610,12 @@
       "bytes": 8068,
       "sha256": "3466182c9b1faf1b2046966186b1150c8cef36a39bece9e5a8f2305e0cb17575",
       "git_blob_sha1": "eb67185ce291f5842a3970bc10fd592367b45d9c"
+    },
+    {
+      "path": "docs/verification-20261203/original-pr1.json",
+      "bytes": 3373,
+      "sha256": "41a248774764a05fc8df6c0f6f47763f4c66b6ed57d0593cbeaa54147607136d",
+      "git_blob_sha1": "ed74505b96b679ce9d21a20013e1b6254070bad5"
     },
     {
       "path": "ndjson-files.public.json",
