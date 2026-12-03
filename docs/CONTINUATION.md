@@ -12,7 +12,7 @@
 
 - [中文字幕科普视频](outreach/holtz-rh/holtz-rh-zh.mp4)已交付，片长 1 分 46 秒，1280 × 720，H.264，无配音。[渲染源](outreach/holtz-rh/render.py)含完整字幕，成片已逐帧解码校验。
 
-- 337 页英文修订稿已全译成 396 页中文 PDF，涵盖第 1–11 节、六个附录及 42 条参考文献。[译本和源码](natural-language/README.md)
+- 337 页英文修订稿已全译成 398 页中文 PDF，涵盖第 1–11 节、六个附录及 42 条参考文献。[译本和源码](natural-language/README.md)
 - con-ron 已在本地核验 MIT 公布的紧凑版导出并接受全部五个题面目标。794 份本仓生产源码与上游固定快照逐字节一致。[核验记录](verification-20261203/README.md)
 
 ## 尚未完成或尚未验证

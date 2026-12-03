@@ -416,6 +416,7 @@
       2,
       3
     ],
-    "compact_export_check": "See ../verification-20261203/ for the separately replayed MIT compact exports. The manuscript itself has not been newly formalized."
+    "compact_export_check": "See ../verification-20261203/ for the separately replayed MIT compact exports. The manuscript itself has not been newly formalized.",
+    "bilingual_bibliography_titles": 42
   }
 }

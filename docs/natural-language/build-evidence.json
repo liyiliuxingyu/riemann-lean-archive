@@ -8,9 +8,9 @@
   "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
-    "pages": 396,
-    "bytes": 2410282,
-    "sha256": "d1ef6148c1a1367f67131a2111e59c30d17784dc034ddb309ac9a8cb6633c8c2",
+    "pages": 398,
+    "bytes": 2416529,
+    "sha256": "7c10c2a3682787cd515b9722e17a85604418bc1396f287f53dac380111488d56",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -19,7 +19,7 @@
     "undefined_references_or_citations": 0,
     "font_warnings_in_tex_log": 0,
     "environment_advisories": [
-      "Local xdvipdfmx reported that kanjix.map was not installed; all fonts in the delivered PDF were checked as embedded."
+      "xdvipdfmx:warning: Couldn't open font map file \"kanjix.map\"."
     ]
   },
   "checked": {
@@ -113,20 +113,31 @@
     ],
     "visually_reviewed_pdf_pages": [
       1,
-      5,
-      171,
-      189,
-      219,
-      241,
-      257,
-      310,
-      319,
-      325,
-      361,
-      381,
-      385,
+      16,
+      23,
+      33,
+      45,
+      67,
+      110,
+      136,
+      190,
+      240,
+      328,
+      382,
       393,
-      395
+      394,
+      395,
+      396,
+      397,
+      398
+    ],
+    "bilingual_reference_titles": 42,
+    "source_bibliography_metadata_restored": [
+      7,
+      14,
+      18,
+      24,
+      27
     ]
   },
   "not_checked": [

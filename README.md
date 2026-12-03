@@ -9,7 +9,7 @@
 直接下载 PDF 即可阅读，无需克隆仓库。Download either PDF directly.
 
 - [Holtz 论文中文译本，9 页，355 KiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/holtz-2612.03144v1/holtz-zh.pdf) · [可编辑 TeX](docs/holtz-2612.03144v1/holtz-zh.tex)
-- [Dirichlet 广义黎曼猜想手稿中文全译本，396 页，2.30 MiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/natural-language/GRH-natural-language-zh.pdf) · [分章源码及许可](docs/natural-language/README.md)
+- [Dirichlet 广义黎曼猜想手稿中文全译本，398 页，2.30 MiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/natural-language/GRH-natural-language-zh.pdf) · [分章源码及许可](docs/natural-language/README.md)
 
 同时取回两套译本及全部可编辑文件，可在一个新目录的上级执行下列命令。To get both translations and their sources, use a shallow partial clone with sparse checkout.
 
@@ -153,7 +153,7 @@ python3 tools/extract_one_module.py --bundle lean/RH_AllSources.lean --index lea
 
 Olga Holtz《写给人类的黎曼猜想》中文全译本（9 页）。论文证明，有限处的带符号估计（A）若成立，即可推出黎曼猜想。该估计在文中作为待证条件。[中文 PDF](docs/holtz-2612.03144v1/holtz-zh.pdf) · [LaTeX 源码](docs/holtz-2612.03144v1/holtz-zh.tex) · [arXiv 原文](https://arxiv.org/abs/2612.03144v1)。
 
-**2026-12-03 更新**　337 页英文修订稿的中文全译本共 396 页，含摘要、正文第 1–11 节、附录 A–F 和 42 条参考文献。已逐项核对 210 个公式标签和 43 个定理类陈述的编号。旧 31 页稿另附五组关键依赖的阅读对照。[中文全译 PDF](docs/natural-language/GRH-natural-language-zh.pdf) · [可编辑源码与构建入口](docs/natural-language/README.md) · [旧稿阅读对照](docs/natural-language/READING_CROSSWALK.md)
+**2026-12-03 更新**　337 页英文修订稿的中文全译本共 398 页，含摘要、正文第 1–11 节、附录 A–F 和 42 条参考文献。已逐项核对 210 个公式标签和 43 个定理类陈述的编号。旧 31 页稿另附五组关键依赖的阅读对照。[中文全译 PDF](docs/natural-language/GRH-natural-language-zh.pdf) · [可编辑源码与构建入口](docs/natural-language/README.md) · [旧稿阅读对照](docs/natural-language/READING_CROSSWALK.md)
 
 `黎曼猜想_人类可读证明主线.pdf` 为 31 页中文稿，源文件采用 `ctexbook` 的默认正文字号和默认中文 Fandol 字体；目录采用正常字号，图形由 TikZ 生成。随包保存可编辑 TeX、分章、CTeX/xeCJK/zhnumber 资源、Fandol 字体及其许可证。
 

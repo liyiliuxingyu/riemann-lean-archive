@@ -124,12 +124,12 @@
 
 \(e_0\) 是由有限类型元组得到的投影之和；这些类型以常数项非零的
 无平方因子首一 \(r\) 次多项式为指标。在每个层级素数上至少有
-一个标签为不可约多项式并带本原根。所有标签都不得在其剩余域中有
-被驯指数 \(M_\omega=(q_0d)^{s+6}\) 的幂杀掉的根。
+一个标签为不可约多项式并带本原根。令驯指数为 \(M_\omega=(q_0d)^{s+6}\)。
+任何标签在剩余域中都不能有满足 \(\alpha^{M_\omega}=1\) 的根 \(\alpha\)。
 第一步的秩 \(r\) 群对应于 \(\varrho=m/2-1\) 个双曲平面及
 秩 \(k+1\) 的中间空间，分裂素数 \(N\) 放在其负直线上。
 Poincaré 映射从列空间出发。先限制到在 \(N\) 处分歧的列，
-用对所有平移都相同的非零 seesaw 常数缩放，再施加
+用对所有平移都相同的非零跷跷板常数缩放，再施加
 \(|\GG|e_0 s\)，其中 \(s\in\GG\)。因此，两种比较针对层级 \(g\)
 的同一目标空间。
 
@@ -194,10 +194,10 @@ Poincaré 映射从列空间出发。先限制到在 \(N\) 处分歧的列，
 
 \section{记号和约定}\label{sec:notation-conventions}
 
-余项 \(R_q\) 一如 \eqref{eq:remainder}，主特征的 \(\Lnat\)
-去掉 \(s=1\) 的极点。比较在 \(x,x_1\) 两处计算余项，
-\(\log x_1=x^{\varepsilon/6}\)，\(\log b=x^\varepsilon\)。
-令 \(x\) 趋于无穷时，固定 \(q_0,d,\varepsilon\)。
+当 \(q=1\) 或 \(q=q_0\) 时，\(R_q(y)\) 是式~\eqref{eq:remainder} 中的平滑素数幂余项。
+若 \(\psi\) 为主特征，记 \(\Lnat(s,\psi)=(s-1)L(s,\psi)\)。若 \(\psi\) 为非主特征，则记 \(\Lnat(s,\psi)=L(s,\psi)\)。
+余体积比较使用 \(x\) 与 \(x_1\) 两处的余项，其中 \(\log x_1=x^{\varepsilon/6}\)，\(\log b=x^\varepsilon\)。
+这里 \(b\) 为大小参数。令 \(x\) 趋于无穷时，固定 \(q_0,d,\varepsilon\)。
 
 在 \(K(g)\) 的主层级空间 \(V\) 中，中心幂等元 \(e_0\) 选出
 \(W=e_0V\)。\(\Theta_\vartheta\) 的第 \(j\) 步使用 \(\vartheta^j\)，
@@ -216,9 +216,9 @@ theta 积分，都除以其源层级的体积。
 \(\mathcal L_{\vartheta,\iota}\) 用在 \(\iota\) 处搬运的 Weyl
 格定义。\(\volG_\sigma(y)\) 是未经扭曲的提升在对其类值坐标
 施加 \(\sigma\) 后的平方余体积。共同主项是 \(H\)，误差预算
-是 \(\Bcov\)。下界命题中的 \(V_{\mathrm{up}}\) 是上界
-\(\volG_\sigma(y)\le e^{V_{\mathrm{up}}}\) 的指数，\(\delta\)
+是 \(\Bcov\)。命题~\ref{prop:long} 假设对每个 \(\sigma\) 均有
+\(\volG_\sigma(y)\le e^{V_{\mathrm{up}}}\)，其中 \(V_{\mathrm{up}}\) 是该上界的指数，\(\delta\)
 是 \eqref{eq:index} 的指数界。粗体表示 \(\Q,\C\) 等数域，
 黑板粗体 \(\A\) 表示阿代尔环，花体如 \(\OO,\mathcal L\) 表示
-整数环与格，Fraktur 字体如 \(\mathfrak p\) 表示理想。
-\(\ord\) 和 \(\length\) 等算子写成正体。
+整数环与格，德文花体字母如 \(\mathfrak p\) 表示理想。
+\(\tr\)、\(\ord\) 和 \(\length\) 等算子写成正体。

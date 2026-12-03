@@ -195,7 +195,7 @@
 对\(u>0\)置\(\ell_K(u)=u^K\min(1,u)^6\)，其中\(K\ge0\)。
 若\(B_0\ge1\)，且非零复数\(c_v\ne0\)与实数\(x_v\)满足\(|c_v|^{-1}\le|x_v|\le B_0\)，则
 \begin{equation}\label{eq:weighted-frequency}
- \sum_{\substack{0\ne y\in E\\y\ {\rm integral\ off}\ S_f}}
+ \sum_{\substack{0\ne y\in E\\y\text{ 在 }S_f\text{ 外为整}}}
    \frac{I(y)^{K/2}}{D(y)^6}
                \prod_{v\in\Phi}\ell_K\bigl(|c_v v(y)|^{-1}\bigr)
  \le (b\operatorname{rd}_E)^{3f}
@@ -265,7 +265,7 @@
 在一组\(E\)基下，一个复处的欧氏面积因子等于 Hermitian Gram 矩阵的行列式。
 由乘积公式，这些因子的乘积再乘以有限处换格的行列式因子即给出\([\left(\Lambda\cap U\right)^\vee:\Lambda\cap U]^{1/2}\)。
 
-对\(\Lambda\cap T^\perp\)的实张成空间中的欧氏球应用 Minkowski 第二定理~\cite[Chapter~VIII, \S2, Theorem~I]{CasselsGeometry}。
+对\(\Lambda\cap T^\perp\)的实张成空间中的欧氏球应用 Minkowski 第二定理~\cite[第~VIII 章第~2 节，定理~I]{CasselsGeometry}。
 由逐次极小值\(\lambda_i\)，依次在已选向量的\(E\)线性张成空间以外选取共\(s\)个向量，满足\(\|v_a\|\le\lambda_{2f(a-1)+1}\)。
 这总是可行的，因为此前的张成空间的实维数为\(2f(a-1)\)。
 这些向量的范数乘积的\(2f\)次幂至多为\(\prod_{i=1}^{2fs}\lambda_i\)，因而至多为\((8fs\operatorname{rd}_E)^{fs}d(T)\)。
@@ -946,7 +946,7 @@ Fourier 估计中引入的因子来自同一个正交归一坐标空间。式~\e
 在收敛范围 \(k>2\) 内，对 \(E^k\) 上的范数型，使用 Weil 的单向量属恒等式。这里取 Hermitian 情形，型为 (I\(_2\))，并且 \(\epsilon=1/2\)，见~\cite[\S52 定理~5、\S44 定理~2]{WeilSiegel}。由于该群是定号的，其阿代尔商是紧的。
 列所实际使用的层级是 \(K_1\) 在 \(H_0\) 中的原像。相应各类的稳定子都是平凡群。事实上，稳定子是有限的，而在一个分裂标记处，由 \(1+g_0 M_k(\Z_{g_0})\) 上的对数可知，\(\mathrm{GL}_k(\Z_{g_0})\) 的约化映射的核无挠。因此，以概率 Haar 测度计算的属积分，就是对 \(\#\{c\}\) 个类的平均。
 
-在这个恒等式中，范数纤维上的测度由 \(E^k\) 上的加法体积除以 \(E^+\) 上的加法体积得到。在无穷处坐标下，欧氏体积在范数为 \(v(\beta)>0\) 的纤维上诱导的测度，当作对范数变量的密度时为 \(\pi^k v(\beta)^{k-1}/(k-1)!\)。可以在无穷处取径向 Gaussian 函数作为检验函数，再约去它在该纤维上的常值。
+在这个恒等式中，范数纤维上的测度由 \(E^k\) 上的加法体积除以 \(E^+\) 上的加法体积得到。在无穷处坐标下，欧氏体积在范数为 \(v(\beta)>0\) 的纤维上诱导的测度，当作对范数变量的密度时为 \(\pi^k v(\beta)^{k-1}/(k-1)!\)。可以在无穷处取径向高斯函数作为检验函数，再约去它在该纤维上的常值。
 在 \(E^k\) 的有限处坐标下，取整数环体积为一，并按附录~\ref{app:poisson} 配以公共因子 \(v_E^k\)。在共轭不动的 Fourier 变量中，取逆不同理想的体积为一。另一方面，\(E^+\) 上余体积为一的加法测度的 Fourier 对偶测度赋予该逆不同理想质量 \(|D_{E^+}|^{1/2}=|D_E|^{1/4}\)。这就解释了纤维公式中的公共因子 \(|D_E|^{1/4}\)。此公式使用的特征为 \(\psi_f(a(Q(y)-\beta)/2)\)，其中 \(a=\bar a\)，并且 \(Q(y)=\sum_i y_i\bar y_i\)。由于两个共轭处的贡献相同，这就是 \(E^+\) 的迹特征。
 
 现在估计 \(S_f\) 外各有限处的密度之积。在这些处取整向量作为检验条件。设 \(J_a\) 是整数环上配对 \((u,v)\mapsto\psi_f(a\bar u v)\) 的零化理想，将两个向量相减，得到
@@ -1040,7 +1040,7 @@ Fourier 估计中引入的因子来自同一个正交归一坐标空间。式~\e
 \]
 在所选尺度上，此处各界均成立，因为 \(f\) 关于 \(x\) 至多按多项式增长，而 \(\varrho\) 至少按 \(x^{1/2}\) 的一个正常数倍增长。
 
-对 \(c_a=v_E/(\prod_v l_{v,a}^2)\) 和 \(E_0=d_c^2/(d_\infty M_r)\)，将式~\eqref{eq:unipotent-covolume} 以及 \(C_*\) 的公式代入式~\eqref{eq:finite-cell-packet}。置 \(d_U=\varrho(k+\varrho)\)，得到比值
+对 \(c_a=v_E/(\prod_v l_{v,a}^2)\) 和 \(E_0=d_c^2/(d_\infty M_r)\)，代入式~\eqref{eq:unipotent-covolume}，并使用式~\eqref{eq:finite-cell-packet} 后给出的 \(C_*\) 的表达式。置 \(d_U=\varrho(k+\varrho)\)，得到比值
 \[
  \begin{split}
  \frac{C_*\prod_a c_a}{r_0^2\nu^2 E_0d_\infty}
@@ -1736,7 +1736,7 @@ dI_0\le8\bigl(2000(r+L+1)^6\bigr)^{2r^2}2^{2M}.
 
 在第二种情形下，\(d=w_q^{-1}w_p\) 在 \(e_i\) 上的缩放因子为 \(p_i/q_i\)。在 \(N_i\) 上，两特征之差为 \(-\xi p_i\sigma_{\mathsf U}\)。沿 \(\eta_i\) 展开 \(m_j\)，在 \(u=p_i^{-1}\) 时应用式~\eqref{eq:real-Heis-Plancherel}，此时频率的模为 \(|\xi|\)。以 \(w_{p,<i}\) 表示截至第 \(i-1\) 层的首部。在扭曲的一侧保留下式：
 \[
- {\bf1}_{\{w_pg\ {\rm near\ at}\ j\}}\,
+ {\bf1}_{\{w_pg\text{ 在第 }j\text{ 层为近点}\}}\,
  \frac{P_j(g,x)}{P_i(w_{p,<i}g,x)}\,
                  |K_j^{d}(g,gx)|^2.
 \]
