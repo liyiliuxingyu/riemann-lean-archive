@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+  "mit_manifest_sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+  "modules": 14301,
+  "mit_identical": 8638,
+  "mit_different": 5663,
+  "source_affected_candidate_project_modules": 5966,
+  "run": 47253891014,
+  "run_conclusion": "failure",
+  "failing_stage": "Lean import lookup in baseline source compilation",
+  "artifact": 15801628316,
+  "artifact_sha256": "0335f65f8588d8f7ffebde990f3f4b5f173aa72f3516baad1c06ff79197c8380"
+}

@@ -6,6 +6,7 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import tempfile
@@ -129,15 +130,20 @@ def run(root):
         project = root / version
         src = project / 'src'
         out = project / 'critical-out'
-        out.mkdir()
+        # Lean resolves a top-level module directory from a single search root.
+        # Hard-link the verified dependencies so fresh and frozen modules share it.
+        shutil.copytree(frozen, out, copy_function=os.link)
         cfg = tomllib.loads((project / 'lakefile.toml').read_text())
         flags = [*cfg['moreLeanArgs'], *lean_options(cfg['leanOptions'])]
-        env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str,[out, frozen, *external])))
+        env = dict(os.environ, LEAN_PATH=os.pathsep.join(map(str,[out, *external])))
         fresh = [CRITICAL] if version == 'baseline' else [GAMMA, CRITICAL]
         for name in fresh:
             rel = module_path(name)
             obj = out / rel.with_suffix('.olean')
             obj.parent.mkdir(parents=True, exist_ok=True)
+            # Compile a new inode. A write through a frozen hard link would change
+            # the baseline evidence and the starting point of the other build.
+            obj.unlink(missing_ok=True)
             run_logged(['lean','-j2',*flags,'--root='+str(src),'-o',obj,src / rel],
                        report / (version+'-critline.log'), cwd=src, env=env)
         r = subprocess.run(['lean','-j1','--run',HERE / 'Probe.lean',CRITICAL,*EXPORTS],

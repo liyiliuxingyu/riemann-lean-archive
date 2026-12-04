@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T02:43:54.858990+00:00",
+  "generated_at_utc": "2026-12-04T02:49:36.676823+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -803,9 +803,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/README.md",
-      "bytes": 5720,
-      "sha256": "465402b63a972c1cfcfcf3117833bb1d4c2b1ecdb7354651bd7b771189462687",
-      "git_blob_sha1": "0772aa3a8bca0a913d06aec6c9e3ffd5510dfd74"
+      "bytes": 6233,
+      "sha256": "424df678f8fab8fe563cc58ae2dee922f04695ca1aca616aa50ca736442bf60b",
+      "git_blob_sha1": "983200415d60d8834372199648816844009e7222"
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/first-run.json",
@@ -818,6 +818,12 @@
       "bytes": 5470,
       "sha256": "3fb351c16a1221d5eaca8d9a16316825f03cbaf77281e64fcfa51b6fa41c4296",
       "git_blob_sha1": "760df0000ff90ff9856d2e8069e8d108c62f053f"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/frozen-closure.json",
+      "bytes": 549,
+      "sha256": "0efafd6ebc88258997766311341af91fae58b4ce74d72acf6f62888406dee37d",
+      "git_blob_sha1": "e0c5ffbb0f2e5b572a3ab9988ec3482c87eb695f"
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/kernel-replay-summary.json",
@@ -959,9 +965,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/critline.py",
-      "bytes": 11430,
-      "sha256": "ede2edc3c8d8032e739d5bd0eeb1820ef945388e8ffffb571516636627963312",
-      "git_blob_sha1": "6192bb186ce1d43a3dbcb7d227af356ce2ce6b2b"
+      "bytes": 11842,
+      "sha256": "a6a77060b5b16ccd3f2627741d3cc8fa9aa9ab514ebbc533f7237a5bad1eef67",
+      "git_blob_sha1": "d2057a496b5152d0d910aae54ea1fe8502535cc2"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/derive-critline-plan.py",
@@ -1052,6 +1058,12 @@
       "bytes": 4744,
       "sha256": "3d7059c324144719cce4aeedd3659e792faf78712869a90a247fba117b916b79",
       "git_blob_sha1": "3b96975aab91d55d4789be2efe8a82301a02bb45"
+    },
+    {
+      "path": "docs/verification-20261204/translation/repeat-build.json",
+      "bytes": 916,
+      "sha256": "ff43da71547af8e6daa032fc35ae7ce31a6798fad9da58978bd6f73b72d96c26",
+      "git_blob_sha1": "112a8c15c5c4f0b3cec8af369a0e8c621494b1e3"
     },
     {
       "path": "ndjson-files.public.json",

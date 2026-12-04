@@ -33,3 +33,5 @@
 首次托管源码复验在标准 Rust 线程栈上恢复 576 个缓存后出现栈溢出。固定同一批第 577–768 个文件，在本机复现同一 SIGABRT，随后将栈设为 8 MiB 和 64 MiB，两种配置都可完整恢复 192 个文件。工作流对 leantar 子进程设置 64 MiB 的线程栈下限。[首次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)
 
 第二次运行在读入依赖清单时检测到摘要不符。配置误将解压后 JSON 的摘要用于 gzip 文件。现分别检查压缩文件与解压后的 JSON，并用实际文件及两种错误摘要测试拒绝路径。[第二次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47253286255)
+
+第三次运行完整恢复并逐件核对了 14,301 个基线缓存，然后在查找同一顶层命名空间下的依赖时停止。以 Lean 4.33.1 的两个真实小模块重现该问题后，改为在每个版本的独立输出目录链接全部冻结依赖，在重编目标前解除该目标的链接。回归测试验证了冻结对象的 SHA-256 保持不变。[缓存核验结果](frozen-closure.json) · [第三次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47253891014)
