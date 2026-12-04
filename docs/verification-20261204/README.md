@@ -1,0 +1,24 @@
+# 2026 年 12 月 4 日复核记录
+
+## 原始工程和紧凑工程
+
+| 对象 | 本次工作 | 可复核的结果 |
+| --- | --- | --- |
+| 原始 Lean 4.33.1 精简草稿 | 比较 19,897 对源码的字节，使用固定版 Lean 解析全部 39,794 个导入头，编译导入环境的小型探针、新增的 Gamma 因子真实模块及四份独立证明样本。 | 20,058 个删去的导入均为重复项，首次出现顺序保持。草稿分支完整的 `Main` 构建仍是独立任务。[范围、原始日志与命令](original-pr1/README.md) |
+| 紧凑 Lean 4.35.0 | GitHub 工作流从本仓固定源码运行官方 `lake comparator --paranoid`，再比较独立重新导出的两个文件的长度和 SHA-256。 | [运行及阶段状态](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47248481275) · [实际驱动](../compact-comparator/run.sh) · [此前对 MIT 导出的本地重放](../verification-20261203/README.md) |
+
+## 手稿的局部数学审阅
+
+固定英文修订稿和本仓 398 页中文译本的输入版本见[翻译来源表](../natural-language/sources.json)。以下核算使用同一组记号，并分别列明了采用的前提。
+
+- [参数构造与输入的来源](paper/PARAMETER-CHECK.md)
+- [§6.2 的迹估计与目标空间正维数](paper/TRACE-CHECK.md)
+- [格指数、共轭嵌入与共同的行列式见证](paper/INTEGRALITY-CHECK.md)
+- [§11.17 的补全损失及 §3.2 的主项消去](paper/COVOLUME-CHECK.md)
+- [§3.3 和 §3.5 的固定模数素数定理、二次扭曲与零点排除](paper/ANALYTIC-CHECK.md)
+- [紧凑工程的窗口与五个公开定理的量词](paper/LEAN-CROSSCHECK.md)
+- [原始工程的幂次窗口与非消失定理的实际源码路径](paper/ORIGINAL-LEAN-CHECK.md)
+
+在原始形式化的实际证明分支上，单侧估计覆盖任意远处的 $[Y,Y^{3/2}]$ 窗口。紧凑形式化在对数尺度区间内另选取一点，英文手稿则固定第二尺度后使用固定模数的素数定理。各自的量词和解析输入需分别检查。这里的核算验证了所列输入到相应输出的局部推导，全稿独立同行评议仍待完成。
+
+译文 §11.16 两处用词已校正，完整中文 PDF 按最新引言重编为 398 页。[具体勘误](../natural-language/REVIEW-COMPLETE.md) · [PDF](../natural-language/GRH-natural-language-zh.pdf) · [数字和构建核验](../natural-language/build-evidence.json)

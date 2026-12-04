@@ -1,0 +1,91 @@
+{
+  "repository": "liyiliuxingyu/riemann-lean-archive",
+  "pull_request": 1,
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "github": {
+    "observed_at_utc": "2026-12-04T02:03:10+00:00",
+    "pr_state": "open",
+    "draft": true,
+    "merged": false,
+    "candidate_head_actions_run_count": 0,
+    "repository_active_workflows": [
+      {
+        "name": "Compact Lean Comparator",
+        "path": ".github/workflows/compact-comparator.yml"
+      },
+      {
+        "name": "Compact Lean build and public interface",
+        "path": ".github/workflows/compact-lean.yml"
+      },
+      {
+        "name": "Repository delivery integrity",
+        "path": ".github/workflows/repository-integrity.yml"
+      }
+    ]
+  },
+  "source_path": "project/lean/original/src",
+  "source_trees": {
+    "baseline": "b41b516b1f7baee4d83ced235ecc71fd43c97695",
+    "candidate": "c23110c2fe6ed7f2f21dc8485f4f92843c25ddb0"
+  },
+  "changed_source_paths": 19902,
+  "modified": 19901,
+  "added": 1,
+  "changed_paths_exactly_union_of_manifests": true,
+  "no_deleted_or_renamed_source_files_or_source_mode_changes": true,
+  "three_identical_config_git_blobs": {
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+  },
+  "imports_manifest_git_blob": "0d627200d0fd3e1bb6b4cf62d3119d4fb01c6fef",
+  "imports_manifest_sha256": "f09043aadcaca61b53b775be7895bc789aad9b09fe82780c144b6654e3bd8e08",
+  "import_file_before_after_git_blobs_path_sequence_sha256": "562ca9eeae74f21485f25f1d67b9792487e8ad98f953d3669fc3622687beae62",
+  "git_blob_sequence_digest_input_format": "UTF-8 path + NUL + baseline blob object ID + NUL + candidate blob object ID + LF, one per manifest row in manifest order",
+  "proof_file_git_blobs_and_recomputed_sha256": {
+    "project/lean/original/src/Formalism/GammaFactorNonvanishing/GammaFactor.lean": {
+      "before_git_blob": null,
+      "after_git_blob": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+      "before_sha256": null,
+      "after_sha256": "473fa7fa775dafd99f76f04b7ad9773aac885f931bf52792514ddeaf9311c590"
+    },
+    "project/lean/original/src/Formalism/GammaFactorNonvanishing/CritLine.lean": {
+      "before_git_blob": "95fa4da5c50119db164aa93944d106f22fdb576d",
+      "after_git_blob": "49f7a378c93a89c8376fc7d4a70fabbb8b8a018b",
+      "before_sha256": "5b1552ac13442150f6900f37b9b44eff1491fad1bebe2ec07a959eecb9bcfe02",
+      "after_sha256": "220dcebb73fdb8b64ed86cf1a9643966e40b00d67eb1b47c9d9462c47739d9c3"
+    },
+    "project/lean/original/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": {
+      "before_git_blob": "60b3e96d81c2cb7d821d14c978b38bd9fd0d97f8",
+      "after_git_blob": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+      "before_sha256": "74498552f19df4bd5b3c296ed247d25d40cabd1057647dd4db1ee7ba1c57ea03",
+      "after_sha256": "f6e30ccdcad62546340f9f7ab2e3eb9078c65111127c67605fe658b5d58798cd"
+    },
+    "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": {
+      "before_git_blob": "09a41bf1f327641b92d332a7c89a13a3043a4804",
+      "after_git_blob": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+      "before_sha256": "0746d6ae0e76ff223332946c2663466e181074205510d6a2e56f739e5fe0fa0b",
+      "after_sha256": "b85bf95527b16dc902d7501c77bbdf99518de635e3c3d024816088bb21d1b201"
+    },
+    "project/lean/original/src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": {
+      "before_git_blob": "cc7e6464c45dac01a68e484ce0eb884df25d9f4f",
+      "after_git_blob": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+      "before_sha256": "610c38bcf79837ed06292f22f6ce7ccdb40dc8df503e0ed41a06e71e9224b55f",
+      "after_sha256": "d272db9d6780691c479d761147a61d88bff2f143e9d2bec06a6c5eeb94b4e417"
+    }
+  },
+  "extraction": "Two depth-one blobless snapshots; changed source blobs and audit helpers fetched in batches by exact Git object ID. Materialized only changed candidate sources and candidate audit helpers. All materialized candidate blobs independently checked against their Git object IDs; original verifier checked both SHA-256 values and exact edits.",
+  "toolchain": {
+    "package": "lean-4.33.1-linux.tar.zst",
+    "upstream_release": "https://github.com/leanprover/lean4/releases/tag/v4.33.1",
+    "compressed_bytes": 570405234,
+    "sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+    "hash_matched_release_asset_digest": true
+  },
+  "integration_build": {
+    "baseline_built_in_this_run": false,
+    "candidate_built_in_this_run": false,
+    "full_project_proof_typechecking_in_this_run": false
+  }
+}

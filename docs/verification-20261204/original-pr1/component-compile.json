@@ -1,0 +1,84 @@
+{
+  "compiler_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "project_options": [
+    "--tstack=400000",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-Dpp.unicode.fun=true",
+    "-DmaxHeartbeats=4000000"
+  ],
+  "checks": [
+    {
+      "case": "candidate-source",
+      "module": "Formalism.GammaFactorNonvanishing.GammaFactor",
+      "exit": 0,
+      "wall_seconds": 9.148,
+      "output": ""
+    },
+    {
+      "case": "isolated-test",
+      "module": "ContinuousMkQBaseline",
+      "exit": 0,
+      "wall_seconds": 0.993,
+      "output": "ContinuousMkQBaseline.lean:13:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.continuous_mkQ`:\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nContinuousMkQBaseline.lean:16:4: warning: Unused tactic linter: `exact continuous_coinduced_rng` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nContinuousMkQBaseline.lean:16:4: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n'ReciprocityTheory.Gal.continuous_mkQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "case": "isolated-test",
+      "module": "ContinuousMkQStandalone",
+      "exit": 0,
+      "wall_seconds": 1.214,
+      "output": "ContinuousMkQStandalone.lean:13:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.continuous_mkQ`:\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'ReciprocityTheory.Gal.continuous_mkQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "case": "isolated-test",
+      "module": "GammaFactorBaseline",
+      "exit": 0,
+      "wall_seconds": 2.014,
+      "output": "'Formalism.VW.gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Claim.gamma_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "case": "isolated-test",
+      "module": "GammaFactorStandalone",
+      "exit": 0,
+      "wall_seconds": 1.743,
+      "output": "'Formalism.VW.gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Claim.gamma_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "cache": {
+    "domain": {
+      "module_count": 3550,
+      "package_counts": {
+        "Aesop": 132,
+        "Batteries": 74,
+        "ImportGraph": 10,
+        "LeanSearchClient": 4,
+        "Mathlib": 3293,
+        "Plausible": 13,
+        "ProofWidgets": 10,
+        "Qq": 14
+      },
+      "sorted_key_name_lines_sha256": "3a08adbdf5a9ca75f786c564d730b59aae5fd9d65906343f19b561007cb651cc",
+      "target": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+      "downloaded_ltar_bytes": 214810533
+    },
+    "full": {
+      "module_count": 8690,
+      "package_counts": {
+        "Aesop": 132,
+        "Batteries": 192,
+        "ImportGraph": 10,
+        "LeanSearchClient": 4,
+        "Mathlib": 8312,
+        "Plausible": 13,
+        "ProofWidgets": 13,
+        "Qq": 14
+      },
+      "sorted_key_name_lines_sha256": "bb87f1cf3dd498baf9605cf88890c6548dedcd5c1b0a7b7155fee6bf510bc5fe",
+      "target": "Mathlib",
+      "additional_downloaded_ltar_bytes": 228607867
+    },
+    "key_derivation": "Fixed Mathlib Cache.Hashing.getHash, original lakefile.lean, lean-toolchain, lake-manifest.json and dependency sources from locked revisions. The archive file names are the Lean-computed keys; HTTPS objects fetched from https://lakecache.blob.core.windows.net/mathlib4-master/f/ and unpacked with the release leantar."
+  }
+}

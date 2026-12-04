@@ -30,6 +30,12 @@
 - 对文献引用，逐一保留定位号码并译出「定理」「推论」等定位词。参考文献 42 条均在原题前列出中文译名。对照英文编译所得的书目，补回第 7、14 条的编者，第 18 条的预印本标识，第 24 条的版次以及第 27 条的丛书和卷号。
 - 新版全文中的跨章公式与定理引用均由 LaTeX 解析目标标签；删除了连载时期在标签缺失时显示预填号码的处理。编译结果、嵌入字体和 PDF 摘要见[构建记录](build-evidence.json)。
 
+## §11.16 与 §11.17 的补全形式和混合行列式
+
+- §11.16 开头将 $\Xi$ 明确为「具有相反权的代数形式」。本节后文以具有相反权的点形式测试提升，并明确写出相反权之间的 Weyl 对偶矩阵。中文见 `sections/11-lower-volume-continued.tex` 第 1368、1772–1779 行。[英文开头](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/completion-rows.tex#L4-L16) · [相反权的点检验](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/completion-rows.tex#L1089-L1123)
+- §11.16 由 $j$ 过渡到 $j+1$ 时，原文分别给出两条路径各自的交换次数和所得乘子的高度代价。中文第 1624 行现明确写出 $c_{j,z}$ 的高度代价按 $j$ 个方格计。第 1696–1700 行再合并各项，得 $|d(\vartheta_\iota)/d(1)|^{-2}$ 的高度上界。[单条路径的代价](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/completion-rows.tex#L638-L645) · [因子的乘积与高度](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/completion-rows.tex#L875-L895)
+- 对读 §11.16 的点检验、投影和 §11.17 全节。中文第 1788 行保留了约去 $a_{\rm W}$ 与对每个系数嵌入成立的条件。第 1792–1807 行保留了张成集全部成员共用的非零因子 $d(\vartheta)$。第 1811–1836 行先固定补全基，再对同一扭曲在 $\iota$ 与 $\iota\circ c$ 分别重组，使用相同的类代表元。$\det G_1$ 见证带因子 $(d_\iota\overline{d_\iota})^s$ 的体积平方比，两个行列式的损失合计为 $2\delta$。[点检验和投影](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/completion-rows.tex#L1125-L1164) · [三项输入和混合行列式](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/blob/6aef966fdad559c5bc53141cf3820cbfb8985e44/sections/volumes.tex#L693-L770)
+
 ## 复现编号核查
 
 以下命令从本仓库根目录运行，使用 Git、Python 3 和具备 XeLaTeX、BibTeX、`latexmk`、CTeX 的 TeX 环境。示例在临时目录检出固定英文版本，保留中英文两次编译的 `main.aux` 和 `main.toc`，并另存比较结果。

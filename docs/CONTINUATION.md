@@ -1,6 +1,6 @@
 # 接续说明
 
-更新时间：2026-12-03。仓库：`liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
+更新时间：2026-12-04。仓库：`liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
 
 ## 已完成与实际通过
 
@@ -15,11 +15,13 @@
 - 337 页英文修订稿已全译成 398 页中文 PDF，涵盖第 1–11 节、六个附录及 42 条参考文献。[译本和源码](natural-language/README.md)
 - con-ron 已在本地核验 MIT 公布的紧凑版导出并接受全部五个题面目标。794 份本仓生产源码与上游固定快照逐字节一致。[核验记录](verification-20261203/README.md)
 
+- 2026-12-04 已核对原始 PR 的全部变更导入头，对照三条零点证明路线，并提供无需 Git 的两套译本阅读包。[核算、下载与运行记录](verification-20261204/README.md)
+
 ## 尚未完成或尚未验证
 
 1. 原始 Lean 4.33.1 的 175,187 模块大工程尚未重新完整构建。此次成功来自独立 Lean 4.35.0 紧凑工程。
-2. 完整的本仓源码至导出验证仍待执行，包括从固定源码重新生成两份导出，再运行完整 Comparator。数学论证的独立逐条审阅和同行评议也待完成。
-3. 31 页中文导读保留归档原貌。短稿中省略的五组论证已经[对照全译本](natural-language/READING_CROSSWALK.md)，原始形式化、紧凑形式化与英文手稿之间的逐步逻辑对应仍需审阅。
+2. 已启动从本仓源码运行完整 Comparator、生成题面和解答两份导出的[托管核验](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47248481275)。结果以该运行的终态及导出哈希为准。数学论证的独立逐条审阅和同行评议也待完成。
+3. 31 页中文导读保留归档原貌。短稿中省略的五组论证已经[对照全译本](natural-language/READING_CROSSWALK.md)，已[核对原始形式化、紧凑形式化与英文手稿从素数幂余项到五个定理的不同路线](verification-20261204/README.md)，仍需审阅其余几何和算术输入的逐步对应。
 4. 本次没有重新下载和散列全部 168.55 GB 注释正文；本轮远端元数据核对与既有字节检查通过固定 Git 对象关联。
 
 [草稿 PR #1](https://github.com/liyiliuxingyu/riemann-lean-archive/pull/1) 修改原始 Lean 4.33.1 归档，在该分支中去除重复导入并重构四项局部证明。所公开的独立测试覆盖这四项证明。整棵源码树在该分支的集成构建还待验证，当前紧凑版 CI 和五项目标重放都对应另一套源码。 12 月 3 日又比对了基线与草稿分支实际变化的 19,902 条源码路径、五份证明重构文件改动前后的九个 Git 对象，并重跑导入检查的两项回归测试。见[独立复查记录](verification-20261203/original-pr1.json)。
@@ -28,7 +30,7 @@
 
 ## 按用途下载
 
-两份译本合计 40 个工作文件，首页的[论文直接下载与稀疏检出方法](../README.md)已用全新工作副本测试。该办法缓解了[整库下载过大的反馈](https://github.com/liyiliuxingyu/riemann-lean-archive/issues/5)。迁移已有归档或改写 Git 历史仍需仓库所有者另行决定。
+两份译本合计 40 个工作文件，首页的[论文直接下载与稀疏检出方法](../README.md)已用全新工作副本测试。该办法缓解了[整库下载过大的反馈](https://github.com/liyiliuxingyu/riemann-lean-archive/issues/5)。不需要 Git 时可下载[阅读包脚本](download_reader.py)，在本地打包两份 PDF、TeX 和许可。迁移已有归档或改写 Git 历史仍需仓库所有者另行决定。
 
 ## 只取完整性核验所需的小文件
 

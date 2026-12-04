@@ -1,0 +1,258 @@
+{
+  "base": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "head": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "base_source_modules": 175187,
+  "index_row_count": 909822,
+  "index_sha256": "1321696d0bd1141923163735d6479916ba1bf4061e2e78c7427fa0e3fe36c431",
+  "counting": "Follow every distinct explicit import edge inside project/lean/original/src; include target itself. Mathlib means the exact external import Mathlib, never prefix matching. Closure hashes use UTF-8 module names sorted in Unicode order, LF after each name. Candidate changes the five declared headers.",
+  "baseline": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": null,
+    "Formalism.GammaFactorNonvanishing.CritLine": {
+      "direct_imports": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.EveryCharacter",
+        "Formalism.GammaFactorNonvanishing.RhOfRight"
+      ],
+      "local_count_including_self": 14301,
+      "local_edges": 36459,
+      "closure_name_list_sha256": "f9b459cf483d7e0ddf417115f0987bc891d66f89e61f90c86f4479db9d1cf18f",
+      "direct_external_module_count_across_closure": 60,
+      "external_module_list_sha256": "9f5e67ca81035aa2e34ac4feb086a9be067e2a136c4a7a483130df7fb54f5e1f",
+      "umbrella_direct_importers_in_closure": 6180,
+      "umbrella_importer_names_sha256": "1615cb4b7be92233d6e3e4e8de126db02e36544e31db503b5fd174835d967166",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "Formalism.GammaFactorNonvanishing.RhOfRight",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Formalism.GammaFactorNonvanishing.RhOfRight",
+        "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.ShapeOf",
+        "Development.AutomorphicArithmetic.CharacterBoxes.ShapeWin"
+      ]
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "direct_imports": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+      ],
+      "local_count_including_self": 2,
+      "local_edges": 1,
+      "closure_name_list_sha256": "5bbd90b886fc212ff4d989e7f27d1e96546a919077978b0d3b5a2fb7d9a389b8",
+      "direct_external_module_count_across_closure": 1,
+      "external_module_list_sha256": "c110220ee369995ccdf5198acddfbe75ddd2afd20af9907a026f6dd01233a43b",
+      "umbrella_direct_importers_in_closure": 1,
+      "umbrella_importer_names_sha256": "ee00978a78cb91c88cd65d450175a4bd20a09ce4926158405c65d36dcb700662",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+      ],
+      "all_local_modules": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+      ],
+      "all_external_modules": [
+        "Mathlib"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "direct_imports": [
+        "Mathlib",
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes"
+      ],
+      "local_count_including_self": 5,
+      "local_edges": 4,
+      "closure_name_list_sha256": "4eb451b4a5f817b6cf195c2d0697047b78192b0e6539f58a2be7111b82f17b1c",
+      "direct_external_module_count_across_closure": 1,
+      "external_module_list_sha256": "c110220ee369995ccdf5198acddfbe75ddd2afd20af9907a026f6dd01233a43b",
+      "umbrella_direct_importers_in_closure": 5,
+      "umbrella_importer_names_sha256": "4eb451b4a5f817b6cf195c2d0697047b78192b0e6539f58a2be7111b82f17b1c",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions"
+      ],
+      "all_local_modules": [
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "Formalism.LandauZeroFreeBounds.Statement"
+      ],
+      "all_external_modules": [
+        "Mathlib"
+      ]
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "direct_imports": [
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "local_count_including_self": 2,
+      "local_edges": 1,
+      "closure_name_list_sha256": "084c23168eaeeeb1a1af405caf765a78ae866dc850ece58d1bd00f3a1ed33956",
+      "direct_external_module_count_across_closure": 1,
+      "external_module_list_sha256": "c110220ee369995ccdf5198acddfbe75ddd2afd20af9907a026f6dd01233a43b",
+      "umbrella_direct_importers_in_closure": 1,
+      "umbrella_importer_names_sha256": "d193845a0f6ec495de82cdbd0247c3716c4fa1bd2bfea26c47f3519175020e5a",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "all_local_modules": [
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "all_external_modules": [
+        "Mathlib"
+      ]
+    }
+  },
+  "candidate": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "direct_imports": [
+        "Mathlib.NumberTheory.LSeries.DirichletContinuation"
+      ],
+      "local_count_including_self": 1,
+      "local_edges": 0,
+      "closure_name_list_sha256": "149ed33262d742592d0335af21358538c297153799e3993c0b0413277c318d6c",
+      "direct_external_module_count_across_closure": 1,
+      "external_module_list_sha256": "4ea8dd8f39fb2c053f4e44ee77178dccd4ddd9a6fdb7b9f70eaa23714eabe614",
+      "umbrella_direct_importers_in_closure": 0,
+      "umbrella_importer_names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "shortest_path_to_verbatim_Mathlib_import": [],
+      "umbrella_importer_examples": [],
+      "all_local_modules": [
+        "Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "all_external_modules": [
+        "Mathlib.NumberTheory.LSeries.DirichletContinuation"
+      ]
+    },
+    "Formalism.GammaFactorNonvanishing.CritLine": {
+      "direct_imports": [
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "Development.AutomorphicArithmetic.CharacterBoxes.EveryCharacter",
+        "Formalism.GammaFactorNonvanishing.RhOfRight"
+      ],
+      "local_count_including_self": 14302,
+      "local_edges": 36461,
+      "closure_name_list_sha256": "a46cf7aae2be34f4eb9331469581007b1c07bbbc49e252580159b72418c7bf58",
+      "direct_external_module_count_across_closure": 61,
+      "external_module_list_sha256": "d115c0b6538b87eb04122955365f773d749f2f9f687d0a4dac8185fe1c840d11",
+      "umbrella_direct_importers_in_closure": 6180,
+      "umbrella_importer_names_sha256": "1615cb4b7be92233d6e3e4e8de126db02e36544e31db503b5fd174835d967166",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "Formalism.GammaFactorNonvanishing.RhOfRight",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Formalism.GammaFactorNonvanishing.RhOfRight",
+        "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.ShapeOf",
+        "Development.AutomorphicArithmetic.CharacterBoxes.ShapeWin"
+      ]
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "direct_imports": [
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+      ],
+      "local_count_including_self": 3,
+      "local_edges": 2,
+      "closure_name_list_sha256": "53fcefcc865a6c745379375f581cd53df5c9ac6b880976815e6f6d31fcdad430",
+      "direct_external_module_count_across_closure": 2,
+      "external_module_list_sha256": "f12fa8117112e45fa3b32353b39362cdedfd0a78a038ee8c76235d80bcc50c03",
+      "umbrella_direct_importers_in_closure": 1,
+      "umbrella_importer_names_sha256": "ee00978a78cb91c88cd65d450175a4bd20a09ce4926158405c65d36dcb700662",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+      ],
+      "all_local_modules": [
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "all_external_modules": [
+        "Mathlib",
+        "Mathlib.NumberTheory.LSeries.DirichletContinuation"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "direct_imports": [
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "Mathlib",
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes"
+      ],
+      "local_count_including_self": 6,
+      "local_edges": 5,
+      "closure_name_list_sha256": "680f4595c9e684b7a9cd1ed5fde6db82f315222d9e54d120b8ae8a6946110d8e",
+      "direct_external_module_count_across_closure": 2,
+      "external_module_list_sha256": "f12fa8117112e45fa3b32353b39362cdedfd0a78a038ee8c76235d80bcc50c03",
+      "umbrella_direct_importers_in_closure": 5,
+      "umbrella_importer_names_sha256": "4eb451b4a5f817b6cf195c2d0697047b78192b0e6539f58a2be7111b82f17b1c",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions"
+      ],
+      "all_local_modules": [
+        "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "Formalism.LandauZeroFreeBounds.Statement"
+      ],
+      "all_external_modules": [
+        "Mathlib",
+        "Mathlib.NumberTheory.LSeries.DirichletContinuation"
+      ]
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "direct_imports": [
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "local_count_including_self": 2,
+      "local_edges": 1,
+      "closure_name_list_sha256": "084c23168eaeeeb1a1af405caf765a78ae866dc850ece58d1bd00f3a1ed33956",
+      "direct_external_module_count_across_closure": 1,
+      "external_module_list_sha256": "c110220ee369995ccdf5198acddfbe75ddd2afd20af9907a026f6dd01233a43b",
+      "umbrella_direct_importers_in_closure": 1,
+      "umbrella_importer_names_sha256": "d193845a0f6ec495de82cdbd0247c3716c4fa1bd2bfea26c47f3519175020e5a",
+      "shortest_path_to_verbatim_Mathlib_import": [
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "Mathlib"
+      ],
+      "umbrella_importer_examples": [
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "all_local_modules": [
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+      ],
+      "all_external_modules": [
+        "Mathlib"
+      ]
+    }
+  }
+}

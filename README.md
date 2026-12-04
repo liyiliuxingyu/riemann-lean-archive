@@ -11,6 +11,12 @@
 - [Holtz 论文中文译本，9 页，355 KiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/holtz-2612.03144v1/holtz-zh.pdf) · [可编辑 TeX](docs/holtz-2612.03144v1/holtz-zh.tex)
 - [Dirichlet 广义黎曼猜想手稿中文全译本，398 页，2.30 MiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/natural-language/GRH-natural-language-zh.pdf) · [分章源码及许可](docs/natural-language/README.md)
 
+需要两套译本的 PDF 和整套可编辑 TeX 时，可用 Python 3 直接生成阅读包。在固定提交 `c6e162c8` 上实测，共 40 个文件，ZIP 为 **3.08 MiB**，含原题、译稿、构建入口和许可。脚本固定同一提交后逐文件核对 Git 对象标识，下载时无需克隆仓库。[下载脚本](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/download_reader.py)
+
+```bash
+python3 download_reader.py --output riemann-reader.zip
+```
+
 同时取回两套译本及全部可编辑文件，可在一个新目录的上级执行下列命令。To get both translations and their sources, use a shallow partial clone with sparse checkout.
 
 ```bash
@@ -27,6 +33,8 @@ git checkout main
 参照 `lsernau/grh-lean` 引入[独立紧凑版工程](project/lean/compact/)，生产源码为 794 个文件、7,420,187 字节、112,827 个物理行，五个公开陈述与原归档一致。固定 Lean 4.35.0 / Mathlib `56a00585…`。本仓库 [CI 运行 45758680116](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/45758680116) 的 13 个阶段全部通过；完整构建耗时 8852.495 秒，五个出口均仅依赖 `propext`、`Classical.choice`、`Quot.sound`。
 
 [原始验证 JSON](audits/lean_compact_20261126/ci_run_45758680116/validation.json) · [五项公理日志](audits/lean_compact_20261126/ci_run_45758680116/axioms.log) · [中文代码导航](docs/LEAN_COMPACT_GUIDE.md) · [验证范围说明](docs/LEAN_COMPACT.md)。验证对应源码提交 `c01eb3d7b21c4884b6c31b492f85635d4cd0669c`，后续交付文件清单会核对当前证明输入与该次成功运行一致。
+
+2026 年 12 月 4 日补充了[数学推导与原始、紧凑两套 Lean 源码的对读](docs/verification-20261204/README.md)，并用 Lean 4.33.1 实际解析了原始精简草稿全部 39,794 个变更前后文件头。[PR #1 验证记录](docs/verification-20261204/original-pr1/README.md)
 
 ## 仓库完整性与续作
 

@@ -9,8 +9,8 @@
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
     "pages": 398,
-    "bytes": 2416531,
-    "sha256": "f090640dbeeb3626c489e1a1450dee768567867880f53a583a1c95c87b7ffb54",
+    "bytes": 2416543,
+    "sha256": "180291b7e72fe10d3f632c0188a7b128aeab4197a546b7abd7f3eb8077703eda",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -19,7 +19,8 @@
     "undefined_references_or_citations": 0,
     "font_warnings_in_tex_log": 0,
     "environment_advisories": [
-      "xdvipdfmx:warning: Could not open config file \"dvipdfmx.cfg\"."
+      "xdvipdfmx:warning: Couldn't open font map file \"pdftex.map\".",
+      "xdvipdfmx:warning: Couldn't open font map file \"kanjix.map\"."
     ]
   },
   "checked": {
@@ -113,6 +114,7 @@
     ],
     "visually_reviewed_pdf_pages": [
       1,
+      11,
       16,
       23,
       33,
@@ -121,6 +123,10 @@
       110,
       136,
       190,
+      219,
+      230,
+      238,
+      239,
       240,
       328,
       382,
@@ -138,7 +144,20 @@
       18,
       24,
       27
-    ]
+    ],
+    "translation_review_11_16_17": {
+      "corrected_pdf_pages": [
+        219,
+        230
+      ],
+      "section_11_17_verified_pdf_pages": [
+        238,
+        239
+      ],
+      "formula_fragments_in_both_languages": 807,
+      "ordered_label_and_reference_commands_in_each_language": 52,
+      "full_number_comparison_unchanged": true
+    }
   },
   "not_checked": [
     "Independent mathematical peer review of the manuscript",

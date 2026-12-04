@@ -1,0 +1,8 @@
+theorem duplicate_import_probe : ∀ (n : Nat), n + 0 = n :=
+fun n => Nat.add_zero n
+'duplicate_import_probe' does not depend on any axioms
+direct import entries: 4 -> 2
+effective imported module closure: identical (1114 modules)
+imported declaration names, types, values and universe parameters: identical (117079 declarations)
+imported axioms: Classical.choice, Lean.ofReduceBool, Lean.ofReduceNat, Lean.trustCompiler, Quot.lcInv, Quot.sound, isScalarObj, lcAny, lcCast, lcErased, lcProof, lcUnreachable, lcVoid, propext, sorryAx
+PASS: exact duplicates of ordinary imports have matching effective environments in this probe.
