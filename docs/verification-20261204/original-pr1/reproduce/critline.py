@@ -19,7 +19,8 @@ MANIFEST_SHA = '292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04
 MIT_URL = 'https://math.mit.edu/~drew/grh/project-oleans.sha256'
 MIT_SHA = '375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25'
 STORE = 'https://rh-cache.taucetiproject.org/artifacts/leanprover-community/riemann-hypothesis/'
-PLAN_SHA = '370f6052473405c339c4073eb107a3e8a3a89b86b944c06592af91ad87ad77cf'
+PLAN_GZIP_SHA256 = "82491b09b4fc3546333092e9619ae3769493bafddd13b74c33d62ad0ad02b3f1"
+PLAN_JSON_SHA256 = '370f6052473405c339c4073eb107a3e8a3a89b86b944c06592af91ad87ad77cf'
 EXPORTS = ['Formalism.VW.gammaFactor_ne_zero', 'Formalism.VW.critLine', 'Formalism.VW.rh_of_every']
 ANALYTIC = 'Mathlib.NumberTheory.LSeries.DirichletContinuation'
 
@@ -38,13 +39,19 @@ def get_manifest(root, name, url, sha):
     return path
 
 
+def load_plan(locked):
+    if digest(locked) != PLAN_GZIP_SHA256:
+        raise ValueError('Compressed project closure list checksum mismatch')
+    raw = gzip.decompress(locked.read_bytes())
+    if hashlib.sha256(raw).hexdigest() != PLAN_JSON_SHA256:
+        raise ValueError('Uncompressed project closure list checksum mismatch')
+    return json.loads(raw)
+
+
 def restore(root, only_targets=False):
     report = root / 'report'
     report.mkdir(parents=True, exist_ok=True)
-    locked = HERE / 'critline-closures.json.gz'
-    if digest(locked) != PLAN_SHA:
-        raise ValueError('Wrong project closure list')
-    plan = json.loads(gzip.decompress(locked.read_bytes()))
+    plan = load_plan(HERE / 'critline-closures.json.gz')
     names = plan['baseline-topo']
     if (len(names), len(plan['candidate-topo']), len(plan['candidate-affected'])) != (14301, 14302, 5966):
         raise ValueError('Unexpected source impact scope')

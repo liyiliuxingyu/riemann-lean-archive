@@ -1,0 +1,115 @@
+{
+  "index_range_zero_based_half_open": [
+    576,
+    768
+  ],
+  "hash_verified_archives": 192,
+  "first_module": "Formalism.LocalRingCardinality.DataLatDefs",
+  "last_module": "Formalism.LocalToGlobal.Columns.KernelArgumentHypothesisScalar",
+  "leantar_sha256": "06d613dffd2a6fd996b095bfd835c2bb720886f9eb7e13ed2adddd7df4507bf3",
+  "passes": [
+    {
+      "rust_min_stack": null,
+      "exit": -6,
+      "stderr": "thread '<unknown>' (8) has overflowed its stack\nfatal runtime error: stack overflow, aborting",
+      "seconds": 0.552
+    },
+    {
+      "rust_min_stack": "8388608",
+      "exit": 0,
+      "stderr": "",
+      "seconds": 0.794
+    },
+    {
+      "rust_min_stack": "67108864",
+      "exit": 0,
+      "stderr": "",
+      "seconds": 0.603
+    }
+  ],
+  "expanded_files": 192,
+  "mit_equal": 131,
+  "expanded_rows_sha256": "5ba30eb665244a5f122a048804cd4fbe86b0eefcfae0c29a12b3bf4b68303606",
+  "verified_clean_extractions": [
+    {
+      "rust_min_stack_MiB": null,
+      "exit": -6,
+      "seconds": 0.76,
+      "files_present": 191,
+      "incomplete_sha256": [],
+      "stderr": "thread '<unknown>' (8) has overflowed its stack\nfatal runtime error: stack overflow, aborting"
+    },
+    {
+      "rust_min_stack_MiB": null,
+      "exit": -6,
+      "seconds": 0.686,
+      "files_present": 191,
+      "incomplete_sha256": [],
+      "stderr": "thread '<unknown>' (11) has overflowed its stack\nfatal runtime error: stack overflow, aborting"
+    },
+    {
+      "rust_min_stack_MiB": 8,
+      "exit": 0,
+      "seconds": 0.886,
+      "files_present": 192,
+      "incomplete_sha256": [],
+      "stderr": ""
+    },
+    {
+      "rust_min_stack_MiB": 64,
+      "exit": 0,
+      "seconds": 0.768,
+      "files_present": 192,
+      "incomplete_sha256": [],
+      "stderr": ""
+    },
+    {
+      "rust_min_stack_MiB": 64,
+      "exit": 0,
+      "seconds": 0.754,
+      "files_present": 192,
+      "incomplete_sha256": [],
+      "stderr": ""
+    }
+  ],
+  "minimal_parallel_reproduction": {
+    "module": "Formalism.LocalToGlobal.Columns.ColFormsInst",
+    "zero_based_index": 667,
+    "ordinary_partner": "Formalism.LocalRingCardinality.DataLatDefs",
+    "pair_runs_in_forward_then_reverse_order": [
+      [
+        null,
+        -6
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        null,
+        -6
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        64,
+        0
+      ]
+    ]
+  },
+  "links": {
+    "pinned_upstream_8_MiB_floor": "https://github.com/homeowmorphism/riemann-hypothesis-original/blob/dfb571ff830b527224f1af09b00c7cccfc3b7ab3/scripts/restore-cache.py#L172-L177",
+    "leantar_0_1_20_parallel_pool": "https://github.com/digama0/leangz/blob/2b59573cc09b4a63e43a4d557a6f8ae1b925205b/src/tar.rs#L100-L107",
+    "rayon_core_1_12_1_exact_crate_sha256": "1465873a3dfdaa8ae7cb14b4383657caab0b3e8a0aa9ae8e04b044854c8dfce2",
+    "rayon_core_1_12_1_spawn": "https://docs.rs/rayon-core/1.12.1/src/rayon_core/registry.rs.html#90-99",
+    "bundled_rust_compiler_default_worker_stack": "https://github.com/rust-lang/rust/blob/ac68faa20c58cbccd01ee7208bf3b6e93a7d7f96/library/std/src/thread/lifecycle.rs#L29-L39"
+  },
+  "source_confirmed": "leantar sets the Rayon worker count, leaving its stack size unset. Rayon uses std::thread::Builder without stack_size in this configuration. The bundled Rust compiler code reads RUST_MIN_STACK in that case.",
+  "patch": "Set RUST_MIN_STACK to at least 64 MiB for each leantar batch, retaining any larger incoming value and the two-worker limit."
+}

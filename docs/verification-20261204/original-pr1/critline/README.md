@@ -31,3 +31,5 @@
 本版按 PR 的全部 19,902 个源码变动路径重算。此前的 5,899 仅计五个证明改动的影响；加入导入清理后，候选 CritLine 涉及 5,966 个自身或传递依赖有变的项目模块。冻结导入的源码复验范围保持相同。[全项目范围与计算方法](../full-scope/README.md)
 
 首次托管源码复验在标准 Rust 线程栈上恢复 576 个缓存后出现栈溢出。固定同一批第 577–768 个文件，在本机复现同一 SIGABRT，随后将栈设为 8 MiB 和 64 MiB，两种配置都可完整恢复 192 个文件。工作流对 leantar 子进程设置 64 MiB 的线程栈下限。[首次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)
+
+第二次运行在读入依赖清单时检测到摘要不符。配置误将解压后 JSON 的摘要用于 gzip 文件。现分别检查压缩文件与解压后的 JSON，并用实际文件及两种错误摘要测试拒绝路径。[第二次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47253286255)

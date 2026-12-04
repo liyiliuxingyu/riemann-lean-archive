@@ -1,0 +1,288 @@
+{
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_cache_modules": 8690,
+  "project_lean_options": [
+    "--tstack=400000",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-DmaxSynthPendingDepth=3",
+    "-Dpp.unicode.fun=true",
+    "-DmaxHeartbeats=4000000"
+  ],
+  "inputs": {
+    "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+    "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2"
+  },
+  "compiled": {
+    "baseline": [
+      {
+        "module": "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "git_blob": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "source_sha256": "6d03105a1174a42db5e15350f3def0fb5ea6fc98c24d19215bac05f4416346f7",
+        "local_transitive_key": "5a17be7438909aacf8917b2f66374b122a0eb58ed81d64d9cb12da64559bc55c",
+        "exit": 0,
+        "wall_seconds": 133.083,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "6256a0e9e3ce22932d12dab8d0c3c4d95710ed51fd8f22e15e37aa4d5a0a85f1"
+      },
+      {
+        "module": "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "git_blob": "60b3e96d81c2cb7d821d14c978b38bd9fd0d97f8",
+        "source_sha256": "74498552f19df4bd5b3c296ed247d25d40cabd1057647dd4db1ee7ba1c57ea03",
+        "local_transitive_key": "02e7a326cca5513ab08f094beb3ad91574a25d7e84b2d08015d3cd2d736e6905",
+        "exit": 0,
+        "wall_seconds": 69.582,
+        "output": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean:66:4: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n",
+        "method": "compiled in this run",
+        "olean_sha256": "889a3cab8c2f512cf8b7968f3824d37bb158b3f9754718b989dd7d090fab6e1d"
+      },
+      {
+        "module": "Formalism.LandauZeroFreeBounds.Statement",
+        "git_blob": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "source_sha256": "5cd1f4d8ad1fac62aca7a5ea5fe5e64b35fe4ffe513b76cd34d340445ff12cb6",
+        "local_transitive_key": "e21914e094de1306c305ef7c7c00c25be76170cb75e866865b123997d0d9e279",
+        "exit": 0,
+        "wall_seconds": 88.751,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "a765228ea489c9d6025b4878a24eb0947abf110e5dba97c076bb4a07981bbc85"
+      },
+      {
+        "module": "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "git_blob": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "source_sha256": "06c574c384753ccce5de2b302f8e13b7404aea9a73b51dbcdf880252e7e43869",
+        "local_transitive_key": "cb12bfe71ee5628c032f5624f956fef64a3db23feecf6321a6786c374eda9ba3",
+        "exit": 0,
+        "wall_seconds": 274.548,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "90d50b0c9207caa6d81f127f9e983dd62afd63ea8f6396dac769fdbe052ee3a2"
+      },
+      {
+        "module": "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "git_blob": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "source_sha256": "b61a664f997cfed6143b82c51c0f394208dea38c79ae2e2790041a684a15481b",
+        "local_transitive_key": "c56283c4ba005931206493636cb85a92da32a5972d41a7740e60d65c0494aeaf",
+        "exit": 0,
+        "wall_seconds": 559.704,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "c11c6677e71acb15f59267a49733e219f458246ed43dd16cb37edca2d99637cf"
+      },
+      {
+        "module": "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "git_blob": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "source_sha256": "996ea76bcf67da5ded8d8bf2558d500e3dfdd6b3fc8dca8a94a4366688839723",
+        "local_transitive_key": "20d95c27d3f607925b2303c95dbed70a94887bd9cdf312b5d32c98c79741ba2f",
+        "exit": 0,
+        "wall_seconds": 134.892,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "6637c8157b2952499c848e4ca75bbaf4a2eadbe989fa7e508ed61b88236eb212"
+      },
+      {
+        "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "git_blob": "09a41bf1f327641b92d332a7c89a13a3043a4804",
+        "source_sha256": "0746d6ae0e76ff223332946c2663466e181074205510d6a2e56f739e5fe0fa0b",
+        "local_transitive_key": "f47878cc3d52dda62832af7e16038517cb06f71acf0db20595958b8e032b9e0a",
+        "exit": 0,
+        "wall_seconds": 142.363,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "192d5be3461d93f2ee2ec511a8f8f2ee10efe7c00813527c4082307362f798fb"
+      },
+      {
+        "module": "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "git_blob": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251",
+        "source_sha256": "52e77c27ae46d0c14e80e46af66a7d94d84c36a665165406e512c229ea261bb0",
+        "local_transitive_key": "92500e889ac54f33af675686d31b79b79e96cc6d26ce0ca7e06420023ab3903a",
+        "exit": 0,
+        "wall_seconds": 164.125,
+        "output": "ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:40:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.mem_riemannRochSpace_iff_regularAt_everywhere`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:55:8: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.amitsur_d0_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:59:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.mem_coboundaries1`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:94:8: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.d1_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:116:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.dn_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n",
+        "method": "compiled in this run",
+        "olean_sha256": "553f27cf5b9777b9ad24255c807b0983fd8e36a566d5429cd9df8f2b515660dd"
+      },
+      {
+        "module": "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "git_blob": "cc7e6464c45dac01a68e484ce0eb884df25d9f4f",
+        "source_sha256": "610c38bcf79837ed06292f22f6ce7ccdb40dc8df503e0ed41a06e71e9224b55f",
+        "local_transitive_key": "6df6f2019eaaeacc19554b9220951648b5bbffb5d0911b51c622720af40379a1",
+        "exit": 0,
+        "wall_seconds": 136.311,
+        "output": "ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean:184:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.continuous_mkQ`:\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean:187:4: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean:187:4: warning: Unused tactic linter: `exact continuous_coinduced_rng` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n",
+        "method": "compiled in this run",
+        "olean_sha256": "84a554fb83175057b449bbab58e770faf5fd22360738520afd3077e1b4d8cdb4"
+      }
+    ],
+    "candidate": [
+      {
+        "module": "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "git_blob": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+        "source_sha256": "473fa7fa775dafd99f76f04b7ad9773aac885f931bf52792514ddeaf9311c590",
+        "local_transitive_key": "1a7761f04ebbe7a243deedc8d6d5ce6888dd20e3805633907a54ab74edbe96a1",
+        "exit": 0,
+        "wall_seconds": 9.148,
+        "output": "",
+        "method": "compiled in this run before the whole Mathlib cache was added",
+        "olean_sha256": "e9ab2558bc5a1fdc669b3400626218b3586e5e8bf30c2636a7640a6f5712b53e"
+      },
+      {
+        "module": "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "git_blob": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "source_sha256": "6d03105a1174a42db5e15350f3def0fb5ea6fc98c24d19215bac05f4416346f7",
+        "local_transitive_key": "5a17be7438909aacf8917b2f66374b122a0eb58ed81d64d9cb12da64559bc55c",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "6256a0e9e3ce22932d12dab8d0c3c4d95710ed51fd8f22e15e37aa4d5a0a85f1"
+      },
+      {
+        "module": "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "git_blob": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+        "source_sha256": "f6e30ccdcad62546340f9f7ab2e3eb9078c65111127c67605fe658b5d58798cd",
+        "local_transitive_key": "8a95169ec8ba97d7e2823f622ca51d74d131e661b878d04f8b24656f9fd1cae0",
+        "exit": 0,
+        "wall_seconds": 203.662,
+        "output": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean:64:4: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n",
+        "method": "compiled in this run in distinct candidate-only search path",
+        "olean_sha256": "596f5958ee90264f93818e0e4c77fd4c6b1c74c5f3d47888f18eebe132863f78"
+      },
+      {
+        "module": "Formalism.LandauZeroFreeBounds.Statement",
+        "git_blob": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "source_sha256": "5cd1f4d8ad1fac62aca7a5ea5fe5e64b35fe4ffe513b76cd34d340445ff12cb6",
+        "local_transitive_key": "e21914e094de1306c305ef7c7c00c25be76170cb75e866865b123997d0d9e279",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "a765228ea489c9d6025b4878a24eb0947abf110e5dba97c076bb4a07981bbc85"
+      },
+      {
+        "module": "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "git_blob": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "source_sha256": "06c574c384753ccce5de2b302f8e13b7404aea9a73b51dbcdf880252e7e43869",
+        "local_transitive_key": "cb12bfe71ee5628c032f5624f956fef64a3db23feecf6321a6786c374eda9ba3",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "90d50b0c9207caa6d81f127f9e983dd62afd63ea8f6396dac769fdbe052ee3a2"
+      },
+      {
+        "module": "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "git_blob": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "source_sha256": "b61a664f997cfed6143b82c51c0f394208dea38c79ae2e2790041a684a15481b",
+        "local_transitive_key": "c56283c4ba005931206493636cb85a92da32a5972d41a7740e60d65c0494aeaf",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "c11c6677e71acb15f59267a49733e219f458246ed43dd16cb37edca2d99637cf"
+      },
+      {
+        "module": "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "git_blob": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "source_sha256": "996ea76bcf67da5ded8d8bf2558d500e3dfdd6b3fc8dca8a94a4366688839723",
+        "local_transitive_key": "20d95c27d3f607925b2303c95dbed70a94887bd9cdf312b5d32c98c79741ba2f",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "6637c8157b2952499c848e4ca75bbaf4a2eadbe989fa7e508ed61b88236eb212"
+      },
+      {
+        "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "git_blob": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+        "source_sha256": "b85bf95527b16dc902d7501c77bbdf99518de635e3c3d024816088bb21d1b201",
+        "local_transitive_key": "341d89742fb8824771cd7aa35abedac8ea0b9887cb5ecb086a7985c5c61eabb7",
+        "exit": 0,
+        "wall_seconds": 150.033,
+        "output": "",
+        "method": "compiled in this run",
+        "olean_sha256": "e3af52c3537427186b135b14bf387da3f8b1ee55d2e6abe96d3bb6d08c08e311"
+      },
+      {
+        "module": "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "git_blob": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251",
+        "source_sha256": "52e77c27ae46d0c14e80e46af66a7d94d84c36a665165406e512c229ea261bb0",
+        "local_transitive_key": "92500e889ac54f33af675686d31b79b79e96cc6d26ce0ca7e06420023ab3903a",
+        "exit": 0,
+        "output": "",
+        "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+        "olean_sha256": "553f27cf5b9777b9ad24255c807b0983fd8e36a566d5429cd9df8f2b515660dd"
+      }
+    ]
+  },
+  "interfaces": {
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "baseline": {
+        "is_theorem": true,
+        "decl": "Claim.gamma_ne_zero",
+        "raw_type_expr_sha256": "2198ab9e1a39026a8e8479230e3925ca28b7b65db33a3c08899c13dab5b6dc67",
+        "hygiene_erased_type_expr_sha256": "19eda4ffac14d6191f6768b9fea0dadc6009e8d08ba507140fd7a28129f5192a",
+        "levels": "[]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "candidate": {
+        "is_theorem": true,
+        "decl": "Claim.gamma_ne_zero",
+        "raw_type_expr_sha256": "2198ab9e1a39026a8e8479230e3925ca28b7b65db33a3c08899c13dab5b6dc67",
+        "hygiene_erased_type_expr_sha256": "19eda4ffac14d6191f6768b9fea0dadc6009e8d08ba507140fd7a28129f5192a",
+        "levels": "[]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "same_normalized_type_levels_and_serialized_axioms": true
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "baseline": {
+        "is_theorem": true,
+        "decl": "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero",
+        "raw_type_expr_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+        "hygiene_erased_type_expr_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+        "levels": "[]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "candidate": {
+        "is_theorem": true,
+        "decl": "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero",
+        "raw_type_expr_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+        "hygiene_erased_type_expr_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+        "levels": "[]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "same_normalized_type_levels_and_serialized_axioms": true
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "baseline": {
+        "is_theorem": true,
+        "decl": "ReciprocityTheory.Gal.continuous_mkQ",
+        "raw_type_expr_sha256": "dbbd0ed7c7ac924a52f2a666cb45f95498e1e1a33e829764ff4301a99bfc0415",
+        "hygiene_erased_type_expr_sha256": "1047c56418c08634f9a6a549b65dae77e2bc0035166073145f470924d15a3a1e",
+        "levels": "[`u_1, `u_3]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "scope": "Intermediate compilation snapshot. Individual entries report completed source compilations and interface comparisons only.",
+  "passed": false,
+  "status": "in_progress"
+}

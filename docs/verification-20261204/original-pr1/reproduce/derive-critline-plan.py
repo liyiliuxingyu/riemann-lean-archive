@@ -71,6 +71,7 @@ def main(git_dir, output):
     plan = {'baseline-topo':baseline, 'candidate-topo':candidate, 'candidate-affected':invalid}
     data = json.dumps(plan, ensure_ascii=False, separators=(',',':')).encode()
     output.write_bytes(gzip.compress(data,compresslevel=9,mtime=0))
+    print('Plan gzip SHA-256:', hashlib.sha256(output.read_bytes()).hexdigest())
     print('Plan decompressed SHA-256:',hashlib.sha256(data).hexdigest())
 
 

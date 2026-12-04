@@ -1,0 +1,15 @@
+{
+  "run": 47252512225,
+  "commit": "39faab1cae469dec7ddb5d5e6ef394e9a43296cf",
+  "conclusion": "failure",
+  "failure": "leantar SIGABRT from Rust worker thread stack overflow",
+  "failure_stage": "restore frozen imported modules",
+  "rows_verified_before_failure": 576,
+  "already_verified_rows_matching_MIT": 332,
+  "artifact_id": 15801722834,
+  "artifact_zip_sha256": "9dcc91d486e4c77c4127219a24ea3dd838ab9f8364b488ceb31aa69d1a3cebc7",
+  "retry_run": 47253286255,
+  "retry_commit": "512165ecfdd511763e3fa7028fce9a753905f653",
+  "retry_conclusion": "failure",
+  "retry_failure": "Closure plan digest compared against uncompressed JSON instead of the gzip file"
+}

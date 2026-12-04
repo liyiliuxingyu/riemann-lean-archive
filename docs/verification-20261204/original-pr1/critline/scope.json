@@ -6,7 +6,7 @@
   "candidate_project_closure": 14302,
   "unaffected_upstream_in_candidate": 8336,
   "source_imports_transitively_affected_in_candidate": 5966,
-  "ordered_closure_file_sha256": "370f6052473405c339c4073eb107a3e8a3a89b86b944c06592af91ad87ad77cf",
+  "ordered_closure_file_sha256": "82491b09b4fc3546333092e9619ae3769493bafddd13b74c33d62ad0ad02b3f1",
   "cache_manifest": "https://rh-cache.taucetiproject.org/bootstrap/e50d09817ad81469f737e8f637561e6ccf86c670/modules.jsonl.gz",
   "cache_manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
   "mit_manifest": "https://math.mit.edu/~drew/grh/project-oleans.sha256",
@@ -39,5 +39,6 @@
       "mit_olean_sha256": "cf24f82f3f24144070062b19beedf83f0919c4e894c56759597fa76e2e93bc70",
       "mit_identical": true
     }
-  ]
+  ],
+  "ordered_closure_uncompressed_json_sha256": "370f6052473405c339c4073eb107a3e8a3a89b86b944c06592af91ad87ad77cf"
 }
