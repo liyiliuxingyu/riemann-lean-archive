@@ -73,3 +73,9 @@ python3 "$chinese_src/audit_numbers.py" \
 英文与中文附录 E 的 66 个段块、附录 F 的 36 个段块逐段对读。E.2 补明 Frobenius 列为有限列，E.3 澄清先作标量乘法，再取特征多项式的系数。F.1 区分无穷小参数的各项与局部表示的分量，F.4 明确剩余域上的特征及群对直线的作用。附录 D 的 122 对段块逐块核对数学片段和交叉引用，并对读局部跳跃窗口、杯积下降等条件。[附录 D、E、F 分项记录](https://github.com/liyiliuxingyu/riemann-lean-archive/tree/main/docs/verification-20261204/translation)
 
 在已校正附录 F 的基础上，另核查全书 223 次标题标签引用，将 20 处指向正文章的“节”改为“章”。英文与中文的 210 个带标号公式、43 个定理类陈述和 42 条书目记录仍对应。新 PDF 为 398 页，全部 116 个书签的标题及目标页与前次构建一致。全书逐页以相同参数渲染比较，362 页的灰度图像与前次构建相同，36 页有变化。编译日志中缺字、溢出版面及未解析引用均为零。[构建记录](build-evidence.json)
+
+## 全部 43 个编号陈述的中英对读
+
+逐条比对了 4 个定理、24 个引理、12 个命题和 3 个推论的假设、量词、估计方向及结论。推论 10.5 将源端的秩 $r$ 与截取子空间的维数 $d_Z$ 明确分开。引理 B.8 明写体积比逐点不超过同一函数 $K(A)$。命题 B.9 的陈述和证明统一采用“绝对截断积分”，另以译注说明英文原句 *absolute cut integrals* 未用公式标明绝对值的位置。其余 40 条未发现影响陈述含义的译差。各项均附中英文文件名与行号。[陈述 1–22](https://github.com/liyiliuxingyu/riemann-lean-archive/blob/main/docs/verification-20261204/translation/theorem-statements-1.md) · [陈述 23–43](https://github.com/liyiliuxingyu/riemann-lean-archive/blob/main/docs/verification-20261204/translation/theorem-statements-2.md)
+
+本版 PDF 仍为 398 页，同前版逐页比较，仅物理页 130、131、305、306、307 的渲染有变。116 个书签的标题、层级及目标页全部一致，41 种字体均已嵌入。另在两个干净目录独立编译，所得文件仅 PDF 尾部的文档标识不同。[逐页核查](https://github.com/liyiliuxingyu/riemann-lean-archive/blob/main/docs/verification-20261204/translation/numbered-statements-pdf.json) · [双编译结果](https://github.com/liyiliuxingyu/riemann-lean-archive/blob/main/docs/verification-20261204/translation/repeat-build.json)

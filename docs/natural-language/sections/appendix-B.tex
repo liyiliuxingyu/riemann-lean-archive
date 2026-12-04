@@ -1554,7 +1554,7 @@ dI_0\le8\bigl(2000(r+L+1)^6\bigr)^{2r^2}2^{2M}.
 它为正，因为 \(y^{-1}F\) 张成空间中的非零向量，其 Hermitian 自配对非正，故它在极大负子空间上的投影非零。这个体积在 \(\mathsf U^0\) 的左乘下不变。我们需要一个可积的实函数来控制比值 \((v(y)/v(\gamma^{-1}y))^{k+n}\)。
 
 \begin{lemma}\label{lem:real-volume-kernel}
-设 \(\sigma(y)\le\theta\)，其中 \(\theta\ge1\)。如附录~\ref{app:local}，固定标架的 Gram 矩阵 \(Z\) 及层级 \(j\) 的一个标准形。记 \(z_0=Z_{\le j,\le j}\)。令 \(E_\sigma\colon \C^a\longrightarrow\C^j\) 为一个坐标嵌入，且令 \(D\in{\rm GL}_a(\C)\)。假设 \(\gamma F\) 的前 \(j\) 列的正号中间块形如 \(V_0 + A D E_\sigma^* z_0\)，其中 \(A\in\C^{k\times a}\)。则有一个关于 \(A\) 的非负函数 \(K\)，对所有这样的 \(\gamma\) 都控制上述体积比，且
+设 \(\sigma(y)\le\theta\)，其中 \(\theta\ge1\)。如附录~\ref{app:local}，固定标架的 Gram 矩阵 \(Z\) 及层级 \(j\) 的一个标准形。记 \(z_0=Z_{\le j,\le j}\)。令 \(E_\sigma\colon \C^a\longrightarrow\C^j\) 为一个坐标嵌入，且令 \(D\in{\rm GL}_a(\C)\)。假设 \(\gamma F\) 的前 \(j\) 列的正号中间块形如 \(V_0 + A D E_\sigma^* z_0\)，其中 \(A\in\C^{k\times a}\)。则有一个关于 \(A\) 的非负函数 \(K\)，使得对每个这样的 \(\gamma\)，上述体积比都不超过 \(K(A)\)，且
 \begin{equation}\label{eq:real-volume-kernel}
  \int K(A)\,dA\le
  \left(\frac{(2\theta^2)^j}{|\det z_0|}\right)^{k+n}
@@ -1581,7 +1581,7 @@ dI_0\le8\bigl(2000(r+L+1)^6\bigr)^{2r^2}2^{2M}.
 \end{proof}
 
 \begin{proposition}\label{prop:real-thin-class}
-设 \(\gamma\) 是层级 \(j\) 的一个近项，其判别式至多为 \(N^fN_j^{\min}(\gamma)\)。在 \(\mathsf U^0_c(g),\mathsf U^0_{c'}(g)\) 作用下，它所在的双陪集中各截断积分的绝对值之和至多为附录~\ref{app:local} 的 \(\nu\alpha_j(\gamma)\)。
+设 \(\gamma\) 是层级 \(j\) 的一个近项，其判别式至多为 \(N^fN_j^{\min}(\gamma)\)。在 \(\mathsf U^0_c(g),\mathsf U^0_{c'}(g)\) 作用下，它所在的双陪集中各项的绝对截断积分之和\footnote{译注：原文用语为 \emph{absolute cut integrals}，在命题中未用公式标明绝对值的位置。若对被积量先取绝对值，所得上界也蕴含对积分结果取绝对值的上界。}至多为附录~\ref{app:local} 的 \(\nu\alpha_j(\gamma)\)。
 \end{proposition}
 
 \begin{proof}
@@ -1618,7 +1618,7 @@ dI_0\le8\bigl(2000(r+L+1)^6\bigr)^{2r^2}2^{2M}.
 \]
 使用 \(\lambda_{v,a}^2\ge N^{-1}\)、\(D_j^*\ge N^{-2f(j-m)}\) 及 \(N\le b^{60n}\)。抽出 \((D_j^*)^{-(k+1)/2}\) 后，其余指数与 \(k\) 无关的因子之积至多为 \(b^{140fn^3}\)。若 \(j=m\)，则剩余的 \(2^{jk}\) 可由 \((g/b^6)^{mk}\) 吸收。若 \(j=m+1=n\)，则额外的因子 \(\theta^{2k}=b^{(12n+4)k}\) 亦可吸收，因为 \(g/b^6\ge b^{14}\) 且 \(n\) 满足始终假定的秩界。因子 \(b^{140fn^3}\) 至多为 \(\tau\)。再合并颜色数及装球估计，就证明了式~\eqref{eq:real-one-sided-thin}。
 
-由 Cauchy--Schwarz 不等式，项 \(\delta\) 的截断积分的绝对值平方至多为 \(\mathcal S(\delta)\mathcal S'(\delta^{-1})\)，其中撇号表示互换两个类。在相同变量下，这两个体积权互为倒数。再对和应用一次 Cauchy--Schwarz 不等式，并对两侧均使用式~\eqref{eq:real-one-sided-thin}，另一侧的行格指数取右侧的 \(i_R\)，得到
+由 Cauchy--Schwarz 不等式，项 \(\delta\) 的绝对截断积分的平方至多为 \(\mathcal S(\delta)\mathcal S'(\delta^{-1})\)，其中撇号表示互换两个类。在相同变量下，这两个体积权互为倒数。再对和应用一次 Cauchy--Schwarz 不等式，并对两侧均使用式~\eqref{eq:real-one-sided-thin}，另一侧的行格指数取右侧的 \(i_R\)，得到
 \[
  \nu d_I\tau^2(b^4g)^{-mkf}
                 (i_Li_R/D_j^*)^{(k+1)/2}.

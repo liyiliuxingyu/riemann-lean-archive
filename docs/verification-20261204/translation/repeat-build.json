@@ -3,23 +3,23 @@
   "tex_engines": "same installed XeLaTeX and xdvipdfmx, same sources, fonts and SOURCE_DATE_EPOCH",
   "pdfs": [
     {
-      "bytes": 2417264,
-      "sha256": "98ca2be58b57bdf3e740a5aba4c3438067e716b735a45e4a672bd603678e3bc6",
+      "bytes": 2421130,
+      "sha256": "06768191fd33f8fa729b7545311a7b0c24e83cfb406fe84cb7d78092c1198d63",
       "trailer_id": [
-        "<c8cd2d06e370546217b313a9742e5749>",
-        "<c8cd2d06e370546217b313a9742e5749>"
+        "<e55febc8ab1043342216352e537e0a72>",
+        "<e55febc8ab1043342216352e537e0a72>"
       ]
     },
     {
-      "bytes": 2417264,
-      "sha256": "d686843a25565a746b4c220223db71d9212b9882b026d5535ddc9033c47ce52f",
+      "bytes": 2421130,
+      "sha256": "6eed74ef14e531d03947ad1abf5b42806c5f42a1f7c07009f438cb90bc7834cc",
       "trailer_id": [
-        "<a6b81a527dbe9122cdc5fb488f574a37>",
-        "<a6b81a527dbe9122cdc5fb488f574a37>"
+        "<321f54fe424cc47c9824353a23fdb557>",
+        "<321f54fe424cc47c9824353a23fdb557>"
       ]
     }
   ],
-  "different_byte_positions": 62,
+  "different_byte_positions": 56,
   "only_difference": "The two hexadecimal strings in the PDF trailer /ID array. All other bytes compare equal.",
-  "sha256_after_masking_only_the_two_trailer_identifiers": "6155438cd9459f2eb41817f5ef79a2b174775498d9b0e02adeaa3428ee36a919"
+  "sha256_after_masking_only_the_two_trailer_identifiers": "61c4f3e1e1192bb1435bdabe9a19881ac163ccef82f27f8dfa1bc3cf12b12dc9"
 }

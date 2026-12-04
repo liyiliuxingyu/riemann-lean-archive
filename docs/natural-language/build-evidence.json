@@ -9,8 +9,8 @@
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
     "pages": 398,
-    "bytes": 2417264,
-    "sha256": "98ca2be58b57bdf3e740a5aba4c3438067e716b735a45e4a672bd603678e3bc6",
+    "bytes": 2421130,
+    "sha256": "06768191fd33f8fa729b7545311a7b0c24e83cfb406fe84cb7d78092c1198d63",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -41,7 +41,7 @@
       "missing_english_layout_page_locators": 14
     },
     "check_file": "number-comparison.json",
-    "checked_pdf_fonts": 40,
+    "checked_pdf_fonts": 41,
     "chapter_bookmarks": [
       {
         "heading": "引言",
@@ -114,8 +114,13 @@
     ],
     "visually_reviewed_pdf_pages": [
       11,
+      130,
+      131,
       219,
       230,
+      305,
+      306,
+      307,
       361,
       365,
       374,
@@ -191,6 +196,27 @@
         391
       ],
       "full_number_comparison_unchanged": true
+    },
+    "numbered_statements_semantic_review": {
+      "count": 43,
+      "past_edition_pdf": "98ca2be58b57bdf3e740a5aba4c3438067e716b735a45e4a672bd603678e3bc6",
+      "revised_statements": [
+        "cor:original-level-gram",
+        "lem:real-volume-kernel",
+        "prop:real-thin-class"
+      ],
+      "render_changed_physical_pages": [
+        130,
+        131,
+        305,
+        306,
+        307
+      ],
+      "prior_bookmark_count": 116,
+      "current_bookmarks_unchanged": true,
+      "relative_to_prior_embedded_fonts_added": [
+        "LMRoman8-Italic"
+      ]
     }
   },
   "not_checked": [

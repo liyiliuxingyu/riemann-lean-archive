@@ -1,0 +1,396 @@
+{
+  "performed_build": true,
+  "checks": {
+    "number_audit": true,
+    "matching_number_counts": true,
+    "matching_bibliography": true,
+    "bookmarks": true,
+    "all_fonts_embedded": true,
+    "clean_final_tex_log": true
+  },
+  "pages": {
+    "previous": 398,
+    "current": 398
+  },
+  "sha256": "06768191fd33f8fa729b7545311a7b0c24e83cfb406fe84cb7d78092c1198d63",
+  "bytes": 2421130,
+  "previous_sha256": "98ca2be58b57bdf3e740a5aba4c3438067e716b735a45e4a672bd603678e3bc6",
+  "labels": {
+    "page_key_present": 5,
+    "theorem": 43,
+    "section": 63,
+    "equation": 210
+  },
+  "bibliography_entries": 42,
+  "bookmarks": {
+    "count": 116,
+    "levels": {
+      "1": 17,
+      "2": 91,
+      "3": 8
+    },
+    "previous_count": 116,
+    "same_titles_and_levels": true,
+    "identical_including_pages": true,
+    "in_range": true,
+    "changed_entries_in_common_prefix": []
+  },
+  "fonts": [
+    {
+      "description": "INXUPT+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "4 0"
+    },
+    {
+      "description": "AORGEY+CMMI12                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "6 0"
+    },
+    {
+      "description": "UCETGX+FandolSong-Regular-Identity-H CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "7 0"
+    },
+    {
+      "description": "APQLUP+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "9 0"
+    },
+    {
+      "description": "UTZEGV+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "11 0"
+    },
+    {
+      "description": "AUBVEV+LMRoman6-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "13 0"
+    },
+    {
+      "description": "VTHAQC+LMRoman9-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "15 0"
+    },
+    {
+      "description": "ODMCMS+LMMono9-Regular-Identity-H    CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "17 0"
+    },
+    {
+      "description": "JFABXO+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "23 0"
+    },
+    {
+      "description": "JHDPQK+FandolSong-Bold-Identity-H    CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "28 0"
+    },
+    {
+      "description": "MOYUDD+LMMono10-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "30 0"
+    },
+    {
+      "description": "NVVULV+CMR10                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "34 0"
+    },
+    {
+      "description": "QICFSJ+CMMI10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "35 0"
+    },
+    {
+      "description": "UMTBFQ+CMSY10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "36 0"
+    },
+    {
+      "description": "THGPSG+CMR7                          Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "37 0"
+    },
+    {
+      "description": "GPEMYF+FandolKai-Regular-Identity-H  CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "38 0"
+    },
+    {
+      "description": "SRYIGL+LMRoman10-Bold-Identity-H     CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "47 0"
+    },
+    {
+      "description": "VNECUD+LMRoman10-Italic-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "182 0"
+    },
+    {
+      "description": "HOYBRR+CMSY7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "184 0"
+    },
+    {
+      "description": "HWGGHH+LMRomanDemi10-Regular-Identity-H CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "204 0"
+    },
+    {
+      "description": "SLJTVK+CMMI7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "206 0"
+    },
+    {
+      "description": "QVHJBG+CMEX10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "207 0"
+    },
+    {
+      "description": "TOMQFF+LMRoman7-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "208 0"
+    },
+    {
+      "description": "YILPPK+CMR5                          Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "210 0"
+    },
+    {
+      "description": "FOAIZS+MSBM10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "214 0"
+    },
+    {
+      "description": "CRMERG+LMRomanSlant10-Regular-Identity-H CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "218 0"
+    },
+    {
+      "description": "YGTSVB+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "220 0"
+    },
+    {
+      "description": "QMVQXX+LMSans10-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "222 0"
+    },
+    {
+      "description": "TSTYYZ+CMMI5                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "224 0"
+    },
+    {
+      "description": "QTZFAK+LMRoman5-Regular-Identity-H   CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "233 0"
+    },
+    {
+      "description": "BQIVYE+EUFM10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "236 0"
+    },
+    {
+      "description": "PGASKC+CMSY5                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "259 0"
+    },
+    {
+      "description": "RVSZTS+EUFM7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "324 0"
+    },
+    {
+      "description": "RMDYQR+LMSans8-Regular-Identity-H    CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "340 0"
+    },
+    {
+      "description": "EFIQFY+CMEX7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": false,
+      "object": "465 0"
+    },
+    {
+      "description": "OBTLXP+MSBM7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "674 0"
+    },
+    {
+      "description": "KKFNJI+MSAM10                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "1023 0"
+    },
+    {
+      "description": "PBXRYT+CMMIB7                        Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "1175 0"
+    },
+    {
+      "description": "LINVOW+CMMIB10                       Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "1176 0"
+    },
+    {
+      "description": "QUBFZH+MSAM7                         Type 1C           Builtin",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "1336 0"
+    },
+    {
+      "description": "PEEHBO+LMRoman8-Italic-Identity-H    CID Type 0C       Identity-H",
+      "embedded": true,
+      "subset": true,
+      "unicode_map": true,
+      "object": "1756 0"
+    }
+  ],
+  "diagnostics": {
+    "missing_glyphs": [],
+    "overfull_boxes": [],
+    "undefined_references": [],
+    "font_warnings": [],
+    "bookmark_warnings": [],
+    "unstable_references": []
+  },
+  "render_dpi": 96,
+  "render_mode": "RGB; physical page positions; PyMuPDF 1.26.6",
+  "changed_pages": [
+    130,
+    131,
+    305,
+    306,
+    307
+  ],
+  "page_differences": [
+    {
+      "page": 130,
+      "reason": "pixels",
+      "bounding_box_pixels": [
+        214,
+        863,
+        672,
+        900
+      ]
+    },
+    {
+      "page": 131,
+      "reason": "pixels",
+      "bounding_box_pixels": [
+        142,
+        167,
+        601,
+        827
+      ]
+    },
+    {
+      "page": 305,
+      "reason": "pixels",
+      "bounding_box_pixels": [
+        143,
+        244,
+        601,
+        487
+      ]
+    },
+    {
+      "page": 306,
+      "reason": "pixels",
+      "bounding_box_pixels": [
+        214,
+        220,
+        674,
+        899
+      ]
+    },
+    {
+      "page": 307,
+      "reason": "pixels",
+      "bounding_box_pixels": [
+        142,
+        166,
+        601,
+        869
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T03:07:15.418900+00:00",
+  "generated_at_utc": "2026-12-04T03:14:12.473128+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -395,9 +395,9 @@
     },
     {
       "path": "docs/natural-language/GRH-natural-language-zh.pdf",
-      "bytes": 2417264,
-      "sha256": "98ca2be58b57bdf3e740a5aba4c3438067e716b735a45e4a672bd603678e3bc6",
-      "git_blob_sha1": "aab60abf8291f04cbd8eb13e6c913d72f5e3ebd5",
+      "bytes": 2421130,
+      "sha256": "06768191fd33f8fa729b7545311a7b0c24e83cfb406fe84cb7d78092c1198d63",
+      "git_blob_sha1": "fa7926ebf0103a412671b8ea879041e2621b111f",
       "git_mode": "100644"
     },
     {
@@ -423,9 +423,9 @@
     },
     {
       "path": "docs/natural-language/PROGRESS.md",
-      "bytes": 2912,
-      "sha256": "89c79c119c33952a17ba6f9d58a66ec9944c45638f1baf66ab2859a23f89b5be",
-      "git_blob_sha1": "f614c05ce8038c65895370797da2179ff7f4aead",
+      "bytes": 3075,
+      "sha256": "9a79d86241a86c73dd14797d06a70397b8066fbd01b52e380e4d1b268788796a",
+      "git_blob_sha1": "2bd8c263461665ceba5753025c8c04ce7ff8b13f",
       "git_mode": "100644"
     },
     {
@@ -472,9 +472,9 @@
     },
     {
       "path": "docs/natural-language/REVIEW-COMPLETE.md",
-      "bytes": 10467,
-      "sha256": "fb6be3dfc64e76d36b8550daa3218dccf7d88827913cadf8f0cf44b3ce07ae33",
-      "git_blob_sha1": "af9d36bd2ef907e742b457c20e279d0255324d8b",
+      "bytes": 11900,
+      "sha256": "6e8100bcb86cc5a1448f27939e983857a6cadd39c3146cd982f93f0d8d2cc3e8",
+      "git_blob_sha1": "890c3e74e352bc8935f6aee54a5a54404af0ee9b",
       "git_mode": "100644"
     },
     {
@@ -486,9 +486,9 @@
     },
     {
       "path": "docs/natural-language/build-evidence.json",
-      "bytes": 5598,
-      "sha256": "36843dc0d232aa81e0d890daba6b48fb8a678fb806aee4bb624bcef496fa6bf9",
-      "git_blob_sha1": "70b3d177bf0d049c58cb7b726438f790c9af5298",
+      "bytes": 6233,
+      "sha256": "6c3d6dbde3d92600d56f18ef869ae4f50f97359be3fdf4a1859c1559019b7e33",
+      "git_blob_sha1": "b38e539d6d848af3516f0047bfac6390e6448e07",
       "git_mode": "100644"
     },
     {
@@ -577,9 +577,9 @@
     },
     {
       "path": "docs/natural-language/sections/10-denominators.tex",
-      "bytes": 21513,
-      "sha256": "0a59fd77a888fa369a96a71c915abfdc7151bb9529574b18e141ae653d43e5ba",
-      "git_blob_sha1": "a9be219d976721147779ea64981615e81daba330",
+      "bytes": 21533,
+      "sha256": "f7c8357a952073921fcd4aee991073cbd71b359fb4ea2f64933294a9ee117146",
+      "git_blob_sha1": "838276e8e7dbfb34f89cc88140ef2a7547d0a43e",
       "git_mode": "100644"
     },
     {
@@ -605,9 +605,9 @@
     },
     {
       "path": "docs/natural-language/sections/appendix-B.tex",
-      "bytes": 177858,
-      "sha256": "5cce9a5e0b7f7ae42f96ce242933f00db65738c69c6cca6bdb1346747a738500",
-      "git_blob_sha1": "ab6b7bb31a157e43f1b0cf94bd35f68f46b3a74b",
+      "bytes": 178087,
+      "sha256": "6837657fbd0b14d49be5d6dae088a35fabdf9f7d2cfefe96dd890bb60c130e29",
+      "git_blob_sha1": "0ad0c853225a08cd06c0a5f77bc37e234a33a444",
       "git_mode": "100644"
     },
     {
@@ -695,9 +695,9 @@
     },
     {
       "path": "docs/verification-20261204/README.md",
-      "bytes": 5142,
-      "sha256": "3e41de1292bfea9245955299485965c8b216ea195ace268996ef4ab979fce9d6",
-      "git_blob_sha1": "aca10fe826a5224ae5f96eb45a1c386dadb06289"
+      "bytes": 5471,
+      "sha256": "b49d40d9c788ccb9a951bb439d1a4b48958c59ebb48cb81863f1547dc7c63bd3",
+      "git_blob_sha1": "faba0c09974747c66eca294f9ec6c510caca5487"
     },
     {
       "path": "docs/verification-20261204/original-cache/README.md",
@@ -1180,10 +1180,28 @@
       "git_blob_sha1": "3b96975aab91d55d4789be2efe8a82301a02bb45"
     },
     {
+      "path": "docs/verification-20261204/translation/numbered-statements-pdf.json",
+      "bytes": 10158,
+      "sha256": "8306fe43644296669408e97bbe8488ae8e2eb33a5f78191e24c744d88e38492a",
+      "git_blob_sha1": "4050f8d130c7b0b875277137591f760ee7d28a21"
+    },
+    {
       "path": "docs/verification-20261204/translation/repeat-build.json",
       "bytes": 916,
-      "sha256": "ff43da71547af8e6daa032fc35ae7ce31a6798fad9da58978bd6f73b72d96c26",
-      "git_blob_sha1": "112a8c15c5c4f0b3cec8af369a0e8c621494b1e3"
+      "sha256": "e9b139007a33d77fef63bde65f507d617343e453698728a17ac8f6bf952e588e",
+      "git_blob_sha1": "51e15f65143e9eee8de124db3c00e1c1ded2e9ee"
+    },
+    {
+      "path": "docs/verification-20261204/translation/theorem-statements-1.md",
+      "bytes": 9322,
+      "sha256": "b2d38b0b591440a7db02f426e21a6d335ed6138044fcf6adfdc1ba0d028e0488",
+      "git_blob_sha1": "5fb93b5605a34a2a7cb217358bac91043b48be3d"
+    },
+    {
+      "path": "docs/verification-20261204/translation/theorem-statements-2.md",
+      "bytes": 7808,
+      "sha256": "d458faec9681d3569050cf1db4eda3376bfefb5bb1d008e172f38ef15c44f853",
+      "git_blob_sha1": "da35950102ab9cd7148e73eea7a074d357de9a00"
     },
     {
       "path": "ndjson-files.public.json",
