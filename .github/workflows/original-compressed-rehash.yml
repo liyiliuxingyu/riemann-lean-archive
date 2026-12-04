@@ -1,0 +1,48 @@
+name: Rehash original Main on compressed storage
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/original-compressed-rehash.yml'
+      - 'docs/verification-20261204/original-compressed/runner.sh'
+      - 'docs/verification-20261204/original-compressed/restore.sh'
+      - 'docs/verification-20261204/original-compressed/supervise.py'
+      - 'docs/verification-20261204/original-compressed/facets.py'
+      - 'docs/verification-20261204/original-compressed/limited-curl'
+  workflow_dispatch:
+    inputs:
+      reclaim_sdk_space:
+        description: Remove unused preinstalled SDKs on this disposable VM if space is low
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: original-compressed-rehash
+  cancel-in-progress: false
+
+jobs:
+  rehash:
+    if: github.event.repository.private == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/verification-20261204/original-compressed/
+            /docs/verification-20261204/original-cache/verify_original_cache.py
+      - name: Restore every pinned project archive and run Lake's no-build rehash
+        env:
+          RECLAIM_SDK_SPACE: ${{ github.event_name == 'push' || inputs.reclaim_sdk_space }}
+        run: bash docs/verification-20261204/original-compressed/runner.sh
+      - name: Keep the receipt and diagnostics
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: original-compressed-rehash-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/original-compressed-evidence/
+          if-no-files-found: warn
+          retention-days: 7

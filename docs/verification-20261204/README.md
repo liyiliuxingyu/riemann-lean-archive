@@ -32,3 +32,7 @@
 附录 E、F 已逐段校对并修订。附录 D 已逐段核对数学片段，另抽核局部跳跃窗口等条件。全书的标题引用已对照实际章节编号。[附录 D](translation/appendix-D-audit.md) · [附录 E](translation/appendix-E-audit.md) · [附录 F](translation/appendix-F-audit.md) · [章引用](translation/heading-references.md)
 
 Lean 内核已分别接受原始和替换 Gamma 因子证明后的 8 个工程声明。两组中 `gammaFactor_ne_zero`、`critLine`、`rh_of_every` 的类型、宇宙参数及公理一致。[CritLine 局部重放](original-pr1/critline/README.md) · [复验脚本和工作流说明](original-pr1/reproduce/README.md)
+
+本仓已触发[使用冻结导入、分别重新编译两端完整 CritLine 源码的工作流](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)，该次提交的[交付完整性检查](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512147)已通过。
+
+为原始基线准备了[在压缩卷恢复编译产物、重新散列并核验 Main 的流程](original-compressed/README.md)。该路径另行检查全部缓存输出，完整执行仍取决于托管机器实际可用容量。

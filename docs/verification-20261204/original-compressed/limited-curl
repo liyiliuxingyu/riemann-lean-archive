@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Preserve the publisher's atomic downloads, retries, backoff and SHA checks. Cap
+# only its 500-transfer command. All other clients receive the original arguments.
+set -eu
+args=("$@")
+for i in "${!args[@]}"; do
+  if [[ ${args[i]} == --user-agent && ${args[i+1]:-} == RiemannHypothesisCache/1.0 ]]; then
+    for j in "${!args[@]}"; do
+      if [[ ${args[j]} == --parallel-max && ${args[j+1]:-} == 500 ]]; then
+        args[j+1]=64
+        echo "Pinned project downloader: capped at 64 concurrent transfers." >&2
+        break
+      fi
+    done
+    break
+  fi
+done
+exec /usr/bin/curl "${args[@]}"
