@@ -8,6 +8,22 @@
 
 另行编译了 PR 的两份 Init/Std 小样本。去重前后，小定理的输出相同，其证明不依赖公理。环境探针比较了 1,114 个实际导入模块，117,079 条声明的名称、类型、值及宇宙参数均相同。探针列出的环境内可用公理也记录在日志中。两个 Python 回归测试均通过，其中包含 89 个随机有向无环图的独立比较和块注释边界反例。[样本实测输出](import-environment-probe.log) · [回归日志](import-regressions.log)
 
+## 实际改动模块与导入闭包
+
+从基线依赖索引的 909,822 条记录出发，逐一核对索引内的项目目标与 Git 源码树，再根据修改前后的真实导入头更新候选图。下表只统计原项目中的 Lean 模块，目标自身计入。“整包 Mathlib”一列表示是否存在直接或传递的整包导入。[逐目标闭包、哈希与导入路径](module-closures.json)
+
+| 改动模块 | 基线 | 候选 | 整包 Mathlib |
+| --- | ---: | ---: | --- |
+| `Formalism.GammaFactorNonvanishing.GammaFactor` | 新增 | 1 | 否 |
+| `Formalism.GammaFactorNonvanishing.CritLine` | 14,301 | 14,302 | 是 |
+| `Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip` | 2 | 3 | 是 |
+| `Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry` | 5 | 6 | 是 |
+| `ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient` | 2 | 2 | 是 |
+
+使用工程锁定的 Mathlib 提交 `0df444a360eaa60ab8c11dca51a86af692955474` 和 Lean 4.33.1，按原工程选项实际编译了新增的 `GammaFactor.lean`，退出码为零。该模块引入 `Mathlib.NumberTheory.LSeries.DirichletContinuation`，官方哈希程序给出的外部缓存闭包为 3,550 个模块。四份原有独立证明测试文件也以实际 Lean 编译通过，覆盖三个 Gamma 因子声明和一个拓扑声明的基线、候选版本。[编译输出与外部缓存范围](component-compile.json)
+
+对原来就存在且已修改的 `ClaimStrip`，两个真实模块均已编译。基线包使用其实际 `HalfPlane`，候选包添加实际新增的 `GammaFactor`。两端 `HalfPlane` 源文件逐字节相同。使用官方 `Lean.readModuleData` 分别读回两个 `.olean`，确认定理 `Claim.gamma_ne_zero` 的原始类型表达式及宇宙参数完全一致。两个产物中由 Lean 编译时写入的公理依赖均为 `propext`、`Classical.choice`、`Quot.sound`。[实际模块类型读回结果](component-compile.json)
+
 ## 重复主检查
 
 在已包含两个固定提交的仓库中，令 `candidate` 指向按上述候选提交检出的工作目录，其中应包含清单所列的 19,897 个候选源码和相邻的审计脚本。安装官方 Lean 4.33.1，并从仓库根目录执行以下命令。工作目录内原有证明源文件只读，输出写入当前目录。

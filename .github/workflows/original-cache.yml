@@ -1,0 +1,25 @@
+name: Verify original cache inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/original-cache.yml'
+      - 'docs/verification-20261204/original-cache/verify_original_cache.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: /docs/verification-20261204/original-cache/verify_original_cache.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Read the historical Git trees without checking out the source blobs
+        run: |
+          git fetch --depth=1 --filter=blob:none --no-tags origin b32465bf0a42b702d7834fbb5f983fe413fa5aa6
+      - name: Compare all source modules with the pinned cache list and verify the Main archive
+        run: python3 docs/verification-20261204/original-cache/verify_original_cache.py

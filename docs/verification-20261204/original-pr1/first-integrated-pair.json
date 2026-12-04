@@ -1,0 +1,10 @@
+{
+  "module": "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+  "new_shared_module": "Formalism.GammaFactorNonvanishing.GammaFactor",
+  "reused_dependency_source_at_both_commits": "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+  "reused_dependency_source_sha256": "6d03105a1174a42db5e15350f3def0fb5ea6fc98c24d19215bac05f4416346f7",
+  "candidate_source_sha256": "f6e30ccdcad62546340f9f7ab2e3eb9078c65111127c67605fe658b5d58798cd",
+  "candidate_compile_exit": 0,
+  "candidate_compile_seconds": 203.662,
+  "candidate_compiler_output": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean:64:4: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n"
+}

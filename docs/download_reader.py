@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download the two Chinese reading directories to a local ZIP, without Git."""
+"""Download the two Chinese reading directories to a local ZIP (Python 3.8+)."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
@@ -14,9 +14,9 @@ from urllib.request import Request, urlopen
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 REPOSITORY = "liyiliuxingyu/riemann-lean-archive"
-API = f"https://api.github.com/repos/{REPOSITORY}"
 RAW = f"https://raw.githubusercontent.com/{REPOSITORY}"
-DIRECTORIES = ("natural-language", "holtz-2612.03144v1")
+REFS = f"https://github.com/{REPOSITORY}.git/info/refs?service=git-upload-pack"
+DIRECTORIES = ("docs/natural-language/", "docs/holtz-2612.03144v1/")
 
 
 def get(url):
@@ -25,43 +25,60 @@ def get(url):
         return response.read()
 
 
-def tree(sha, recursive=False):
-    suffix = "?recursive=1" if recursive else ""
-    data = json.loads(get(f"{API}/git/trees/{sha}{suffix}"))
-    if data["truncated"]:
-        raise ValueError(f"incomplete Git tree: {sha}")
-    return data["tree"]
-
-
-def subtree(entries, name):
-    for entry in entries:
-        if entry["path"] == name and entry["type"] == "tree":
-            return entry["sha"]
-    raise ValueError(f"missing directory: {name}")
+def resolve_main():
+    # Git's smart HTTP v0 advertisement lists branch tips in length-prefixed packets.
+    data = get(REFS)
+    pos = 0
+    while pos + 4 <= len(data):
+        length = int(data[pos:pos + 4], 16)
+        pos += 4
+        if length == 0:
+            continue
+        if length < 4 or pos + length - 4 > len(data):
+            raise ValueError("invalid Git reference advertisement")
+        packet = data[pos:pos + length - 4].split(b"\0", 1)[0].rstrip(b"\n")
+        pos += length - 4
+        match = re.fullmatch(rb"([0-9a-f]{40}) refs/heads/main", packet)
+        if match:
+            return match.group(1).decode("ascii")
+    raise ValueError("the Git server did not advertise refs/heads/main")
 
 
 def reader_files(commit):
-    docs = tree(subtree(tree(commit), "docs"))
-    files = []
+    url = f"{RAW}/{commit}/docs/compact-delivery-manifest.json"
+    manifest = json.loads(get(url))
+    if manifest.get("schema") != "compact-delivery-v1" or manifest.get("repository") != REPOSITORY:
+        raise ValueError("unexpected delivery manifest")
+    files = {}
+    for row in manifest["files"]:
+        name = row["path"]
+        if not name.startswith(DIRECTORIES):
+            continue
+        path = PurePosixPath(name)
+        # A v1 manifest need not specify file modes. Reading files default to regular 0644.
+        mode = row.get("git_mode", "100644")
+        if (not path.name or str(path) != name or ".." in path.parts or "\\" in name
+                or "\0" in name or name in files or mode not in ("100644", "100755")):
+            raise ValueError(f"unsupported or duplicate reading file: {name}")
+        size = row["bytes"]
+        oid, digest = row["git_blob_sha1"], row["sha256"]
+        if (type(size) is not int or size < 0 or not re.fullmatch(r"[0-9a-f]{40}", oid)
+                or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+            raise ValueError(f"invalid file metadata: {name}")
+        files[name] = (name, size, oid, digest, mode)
     for directory in DIRECTORIES:
-        for entry in tree(subtree(docs, directory), recursive=True):
-            if entry["type"] == "tree":
-                continue
-            path = PurePosixPath(entry["path"])
-            if (entry["mode"] not in ("100644", "100755") or path.is_absolute()
-                    or ".." in path.parts or "\\" in entry["path"]):
-                raise ValueError(f"unsupported reading file: {entry['path']}")
-            name = f"docs/{directory}/{path}"
-            files.append((name, entry["sha"], entry["size"], entry["mode"]))
-    return sorted(files)
+        if not any(name.startswith(directory) for name in files):
+            raise ValueError(f"missing reading directory in delivery manifest: {directory}")
+    return [files[name] for name in sorted(files)]
 
 
 def download_verified(commit, entry):
-    name, expected, size, mode = entry
+    name, size, expected_oid, expected_digest, mode = entry
     data = get(f"{RAW}/{commit}/{quote(name)}")
     oid = hashlib.sha1(f"blob {len(data)}\0".encode("ascii") + data).hexdigest()
-    if len(data) != size or oid != expected:
-        raise ValueError(f"Git blob verification failed: {name}")
+    if (len(data) != size or oid != expected_oid
+            or hashlib.sha256(data).hexdigest() != expected_digest):
+        raise ValueError(f"file verification failed: {name}")
     return name, data, mode
 
 
@@ -80,7 +97,7 @@ def write_archive(commit, output):
         os.replace(temp_path, output)
     finally:
         temp_path.unlink(missing_ok=True)
-    total = sum(size for _, _, size, _ in files)
+    total = sum(entry[1] for entry in files)
     print(f"{commit}: {len(files)} verified files, {total:,} bytes")
     print(f"{output}: {output.stat().st_size:,} bytes")
 
@@ -91,9 +108,7 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("riemann-reader.zip"),
                         help="local ZIP to create or replace (default: riemann-reader.zip)")
     args = parser.parse_args()
-    commit = args.commit
-    if commit is None:
-        commit = json.loads(get(f"{API}/git/ref/heads/main"))["object"]["sha"]
+    commit = args.commit if args.commit is not None else resolve_main()
     if not re.fullmatch(r"[0-9a-fA-F]{40}", commit):
         parser.error("--commit must be a full 40-digit Git commit SHA")
     write_archive(commit.lower(), args.output)

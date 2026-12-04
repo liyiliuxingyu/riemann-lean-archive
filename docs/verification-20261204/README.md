@@ -7,6 +7,12 @@
 | 原始 Lean 4.33.1 精简草稿 | 比较 19,897 对源码的字节，使用固定版 Lean 解析全部 39,794 个导入头，编译导入环境的小型探针、新增的 Gamma 因子真实模块及四份独立证明样本。 | 20,058 个删去的导入均为重复项，首次出现顺序保持。草稿分支完整的 `Main` 构建仍是独立任务。[范围、原始日志与命令](original-pr1/README.md) |
 | 紧凑 Lean 4.35.0 | GitHub 工作流从本仓固定源码运行官方 `lake comparator --paranoid`，再比较独立重新导出的两个文件的长度和 SHA-256。 | [运行及阶段状态](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47248481275) · [实际驱动](../compact-comparator/run.sh) · [此前对 MIT 导出的本地重放](../verification-20261203/README.md) |
 
+原始基线的 175,187 个模块名与公开构建缓存清单逐一相符。已取得 `Main` 缓存文件并复算其 SHA-256。[源码与缓存核验方法](original-cache/README.md) · [本机实测日志](original-cache/run.log)
+
+独立核对三份已发布的编译清单，MIT 两次构建有 175,186 个模块哈希相同，唯一不同的是 `LocModel.olean`。另一发布方的同名模块集合完全一致，对应哈希全部不同。各清单的构建输入和差异范围见[三方清单比较](original-manifests/README.md)。
+
+原始精简草稿中，`ClaimStrip` 的基线与候选版本已分别使用真实项目依赖编译。读回两端的 `.olean` 后，`Claim.gamma_ne_zero` 的类型与宇宙参数逐项相同，编译时记录的公理依赖也一致。[真实模块编译记录](original-pr1/component-compile.json)
+
 ## 手稿的局部数学审阅
 
 固定英文修订稿和本仓 398 页中文译本的输入版本见[翻译来源表](../natural-language/sources.json)。以下核算使用同一组记号，并分别列明了采用的前提。

@@ -80,5 +80,179 @@
       "additional_downloaded_ltar_bytes": 228607867
     },
     "key_derivation": "Fixed Mathlib Cache.Hashing.getHash, original lakefile.lean, lean-toolchain, lake-manifest.json and dependency sources from locked revisions. The archive file names are the Lean-computed keys; HTTPS objects fetched from https://lakecache.blob.core.windows.net/mathlib4-master/f/ and unpacked with the release leantar."
+  },
+  "claimstrip_compiled_type_readback": {
+    "baseline_olean_bytes": 251768,
+    "candidate_olean_bytes": 242232,
+    "baseline_olean_sha256": "889a3cab8c2f512cf8b7968f3824d37bb158b3f9754718b989dd7d090fab6e1d",
+    "candidate_olean_sha256": "596f5958ee90264f93818e0e4c77fd4c6b1c74c5f3d47888f18eebe132863f78",
+    "library_API": "Lean.readModuleData, reading the actual compiled Git modules; types rendered with reprStr on ConstantInfo.type and the fixed ExportApiTypes.lean eraseBinderHygiene function.",
+    "is_theorem": true,
+    "declaration": "Claim.gamma_ne_zero",
+    "level_parameters": "[]",
+    "raw_type_expr_equal": true,
+    "raw_type_expr_sha256": "2198ab9e1a39026a8e8479230e3925ca28b7b65db33a3c08899c13dab5b6dc67",
+    "hygiene_erased_type_expr_equal": true,
+    "hygiene_erased_type_expr_sha256": "19eda4ffac14d6191f6768b9fea0dadc6009e8d08ba507140fd7a28129f5192a",
+    "serialized_axioms_extension": "_private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt",
+    "axiom_entries_in_both_compiled_modules": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "isolated_compiled_interface_pairs": {
+    "ReciprocityTheory.Gal.continuous_mkQ": {
+      "pair": {
+        "Baseline": {
+          "decl": "ReciprocityTheory.Gal.continuous_mkQ",
+          "is_theorem": true,
+          "levels": "[`u_1, `u_2]",
+          "raw_type_sha256": "1eddbf1908eee2ee808d7c9efc8c04892fc670f524b656c15c3bc63f1e87ee6f",
+          "hygiene_erased_type_sha256": "770ef87ff8f38080d978f5d0da0ccc7cdb1626f008542b6222a56ed44c43bd5b",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        },
+        "Standalone": {
+          "decl": "ReciprocityTheory.Gal.continuous_mkQ",
+          "is_theorem": true,
+          "levels": "[`u_1, `u_2]",
+          "raw_type_sha256": "cb1fd4b8eba0482373de4b4131aa83650374953123c83d78c0ea525e211088a5",
+          "hygiene_erased_type_sha256": "770ef87ff8f38080d978f5d0da0ccc7cdb1626f008542b6222a56ed44c43bd5b",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        }
+      },
+      "equal_fields": {
+        "decl": true,
+        "levels": true,
+        "is_theorem": true,
+        "raw_type_sha256": false,
+        "hygiene_erased_type_sha256": true,
+        "axioms": true
+      }
+    },
+    "Formalism.VW.gammaFactor_ne_zero": {
+      "pair": {
+        "Baseline": {
+          "decl": "Formalism.VW.gammaFactor_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+          "hygiene_erased_type_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        },
+        "Standalone": {
+          "decl": "Formalism.VW.gammaFactor_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+          "hygiene_erased_type_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        }
+      },
+      "equal_fields": {
+        "decl": true,
+        "levels": true,
+        "is_theorem": true,
+        "raw_type_sha256": true,
+        "hygiene_erased_type_sha256": true,
+        "axioms": true
+      }
+    },
+    "Claim.gamma_ne_zero": {
+      "pair": {
+        "Baseline": {
+          "decl": "Claim.gamma_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "184c296e2ad7325a7f98a3f4ed4c068e0a1feb3b4601f71745eacf84b4b1b346",
+          "hygiene_erased_type_sha256": "19eda4ffac14d6191f6768b9fea0dadc6009e8d08ba507140fd7a28129f5192a",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        },
+        "Standalone": {
+          "decl": "Claim.gamma_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "5ac01f7765942166f87c393446cbdc7422678055871f4f60643c1f9392c8824b",
+          "hygiene_erased_type_sha256": "19eda4ffac14d6191f6768b9fea0dadc6009e8d08ba507140fd7a28129f5192a",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        }
+      },
+      "equal_fields": {
+        "decl": true,
+        "levels": true,
+        "is_theorem": true,
+        "raw_type_sha256": false,
+        "hygiene_erased_type_sha256": true,
+        "axioms": true
+      }
+    },
+    "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero": {
+      "pair": {
+        "Baseline": {
+          "decl": "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+          "hygiene_erased_type_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        },
+        "Standalone": {
+          "decl": "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero",
+          "is_theorem": true,
+          "levels": "[]",
+          "raw_type_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+          "hygiene_erased_type_sha256": "e97936f4e57b6feb8892443b9302bb9aba807545477334b500e20c68ef3b744d",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "axioms_match_print_command": true
+        }
+      },
+      "equal_fields": {
+        "decl": true,
+        "levels": true,
+        "is_theorem": true,
+        "raw_type_sha256": true,
+        "hygiene_erased_type_sha256": true,
+        "axioms": true
+      }
+    }
   }
 }

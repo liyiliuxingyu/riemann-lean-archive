@@ -1,0 +1,72 @@
+{
+  "inputs": {
+    "hf": {
+      "url": "https://huggingface.co/datasets/JackMcCarthy/riemann-hypothesis-build/resolve/9036e64326acf4acfae159b96664e9708445c1d1/olean-manifest.sha256",
+      "sha256": "fb3609ad73a17102e6e3e2346c5358a9c0957bcf5945442a7e5ffaa00c441ff5",
+      "bytes": 64388496,
+      "olean": 175187,
+      "ilean": 175187,
+      "module_paths_sha256": "5ba79df21a07f9333420e12cb4fc56f2d908246e586e30eb68f8846b4c2ff08d"
+    },
+    "mit_original": {
+      "url": "https://math.mit.edu/~drew/grh/project-oleans.sha256",
+      "sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+      "bytes": 28865695,
+      "olean": 175187,
+      "ilean": 0,
+      "module_paths_sha256": "5ba79df21a07f9333420e12cb4fc56f2d908246e586e30eb68f8846b4c2ff08d"
+    },
+    "mit_sandbox": {
+      "url": "https://math.mit.edu/~drew/grh/sandbox-project-oleans.sha256",
+      "sha256": "51319e37e06fd80dc16cdbe3380e13967603cc36d529389f835ca48076c24859",
+      "bytes": 28865695,
+      "olean": 175187,
+      "ilean": 0,
+      "module_paths_sha256": "5ba79df21a07f9333420e12cb4fc56f2d908246e586e30eb68f8846b4c2ff08d"
+    }
+  },
+  "pairwise": {
+    "hf__mit_original": {
+      "only_first_count": 0,
+      "only_second_count": 0,
+      "shared_count": 175187,
+      "equal_hash": 0,
+      "different_hash": 175187,
+      "different_paths_sha256": "5ba79df21a07f9333420e12cb4fc56f2d908246e586e30eb68f8846b4c2ff08d"
+    },
+    "hf__mit_sandbox": {
+      "only_first_count": 0,
+      "only_second_count": 0,
+      "shared_count": 175187,
+      "equal_hash": 0,
+      "different_hash": 175187,
+      "different_paths_sha256": "5ba79df21a07f9333420e12cb4fc56f2d908246e586e30eb68f8846b4c2ff08d"
+    },
+    "mit_original__mit_sandbox": {
+      "only_first_count": 0,
+      "only_second_count": 0,
+      "shared_count": 175187,
+      "equal_hash": 175186,
+      "different_hash": 1,
+      "different_paths_sha256": "da5939f72fe41c91b7c621bb4cce290f927f1e593e1f6a583d78f511d1f37363",
+      "different_modules": {
+        "Formalism/LocalToGlobal/SiegelLatticeTheory/CokernelGLCounts/RankPointCounts/LocModel.olean": {
+          "hf": "5d7c2c3f78c0b1110a4445e1e461427e7f3b3b34d45593a2e243f8f4eb5fd190",
+          "mit_original": "b55278e22939409c55d8085f8b9d26431b3bef5132a5b07166ec8fd4c4092ae4",
+          "mit_sandbox": "612ca2f7fae47c832214d298427ec1fcdf7f35861402f7b9de200042801afda7"
+        }
+      }
+    }
+  },
+  "union_count": 175187,
+  "intersection_count": 175187,
+  "three_way_partition_on_intersection": {
+    "all_distinct": 1,
+    "only_mit_pair_equal": 175186
+  },
+  "Main.olean": {
+    "hf": "ce9a2006adda570c7404866ff3ceb4a7341c6c5d8ae7b56b6d8600b4c312d1ab",
+    "mit_original": "9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad",
+    "mit_sandbox": "9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"
+  }
+}

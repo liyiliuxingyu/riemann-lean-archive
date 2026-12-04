@@ -28,6 +28,8 @@
 
 若要复核原工程，入口是其固定工具链下的 `lake build Main`。MIT 公布的原工程解答导出为 61,570,595,788 字节，本次本地环境的总磁盘容量为 20 GiB。若要从紧凑版源码重新导出，可在空间充足的环境，从 `project/lean/compact/` 运行 `lake comparator --paranoid`，保存两份导出及校验和；现有紧凑版 CI 的范围、固定依赖和已有证据见[核验记录](verification-20261203/README.md)。
 
+[公开原始构建缓存](verification-20261204/original-cache/README.md)与本仓基线 175,187 个源模块逐一对应。完整缓存展开需要大容量存储。本轮已实编精简草稿的实际模块并读取其定理的编译结果，具体覆盖及未覆盖部分见[原始 PR 核验](verification-20261204/original-pr1/README.md)。三份已公布的编译清单有[逐模块比较记录](verification-20261204/original-manifests/README.md)。
+
 ## 按用途下载
 
 两份译本合计 40 个工作文件，首页的[论文直接下载与稀疏检出方法](../README.md)已用全新工作副本测试。该办法缓解了[整库下载过大的反馈](https://github.com/liyiliuxingyu/riemann-lean-archive/issues/5)。不需要 Git 时可下载[阅读包脚本](download_reader.py)，在本地打包两份 PDF、TeX 和许可。迁移已有归档或改写 Git 历史仍需仓库所有者另行决定。
