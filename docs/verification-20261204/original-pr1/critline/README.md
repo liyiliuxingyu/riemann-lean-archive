@@ -26,7 +26,7 @@
 
 为测量本机完整保留这些文件所需的空间，对基线闭包作了确定性抽样。按 `derive-critline-plan.py` 的基线顺序，用 Python 的 `random.Random('critline-v1').sample(order,160)` 选择 160 项，逐个实际下载、验证和展开。其 LTAR 共 7,907,481 B，`.olean` 共 146,841,976 B。按样本均值外推，仅基线闭包的项目 `.olean` 约为 12.2 GiB。与 MIT 清单比较，90 项逐字节相同、70 项不同。MIT 说明在不同构建路径下保存的 linter 消息会改变某些文件字节，另有一个模块的构建受绑定变量名的非确定性影响。在实际抽样中，全部 70 个不同文件都含有自身源码路径及构建前缀 `/home/jackmccarthy/remark/lean/src/`，90 个相同文件都不含自身源码路径。未对这 70 个文件作消除路径影响后的规范化逐字节比较。样本逐项数据见 `sample.json`。
 
-手动工作流的 `critline-frozen-imports` 模式可恢复这 14,301 个项目对象，对校验结果逐项留档，然后分别重新编译两份完整的 `CritLine.lean`，候选先编译新增的 `GammaFactor.lean`。该模式仍使用冻结版本的其余导入。完整候选集成还涉及 5,966 个受变更影响的模块。这里只给出有界的宿主机工作流，未运行这一 GitHub 作业。
+手动工作流的 `critline-frozen-imports` 模式可恢复这 14,301 个项目对象，对校验结果逐项留档，然后分别重新编译两份完整的 `CritLine.lean`，候选先编译新增的 `GammaFactor.lean`。该模式仍使用冻结版本的其余导入。完整候选集成还涉及 5,966 个受变更影响的模块。该工作流现已有成功的托管运行，见下方的完整源码重编记录。
 
 本版按 PR 的全部 19,902 个源码变动路径重算。此前的 5,899 仅计五个证明改动的影响；加入导入清理后，候选 CritLine 涉及 5,966 个自身或传递依赖有变的项目模块。冻结导入的源码复验范围保持相同。[全项目范围与计算方法](../full-scope/README.md)
 
@@ -35,3 +35,7 @@
 第二次运行在读入依赖清单时检测到摘要不符。配置误将解压后 JSON 的摘要用于 gzip 文件。现分别检查压缩文件与解压后的 JSON，并用实际文件及两种错误摘要测试拒绝路径。[第二次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47253286255)
 
 第三次运行完整恢复并逐件核对了 14,301 个基线缓存，然后在查找同一顶层命名空间下的依赖时停止。以 Lean 4.33.1 的两个真实小模块重现该问题后，改为在每个版本的独立输出目录链接全部冻结依赖，在重编目标前解除该目标的链接。回归测试验证了冻结对象的 SHA-256 保持不变。[缓存核验结果](frozen-closure.json) · [第三次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47253891014)
+
+## 完整 CritLine 源码的两端重编
+
+[工作流 47254597567](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47254597567) 已通过。它恢复并核对全部 14,301 个基线项目缓存，在各自的导入根目录重新编译两个提交的完整 CritLine 源文件。候选先从源码编译新 GammaFactor，其余导入固定在基线版本。三条定理的原始类型表达式、宇宙参数和公理输出逐字节相同。归档的 [API 输出](common-critline-api.json) 是两个相同 JSON 的共用副本。[原始度量](critline-comparison.json) · [产物校验](hosted-receipt.json) · [基线编译日志](baseline-critline.log) · [候选编译日志](candidate-critline.log)

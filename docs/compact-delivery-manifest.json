@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T02:49:36.676823+00:00",
+  "generated_at_utc": "2026-12-04T02:57:04.793969+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -313,9 +313,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 7479,
-      "sha256": "6ebf9d64e37e134ca4783611eb401db8d1eafd94601a97bb9f7ad271caed360d",
-      "git_blob_sha1": "782db8db34d923f59e3cc78ac8ad0c71f0c5f51b"
+      "bytes": 8028,
+      "sha256": "59ce5411754b63ba3d501309c2eda21d96034f92632aab0749f60426c543e3ef",
+      "git_blob_sha1": "3e98208208473f3fae6a9e5a63d4ed514f401596"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -695,9 +695,9 @@
     },
     {
       "path": "docs/verification-20261204/README.md",
-      "bytes": 4487,
-      "sha256": "3d871c239439f35ad67c51acfee5791928fa50fa83d4478e44c0e38376b58e4b",
-      "git_blob_sha1": "d179b7b92b718d43a6989134d06682805e63a2c6"
+      "bytes": 5055,
+      "sha256": "301e8f2f238c065bd724587a3d4f63a704f372a47d0e4c3810fc78ed890bc8d8",
+      "git_blob_sha1": "ffe9fd9f8e169069bf663f81ebe5df18f2fa3576"
     },
     {
       "path": "docs/verification-20261204/original-cache/README.md",
@@ -790,10 +790,16 @@
       "git_blob_sha1": "8a76098c6c71a2f91911c7b1a95b5b1ce8ebb5d7"
     },
     {
+      "path": "docs/verification-20261204/original-pr1/CompareDeclarations.lean",
+      "bytes": 3296,
+      "sha256": "914fde537011211e196a301c07290cdd11628cdd02c2e3a4853a2694f73514db",
+      "git_blob_sha1": "f5623251bda1d9a526255d2e59f6656ac9d66e4c"
+    },
+    {
       "path": "docs/verification-20261204/original-pr1/README.md",
-      "bytes": 7265,
-      "sha256": "bd644170282540c9f0c5a6ecb0fc7ef811b6b38657e95114269e39b8bd288367",
-      "git_blob_sha1": "3ef6e079bbc9a193ea507e9c8646e43437cfe2f1"
+      "bytes": 7727,
+      "sha256": "abbd4d80cfec768c2e2efe1ca3f20c4184aa4cc9fa5c9a89c5921ce16eacdef9",
+      "git_blob_sha1": "59be8a0fa84a816ea14e4927df16d5d5433fa451"
     },
     {
       "path": "docs/verification-20261204/original-pr1/component-compile.json",
@@ -803,9 +809,33 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/README.md",
-      "bytes": 6233,
-      "sha256": "424df678f8fab8fe563cc58ae2dee922f04695ca1aca616aa50ca736442bf60b",
-      "git_blob_sha1": "983200415d60d8834372199648816844009e7222"
+      "bytes": 6962,
+      "sha256": "0b9253d60521b2a433c98c086b2d406c6a62cde4f18ac40b87b00fb3c29e45ec",
+      "git_blob_sha1": "19803abe6ca507ea953204c3b59a73362dcf9ddd"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/baseline-critline.log",
+      "bytes": 386,
+      "sha256": "681b149711ac31a00e99692f350de50a837ec288410a9fe019c3ffdb01f01cd5",
+      "git_blob_sha1": "d21de2836e19f31aff3fd89e1ab5b7e0bd28d9ad"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/candidate-critline.log",
+      "bytes": 784,
+      "sha256": "953f4318a858e6859e6a84ed352554b2550b2686b638d2ea55ed36a98c464879",
+      "git_blob_sha1": "16fa02b8fb73775f0288441cc0e2ba2445f79d06"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/common-critline-api.json",
+      "bytes": 26282,
+      "sha256": "e7c30b8a9d5319fbd26f72200efc47bf748025a959bd0fab531d511290d5c47c",
+      "git_blob_sha1": "dbeb8237ca4020095e7c399bb4e0daf5cdd53ea2"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/critline-comparison.json",
+      "bytes": 2220,
+      "sha256": "cfff9cd44d27afc500764b2e30a6f575ba123baf4be0e04891712e87caec21e9",
+      "git_blob_sha1": "12f6c7881500462738b6cb17cebb7c5c3c3bc84c"
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/first-run.json",
@@ -824,6 +854,12 @@
       "bytes": 549,
       "sha256": "0efafd6ebc88258997766311341af91fae58b4ce74d72acf6f62888406dee37d",
       "git_blob_sha1": "e0c5ffbb0f2e5b572a3ab9988ec3482c87eb695f"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/critline/hosted-receipt.json",
+      "bytes": 832,
+      "sha256": "43cc7ebf4e7d5ba7982e0c75c4c480a967010b3952fc997f08a155abc4ca2747",
+      "git_blob_sha1": "ad32e000063140d4263cdea6046f09be3980dd99"
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/kernel-replay-summary.json",
@@ -863,9 +899,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/external-cache-sample.json",
-      "bytes": 4606,
-      "sha256": "8510e06eb3307f3ab30a5d4afdf7832a9ae96ca230664e647ade4e988309d9ee",
-      "git_blob_sha1": "0c9f255ca1792656f54f5c1852ca814073fc6d7c"
+      "bytes": 10231,
+      "sha256": "919c0fb6257606bcd24bbcdbd7b230ca8ae19225c975969afcaf647afdbba31d",
+      "git_blob_sha1": "7d73389f45408c56b2012af7c30ee48ee00337d4"
     },
     {
       "path": "docs/verification-20261204/original-pr1/first-integrated-pair.json",
@@ -917,9 +953,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/integrated-modules.json",
-      "bytes": 18991,
-      "sha256": "dd1dfc38411820d2237f6b6d573d9ce6a68bcf7fdb67ce364a660a231bf6e97d",
-      "git_blob_sha1": "6c6ec3a4ed66ab7212495003221598c71aa51be7"
+      "bytes": 23204,
+      "sha256": "8341278c641a08326444f70e631f54152e886023e07e8c3292f3bb247c34f5eb",
+      "git_blob_sha1": "bc0b9157cba9622b148ff3dede94757355fdc80f"
     },
     {
       "path": "docs/verification-20261204/original-pr1/module-closures.json",
@@ -929,9 +965,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/module-interface-inventory.json",
-      "bytes": 1475,
-      "sha256": "32528ce03deae3707fec42828057565f64f34abbb795aab8aa72fd5db36ebd7e",
-      "git_blob_sha1": "182b1e7f09cf86f0ceed33f13a3251e61e971e7a"
+      "bytes": 2501,
+      "sha256": "d7d3392b9eff89990e8cca32e1008e4904f7a1993b3fe44598d348187f541c21",
+      "git_blob_sha1": "4a1642cb20ade961c62001b674f57e0da2971106"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/Probe.lean",

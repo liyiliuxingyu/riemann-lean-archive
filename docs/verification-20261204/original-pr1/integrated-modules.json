@@ -209,6 +209,17 @@
         "output": "",
         "method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
         "olean_sha256": "553f27cf5b9777b9ad24255c807b0983fd8e36a566d5429cd9df8f2b515660dd"
+      },
+      {
+        "module": "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "git_blob": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+        "source_sha256": "d272db9d6780691c479d761147a61d88bff2f143e9d2bec06a6c5eeb94b4e417",
+        "local_transitive_key": "86cf68467624463abc9831dc3430ca88dad68cd4f2f81e77f54212cd13e9df1c",
+        "exit": 0,
+        "wall_seconds": 139.106,
+        "output": "ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean:184:0: warning: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.continuous_mkQ`:\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n",
+        "method": "compiled in this run",
+        "olean_sha256": "bf0db887131a28fc1f2eb0abcfd20ad8d42f9cf115bcdbf44e4165e41810d4ef"
       }
     ]
   },
@@ -279,10 +290,88 @@
           "Classical.choice",
           "Quot.sound"
         ]
+      },
+      "candidate": {
+        "is_theorem": true,
+        "decl": "ReciprocityTheory.Gal.continuous_mkQ",
+        "raw_type_expr_sha256": "dbbd0ed7c7ac924a52f2a666cb45f95498e1e1a33e829764ff4301a99bfc0415",
+        "hygiene_erased_type_expr_sha256": "1047c56418c08634f9a6a549b65dae77e2bc0035166073145f470924d15a3a1e",
+        "levels": "[`u_1, `u_3]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "same_normalized_type_levels_and_serialized_axioms": true
+    },
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "candidate": {
+        "is_theorem": true,
+        "decl": "Formalism.VW.gammaFactor_ne_zero",
+        "raw_type_expr_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+        "hygiene_erased_type_expr_sha256": "318df9644af136332219dee73829bbd456f965ec8dfb3a85921f3afcc57d741d",
+        "levels": "[]",
+        "serialized_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
       }
     }
   },
-  "scope": "Intermediate compilation snapshot. Individual entries report completed source compilations and interface comparisons only.",
-  "passed": false,
-  "status": "in_progress"
+  "scope": "Three selected preexisting changed modules compiled at baseline and candidate. Identical prerequisite closures may reuse a pinned locally compiled baseline olean; the newly added GammaFactor was compiled from its candidate Git source. CritLine and Main were outside this component build.",
+  "passed": true,
+  "component_compile_and_serialized_interfaces_passed": true,
+  "independent_print_axioms": {
+    "baseline": {
+      "exit": 0,
+      "wall_seconds": 234.508,
+      "axioms": {
+        "Claim.gamma_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ReciprocityTheory.Gal.continuous_mkQ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "stdout": "'Claim.gamma_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReciprocityTheory.Gal.continuous_mkQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "candidate": {
+      "exit": 0,
+      "wall_seconds": 233.154,
+      "axioms": {
+        "Claim.gamma_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ReciprocityTheory.Gal.continuous_mkQ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Formalism.VW.gammaFactor_ne_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "stdout": "'Claim.gamma_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReciprocityTheory.Gal.continuous_mkQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Formalism.VW.gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
 }

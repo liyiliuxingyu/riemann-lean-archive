@@ -1,5 +1,5 @@
 {
-  "scope": "Only the constants serialized in each target module by Lean.readModuleData; declaration names, universe parameter lists, theorem status, raw reprStr of full types, and reprStr after erasing bound-name macro scopes. Does not compare proof terms or declaration bodies.",
+  "scope": "Only the constants serialized in each target module by Lean.readModuleData; declaration names, universe parameter lists, theorem status, strict Expr.equal for raw types and after erasing bound-name macro scopes, plus strict Expr.equal on available proof terms, definitions, and opaque values.",
   "modules": {
     "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
       "baseline_count": 7,
@@ -7,7 +7,11 @@
       "bound_name_hygiene_erased_type_different": [],
       "candidate_count": 7,
       "candidate_only_names": [],
+      "declarations_with_values_on_both_sides": 7,
       "raw_type_different": [],
+      "raw_value_expr_different": [
+        "Claim.gamma_ne_zero"
+      ],
       "theorem_status_different": [],
       "universe_parameters_different": [],
       "olean_sha256": {
@@ -21,12 +25,34 @@
       "bound_name_hygiene_erased_type_different": [],
       "candidate_count": 20,
       "candidate_only_names": [],
+      "declarations_with_values_on_both_sides": 20,
       "raw_type_different": [],
+      "raw_value_expr_different": [
+        "GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero"
+      ],
       "theorem_status_different": [],
       "universe_parameters_different": [],
       "olean_sha256": {
         "baseline": "192d5be3461d93f2ee2ec511a8f8f2ee10efe7c00813527c4082307362f798fb",
         "candidate": "e3af52c3537427186b135b14bf387da3f8b1ee55d2e6abe96d3bb6d08c08e311"
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "baseline_count": 74,
+      "baseline_only_names": [],
+      "bound_name_hygiene_erased_type_different": [],
+      "candidate_count": 74,
+      "candidate_only_names": [],
+      "declarations_with_values_on_both_sides": 74,
+      "raw_type_different": [],
+      "raw_value_expr_different": [
+        "ReciprocityTheory.Gal.continuous_mkQ"
+      ],
+      "theorem_status_different": [],
+      "universe_parameters_different": [],
+      "olean_sha256": {
+        "baseline": "84a554fb83175057b449bbab58e770faf5fd22360738520afd3077e1b4d8cdb4",
+        "candidate": "bf0db887131a28fc1f2eb0abcfd20ad8d42f9cf115bcdbf44e4165e41810d4ef"
       }
     }
   }

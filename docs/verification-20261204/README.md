@@ -11,7 +11,7 @@
 
 独立核对三份已发布的编译清单，MIT 两次构建有 175,186 个模块哈希相同，唯一不同的是 `LocModel.olean`。另一发布方的同名模块集合完全一致，对应哈希全部不同。各清单的构建输入和差异范围见[三方清单比较](original-manifests/README.md)。
 
-原始精简草稿中，`ClaimStrip` 的基线与候选版本已分别使用真实项目依赖编译。读回两端的 `.olean` 后，`Claim.gamma_ne_zero` 的类型与宇宙参数逐项相同，编译时记录的公理依赖也一致。[真实模块编译记录](original-pr1/component-compile.json)
+原始精简草稿的 `ClaimStrip`、`DirichletLZeroSymmetry` 和 `ContinuousConstSMulQuotient` 均已在两个版本用真实项目依赖编译。三个模块中全部 101 个声明在名称、完整类型和宇宙参数上相同，98 个声明的证明项或定义项也相同，另三个恰为 PR 改写的证明。两端均另起 Lean 进程执行 `#print axioms`，结果与编译产物一致。[真实模块编译记录](original-pr1/integrated-modules.json) · [逐声明对照](original-pr1/module-interface-inventory.json)
 
 ## 手稿的局部数学审阅
 
@@ -36,3 +36,5 @@ Lean 内核已分别接受原始和替换 Gamma 因子证明后的 8 个工程�
 本仓已触发[使用冻结导入、分别重新编译两端完整 CritLine 源码的工作流](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)，该次提交的[交付完整性检查](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512147)已通过。
 
 为原始基线准备了[在压缩卷恢复编译产物、重新散列并核验 Main 的流程](original-compressed/README.md)。该路径另行检查全部缓存输出，完整执行仍取决于托管机器实际可用容量。
+
+[完整 CritLine 源码的托管重编](original-pr1/critline/README.md)也已通过；除候选新编译的 GammaFactor 外，双方使用同一批冻结导入。三个出口定理的原始类型、宇宙参数和公理输出逐字一致。[成功运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47254597567)

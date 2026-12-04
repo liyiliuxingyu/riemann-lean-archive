@@ -12,7 +12,20 @@
       "equal": true,
       "bytes": 66040,
       "cache_archive_sha256": "d71359f57d79e6d6e224d740d84e480d60409571445bde3b0eb43462e4c6a149",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "6637c8157b2952499c848e4ca75bbaf4a2eadbe989fa7e508ed61b88236eb212",
+      "local_vs_external_interfaces": {
+        "baseline_count": 12,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 12,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 12,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
       "actual": "13a42f09e1ac57b2de5ff4c9bc41dd6304764487194c948cc88d001c0574f313",
@@ -20,7 +33,20 @@
       "equal": true,
       "bytes": 277544,
       "cache_archive_sha256": "2a7773a5bbc2e7709f56f632b2b4cc969f9d7800f507c066f50880de20c262e1",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "192d5be3461d93f2ee2ec511a8f8f2ee10efe7c00813527c4082307362f798fb",
+      "local_vs_external_interfaces": {
+        "baseline_count": 20,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 20,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 20,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
       "actual": "012fb3acfcac5b3e111d3b22db3deb5569156b11fef5047be7889c0b272c8a19",
@@ -28,7 +54,20 @@
       "equal": false,
       "bytes": 251848,
       "cache_archive_sha256": "d158b712b14e7ccfb4f44fb5c07c718ffbcf2201ee2e7acaf24444e1dde959e3",
-      "embedded_cache_build_source_path": true
+      "embedded_cache_build_source_path": true,
+      "local_baseline_olean_sha256": "889a3cab8c2f512cf8b7968f3824d37bb158b3f9754718b989dd7d090fab6e1d",
+      "local_vs_external_interfaces": {
+        "baseline_count": 7,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 7,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 7,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
       "actual": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759",
@@ -36,7 +75,20 @@
       "equal": true,
       "bytes": 19840,
       "cache_archive_sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "6256a0e9e3ce22932d12dab8d0c3c4d95710ed51fd8f22e15e37aa4d5a0a85f1",
+      "local_vs_external_interfaces": {
+        "baseline_count": 4,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 4,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 4,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": {
       "actual": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045",
@@ -44,7 +96,20 @@
       "equal": true,
       "bytes": 126312,
       "cache_archive_sha256": "696f1ca0033e9f27a3e5fe19aa1e1ebafd215d23c77858d4967809e110094307",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "c11c6677e71acb15f59267a49733e219f458246ed43dd16cb37edca2d99637cf",
+      "local_vs_external_interfaces": {
+        "baseline_count": 33,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 33,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 33,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": {
       "actual": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed",
@@ -52,7 +117,20 @@
       "equal": true,
       "bytes": 142536,
       "cache_archive_sha256": "4e3170a1c8ad8744554ec178812cbc61a0ae44aed8a66e44ecc4597550758c0c",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "90d50b0c9207caa6d81f127f9e983dd62afd63ea8f6396dac769fdbe052ee3a2",
+      "local_vs_external_interfaces": {
+        "baseline_count": 43,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 43,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 43,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "Formalism.LandauZeroFreeBounds.Statement": {
       "actual": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00",
@@ -60,7 +138,20 @@
       "equal": true,
       "bytes": 29296,
       "cache_archive_sha256": "2eed81b4f4f32ef55c3907f4c3e8ef1707bd91fc0801179110ff894b43a160aa",
-      "embedded_cache_build_source_path": false
+      "embedded_cache_build_source_path": false,
+      "local_baseline_olean_sha256": "a765228ea489c9d6025b4878a24eb0947abf110e5dba97c076bb4a07981bbc85",
+      "local_vs_external_interfaces": {
+        "baseline_count": 4,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 4,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 4,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
       "actual": "e65de5f7713b8e836731832237625cd3d00f2a63345b259dfa722307976e2923",
@@ -68,7 +159,20 @@
       "equal": false,
       "bytes": 2943976,
       "cache_archive_sha256": "24e1368cf57d1d91c0aeca5ae5889dd29116d74eb72700e271f2124a61e6525f",
-      "embedded_cache_build_source_path": true
+      "embedded_cache_build_source_path": true,
+      "local_baseline_olean_sha256": "84a554fb83175057b449bbab58e770faf5fd22360738520afd3077e1b4d8cdb4",
+      "local_vs_external_interfaces": {
+        "baseline_count": 74,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 74,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 74,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     },
     "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": {
       "actual": "c35fc1642283ad25bc0730200dd2c0c4e69c5d238e42d9961e3bd8e7b994a496",
@@ -76,7 +180,28 @@
       "equal": false,
       "bytes": 2322552,
       "cache_archive_sha256": "94a455ae8f2ad4f60b90338f89f8cf07a10218402442eeef502fa30487129afc",
-      "embedded_cache_build_source_path": true
+      "embedded_cache_build_source_path": true,
+      "local_baseline_olean_sha256": "553f27cf5b9777b9ad24255c807b0983fd8e36a566d5429cd9df8f2b515660dd",
+      "local_vs_external_interfaces": {
+        "baseline_count": 106,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 106,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 106,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
     }
+  },
+  "local_vs_external": {
+    "modules": 9,
+    "names_and_interfaces_checked": 303,
+    "values_compared": 303,
+    "all_equal": true,
+    "method": "Compared declaration names, exact universe parameters, theorem status and full types with Lean.Expr.equal. Compared every available ConstantInfo.value? true, including theorem and opaque values, using Lean.Expr.equal. Both use readModuleData in Lean 4.33.1. Nothing is inferred from matching names alone.",
+    "field_convention": "Inside local_vs_external_interfaces, baseline denotes the locally compiled baseline, and candidate denotes the external binary for the same baseline source."
   }
 }
