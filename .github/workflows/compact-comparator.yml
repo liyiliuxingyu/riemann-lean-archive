@@ -1,0 +1,49 @@
+name: Compact Lean Comparator
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/compact-comparator.yml'
+      - 'docs/compact-comparator/run.sh'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: compact-comparator
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /project/lean/compact/
+            /docs/compact-comparator/run.sh
+      - name: Prepare the ephemeral Linux runner
+        run: |
+          # The hosted image includes unrelated SDKs. Retain the system C compiler and Git.
+          df -h "$GITHUB_WORKSPACE" /tmp
+          if (( $(df --output=avail -BG "$GITHUB_WORKSPACE" | tail -1 | tr -dc 0-9) < 45 )); then
+            sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /opt/ghc /opt/hostedtoolcache/CodeQL
+          fi
+          sudo apt-get -qq update
+          sudo apt-get -qy install --no-install-recommends bubblewrap zstd
+          df -h "$GITHUB_WORKSPACE" /tmp
+      - name: Build, compare and hash fresh exports
+        run: bash docs/compact-comparator/run.sh
+      - name: Preserve check logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: compact-comparator-evidence
+          path: ${{ runner.temp }}/compact-comparator-evidence/
+          if-no-files-found: warn
+          retention-days: 7

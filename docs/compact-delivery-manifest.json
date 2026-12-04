@@ -12,6 +12,12 @@
       "git_blob_sha1": "267ce18dcf96d5bfde79514556e9514c6c9e89b7"
     },
     {
+      "path": ".github/workflows/compact-comparator.yml",
+      "bytes": 1681,
+      "sha256": "12ee9c73b12806ffa45b57dd27038920050a5d963edf9a87f1b0842df1d2ca53",
+      "git_blob_sha1": "dd3a83153b1075c932af645d6d0cb49e60f3640b"
+    },
+    {
       "path": ".github/workflows/compact-lean.yml",
       "bytes": 2258,
       "sha256": "37ed43463af617fe387c03be55ada6c7d14c31259b43f2e262306fab46332bf6",
@@ -322,6 +328,12 @@
       "bytes": 1688,
       "sha256": "39c92d8235eb3f99d7418d0516957624a738bd2e44b534750383d0f2801a15bb",
       "git_blob_sha1": "30ec533416e6cff6742dddd10c0a3f19bab24905"
+    },
+    {
+      "path": "docs/compact-comparator/run.sh",
+      "bytes": 4682,
+      "sha256": "2c566ef2cc51ecdc959185a791a68d1dcd5b702dc3ac3b9e4fb0507fc9c5a444",
+      "git_blob_sha1": "c95ebfd82b8ae521fa11817429df42ef2e374c3a"
     },
     {
       "path": "docs/full-annotation-upload-verification-20261125.json",
