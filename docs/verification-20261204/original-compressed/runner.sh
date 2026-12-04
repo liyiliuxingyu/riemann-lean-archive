@@ -120,4 +120,8 @@ findmnt -T "$volume"
 [[ $(findmnt -n -o FSTYPE -T "$volume") == btrfs ]]
 stage=monitored-restore-and-rehash
 python3 "$tools_dir/supervise.py" "$volume" "$image" "$evidence" "$tools_dir"
+if [[ ${CHECK_EXACT_TREES:-false} == true ]]; then
+  stage=exact-archive-and-candidate-rehash
+  python3 "$tools_dir/../exact-trees/check.py" "$volume" "$evidence/exact-trees"
+fi
 stage=complete

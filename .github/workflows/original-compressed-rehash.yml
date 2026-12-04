@@ -9,6 +9,7 @@ on:
       - 'docs/verification-20261204/original-compressed/supervise.py'
       - 'docs/verification-20261204/original-compressed/facets.py'
       - 'docs/verification-20261204/original-compressed/limited-curl'
+      - 'docs/verification-20261204/exact-trees/check.py'
   workflow_dispatch:
     inputs:
       reclaim_sdk_space:
@@ -34,8 +35,10 @@ jobs:
           sparse-checkout: |
             /docs/verification-20261204/original-compressed/
             /docs/verification-20261204/original-cache/verify_original_cache.py
+            /docs/verification-20261204/exact-trees/check.py
       - name: Restore every pinned project archive and run Lake's no-build rehash
         env:
+          CHECK_EXACT_TREES: 'true'
           RECLAIM_SDK_SPACE: ${{ github.event_name == 'push' || inputs.reclaim_sdk_space }}
         run: bash docs/verification-20261204/original-compressed/runner.sh
       - name: Keep the receipt and diagnostics
