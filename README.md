@@ -2,7 +2,7 @@
 
 黎曼猜想相关 Lean 源码、中文数学说明、可恢复的源码单文件汇编，以及 `solution.ndjson.zst` 逐行中文注释的工程归档。
 
-本仓库保存黎曼猜想相关工程及其可复查的证据。**紧凑版已在本仓库的 GitHub Actions 中完整构建，五个公开定理的类型和公理依赖均通过检查。** 2026 年 12 月 3 日，又在本地使用独立 Rust 检查器 con-ron 验证了 MIT 发布的题面与紧凑版解答导出，五个目标均获接受。该次检查没有从本仓库源码重新生成导出。原始 Lean 4.33.1 大工程的本仓重编和自然语言证明的独立数学审阅仍待完成。[命令、哈希及原始日志](docs/verification-20261203/README.md)
+本仓库保存黎曼猜想相关工程及其可复查的证据。**紧凑版已在本仓库的 GitHub Actions 中完整构建，五个公开定理的类型和公理依赖均通过检查。** 2026 年 12 月 3 日，又在本地使用独立 Rust 检查器 con-ron 验证了 MIT 发布的题面与紧凑版解答导出，五个目标均获接受。该次检查没有从本仓库源码重新生成导出。原始 Lean 4.33.1 基线的 175,187 个项目模块已完整恢复，Lake 对 Main 的全树重新散列通过。[基线复验收据](docs/verification-20261204/original-compressed/evidence/README.md)。原始工程的全树源码重编和自然语言证明的独立数学审阅仍待完成。[命令、哈希及原始日志](docs/verification-20261203/README.md)
 
 ## 只下载论文和源码 · Download the translations
 
@@ -17,7 +17,7 @@
 python3 download_reader.py --output riemann-reader.zip
 ```
 
-复现上述版本时加上 `--commit f41662e0d69dfe54ed07e634ae3a7b33908a4635`。清单提供 `git_mode` 时，ZIP 保留普通文件的执行权限。旧清单省略此字段时使用 `0644`；上述提交的 40 个源文件均为该权限。
+复现上述 3.08 MiB 阅读包时加上 `--commit 39faab1cae469dec7ddb5d5e6ef394e9a43296cf`。清单提供 `git_mode` 时，ZIP 保留普通文件的执行权限。旧清单省略此字段时使用 `0644`；上述提交的 40 个源文件均为该权限。
 
 同时取回两套译本及全部可编辑文件，可在一个新目录的上级执行下列命令。To get both translations and their sources, use a shallow partial clone with sparse checkout.
 

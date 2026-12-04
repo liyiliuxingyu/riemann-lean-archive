@@ -1,0 +1,22 @@
+{
+  "modules": 175187,
+  "facets": {
+    "olean": {
+      "count": 175187,
+      "bytes": 94586302320
+    },
+    "ilean": {
+      "count": 175187,
+      "bytes": 4698624087
+    },
+    "trace": {
+      "count": 175187,
+      "bytes": 29081042
+    },
+    "c": {
+      "count": 175187,
+      "bytes": 1030524749
+    }
+  },
+  "manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04"
+}

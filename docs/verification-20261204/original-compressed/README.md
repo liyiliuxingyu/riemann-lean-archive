@@ -2,6 +2,8 @@
 
 手动工作流 `Rehash original Main on compressed storage` 使用公开仓库的标准 `ubuntu-24.04` 托管 runner，只接受默认分支。它恢复原始工程的 175,187 个模块，逐项确认落盘的四种文件，再调用固定 Lake 检查 `Main` 在重新计算文件哈希后是否仍为最新。成功所依赖的证明产物来自发布者记录的构建。若要独立确认源码能够生成这些产物，仍须重新编译证明。[固定缓存客户](https://github.com/homeowmorphism/riemann-hypothesis-original/blob/dfb571ff830b527224f1af09b00c7cccfc3b7ab3/verification/CACHE.md)
 
+2026 年 12 月 4 日全树恢复与重新散列成功。Lake 报告全部 183,893 项作业均为最新。[数字、收据与原始日志](evidence/README.md)
+
 ## 容量与临时目录
 
 标准公开 Linux runner 的公开规格为 4 vCPU、16 GB 内存和 14 GB SSD，单个托管任务最长 6 小时。不同镜像中可实际使用、可由 SDK 清理释放的物理空间会变化。抽样推算项目与依赖的数据块合计约 37.51 GB，再加项目及依赖下载缓存约 5.38 GB、Lean 发布压缩包 570,405,234 字节、展开工具链约 3.04 GB、源码、Git 对象、目录树及写时复制峰值。预留值用于决定能否开始运行，最终空间和用时取自该次运行的证据。[容量实测](STORAGE-SAMPLE.md) · [runner 规格](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) · [任务时限](https://docs.github.com/en/actions/reference/limits)

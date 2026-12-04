@@ -35,6 +35,6 @@ Lean 内核已分别接受原始和替换 Gamma 因子证明后的 8 个工程�
 
 本仓已触发[使用冻结导入、分别重新编译两端完整 CritLine 源码的工作流](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)，该次提交的[交付完整性检查](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512147)已通过。
 
-为原始基线准备了[在压缩卷恢复编译产物、重新散列并核验 Main 的流程](original-compressed/README.md)。该路径另行检查全部缓存输出，完整执行仍取决于托管机器实际可用容量。
+已在压缩卷恢复原始基线的全部 175,187 个项目模块，逐个确认四类编译文件。固定版 Lake 对 Main 重新散列，返回 0，报告全部 183,893 项作业均为最新。[实测收据与原始日志](original-compressed/evidence/README.md) · [复验方法](original-compressed/README.md)
 
 [完整 CritLine 源码的托管重编](original-pr1/critline/README.md)也已通过；除候选新编译的 GammaFactor 外，双方使用同一批冻结导入。三个出口定理的原始类型、宇宙参数和公理输出逐字一致。[成功运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47254597567)

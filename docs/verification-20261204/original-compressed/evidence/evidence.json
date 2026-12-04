@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "run": {
+    "repository": "liyiliuxingyu/riemann-lean-archive",
+    "workflow_commit": "61cf0cd622ae763b579538ad7b2b6de4e29f93bd",
+    "run_id": 47252893648,
+    "attempt": 1,
+    "job_id": 144772833616,
+    "job_conclusion": "success",
+    "job_url": "https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252893648/job/144772833616",
+    "workflow_url": "https://github.com/liyiliuxingyu/riemann-lean-archive/blob/61cf0cd622ae763b579538ad7b2b6de4e29f93bd/.github/workflows/original-compressed-rehash.yml",
+    "artifact_id": 15803869640,
+    "artifact_url": "https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252893648/artifacts/15803869640",
+    "artifact_bytes": 8877,
+    "artifact_sha256": "24132569220715034ad9bfea5e4d10fe1a4662881cce48a0ebd3994c25f9782b",
+    "artifact_expires_at": "2026-12-11T03:05:11Z"
+  },
+  "frozen_inputs": {
+    "archive_commit": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+    "archive_source_tree": "b41b516b1f7baee4d83ced235ecc71fd43c97695",
+    "cache_client_commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+    "cache_source_tree_including_Challenge": "24df20b62d9976ccd20da819bc20b16f808f0fdd",
+    "cache_publication": "e50d09817ad81469f737e8f637561e6ccf86c670",
+    "manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lake_version": "Lake version 5.0.0-src+819816b (Lean version 4.33.1)"
+  },
+  "inventory": {
+    "log_lines": [
+      "Archive baseline b32465bf0a42b702d7834fbb5f983fe413fa5aa6 matches all four published Git inputs.",
+      "All 175,187 source modules match cache list SHA-256 292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04.",
+      "Main artifact verified: 1,896 bytes, SHA-256 b28069c2670a2df1dbbf65f39004d4d20088d970292091b948b1aa3b37a0d151.",
+      "fetch-artifacts: pass 1: downloaded 175187/175187 (curl exit 0; 0 failed SHA-256 verification)",
+      "Decompressed 8690 file(s)",
+      "Restoring 175187 modules with stock leantar (24 workers)..."
+    ],
+    "project_modules": 175187,
+    "recorded_facets": 700748,
+    "logical_project_facet_bytes": 100344532198,
+    "mathlib_archives_decompressed": 8690,
+    "lake_jobs_reported": 183893
+  },
+  "capacity_bytes": {
+    "sample_count": 115,
+    "sample_interval_seconds": 15,
+    "preflight_host_available": 90964963328,
+    "image_cap_bytes": 77309411328,
+    "max_sampled_image_allocated": 48077914112,
+    "min_sampled_host_available": 42886918144,
+    "min_sampled_volume_available": 29219627008,
+    "first_sample": {
+      "utc": "2026-12-04T02:36:35.400727+00:00",
+      "stage": "starting-verifier",
+      "host_available_bytes": 90960171008,
+      "volume_available_bytes": 75144101888,
+      "image_allocated_bytes": 4792320
+    },
+    "last_sample": {
+      "utc": "2026-12-04T03:05:05.705657+00:00",
+      "stage": "lake-no-build-rehash-Main",
+      "host_available_bytes": 42886918144,
+      "volume_available_bytes": 29219627008,
+      "image_allocated_bytes": 48077914112
+    },
+    "final_btrfs_device_size": 77309411328,
+    "final_btrfs_device_allocated": 49417289728,
+    "final_btrfs_device_unallocated": 27892121600,
+    "final_btrfs_used": 47145639936,
+    "final_btrfs_space_profile_lines": [
+      "Data,single: Size:45105545216, Used:43776991232 (97.05%)",
+      "Metadata,DUP: Size:2147483648, Used:1684307968 (78.43%)",
+      "System,DUP: Size:8388608, Used:16384 (0.20%)"
+    ]
+  },
+  "stage_start_utc": {
+    "install-pinned-elan-and-lean": "2026-12-04T02:36:35Z",
+    "compare-archive-baseline-to-cache-inventory": "2026-12-04T02:36:53Z",
+    "checkout-frozen-cache-client": "2026-12-04T02:36:57Z",
+    "restore-mathlib-register-and-unpack-project": "2026-12-04T02:37:24Z",
+    "fetch-mathlib": "2026-12-04T02:38:08Z",
+    "fetch-pinned-project-archives": "2026-12-04T02:39:01Z",
+    "register-lake-map": "2026-12-04T02:42:08Z",
+    "verify-project-archives": "2026-12-04T02:47:13Z",
+    "stock-leantar-restore": "2026-12-04T02:48:15Z",
+    "check-all-restored-facets": "2026-12-04T02:59:50Z",
+    "lake-no-build-rehash-Main": "2026-12-04T03:00:05Z",
+    "check-frozen-source-after-rehash": "2026-12-04T03:05:07Z",
+    "completed": "2026-12-04T03:05:07Z"
+  },
+  "artifact_member_sha256": {
+    "facets.json": "85a20e6665fb6bcc8d3c545aeba4a7024b09fc55bce13decd32457643f1c1e7c",
+    "lean-version.txt": "63f3e16bf0258e2cc0ab3010eb1830723df9bb85097b7b72b0137b9be25a78e9",
+    "capacity.jsonl": "85abd68c6295f628e1d54d2133480fc28240e4fb6056e43ce069eff81e910606",
+    "lake-version.txt": "e475ba02fef5717a6caa256e1e25ac50268497b7d1e36955357f37b4701ee4a0",
+    "rehash.log": "b2961c4bf89218c9f97019b059996ed70f3d34ce69675aad5ffbd5b719e805bb",
+    "result.json": "39921c422ef463e4fa6a9913afe654d74b4be810a5842b125c09141b9d7e8cef",
+    "runner-status.txt": "cc08c70f69daa406725d36a98eb0fa9cbcef353d1920ac2a8e262b34303d9899",
+    "runner.log": "5280cd7b3a606650677dc7f2f1e4c22187086978cebba448b0f8b0a9d902360b",
+    "stage.txt": "d3be030801b90ea8057d3997d9845c7f850cc7b784450645d5ec2811cc927d7a"
+  }
+}

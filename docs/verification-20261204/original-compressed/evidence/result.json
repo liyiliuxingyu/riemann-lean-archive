@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "outcome": "completed",
+  "exit_code": 0,
+  "last_stage": "completed",
+  "elapsed_seconds": 1712.59,
+  "lake_no_build_rehash_main_passed": true,
+  "whole_project_rebuilt_from_source": false
+}
