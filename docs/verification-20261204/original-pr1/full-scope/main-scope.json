@@ -1,0 +1,138 @@
+{
+  "baseline_git": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate_git": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "original_project_config_identical_git_blobs": {
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f"
+  },
+  "source_trees": {
+    "baseline": "b41b516b1f7baee4d83ced235ecc71fd43c97695",
+    "candidate": "c23110c2fe6ed7f2f21dc8485f4f92843c25ddb0"
+  },
+  "source_module_counts": {
+    "baseline": 175187,
+    "candidate": 175188
+  },
+  "verified_import_index": {
+    "parts": 5,
+    "rows": 909822,
+    "bytes": 214948999,
+    "sha256": "1321696d0bd1141923163735d6479916ba1bf4061e2e78c7427fa0e3fe36c431"
+  },
+  "changes": {
+    "modified": 19901,
+    "added": [
+      "Formalism.GammaFactorNonvanishing.GammaFactor"
+    ],
+    "deleted": [],
+    "duplicate_cleanup": 19897,
+    "proof_manifest_files": [
+      "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+      "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+      "Formalism.GammaFactorNonvanishing.CritLine",
+      "Formalism.GammaFactorNonvanishing.GammaFactor",
+      "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+    ],
+    "unique_explicit_header_import_set_changed": [
+      "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+      "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+      "Formalism.GammaFactorNonvanishing.CritLine",
+      "Formalism.GammaFactorNonvanishing.GammaFactor"
+    ],
+    "input_manifests_sha256": {
+      "duplicate_import_changes.jsonl": "f09043aadcaca61b53b775be7895bc789aad9b09fe82780c144b6654e3bd8e08",
+      "proof_changes.json": "8bd0d53eb1f00bdaac710c5b34c25a30ca4baa75ca932269f0172b49220a6491"
+    }
+  },
+  "baseline": {
+    "Main": {
+      "closure_including_target": 175187,
+      "closure_sha256": "21f45a03c4d152c91034a8f3229c2c1f35961ad2f0f69e1a4dfd97fef8584841",
+      "direct_changed_sources": 19901,
+      "direct_changed_names_sha256": "d034c5d3b56acba5a2e83431332500e3703cef8d41bf5bcb810be9858eaaf8c2",
+      "direct_duplicate_cleanup": 19897,
+      "direct_proof_files": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+      ],
+      "reverse_affected_including_direct": 113852,
+      "reverse_affected_names_sha256": "e3876f45784ff8ddd4f92fceb5c665534948f3e567e553be20b05c839ecefd97",
+      "indirect_only": 93951,
+      "unaffected_source_and_transitive_imports": 61335,
+      "unaffected_names_sha256": "0c2060a4fc9f56ae39cb655ec0d2f1a2c365dd3bad1f013b5795bd443722bc80",
+      "reverse_affected_by_proof_files": 104974,
+      "reverse_affected_by_duplicate_cleanup": 81961,
+      "reverse_affected_by_both": 73083
+    },
+    "Formalism.GammaFactorNonvanishing.CritLine": {
+      "closure_including_target": 14301,
+      "closure_sha256": "f9b459cf483d7e0ddf417115f0987bc891d66f89e61f90c86f4479db9d1cf18f",
+      "direct_changed_sources": 88,
+      "direct_changed_names_sha256": "87472c65a82b074c13257f03989ed6f800099c9754fc83599834b3c3ce7e7891",
+      "direct_duplicate_cleanup": 85,
+      "direct_proof_files": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+      ],
+      "reverse_affected_including_direct": 5965,
+      "reverse_affected_names_sha256": "ee6151a1f01d92c4a6ab92eccec5092e13811556f1b32f40661f31162cfea8ac",
+      "indirect_only": 5877,
+      "unaffected_source_and_transitive_imports": 8336,
+      "unaffected_names_sha256": "efefb670a7e27ba3869802e1f78e501f80522c6e64c1eeb9ca3727b48d0be40e",
+      "reverse_affected_by_proof_files": 5898,
+      "reverse_affected_by_duplicate_cleanup": 137,
+      "reverse_affected_by_both": 70
+    }
+  },
+  "candidate": {
+    "Main": {
+      "closure_including_target": 175188,
+      "closure_sha256": "216499b9c301372af8a8b45bd77ed95c554f37d73ed980236d18892740954ae1",
+      "direct_changed_sources": 19902,
+      "direct_changed_names_sha256": "c015e92f75897ee1fb565e51c26dbe7d78218072a95e73909e170519a6e6df5e",
+      "direct_duplicate_cleanup": 19897,
+      "direct_proof_files": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+      ],
+      "reverse_affected_including_direct": 113853,
+      "reverse_affected_names_sha256": "9da03386f55f879c8156ae4850d4923f1b5f0db2c34c5d5d791beb2b0b98cbed",
+      "indirect_only": 93951,
+      "unaffected_source_and_transitive_imports": 61335,
+      "unaffected_names_sha256": "0c2060a4fc9f56ae39cb655ec0d2f1a2c365dd3bad1f013b5795bd443722bc80",
+      "reverse_affected_by_proof_files": 104975,
+      "reverse_affected_by_duplicate_cleanup": 81961,
+      "reverse_affected_by_both": 73083
+    },
+    "Formalism.GammaFactorNonvanishing.CritLine": {
+      "closure_including_target": 14302,
+      "closure_sha256": "a46cf7aae2be34f4eb9331469581007b1c07bbbc49e252580159b72418c7bf58",
+      "direct_changed_sources": 89,
+      "direct_changed_names_sha256": "60a096b593ac7c1367a6c3b0ab6426ed9cfcdf60b9dcad81397e04eea00db543",
+      "direct_duplicate_cleanup": 85,
+      "direct_proof_files": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+        "Formalism.GammaFactorNonvanishing.CritLine",
+        "Formalism.GammaFactorNonvanishing.GammaFactor",
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+      ],
+      "reverse_affected_including_direct": 5966,
+      "reverse_affected_names_sha256": "ebf678207947a521b16fe3f4b9b4f2d706767e291e00c89a2540030e78b130f8",
+      "indirect_only": 5877,
+      "unaffected_source_and_transitive_imports": 8336,
+      "unaffected_names_sha256": "efefb670a7e27ba3869802e1f78e501f80522c6e64c1eeb9ca3727b48d0be40e",
+      "reverse_affected_by_proof_files": 5899,
+      "reverse_affected_by_duplicate_cleanup": 137,
+      "reverse_affected_by_both": 70
+    }
+  },
+  "actual_candidate_lake_trace_hits_measured": false,
+  "digest_convention": "SHA-256 of sorted UTF-8 Lean module names, one LF after each name."
+}

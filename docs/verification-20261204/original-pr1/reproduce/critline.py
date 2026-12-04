@@ -19,7 +19,7 @@ MANIFEST_SHA = '292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04
 MIT_URL = 'https://math.mit.edu/~drew/grh/project-oleans.sha256'
 MIT_SHA = '375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25'
 STORE = 'https://rh-cache.taucetiproject.org/artifacts/leanprover-community/riemann-hypothesis/'
-PLAN_SHA = '5f0d5d2ff686cd88fb2231a85b9cc5c3fb7e3791e4616c1d16932e59d5654104'
+PLAN_SHA = '370f6052473405c339c4073eb107a3e8a3a89b86b944c06592af91ad87ad77cf'
 EXPORTS = ['Formalism.VW.gammaFactor_ne_zero', 'Formalism.VW.critLine', 'Formalism.VW.rh_of_every']
 ANALYTIC = 'Mathlib.NumberTheory.LSeries.DirichletContinuation'
 
@@ -46,7 +46,7 @@ def restore(root, only_targets=False):
         raise ValueError('Wrong project closure list')
     plan = json.loads(gzip.decompress(locked.read_bytes()))
     names = plan['baseline-topo']
-    if (len(names), len(plan['candidate-topo']), len(plan['candidate-affected'])) != (14301, 14302, 5899):
+    if (len(names), len(plan['candidate-topo']), len(plan['candidate-affected'])) != (14301, 14302, 5966):
         raise ValueError('Unexpected source impact scope')
     if only_targets:
         names = names[-3:]
@@ -88,7 +88,10 @@ def restore(root, only_targets=False):
                 _, _, filename, sha = rows[name]
                 if digest(tmp / filename) != sha:
                     raise ValueError('Wrong LTAR: ' + name)
-            subprocess.run(['leantar','--jobs','2','-f','-x','-j','-'], input=json.dumps(jobs), text=True, check=True)
+            # Rayon decompresses nested Lean expressions on Rust worker-thread stacks.
+            stack_bytes = max(64 * 1024 * 1024, int(os.environ.get('RUST_MIN_STACK', '0')))
+            subprocess.run(['leantar','--jobs','2','-f','-x','-j','-'], input=json.dumps(jobs),
+                           text=True, check=True, env={**os.environ, 'RUST_MIN_STACK': str(stack_bytes)})
             for name in chunk:
                 _, _, filename, sha = rows[name]
                 rel = module_path(name).with_suffix('.olean')
@@ -106,7 +109,7 @@ def restore(root, only_targets=False):
             print('Restored and hashed', start+len(chunk), 'of', len(names), flush=True)
     save(report / 'frozen-summary.json', {'manifest_sha256':MANIFEST_SHA, 'mit_manifest_sha256':MIT_SHA,
          'modules':len(names), 'mit_identical':matches, 'mit_different':len(names)-matches,
-         'frozen_project_oleans_directory':str(outputs), 'source_affected_candidate_project_modules':5899})
+         'frozen_project_oleans_directory':str(outputs), 'source_affected_candidate_project_modules':5966})
     return outputs
 
 
@@ -147,7 +150,7 @@ def run(root):
             if a[key] != b[key]:
                 raise ValueError('Changed '+key+': '+a['declaration'])
     env_report.update(scope='Both CritLine source files re-elaborated. Candidate uses its freshly compiled GammaFactor; every other imported project module is frozen at baseline.',
-        candidate_transitive_source_modules_that_may_require_recompilation=5899,
+        candidate_transitive_source_modules_that_may_require_recompilation=5966,
         complete_candidate_source_closure_rebuilt=False,
         compared_types=EXPORTS,baseline_axioms=[e['axioms'] for e in apis['baseline']],
         candidate_axioms=[e['axioms'] for e in apis['candidate']])

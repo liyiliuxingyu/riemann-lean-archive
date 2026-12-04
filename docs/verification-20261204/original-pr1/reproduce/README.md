@@ -16,7 +16,7 @@
 
 手动工作流提供三个范围。选择 `small-source-closures` 即运行上表中的三个小闭包。默认选择 `critline-frozen-imports` 时，工作流从第三方冻结缓存恢复基线 `CritLine` 的 14,301 个本工程模块，使用固定清单逐个验证 LTAR 的 SHA-256，并把解出的每个 `.olean` 与 MIT 独立公布的清单逐一比对。MIT 构建的绝对目录会写入部分 `.olean`，所以逐项记录差异。该模式需要足够的磁盘保存冻结的 `.olean` 和 Mathlib 缓存。
 
-随后，冻结依赖模式以未修改的基线源码重新编译 `CritLine`。它再用候选的真实源码重新编译 `GammaFactor` 和 `CritLine`。两次均导出 `Formalism.VW.gammaFactor_ne_zero`、`Formalism.VW.critLine`、`Formalism.VW.rh_of_every` 的实际类型和公理，结果在 `critline-comparison.json`。候选闭包有 14,302 个工程模块，其中 5,899 个的源码或传递导入涉及本次修改。此模式使用冻结的 `EveryCharacter` 等上游模块，不构成这 5,899 个模块全部按候选源码的重建。若某版本重新编译或导出失败，工作流返回失败，保留现有日志。
+随后，冻结依赖模式以未修改的基线源码重新编译 `CritLine`。它再用候选的真实源码重新编译 `GammaFactor` 和 `CritLine`。两次均导出 `Formalism.VW.gammaFactor_ne_zero`、`Formalism.VW.critLine`、`Formalism.VW.rh_of_every` 的实际类型和公理，结果在 `critline-comparison.json`。候选闭包有 14,302 个工程模块，其中 5,966 个的源码或传递导入涉及本次修改。此模式使用冻结的 `EveryCharacter` 等上游模块，不构成这 5,966 个模块全部按候选源码的重建。若某版本重新编译或导出失败，工作流返回失败，保留现有日志。
 
 `derive-critline-plan.py GIT_DIR OUTPUT.gz` 可以从含有两个固定提交的 Git 对象库重建顺序表。它校验完整五卷原工程导入索引、909,822 条导入记录和候选五个文件的实际导入。解压后 JSON 的 SHA-256 为 `ce2a79489b32355592208b48188f41e57245eca7a4d745373b7a3513fe450a84`。在已安装固定 Lean 的 Linux 主机上，`python3 critline.py WORKDIR --target-artifacts-only` 只恢复 `EveryCharacter`、`RhOfRight`、`CritLine` 三个缓存文件，供内核级检验使用。
 

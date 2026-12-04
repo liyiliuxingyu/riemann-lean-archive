@@ -24,6 +24,10 @@
 
 对原来就存在且已修改的 `ClaimStrip`，两个真实模块均已编译。基线包使用其实际 `HalfPlane`，候选包添加实际新增的 `GammaFactor`。两端 `HalfPlane` 源文件逐字节相同。使用官方 `Lean.readModuleData` 分别读回两个 `.olean`，确认定理 `Claim.gamma_ne_zero` 的原始类型表达式及宇宙参数完全一致。两个产物中由 Lean 编译时写入的公理依赖均为 `propext`、`Classical.choice`、`Quot.sound`。[实际模块类型读回结果](component-compile.json)
 
+同样在两端重新编译了含改动的 `DirichletLZeroSymmetry` 全模块及其所需项目依赖。读回前两组目标 `.olean`，逐项比较 `ClaimStrip` 的 7 个自有声明和 `DirichletLZeroSymmetry` 的 20 个自有声明。全部名称、原始类型、宇宙参数及定理身份完全相同。修改的 `GlobalTheory.Mem.An.zsym_gammaFactor_ne_zero` 在两端列出的传递公理也相同。[完整模块逐声明对照](module-interface-inventory.json) · [编译及定理读回记录](integrated-modules.json)
+
+另从公开缓存取出这批小闭包中基线的九个项目模块，逐个核对压缩包哈希、解出 `.olean` 并与 MIT 公布的文件哈希比对。其中六个字节相同，三个字节不同。三个不同的产物均包含缓存构建机的绝对源码目录。仅凭这一项差异无法判定声明是否不同。本节的源码编译均未使用这九个外部项目产物。[九个模块的逐项摘要](external-cache-sample.json)
+
 ## 重复主检查
 
 在已包含两个固定提交的仓库中，令 `candidate` 指向按上述候选提交检出的工作目录，其中应包含清单所列的 19,897 个候选源码和相邻的审计脚本。安装官方 Lean 4.33.1，并从仓库根目录执行以下命令。工作目录内原有证明源文件只读，输出写入当前目录。
@@ -39,4 +43,6 @@ python3 "$scripts/verify_import_cleanup.py" \
 ## 整棵工程的验证边界
 
 - 原始归档基线有 MIT 发布的独立全量构建记录。其隔离构建使用 Lean 4.33.1，随后生成的解答导出为 61,570,595,788 字节。本次使用的本地工作卷总容量约 20 GiB，内存约 9.7 GiB。MIT 对已导出文件的完整 Comparator 回放给出的资源参考约为 70 GB 磁盘及 100 GB 内存；这是回放规模，不能直接当作单独运行 `lake build Main` 的精确最低需求。[MIT 原始工程验证与资源说明](https://math.mit.edu/~drew/grh/) · [隔离构建时间线](https://math.mit.edu/~drew/grh/sandbox-timeline.txt)
-- 此次对基线及 PR 候选均未执行全树 `lake build Main`。候选头部解析只检查导入声明，未加载项目依赖或展开项目证明。PR 作者原有的四项局部证明测试适用于其独立测试环境。此次托管状态快照中，该候选仍为开放草稿，候选提交的 Actions 运行数为零；仓库现有两个活动工作流分别用于紧凑版完整构建和交付完整性核验。[PR 既有局部测试](https://github.com/liyiliuxingyu/riemann-lean-archive/tree/550ee3100e5b5460da2d373a80a5fffe2c2377f2/audits/lean_simplification_20261125/proof_tests) · [本次状态快照](source-scope.json)
+- 此次对基线及 PR 候选均未执行全树 `lake build Main`。候选头部解析只检查导入声明，未加载项目依赖或展开项目证明。四份独立测试的运行记录及真实项目模块的编译记录分别列于上文。此次托管状态快照中，该候选仍为开放草稿，候选提交的 Actions 运行数为零；仓库现有两个活动工作流分别用于紧凑版完整构建和交付完整性核验。[PR 既有局部测试](https://github.com/liyiliuxingyu/riemann-lean-archive/tree/550ee3100e5b5460da2d373a80a5fffe2c2377f2/audits/lean_simplification_20261125/proof_tests) · [本次状态快照](source-scope.json)
+
+[全 PR 的源码影响范围](full-scope/README.md)包含全部导入清理和证明改写。候选 Main 的 175,188 个项目模块中，113,853 个的源码或传递导入含有改动。

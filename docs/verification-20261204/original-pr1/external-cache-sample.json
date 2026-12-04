@@ -1,0 +1,82 @@
+{
+  "scope": "Nine cached baseline .oleans from independently published archives, checked against a separate MIT SHA-256 list. Every archive hash was checked before stock leantar extraction. No cached project .olean from this test is used in component source builds. Different bytes alone do not establish different Lean declarations.",
+  "cache_manifest": "https://rh-cache.taucetiproject.org/bootstrap/e50d09817ad81469f737e8f637561e6ccf86c670/modules.jsonl.gz",
+  "cache_manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+  "mit_manifest_sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+  "matches": 6,
+  "compared": 9,
+  "modules": {
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes": {
+      "actual": "c6742e9df9fed90fec8b0511f547430f6f192a67b192601577049c559616eb10",
+      "mit": "c6742e9df9fed90fec8b0511f547430f6f192a67b192601577049c559616eb10",
+      "equal": true,
+      "bytes": 66040,
+      "cache_archive_sha256": "d71359f57d79e6d6e224d740d84e480d60409571445bde3b0eb43462e4c6a149",
+      "embedded_cache_build_source_path": false
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "actual": "13a42f09e1ac57b2de5ff4c9bc41dd6304764487194c948cc88d001c0574f313",
+      "mit": "13a42f09e1ac57b2de5ff4c9bc41dd6304764487194c948cc88d001c0574f313",
+      "equal": true,
+      "bytes": 277544,
+      "cache_archive_sha256": "2a7773a5bbc2e7709f56f632b2b4cc969f9d7800f507c066f50880de20c262e1",
+      "embedded_cache_build_source_path": false
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "actual": "012fb3acfcac5b3e111d3b22db3deb5569156b11fef5047be7889c0b272c8a19",
+      "mit": "52130c410e163498c850dc1bdb7745a53eb690d654816d4ccb513fac39e2ff0b",
+      "equal": false,
+      "bytes": 251848,
+      "cache_archive_sha256": "d158b712b14e7ccfb4f44fb5c07c718ffbcf2201ee2e7acaf24444e1dde959e3",
+      "embedded_cache_build_source_path": true
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
+      "actual": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759",
+      "mit": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759",
+      "equal": true,
+      "bytes": 19840,
+      "cache_archive_sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4",
+      "embedded_cache_build_source_path": false
+    },
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": {
+      "actual": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045",
+      "mit": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045",
+      "equal": true,
+      "bytes": 126312,
+      "cache_archive_sha256": "696f1ca0033e9f27a3e5fe19aa1e1ebafd215d23c77858d4967809e110094307",
+      "embedded_cache_build_source_path": false
+    },
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": {
+      "actual": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed",
+      "mit": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed",
+      "equal": true,
+      "bytes": 142536,
+      "cache_archive_sha256": "4e3170a1c8ad8744554ec178812cbc61a0ae44aed8a66e44ecc4597550758c0c",
+      "embedded_cache_build_source_path": false
+    },
+    "Formalism.LandauZeroFreeBounds.Statement": {
+      "actual": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00",
+      "mit": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00",
+      "equal": true,
+      "bytes": 29296,
+      "cache_archive_sha256": "2eed81b4f4f32ef55c3907f4c3e8ef1707bd91fc0801179110ff894b43a160aa",
+      "embedded_cache_build_source_path": false
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "actual": "e65de5f7713b8e836731832237625cd3d00f2a63345b259dfa722307976e2923",
+      "mit": "0f3ef7af5c347838b78e325f696ab4f07a19943605a3d4837a306ad24a4222fb",
+      "equal": false,
+      "bytes": 2943976,
+      "cache_archive_sha256": "24e1368cf57d1d91c0aeca5ae5889dd29116d74eb72700e271f2124a61e6525f",
+      "embedded_cache_build_source_path": true
+    },
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": {
+      "actual": "c35fc1642283ad25bc0730200dd2c0c4e69c5d238e42d9961e3bd8e7b994a496",
+      "mit": "3bcc69d0498ad944d0af27ab219440b9fdf86d2658bbfe8a4902973822f595f9",
+      "equal": false,
+      "bytes": 2322552,
+      "cache_archive_sha256": "94a455ae8f2ad4f60b90338f89f8cf07a10218402442eeef502fa30487129afc",
+      "embedded_cache_build_source_path": true
+    }
+  }
+}

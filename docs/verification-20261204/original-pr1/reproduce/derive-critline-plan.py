@@ -41,7 +41,11 @@ def main(git_dir, output):
         total_rows += rows
     if total_hash.hexdigest()!=index_info['original']['sha256'] or total_rows!=909822:
         raise ValueError('Incomplete dependency index')
-    changed = set(PINS['versions']['candidate']['project_closure_sizes'])
+    proof_files = set(PINS['versions']['candidate']['project_closure_sizes'])
+    paths = subprocess.check_output([*git,'diff','--name-only','-z',base,head,'--',source]).decode().split('\0')
+    changed = {p.removeprefix(source).removesuffix('.lean').replace('/','.') for p in paths if p}
+    if len(changed) != 19902:
+        raise ValueError('Unexpected complete PR change count')
     def walk():
         affected = {}
         order = []
@@ -57,12 +61,12 @@ def main(git_dir, output):
         visit(CRITICAL)
         return order, [n for n in order if affected[n]]
     baseline, _ = walk()
-    for name in changed:
+    for name in proof_files:
         text=show(head, source + module_path(name).as_posix()).decode()
         deps = {line.removeprefix('import ').strip() for line in text.splitlines() if line.startswith('import ')}
         graph[name] = {d for d in deps if d != 'Mathlib' and not d.startswith('Mathlib.')}
     candidate, invalid = walk()
-    if (len(baseline),len(candidate),len(invalid)) != (14301,14302,5899):
+    if (len(baseline),len(candidate),len(invalid)) != (14301,14302,5966):
         raise ValueError('Unexpected source closure')
     plan = {'baseline-topo':baseline, 'candidate-topo':candidate, 'candidate-affected':invalid}
     data = json.dumps(plan, ensure_ascii=False, separators=(',',':')).encode()

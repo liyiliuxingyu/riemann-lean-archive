@@ -1,0 +1,33 @@
+{
+  "scope": "Only the constants serialized in each target module by Lean.readModuleData; declaration names, universe parameter lists, theorem status, raw reprStr of full types, and reprStr after erasing bound-name macro scopes. Does not compare proof terms or declaration bodies.",
+  "modules": {
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "baseline_count": 7,
+      "baseline_only_names": [],
+      "bound_name_hygiene_erased_type_different": [],
+      "candidate_count": 7,
+      "candidate_only_names": [],
+      "raw_type_different": [],
+      "theorem_status_different": [],
+      "universe_parameters_different": [],
+      "olean_sha256": {
+        "baseline": "889a3cab8c2f512cf8b7968f3824d37bb158b3f9754718b989dd7d090fab6e1d",
+        "candidate": "596f5958ee90264f93818e0e4c77fd4c6b1c74c5f3d47888f18eebe132863f78"
+      }
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "baseline_count": 20,
+      "baseline_only_names": [],
+      "bound_name_hygiene_erased_type_different": [],
+      "candidate_count": 20,
+      "candidate_only_names": [],
+      "raw_type_different": [],
+      "theorem_status_different": [],
+      "universe_parameters_different": [],
+      "olean_sha256": {
+        "baseline": "192d5be3461d93f2ee2ec511a8f8f2ee10efe7c00813527c4082307362f798fb",
+        "candidate": "e3af52c3537427186b135b14bf387da3f8b1ee55d2e6abe96d3bb6d08c08e311"
+      }
+    }
+  }
+}

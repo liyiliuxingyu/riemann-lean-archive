@@ -22,8 +22,12 @@
 
 ## 源码重编范围
 
-五卷原始依赖索引共有 909,822 条记录。对五个修改或新增的真实源文件更新直接导入后，`CritLine` 的本工程传递导入闭包从 14,301 个模块变为 14,302 个。候选的 8,403 个模块及其所有传递上游均未修改，5,899 个模块的源码或至少一个传递上游涉及修改。两处有改动的上游为 `ContinuousConstSMulQuotient` 与 `DirichletLZeroSymmetry`，候选还新增 `GammaFactor`。改动的 `ClaimStrip` 不在这条导入链上。
+五卷原始依赖索引共有 909,822 条记录。对五个修改或新增的真实源文件更新直接导入后，`CritLine` 的本工程传递导入闭包从 14,301 个模块变为 14,302 个。候选的 8,336 个模块及其所有传递上游均未修改，5,966 个模块的源码或至少一个传递上游涉及修改。两处有改动的上游为 `ContinuousConstSMulQuotient` 与 `DirichletLZeroSymmetry`，候选还新增 `GammaFactor`。改动的 `ClaimStrip` 不在这条导入链上。
 
 为测量本机完整保留这些文件所需的空间，对基线闭包作了确定性抽样。按 `derive-critline-plan.py` 的基线顺序，用 Python 的 `random.Random('critline-v1').sample(order,160)` 选择 160 项，逐个实际下载、验证和展开。其 LTAR 共 7,907,481 B，`.olean` 共 146,841,976 B。按样本均值外推，仅基线闭包的项目 `.olean` 约为 12.2 GiB。与 MIT 清单比较，90 项逐字节相同、70 项不同。MIT 说明在不同构建路径下保存的 linter 消息会改变某些文件字节，另有一个模块的构建受绑定变量名的非确定性影响。在实际抽样中，全部 70 个不同文件都含有自身源码路径及构建前缀 `/home/jackmccarthy/remark/lean/src/`，90 个相同文件都不含自身源码路径。未对这 70 个文件作消除路径影响后的规范化逐字节比较。样本逐项数据见 `sample.json`。
 
-手动工作流的 `critline-frozen-imports` 模式可恢复这 14,301 个项目对象，对校验结果逐项留档，然后分别重新编译两份完整的 `CritLine.lean`，候选先编译新增的 `GammaFactor.lean`。该模式仍使用冻结版本的其余导入。完整候选集成还涉及 5,899 个受变更影响的模块。这里只给出有界的宿主机工作流，未运行这一 GitHub 作业。
+手动工作流的 `critline-frozen-imports` 模式可恢复这 14,301 个项目对象，对校验结果逐项留档，然后分别重新编译两份完整的 `CritLine.lean`，候选先编译新增的 `GammaFactor.lean`。该模式仍使用冻结版本的其余导入。完整候选集成还涉及 5,966 个受变更影响的模块。这里只给出有界的宿主机工作流，未运行这一 GitHub 作业。
+
+本版按 PR 的全部 19,902 个源码变动路径重算。此前的 5,899 仅计五个证明改动的影响；加入导入清理后，候选 CritLine 涉及 5,966 个自身或传递依赖有变的项目模块。冻结导入的源码复验范围保持相同。[全项目范围与计算方法](../full-scope/README.md)
+
+首次托管源码复验在标准 Rust 线程栈上恢复 576 个缓存后出现栈溢出。固定同一批第 577–768 个文件，在本机复现同一 SIGABRT，随后将栈设为 8 MiB 和 64 MiB，两种配置都可完整恢复 192 个文件。工作流对 leantar 子进程设置 64 MiB 的线程栈下限。[首次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47252512225)

@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T02:36:04.093411+00:00",
+  "generated_at_utc": "2026-12-04T02:39:07.504891+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -791,9 +791,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/README.md",
-      "bytes": 6076,
-      "sha256": "c8707a599269ac64e45a0f9106463d72cbac3290139602da3b0c9b5c037d8115",
-      "git_blob_sha1": "62ef826f4fd4eb10a943ab7152b67dc08553ef33"
+      "bytes": 7265,
+      "sha256": "bd644170282540c9f0c5a6ecb0fc7ef811b6b38657e95114269e39b8bd288367",
+      "git_blob_sha1": "3ef6e079bbc9a193ea507e9c8646e43437cfe2f1"
     },
     {
       "path": "docs/verification-20261204/original-pr1/component-compile.json",
@@ -803,9 +803,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/README.md",
-      "bytes": 4660,
-      "sha256": "6e265befb95279416fc86664581da1a779529e9aa86ec3e74cd4c851d3bb22c1",
-      "git_blob_sha1": "351011f81d740bfd14070c4aa056c5a060ddbf95"
+      "bytes": 5391,
+      "sha256": "2f89adf7fc1149ada470a0918ae03d9df57f5f660abfdb1c1f6b02ffc189c056",
+      "git_blob_sha1": "e68a3aa12300b2915a0529a333351ef53c85d609"
     },
     {
       "path": "docs/verification-20261204/original-pr1/critline/frozen-and-new-gamma.json",
@@ -840,14 +840,38 @@
     {
       "path": "docs/verification-20261204/original-pr1/critline/scope.json",
       "bytes": 2279,
-      "sha256": "175215657361c4e8e2fb6129f69933f22a63391219ef6bf9fe8de5fa09008b35",
-      "git_blob_sha1": "57d31dd5ea90b1a4fe8aa6c9aa506893944a8e53"
+      "sha256": "5426fca88bcb338082bd9967c46818b07941da811b8245c3754705f5117124b3",
+      "git_blob_sha1": "8b472da0349b11baccd9983d101670bacc9772ce"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/external-cache-sample.json",
+      "bytes": 4606,
+      "sha256": "8510e06eb3307f3ab30a5d4afdf7832a9ae96ca230664e647ade4e988309d9ee",
+      "git_blob_sha1": "0c9f255ca1792656f54f5c1852ca814073fc6d7c"
     },
     {
       "path": "docs/verification-20261204/original-pr1/first-integrated-pair.json",
       "bytes": 965,
       "sha256": "9b1fdab9fd8c4499c881c5ea42c73e6fa1b8a5fd60202eb0274d689aafe91e24",
       "git_blob_sha1": "7b3f3b0aa2ab009fc39516a9aa46bacec0c757e0"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/full-scope/README.md",
+      "bytes": 2915,
+      "sha256": "17ecda27927b0ccdde07071201efcb6c3c3bf937786ae6266fa2a53c64deab9b",
+      "git_blob_sha1": "2fe73004252aa3b6de770aa7ac4fe1ae1ba2d0b6"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/full-scope/count.py",
+      "bytes": 8670,
+      "sha256": "c9021978f88b15347fcddb5a658ec0e90ef8acbeacba1b6c908e1de07ce5f800",
+      "git_blob_sha1": "ab714c1b5fa33fb520427623f88747c47a82c63f"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/full-scope/main-scope.json",
+      "bytes": 6743,
+      "sha256": "135e84a10674148fb03bb44c68327373975796520a6042522fe5abde7d8fbede",
+      "git_blob_sha1": "9fd0f787fdeaa62952baa38121d073f02475b8e4"
     },
     {
       "path": "docs/verification-20261204/original-pr1/import-cleanup.json",
@@ -880,6 +904,12 @@
       "git_blob_sha1": "404042fe287dee65ac213ca88b6b9f190b0459c8"
     },
     {
+      "path": "docs/verification-20261204/original-pr1/module-interface-inventory.json",
+      "bytes": 1475,
+      "sha256": "32528ce03deae3707fec42828057565f64f34abbb795aab8aa72fd5db36ebd7e",
+      "git_blob_sha1": "182b1e7f09cf86f0ceed33f13a3251e61e971e7a"
+    },
+    {
       "path": "docs/verification-20261204/original-pr1/reproduce/Probe.lean",
       "bytes": 2129,
       "sha256": "9079127b065951791bec4de45f93b4a7e7882a9d9c4af41f1866d2c276817c79",
@@ -888,8 +918,8 @@
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/README.md",
       "bytes": 4760,
-      "sha256": "fb4e251105963d1b5355541806b0a22699b0869e21b63744392fdd45c9533b0d",
-      "git_blob_sha1": "63bc4ea17b894c097e9f4f87790feb9d01df3dc4"
+      "sha256": "cd36524de3e2da5dc02646cc7a88233b68625ca6a2d519f38498d41c4e318772",
+      "git_blob_sha1": "82e0ae202bb7e695c212150f1a8f563037e7ce16"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/Replay.lean",
@@ -905,21 +935,21 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/critline-closures.json.gz",
-      "bytes": 335978,
-      "sha256": "5f0d5d2ff686cd88fb2231a85b9cc5c3fb7e3791e4616c1d16932e59d5654104",
-      "git_blob_sha1": "32f74aeb4fbad4c390fd7852d062734d5248c9e3"
+      "bytes": 336796,
+      "sha256": "82491b09b4fc3546333092e9619ae3769493bafddd13b74c33d62ad0ad02b3f1",
+      "git_blob_sha1": "9beac924f54394c03d23336b451a50f92c099b5e"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/critline.py",
-      "bytes": 10855,
-      "sha256": "136776c6ddce31b8053887dd6a3e8345acefc07d46f1d3d0e62393652405593c",
-      "git_blob_sha1": "48189dab473acd6b748ff03e277f9583cb99c8cc"
+      "bytes": 11117,
+      "sha256": "a779ba8c021f0610be093ad66c1980bd3a4cdb64b190748a8957cf7f8c3ec966",
+      "git_blob_sha1": "2bdd5b292d8040a7f38e4fb70c693b379a4e7b45"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/derive-critline-plan.py",
-      "bytes": 3110,
-      "sha256": "8feb4e8cb22f7e6b77e93b74c155f5c0deedbaf29e1ff86eea901393efa94c45",
-      "git_blob_sha1": "1c3142c6bf623affe713377f9cfbe2baa47d5ae4"
+      "bytes": 3423,
+      "sha256": "ffe47b8a869c92c362ecfe25f4e8a338e5e730a24821f50bd06dd0aca96528b1",
+      "git_blob_sha1": "226deb9ed502c5124ef39d946d3ef127fba4d7ce"
     },
     {
       "path": "docs/verification-20261204/original-pr1/reproduce/pins.json",
