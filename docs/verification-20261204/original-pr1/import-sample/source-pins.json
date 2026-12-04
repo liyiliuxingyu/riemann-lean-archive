@@ -1,0 +1,46 @@
+{
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "git_blobs": {
+    "baseline": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosets.lean": "afe411d9761613aa8bbba4bb9235145764d4a03f",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCount.lean": "2d1b463a65c8a556f85532db91144a177057194a",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumps.lean": "7ea30f05ea47d5f38d4b8905ecb5459c263f3552",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmall.lean": "f87b4df4875ee3552ffbb74451a574c19edcde37",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentation.lean": "a4acfa7919798e31a0701a8f884bc16026f9dd70",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfForm.lean": "84d5890fce38452a689fe065307fadccb9544b13",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOne.lean": "4fc55282a17cada843afab81acee6290e2d40fa6",
+      "src/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/MemOfFixedByAutomorphisms.lean": "9ffe106d739e57c8c151d51f3cfa8a08f152f8c8",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosetsStatement.lean": "ba5f46fa597c4ba29c5fc2cc135acec63277d499",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCountStatement.lean": "93abf513147b7d91c8c2dad95877b1443d85f75e",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumpsStatement.lean": "1d396627159658aa83e1063245f87ab386939926",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmallStatement.lean": "d5a6c78f52ae15de8639ab85fca1ca37487fb635",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentationStatement.lean": "1c90eaed3bed7b3a50660380afb74d257d4c58fd",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfFormStatement.lean": "e54dbef0d2a922bc9c3c4dbc98236ca3407af174",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOneStatement.lean": "08d4efa465c4ae288498c2a0c60d9c42826a39bd"
+    },
+    "candidate": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosets.lean": "afe411d9761613aa8bbba4bb9235145764d4a03f",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCount.lean": "2d1b463a65c8a556f85532db91144a177057194a",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumps.lean": "7ea30f05ea47d5f38d4b8905ecb5459c263f3552",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmall.lean": "f87b4df4875ee3552ffbb74451a574c19edcde37",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentation.lean": "a4acfa7919798e31a0701a8f884bc16026f9dd70",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfForm.lean": "84d5890fce38452a689fe065307fadccb9544b13",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOne.lean": "4fc55282a17cada843afab81acee6290e2d40fa6",
+      "src/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/MemOfFixedByAutomorphisms.lean": "cdcaeca893678d1bd0587b1152980d871726f96b",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosetsStatement.lean": "8fe63589f065a78b21c93aa1eb6c0f481d5dd649",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCountStatement.lean": "4904d161a23505abfd5f162b9cdede287cbc1f33",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumpsStatement.lean": "cdd75e45e7824f3b3f013078584f49fd729526be",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmallStatement.lean": "8022f968bbf85d404ca72626533da829ba5e5264",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentationStatement.lean": "f699b868ab8350775876d434d2d705eb0882d28b",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfFormStatement.lean": "0e093d0f248db40f8be62ab3f0d9f31e445d7a3f",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOneStatement.lean": "ce4c7b867b8406f9f78e986502f7c8a23feeef94"
+    }
+  }
+}

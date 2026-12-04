@@ -1,0 +1,234 @@
+{
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "dependency_index_sha256": "1321696d0bd1141923163735d6479916ba1bf4061e2e78c7427fa0e3fe36c431",
+  "manifest_sha256": "f09043aadcaca61b53b775be7895bc789aad9b09fe82780c144b6654e3bd8e08",
+  "source_change_population": 19897,
+  "excluded_modules_from_other_run": [
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+    "Formalism.GammaFactorNonvanishing.GammaFactor",
+    "Formalism.LandauZeroFreeBounds.Statement",
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+  ],
+  "eligible_with_up_to_three_unchanged_project_prerequisites": 1570,
+  "eligible_counts_by_project_closure_including_self": {
+    "1": 1,
+    "2": 1037,
+    "3": 326,
+    "4": 206
+  },
+  "eligible_top_level_counts": {
+    "CompanionTheory": 8,
+    "Development": 1562
+  },
+  "selected": [
+    {
+      "module": "Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms",
+      "path": "project/lean/original/src/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/MemOfFixedByAutomorphisms.lean",
+      "before_sha256": "14a8a49d0967fdb49329a70c60b79c5f8d1e539e3a4dd76f63e227fbf390a6cb",
+      "after_sha256": "4bdb068b836987263c4bb7452c177ab2e0f64c2be6e92d2551e819ce4a060cbe",
+      "removed_lines": [
+        2
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement",
+      "path": "project/lean/original/src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosetsStatement.lean",
+      "before_sha256": "6b906034ab3e106408cf39a16db5fe83f50c80cf782007558f3924f860eccbb7",
+      "after_sha256": "e6d6359692990883a008d496d32cceefd6613ae48a3e693b63bbfbdd92248566",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+          "git_blob": "afe411d9761613aa8bbba4bb9235145764d4a03f",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement",
+      "path": "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCountStatement.lean",
+      "before_sha256": "6674513e9b3d28d744de11f2522750d98d5b1e2a00e85cf78601579386e6ea5f",
+      "after_sha256": "71cf84e149cc4d4a4974267741153d039c5e7e4a9cbf5a1d559cfa6b8a9a7a9f",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+          "git_blob": "2d1b463a65c8a556f85532db91144a177057194a",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement",
+      "path": "project/lean/original/src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumpsStatement.lean",
+      "before_sha256": "c82e440e8c9448f9f6da6e662e58f23bd08b8ddadbdc6cfa836dbd6945b4b47a",
+      "after_sha256": "be4d4d9a426f73d7c5622824953b88cf517db910de87043525c00644e6ac1ea9",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps",
+          "git_blob": "7ea30f05ea47d5f38d4b8905ecb5459c263f3552",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement",
+      "path": "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmallStatement.lean",
+      "before_sha256": "6934760c8293116be15a7e662be3d639ac8a782b31e7858403a7fa1879123a02",
+      "after_sha256": "fe8731d31f8b173dc0a1f5e8575e9fd9bffa724da17cbc8d36d252cd70e72663",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+          "git_blob": "f87b4df4875ee3552ffbb74451a574c19edcde37",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement",
+      "path": "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentationStatement.lean",
+      "before_sha256": "f461a214a2e7cfb3d9ae45c3ac604cb61354be23d10d220e2ab84803519573a1",
+      "after_sha256": "1f736eee49a0dace7c5f79eab5630488e87608469074d2f2aa4b355d8abcffbb",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+          "git_blob": "a4acfa7919798e31a0701a8f884bc16026f9dd70",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement",
+      "path": "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfFormStatement.lean",
+      "before_sha256": "2cfe302bef80804583a250b215a1293527e3faad5a8a025f69100723b409ecc2",
+      "after_sha256": "167be63d74151a560402b9f52d2759f0a14055084e0db0418aa9923a8da76b86",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+          "git_blob": "84d5890fce38452a689fe065307fadccb9544b13",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement",
+      "path": "project/lean/original/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOneStatement.lean",
+      "before_sha256": "c41f99911bf4feee68be29661638259f09f9fe56e10e898739d48d84f08b3eea",
+      "after_sha256": "fa96f9f5237e521860d90b5fe4019060fb5f0f131d21a30a28c6f8567cb551d4",
+      "removed_lines": [
+        3
+      ],
+      "removed_bytes": 15,
+      "removed_source": [
+        "import Mathlib"
+      ],
+      "unchanged_project_prerequisites": [
+        {
+          "name": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+          "git_blob": "4fc55282a17cada843afab81acee6290e2d40fa6",
+          "project_imports": []
+        }
+      ],
+      "direct_external_imports": [
+        "Mathlib"
+      ],
+      "closure_external_imports": [
+        "Mathlib"
+      ]
+    }
+  ]
+}

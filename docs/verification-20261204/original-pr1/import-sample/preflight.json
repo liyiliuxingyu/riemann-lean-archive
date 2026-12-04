@@ -1,0 +1,57 @@
+{
+  "scope": "Six unchanged public prerequisite oleans matched MIT and were restored by original Lake with --no-build --rehash. The seventh is scheduled for an independent source rebuild. Source-pair elaboration is not asserted by this preflight.",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lake_exit": 0,
+  "lake_final_line": "All targets up-to-date (8711 jobs).",
+  "rows": [
+    {
+      "module": "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+      "public_archive_olean_sha256": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+      "mit_olean_sha256": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+      "equal": true,
+      "lake_unpacked_input": "ce1877a4f1a34a02"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+      "public_archive_olean_sha256": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+      "mit_olean_sha256": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+      "equal": true,
+      "lake_unpacked_input": "45f1bf49f831fb48"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+      "public_archive_olean_sha256": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+      "mit_olean_sha256": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+      "equal": true,
+      "lake_unpacked_input": "40d1dc6fe05c4a54"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+      "public_archive_olean_sha256": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+      "mit_olean_sha256": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+      "equal": true,
+      "lake_unpacked_input": "1cdacd63a41d607b"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+      "public_archive_olean_sha256": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+      "mit_olean_sha256": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+      "equal": true,
+      "lake_unpacked_input": "10d0201c63bb4dcc"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+      "public_archive_olean_sha256": "8c9cbc5c3386795a3666f21fcbc8dda4bdf6e8b3225c25d8820aa95743b514f7",
+      "mit_olean_sha256": "e676eaeb798489bed21032ee767b6637a9373cccaba1c7c47c9c0039aeaa027f",
+      "equal": false
+    },
+    {
+      "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps",
+      "public_archive_olean_sha256": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a",
+      "mit_olean_sha256": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a",
+      "equal": true,
+      "lake_unpacked_input": "72928536840d2ff3"
+    }
+  ]
+}

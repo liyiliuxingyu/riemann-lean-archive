@@ -1,0 +1,50 @@
+{
+  "scope": "local fixed-object and prepared external-environment preflight; no candidate compilation or cold recovery run",
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "batch_sha256": "53b901a2b4e017b83566b2036964057823ca60db01be0ab15e410df3887303cb",
+  "qualified_order_sha256": "982d263f509de71de9b308275b671b832faea80c02f45a2f6ffa4bada095d337",
+  "facts": {
+    "eligible": 1570,
+    "changed_targets": 128,
+    "unchanged_prerequisites": 128,
+    "targets_per_closure_size": {
+      "2": 128
+    },
+    "removed_import_lines_total": 128,
+    "top_level_directory": {
+      "Development": 128
+    },
+    "checked_commit_path_blob_triples": 518,
+    "config_files": 3,
+    "candidate_sources_at_new_project_path": 256,
+    "fresh_project_has_no_build_or_project_cache": true,
+    "strict_no_lazy_git_reads": true
+  },
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "original_config_objects": {
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800"
+  },
+  "external_package_commits_checked": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "separate_driver_smoke_test": {
+    "scope": "two small synthetic Lean modules solely to exercise the new driver; none are original project modules",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "native_source_builds": 2,
+    "expected_failure_before_unstage": 3,
+    "project_cache_only_first_pass": 0,
+    "native_archive_restorations": 2,
+    "verified_olean_ilean_c": true
+  }
+}

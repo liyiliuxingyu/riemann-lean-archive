@@ -40,6 +40,12 @@ lake exe cache get --cache-from=master Mathlib 2>&1 | tee "$evidence/mathlib-cac
 lake --no-build --rehash build +Mathlib 2>&1 | tee "$evidence/mathlib-rehash.log"
 grep -Fq 'All targets up-to-date' "$evidence/mathlib-rehash.log"
 
+if [[ ${GRH_SETUP_ONLY:-} == 1 ]]; then
+  printf 'project=%s\n' "$root/project" >> "${GITHUB_OUTPUT:?}"
+  printf '%s\n' "$root/lean-4.33.1-linux/bin" >> "${GITHUB_PATH:?}"
+  exit 0
+fi
+
 python3 "${GRH_BUILD_DRIVER:-$here/slice.py}" \
   --project "$root/project" --work "$root/work" \
   --output "$evidence/output" --seed "$here/seed"

@@ -1,15 +1,6 @@
 name: Rebuild and restore the ten-module PR 1 candidate slice
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/original-pr1-candidate-slice.yml'
-      - 'docs/verification-20261204/original-pr1/candidate-slice/prepare.py'
-      - 'docs/verification-20261204/original-pr1/candidate-slice/run-ci.sh'
-      - 'docs/verification-20261204/original-pr1/candidate-slice/slice.py'
-      - 'docs/verification-20261204/original-pr1/candidate-slice/slice-inputs.json'
-      - 'docs/verification-20261204/original-pr1/candidate-slice/seed/**'
 permissions:
   contents: read
 jobs:

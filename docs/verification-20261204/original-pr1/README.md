@@ -52,3 +52,5 @@ lean --run CompareDeclarations.lean baseline.olean candidate.olean
 [全 PR 的源码影响范围](full-scope/README.md)包含全部导入清理和证明改写。候选 Main 的 175,188 个项目模块中，113,853 个的源码或传递导入含有改动。
 
 已用原版 Lake 实测跨目录恢复新增的 GammaFactor 和两个未改动模块，并附上新增模块的实际归档、输入映射和复验命令。[候选工程的检查点](resume/README.md)
+
+[十模块原生 Lake 工作流](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47258435441)成功。下一批覆盖 128 个直接修改的候选模块及它们的 128 个不同项目依赖，并另选八对原始文件在两端重编。[批次与续作边界](candidate-batch/README.md) · [八对文件](import-sample/README.md)
