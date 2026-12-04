@@ -1,0 +1,59 @@
+{
+  "repository": "liyiliuxingyu/riemann-lean-archive",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lean_archive_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "versions": {
+    "baseline": {
+      "commit": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+      "project_closure_sizes": {
+        "Formalism.GammaFactorNonvanishing.GammaFactor": null,
+        "Formalism.GammaFactorNonvanishing.CritLine": 14301,
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": 2,
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": 5,
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": 2
+      },
+      "files": {
+        "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+        "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+        "src/Development/AbelianVarietyTheory/Definitions/Foundations/RayPrimes.lean": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": "09a41bf1f327641b92d332a7c89a13a3043a4804",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": "60b3e96d81c2cb7d821d14c978b38bd9fd0d97f8",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/HalfPlane.lean": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "src/Formalism/GL3MeanSquares/PrimeCountAsymptoticInProgressions.lean": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "src/Formalism/GL3MeanSquares/SmoothedRemainderRealIntegralFormula.lean": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "src/Formalism/GammaFactorNonvanishing/CritLine.lean": "95fa4da5c50119db164aa93944d106f22fdb576d",
+        "src/Formalism/LandauZeroFreeBounds/Statement.lean": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": "cc7e6464c45dac01a68e484ce0eb884df25d9f4f",
+        "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251"
+      }
+    },
+    "candidate": {
+      "commit": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+      "project_closure_sizes": {
+        "Formalism.GammaFactorNonvanishing.GammaFactor": 1,
+        "Formalism.GammaFactorNonvanishing.CritLine": 14302,
+        "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": 3,
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": 6,
+        "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": 2
+      },
+      "files": {
+        "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+        "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+        "src/Development/AbelianVarietyTheory/Definitions/Foundations/RayPrimes.lean": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/HalfPlane.lean": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "src/Formalism/GL3MeanSquares/PrimeCountAsymptoticInProgressions.lean": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "src/Formalism/GL3MeanSquares/SmoothedRemainderRealIntegralFormula.lean": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "src/Formalism/GammaFactorNonvanishing/CritLine.lean": "49f7a378c93a89c8376fc7d4a70fabbb8b8a018b",
+        "src/Formalism/GammaFactorNonvanishing/GammaFactor.lean": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+        "src/Formalism/LandauZeroFreeBounds/Statement.lean": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+        "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251"
+      }
+    }
+  }
+}

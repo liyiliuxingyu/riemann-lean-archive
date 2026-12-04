@@ -1,0 +1,43 @@
+{
+  "baseline_source_commit": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate_source_commit": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "project_dependency_rows": 909822,
+  "baseline_project_closure": 14301,
+  "candidate_project_closure": 14302,
+  "unaffected_upstream_in_candidate": 8403,
+  "source_imports_transitively_affected_in_candidate": 5899,
+  "ordered_closure_file_sha256": "5f0d5d2ff686cd88fb2231a85b9cc5c3fb7e3791e4616c1d16932e59d5654104",
+  "cache_manifest": "https://rh-cache.taucetiproject.org/bootstrap/e50d09817ad81469f737e8f637561e6ccf86c670/modules.jsonl.gz",
+  "cache_manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+  "mit_manifest": "https://math.mit.edu/~drew/grh/project-oleans.sha256",
+  "mit_manifest_sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+  "replay_frozen_inputs": [
+    {
+      "module": "Development.AutomorphicArithmetic.CharacterBoxes.EveryCharacter",
+      "archive": "707f8269407ae717.ltar",
+      "archive_sha256": "eab0aa80dbaf2d62336f0e7f254ef21440035d5eeb377a0e74afd3c54745eb1b",
+      "olean_bytes": 35032,
+      "actual_olean_sha256": "6061a1a6bd96759e903a52c2dd69fe889eb8330de98b569491f6a90e23ea85d9",
+      "mit_olean_sha256": "6061a1a6bd96759e903a52c2dd69fe889eb8330de98b569491f6a90e23ea85d9",
+      "mit_identical": true
+    },
+    {
+      "module": "Formalism.GammaFactorNonvanishing.CritLine",
+      "archive": "4f626f7ec660608c.ltar",
+      "archive_sha256": "d04926c0f14a531de8bdbf0ec5e706537205b5937b9fc032c670506910a02ef5",
+      "olean_bytes": 133232,
+      "actual_olean_sha256": "10eb57ebfe01dffd2cff3890214eed84dc5e1373da81ddadb6c98eccc40341e7",
+      "mit_olean_sha256": "10eb57ebfe01dffd2cff3890214eed84dc5e1373da81ddadb6c98eccc40341e7",
+      "mit_identical": true
+    },
+    {
+      "module": "Formalism.GammaFactorNonvanishing.RhOfRight",
+      "archive": "514e30dd73055971.ltar",
+      "archive_sha256": "06ff423961d0e1484f431f8fce0408d8ec569a5f57479c7fac1a3e55167e2626",
+      "olean_bytes": 284824,
+      "actual_olean_sha256": "cf24f82f3f24144070062b19beedf83f0919c4e894c56759597fa76e2e93bc70",
+      "mit_olean_sha256": "cf24f82f3f24144070062b19beedf83f0919c4e894c56759597fa76e2e93bc70",
+      "mit_identical": true
+    }
+  ]
+}

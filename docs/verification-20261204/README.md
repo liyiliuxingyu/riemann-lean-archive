@@ -28,3 +28,7 @@
 在原始形式化的实际证明分支上，单侧估计覆盖任意远处的 $[Y,Y^{3/2}]$ 窗口。紧凑形式化在对数尺度区间内另选取一点，英文手稿则固定第二尺度后使用固定模数的素数定理。各自的量词和解析输入需分别检查。这里的核算验证了所列输入到相应输出的局部推导，全稿独立同行评议仍待完成。
 
 译文 §11.16 两处用词已校正，完整中文 PDF 按最新引言重编为 398 页。[具体勘误](../natural-language/REVIEW-COMPLETE.md) · [PDF](../natural-language/GRH-natural-language-zh.pdf) · [数字和构建核验](../natural-language/build-evidence.json)
+
+附录 E、F 已逐段校对并修订。附录 D 已逐段核对数学片段，另抽核局部跳跃窗口等条件。全书的标题引用已对照实际章节编号。[附录 D](translation/appendix-D-audit.md) · [附录 E](translation/appendix-E-audit.md) · [附录 F](translation/appendix-F-audit.md) · [章引用](translation/heading-references.md)
+
+Lean 内核已分别接受原始和替换 Gamma 因子证明后的 8 个工程声明。两组中 `gammaFactor_ne_zero`、`critLine`、`rh_of_every` 的类型、宇宙参数及公理一致。[CritLine 局部重放](original-pr1/critline/README.md) · [复验脚本和工作流说明](original-pr1/reproduce/README.md)

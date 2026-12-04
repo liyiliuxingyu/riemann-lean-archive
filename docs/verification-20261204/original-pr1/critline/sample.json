@@ -1,0 +1,1526 @@
+{
+  "description": "Deterministic sample of 160 among the 14,301 baseline CritLine project modules. Each published project artifact was downloaded, verified against the immutable public manifest and restored using Lean 4.33.1 leantar. The restored olean was then compared with MIT project-oleans.sha256.",
+  "manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+  "mit_manifest_sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+  "sample_count": 160,
+  "identical": 90,
+  "different": 70,
+  "sample_olean_bytes": 146841976,
+  "sample_archive_bytes": 7907481,
+  "rows": [
+    {
+      "module": "Development.AbelianVarietyTheory.BlockTheory.DivisorBase.GoodIdempotentBadPlaces",
+      "archive_bytes": 29976,
+      "olean_bytes": 437192,
+      "cache_olean_sha256": "2121f7cb72bdd4df3ff162880cfcac5264fbcf65e71629abefa987ef606df4de",
+      "mit_olean_sha256": "2121f7cb72bdd4df3ff162880cfcac5264fbcf65e71629abefa987ef606df4de",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TameGeneratorWindow",
+      "archive_bytes": 25881,
+      "olean_bytes": 330280,
+      "cache_olean_sha256": "6736a22b84a1a58efd76a718f80b7568e55209fb28cf09a4acb45c5ea1c925f5",
+      "mit_olean_sha256": "6736a22b84a1a58efd76a718f80b7568e55209fb28cf09a4acb45c5ea1c925f5",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.AdelicLatticeProofs.ProdAbsNormPowValuationTwoLe",
+      "archive_bytes": 7800,
+      "olean_bytes": 108536,
+      "cache_olean_sha256": "90a07f6d0abda2d047329d1c9c37a68a5e90ccc8c96b5de18a8e456380121bca",
+      "mit_olean_sha256": "90a07f6d0abda2d047329d1c9c37a68a5e90ccc8c96b5de18a8e456380121bca",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.AdelicLatticeProofs.ProdAbsNormPowValuationTwoLeStatement",
+      "archive_bytes": 3757,
+      "olean_bytes": 31432,
+      "cache_olean_sha256": "e7c7e3b11cf7f21c43a273f6688a2bab593fad201ee0be838bd9b5b70c6fff75",
+      "mit_olean_sha256": "82d9128cedba79cc068dfef7e816e49b7e3bf9b4c42f5b6feee925f23efa211b",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.AdelicLatticeProofs.TwoMulIndexSqsInvolution",
+      "archive_bytes": 14649,
+      "olean_bytes": 250080,
+      "cache_olean_sha256": "63c9606cb35eb3c1b03626dbc344fc42240f5a33e11adee8710699d3eba61d20",
+      "mit_olean_sha256": "63c9606cb35eb3c1b03626dbc344fc42240f5a33e11adee8710699d3eba61d20",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.CharacterTheory.ExistsCharacterEigenvectorOfCommutingRepresentatStatement",
+      "archive_bytes": 3455,
+      "olean_bytes": 31904,
+      "cache_olean_sha256": "560b3830d573beea375fb6d6def173f0781ba70ebdbba956cea521af907a566c",
+      "mit_olean_sha256": "215a38f176f1230323876f5a6766c9fdb5e7448e0b92ac412ac9d5a544aa094f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.CharacterTheory.ExistsStandardUnipotentRadicalBijOnNilradical",
+      "archive_bytes": 35748,
+      "olean_bytes": 614384,
+      "cache_olean_sha256": "b2a6e1f4d8a0b43d801f9d9ccff37c0f083d777f3d22d649493ad4f6ab1d778e",
+      "mit_olean_sha256": "63f00121454bbce279269eda5418f9fc8e790723c72791c3e01c0e1e1d0d0faa",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.CharacterTheory.FrobeniusTorusMinpolyDegreeRootPowerSumStatement",
+      "archive_bytes": 3742,
+      "olean_bytes": 31168,
+      "cache_olean_sha256": "e1c821e54e9cd8a8ede05b826bf4b6fb5ff4e534588923f4a28395562faeea9d",
+      "mit_olean_sha256": "12f6cd49ff1d0d1b71d4fe9c6846dcb202e0dcdac7596e307b84d42dca47c3d3",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DegenerationProofs.ExistsAddValuation",
+      "archive_bytes": 26859,
+      "olean_bytes": 465816,
+      "cache_olean_sha256": "1118ae1151350656ac5fd386e7ce1c1329198f70c3992bf5c806cac729528c00",
+      "mit_olean_sha256": "1118ae1151350656ac5fd386e7ce1c1329198f70c3992bf5c806cac729528c00",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBlockTriVecMulEqSinglePred",
+      "archive_bytes": 24133,
+      "olean_bytes": 398440,
+      "cache_olean_sha256": "66a0bd94283f49f759279150c15c998b19131a9991fe7b77db4428f90ce08b73",
+      "mit_olean_sha256": "d738ca7a83aef994747724b7c3d31fbbfe745211926f82153363992d88e3fe33",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SquarefreeMonicPolyLabelsSemisimpleParameter",
+      "archive_bytes": 22666,
+      "olean_bytes": 349088,
+      "cache_olean_sha256": "be9243af00714fe9a144127589a4e8e00566d585b6e09ce20d67dfe0ba7b525c",
+      "mit_olean_sha256": "f7eaf7aeb8d350628a7e4dcaf6d3142b126be4806d3e0c2fdafe65003c5f3db8",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FlagMeasures.IsUnitOfIsUniUp",
+      "archive_bytes": 64269,
+      "olean_bytes": 1143912,
+      "cache_olean_sha256": "3749c141c749ef77ec1a7efd282b41ee96147747970918ac551f5497d0add053",
+      "mit_olean_sha256": "247ab4c70afb53c405e3c35d228c677e21ce232f80bd0469b0cd7d85fc8ad053",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.DirichletLFewZerosSmallDiscStatement",
+      "archive_bytes": 3302,
+      "olean_bytes": 26096,
+      "cache_olean_sha256": "e84717e8742550802b705c81574621be827f28da07b2fe344c20d8908372d893",
+      "mit_olean_sha256": "14831e9348559ba0936d2d989f2c1bfe96bc38e598bd0aefba58cd9b59012cee",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.PrimeMeanValueCharactersTwistIntegralLeStatement",
+      "archive_bytes": 3624,
+      "olean_bytes": 30928,
+      "cache_olean_sha256": "1b424e795f1d397d5a7a0224f31bec3f7567b07143cb2c71ab304b2d555da698",
+      "mit_olean_sha256": "9d2b68de4bb89a5ff900838fa703ae55e9b98eaec431530704004bd4418b68da",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.HomogeneousIdeals.BijectiveRestrictPointsOfEtaleOfHenselian",
+      "archive_bytes": 73213,
+      "olean_bytes": 1280928,
+      "cache_olean_sha256": "11e8c7036de638b71d6ea676a8eb15b1165b3c078cdc856719f26d54f2f73d6e",
+      "mit_olean_sha256": "7a83836e044f4067774017ef25e2e0e9766eecd302ace33c7feaa2bb2b72409a",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.AcrisGaloisActionFontaineTEqCyclotomic",
+      "archive_bytes": 36350,
+      "olean_bytes": 685880,
+      "cache_olean_sha256": "11ec031f552beb74aff7ec9e737a6f24f09fda6e3b8af2df5229de1767394ded",
+      "mit_olean_sha256": "0465c4d8d62bba2300e1c7f8c70164f1ca90449e145f4bf3ae9f12a0dc96b60f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.AcrisToBdRPlusInjectiveStatement",
+      "archive_bytes": 2695,
+      "olean_bytes": 14264,
+      "cache_olean_sha256": "02713fef3e15f245d49b4fc3e11f106c461eaa2f8c8ca19cd13e0dbb402f0b6f",
+      "mit_olean_sha256": "2ec4ea9810387ea5f5f0592a5f00daabecc7334e1b7f8cd1e11b3ec74e9e8a47",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.RayClassNumberBounds",
+      "archive_bytes": 49341,
+      "olean_bytes": 897160,
+      "cache_olean_sha256": "dd47739d0291750dce1141ab8cd1e363d1734524f4edad8b9618375b3ff550a6",
+      "mit_olean_sha256": "1d875109c7707a89821724ae4218365312ab3af8987203c95dbdd930b0220846",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.UnitaryExistence.RationalPointsAdelicUnitaryEqUnitary",
+      "archive_bytes": 33789,
+      "olean_bytes": 559136,
+      "cache_olean_sha256": "f4c1e40634ad4445d001ab401bbb09aab2961339058afe8b12a8b3acd7e0ebd7",
+      "mit_olean_sha256": "f4c1e40634ad4445d001ab401bbb09aab2961339058afe8b12a8b3acd7e0ebd7",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.DedekindLFunctions.LandauTheorems.LandauCauchy",
+      "archive_bytes": 8992,
+      "olean_bytes": 129800,
+      "cache_olean_sha256": "f643c36ae3ed16d890ed4e7702f3b60b8539992aee57c655414da9f66272fba1",
+      "mit_olean_sha256": "f643c36ae3ed16d890ed4e7702f3b60b8539992aee57c655414da9f66272fba1",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.GLRealOpen",
+      "archive_bytes": 4678,
+      "olean_bytes": 47312,
+      "cache_olean_sha256": "53471ac8ea3f16d5121df99140ed1bf3a4347f6720161d300e61741badeb91fa",
+      "mit_olean_sha256": "49c8289d97c1ec442cf085766220db9470d5256b8a6e62c20c8459bf94f9dcaa",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.IntegralPolynomialFirst",
+      "archive_bytes": 4745,
+      "olean_bytes": 55520,
+      "cache_olean_sha256": "250944e69af8ce4f7c757e471444fc7011843ed38e2dc81062579f77ba8f46cb",
+      "mit_olean_sha256": "ad01785e096a5f65036e000a9d47698f951bbff0f22757a855e2ac6ed9366161",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.InvolutionMapCompactFinite",
+      "archive_bytes": 3857,
+      "olean_bytes": 40592,
+      "cache_olean_sha256": "8411b905116a0e5a01d02aadde00f34bb1493cc24122713b4fc7feff3ea49526",
+      "mit_olean_sha256": "8411b905116a0e5a01d02aadde00f34bb1493cc24122713b4fc7feff3ea49526",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.PrimitiveCosets.ToEBij",
+      "archive_bytes": 8946,
+      "olean_bytes": 123048,
+      "cache_olean_sha256": "700b24824b32f7eae31d47d267d44ca75aebf9dabee86df247d7e8cc22a13e14",
+      "mit_olean_sha256": "700b24824b32f7eae31d47d267d44ca75aebf9dabee86df247d7e8cc22a13e14",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.QuadraticCharacters.ExceptionalCharacterCondition",
+      "archive_bytes": 18839,
+      "olean_bytes": 337856,
+      "cache_olean_sha256": "945e3adcbaedb4db552cd44e02c7d5c2bac507c586b8d2f706ec6adde7fc9fe5",
+      "mit_olean_sha256": "945e3adcbaedb4db552cd44e02c7d5c2bac507c586b8d2f706ec6adde7fc9fe5",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.ArtinHasse.Statement",
+      "archive_bytes": 6512,
+      "olean_bytes": 76192,
+      "cache_olean_sha256": "9626e79e9d3d19dcbcf1da3d50adf51f1a23edd5b72c060c897b768708320fbb",
+      "mit_olean_sha256": "9626e79e9d3d19dcbcf1da3d50adf51f1a23edd5b72c060c897b768708320fbb",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.BranchSandwichDivisors.BranchIsometryProofs.MemBranchRangeOfDefectEq",
+      "archive_bytes": 4761,
+      "olean_bytes": 64216,
+      "cache_olean_sha256": "ed6b7d15cda1c217dbfa96bce65943916ab92db6a04d790316d11cb203a36022",
+      "mit_olean_sha256": "ed6b7d15cda1c217dbfa96bce65943916ab92db6a04d790316d11cb203a36022",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.FormalDegreeBessel.FormalDegreeRatio.DSLowK",
+      "archive_bytes": 62484,
+      "olean_bytes": 1194552,
+      "cache_olean_sha256": "e6d58995b89e8613bcc80111efd10ece3b46c85d4ac757dddb0152e2d443e1df",
+      "mit_olean_sha256": "48ec9f2c425aca2efcb655ca731fa0ca64eb46b8d569d6d2bacbb6736fd3f3ab",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.JacobiCharacterSums.TwentyFiveMulSmallConstant",
+      "archive_bytes": 33708,
+      "olean_bytes": 625048,
+      "cache_olean_sha256": "9de2d84022b169af7e4c1ca6c2bd402714b6afdf9e6fb9cf76a3f8b75dd5dd21",
+      "mit_olean_sha256": "f9f8ef9e7ecbe396ccc055fb09ebcc221cdfc1db3a2866e94f482e3283e35e67",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.UnimodularClassRepresentatives.CardFibGEqProd",
+      "archive_bytes": 19108,
+      "olean_bytes": 327568,
+      "cache_olean_sha256": "108eb7ec2fc9c9a02a36417d9b715930862e31d924f1ba5f2b2c72fcf2b9e778",
+      "mit_olean_sha256": "108eb7ec2fc9c9a02a36417d9b715930862e31d924f1ba5f2b2c72fcf2b9e778",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.UnimodularClassRepresentatives.CardLiftUnimod",
+      "archive_bytes": 25593,
+      "olean_bytes": 455120,
+      "cache_olean_sha256": "e9e0b3a03b7a19f68dc91ceaf4eef08ae29c844b49e5fbca16ec0891e3c7e00f",
+      "mit_olean_sha256": "c68a8d87724e6ec52f81612c9b0887328278c584ca97bb3312b4e7658f1a6d43",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.UnimodularClassRepresentatives.ExistsInvOneAdd",
+      "archive_bytes": 48005,
+      "olean_bytes": 919648,
+      "cache_olean_sha256": "0523c7b3cf6f8cb9e65f4cdfbd4434fd985e158484878865f78bbed70d141e86",
+      "mit_olean_sha256": "384f3de79f39624e4bd9bd9773b4133d3cdc16a72d2eb6b9c1c4de073d62097c",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.UnimodularClassRepresentatives.NeBotOfIsMaximal",
+      "archive_bytes": 7461,
+      "olean_bytes": 94376,
+      "cache_olean_sha256": "ca8dcb6c003eb2371313c5fac2219451eea663057fdf54fa70c4a2b3ca0d9112",
+      "mit_olean_sha256": "5e0bcc7f37c5f2e2201976df992b2845e6648cefd40ecd83ce64a1140c1d8c57",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.GenusMeanAsymptotics.UnimodularClassRepresentatives.NormRepCountEqEulerFacInert",
+      "archive_bytes": 29281,
+      "olean_bytes": 508928,
+      "cache_olean_sha256": "5c5ccb172b42e4b6bd7fd68e20e87c6340a7384ce47e3d02ac55c3472904877e",
+      "mit_olean_sha256": "5c5ccb172b42e4b6bd7fd68e20e87c6340a7384ce47e3d02ac55c3472904877e",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.GL3MeanSquares.HookFormulaTorsion.GlobalBoundRefinements",
+      "archive_bytes": 290115,
+      "olean_bytes": 6190592,
+      "cache_olean_sha256": "2106e490861c40d49ea290f77e7b624aad75017fd3a761266d7a8200dfafc817",
+      "mit_olean_sha256": "096d09996c610fa9282bae0b51def441b495bdb0a2f2b616774107a23ff1585c",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.GradedWeylDivisibility.FockSpaceTableaux.FockDiagBound",
+      "archive_bytes": 20523,
+      "olean_bytes": 336112,
+      "cache_olean_sha256": "fa8e5aece1ebf3e378d94cc597cfa3e0c17d9c95a3c994248a9dd0fa0ed5c0fb",
+      "mit_olean_sha256": "fa8e5aece1ebf3e378d94cc597cfa3e0c17d9c95a3c994248a9dd0fa0ed5c0fb",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.GradedWeylDivisibility.FockSpaceTableaux.LDrowLemmas",
+      "archive_bytes": 14792,
+      "olean_bytes": 223184,
+      "cache_olean_sha256": "aca9ac4ba60dab2cba80c855ff8585939175e10fe664825816b29c69296b0057",
+      "mit_olean_sha256": "6539711665a28f244016ebca8e8ca80070e1df0e27ddf94c8a7693a5395c2d31",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.CoordinateCommuteRaisingConstant",
+      "archive_bytes": 1185897,
+      "olean_bytes": 21203712,
+      "cache_olean_sha256": "16d8ada31c2a004864f06a4199435c95b90a390b633926ef960cd24ad77f7a7a",
+      "mit_olean_sha256": "a37f20de00ef72550329313fc4be08eb258160ea4f7d4c7d4190bf64f404bed3",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.EnergyEstimateFromParts",
+      "archive_bytes": 18691,
+      "olean_bytes": 300496,
+      "cache_olean_sha256": "54047dd735accb4ab8b6972c2920e0969e70d975e132f4df0dbabc2f83a22241",
+      "mit_olean_sha256": "54047dd735accb4ab8b6972c2920e0969e70d975e132f4df0dbabc2f83a22241",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.EulerZetaGammaInvIdentity",
+      "archive_bytes": 163909,
+      "olean_bytes": 3072424,
+      "cache_olean_sha256": "99ad67eca8ffd35d99239d31dd009a2f8958fea2e9dd6b3a79c6e64d55a4537c",
+      "mit_olean_sha256": "99ad67eca8ffd35d99239d31dd009a2f8958fea2e9dd6b3a79c6e64d55a4537c",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.PolynomialDegreeExpansion",
+      "archive_bytes": 17773,
+      "olean_bytes": 341592,
+      "cache_olean_sha256": "a0e36e27d72cf8e8fed544ba9a889e94a695a2ebd0f0c8e78bfff740c51708be",
+      "mit_olean_sha256": "a0e36e27d72cf8e8fed544ba9a889e94a695a2ebd0f0c8e78bfff740c51708be",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.PosSemidefEntryBound",
+      "archive_bytes": 38781,
+      "olean_bytes": 664328,
+      "cache_olean_sha256": "c34d430a0d13b66eacb056a97184e40ba7ef5e4582a34f142fde945fdb0c854c",
+      "mit_olean_sha256": "c34d430a0d13b66eacb056a97184e40ba7ef5e4582a34f142fde945fdb0c854c",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.QRadialDecompositionOfPieces",
+      "archive_bytes": 1568,
+      "olean_bytes": 4312,
+      "cache_olean_sha256": "11c5b36f4598dfeb93d3914a066706add87a12389d0299a461c18adb09228c20",
+      "mit_olean_sha256": "11c5b36f4598dfeb93d3914a066706add87a12389d0299a461c18adb09228c20",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.RightDerivativeRulePsi",
+      "archive_bytes": 81788,
+      "olean_bytes": 1622320,
+      "cache_olean_sha256": "baa280cc27f82559d12cd360799ff67fc6b52704f71d7d1fdd625003348bde05",
+      "mit_olean_sha256": "fc8fea6905add1f3f33d886c9ce386be2c167b63699550dd0a8babb302e9d6d9",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.SigmaContOn",
+      "archive_bytes": 12146,
+      "olean_bytes": 200104,
+      "cache_olean_sha256": "7dcf4daa3e3d0cbd057894376fd9b702409ee9ccd37c2c07100174f3f5141c8e",
+      "mit_olean_sha256": "7dcf4daa3e3d0cbd057894376fd9b702409ee9ccd37c2c07100174f3f5141c8e",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.HermitianCurvature.HermitianCurvatureProofs.WeightedL2BoundedMul",
+      "archive_bytes": 120695,
+      "olean_bytes": 2176248,
+      "cache_olean_sha256": "6eaf8481018618468cea1caa32fa84207d1d4a9179d8ca69df4f1bc43229673f",
+      "mit_olean_sha256": "6eaf8481018618468cea1caa32fa84207d1d4a9179d8ca69df4f1bc43229673f",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LandauZeroFreeBounds.ExceptionalZeroBounds.ExistsLocalZeroExpansionOfBound",
+      "archive_bytes": 31429,
+      "olean_bytes": 587856,
+      "cache_olean_sha256": "d1101321bb3d1d67c635d49a6d677032b47edf1ebad204700a1742ccbe926d99",
+      "mit_olean_sha256": "d1101321bb3d1d67c635d49a6d677032b47edf1ebad204700a1742ccbe926d99",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalRingCardinality.SpanPowerMembership.NDLocC",
+      "archive_bytes": 34289,
+      "olean_bytes": 604640,
+      "cache_olean_sha256": "463aed1d5dbff8feb07d9df3816faf22eb4f81b0c7ad19c4011530c2983377d4",
+      "mit_olean_sha256": "0e702428098b23effbd184846811b6200fc3249ba2279e7569b2440644aa0ba2",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.Columns.DGamAut",
+      "archive_bytes": 56095,
+      "olean_bytes": 905784,
+      "cache_olean_sha256": "2d6a5680c926c0ebb1e9ee097942684796ffed8b3f093af0dbdae4c563539f9f",
+      "mit_olean_sha256": "269c9369e15aff17607023e657c2a085f06c3378d4c34bf5fa3dff4f05359a77",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.Columns.RecLevelSym",
+      "archive_bytes": 122231,
+      "olean_bytes": 2109960,
+      "cache_olean_sha256": "f8866776dd877dacb6a2703bb4048998848bc591ddb621fc17038285bb043048",
+      "mit_olean_sha256": "f8866776dd877dacb6a2703bb4048998848bc591ddb621fc17038285bb043048",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.Columns.TwQCmp",
+      "archive_bytes": 19947,
+      "olean_bytes": 350976,
+      "cache_olean_sha256": "df7398569124ec29789dac126adb3c6e9a12a318484cf03e837ed44e347a018f",
+      "mit_olean_sha256": "d3a2f3d9f61bcbc3098b10f08ed6c10949f723023f431de4592c7e85f8859d67",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.Divisibility.RecBridge",
+      "archive_bytes": 267960,
+      "olean_bytes": 6469880,
+      "cache_olean_sha256": "a25ef8b25a074d27648daef648925606324e4f253c823c3d1295ff5d6373329e",
+      "mit_olean_sha256": "00570081187085eda97a6e49d071ddb17cdd1803327ee5f22a9ab8da7ac9d6dc",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.GlobalTheory.GL4.PNabla",
+      "archive_bytes": 1522,
+      "olean_bytes": 4672,
+      "cache_olean_sha256": "234912e4065d1e94862737fe5e7fea2248d443ad5fe89d490ce43c84ab497737",
+      "mit_olean_sha256": "234912e4065d1e94862737fe5e7fea2248d443ad5fe89d490ce43c84ab497737",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.IndefiniteReal.NormalDecomposition.DecompOfNormalStatement",
+      "archive_bytes": 23761,
+      "olean_bytes": 401976,
+      "cache_olean_sha256": "2c6c0faf2475e86890255d9a00d8ea8a24efd29d972ef15d3dbca1016d8cac73",
+      "mit_olean_sha256": "2c6c0faf2475e86890255d9a00d8ea8a24efd29d972ef15d3dbca1016d8cac73",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.KernelLattices.KerMtPin",
+      "archive_bytes": 15171,
+      "olean_bytes": 209296,
+      "cache_olean_sha256": "91b08da88538d47b74e3d9d505718f6d1a819570cf75da7e99259f69608a9926",
+      "mit_olean_sha256": "91b08da88538d47b74e3d9d505718f6d1a819570cf75da7e99259f69608a9926",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.KernelLattices.KernelLocalFactors.ThDistC",
+      "archive_bytes": 445774,
+      "olean_bytes": 8499184,
+      "cache_olean_sha256": "d5fd80c4fdfb0c0c7434b90b17df8c45bdd49c707ca135762f5fea6f1e14ed85",
+      "mit_olean_sha256": "03d82e2cdb57b5838d3ca110c55803c10795df397262f8cf43c108ecf7e00de5",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.KernelLattices.KernelLocalFactors.TopLawQ",
+      "archive_bytes": 263367,
+      "olean_bytes": 5017496,
+      "cache_olean_sha256": "5545893ff83632203bdf9c8f290dca299536c4e98fa6b23b7121ebf04563a787",
+      "mit_olean_sha256": "1e315fc5d3014dc72b7a8046e1a3f1f55010c63771a08c08d8c00104dab1f41c",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.NormalizedHeckeFactors.HeckeStdTwOfStd",
+      "archive_bytes": 167374,
+      "olean_bytes": 4159152,
+      "cache_olean_sha256": "64271287bd8b3b502a73b1f3d8f5a981486378d37d53d9cc61c3edf4e9aee8b7",
+      "mit_olean_sha256": "f77157c0828c9740e3a8a37e1be06e11ccb51743cc988614fca9e88eee80c86f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.PairingIndexBounds.HalvesRecursion.BoundedHalfModels.MovesComposeOfParts",
+      "archive_bytes": 67406,
+      "olean_bytes": 1459240,
+      "cache_olean_sha256": "8c98708016d905e4179999241428b0fdee0a1236607dd75da6b187a8f3bf78ab",
+      "mit_olean_sha256": "8c98708016d905e4179999241428b0fdee0a1236607dd75da6b187a8f3bf78ab",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.ProjectiveLattices.RegXInst",
+      "archive_bytes": 39123,
+      "olean_bytes": 903280,
+      "cache_olean_sha256": "a7a24e7c61985a33c2b2cd20b400c4012e42370e9e93ee962244c90dd617c1be",
+      "mit_olean_sha256": "2d77d35c07b8be07f15ef345c63ab9daf2b49d54eaa9943ef430a1b277dd7e90",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.PtCellUniq",
+      "archive_bytes": 60954,
+      "olean_bytes": 1012624,
+      "cache_olean_sha256": "3df9acd48437d737dce00075c31c2c39678c8e567f2ca0b054a208520c0e9137",
+      "mit_olean_sha256": "e39f708e80430746442525dc8535792467e3b0fd40d7cf527f996f846da29696",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.RegroupPfNSA",
+      "archive_bytes": 9314,
+      "olean_bytes": 151664,
+      "cache_olean_sha256": "abad35e6541b640d06e0878c3b7c59b9c9878dd3738cfb1ba3e93d63c6035301",
+      "mit_olean_sha256": "abad35e6541b640d06e0878c3b7c59b9c9878dd3738cfb1ba3e93d63c6035301",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.ClosedLocalOrbits.GaugeLatticeShifts.SatGram",
+      "archive_bytes": 176208,
+      "olean_bytes": 3040448,
+      "cache_olean_sha256": "0ec35130afefd79533d5071dd73257f4ecece726829aa7325e78a5cf4c069873",
+      "mit_olean_sha256": "48d5fd8603782ba9afb3084c0c7299e5cc371df6c9235ab5bd7c4970c57aaa7f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.DualFamilyCounting.FormMemOfDual",
+      "archive_bytes": 48195,
+      "olean_bytes": 1015416,
+      "cache_olean_sha256": "b4b636aa4a18d463a61de2950de7d457626807e81394fd4346c66382962e02c5",
+      "mit_olean_sha256": "2e3bd31ef2c970f967a5634cecad5b15152e6a72f367fa1a0a57d8ebe0e55eee",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.DualFamilyCounting.IsGlueDataPre",
+      "archive_bytes": 9463,
+      "olean_bytes": 144808,
+      "cache_olean_sha256": "8b3aa72840ace565757c0674a0ca475c28c78307e5eda310b747c248c35a39c0",
+      "mit_olean_sha256": "8b3aa72840ace565757c0674a0ca475c28c78307e5eda310b747c248c35a39c0",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.FiniteLevelVolumeOfMeasure",
+      "archive_bytes": 28454,
+      "olean_bytes": 467776,
+      "cache_olean_sha256": "e4d80cc52827194fd980fae557bc542f81ba438a609002cacb7380c15476b7d5",
+      "mit_olean_sha256": "472c3a67e8874421ffbf389cd54c7fe9d7c6f1ee2d8959a873be2580206b8496",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.Gam1TieCHolds",
+      "archive_bytes": 8408,
+      "olean_bytes": 103696,
+      "cache_olean_sha256": "1968b8fe971507f63301f4a18b502d433f82d9c7f5864a5cbeee36c76e37c3fc",
+      "mit_olean_sha256": "1968b8fe971507f63301f4a18b502d433f82d9c7f5864a5cbeee36c76e37c3fc",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.CokernelGLCounts.RankPointCounts.KappaOffDiagonal",
+      "archive_bytes": 29631,
+      "olean_bytes": 512920,
+      "cache_olean_sha256": "0fcd23886b524a4e36c763ea3a46dcfc8701de08d969e8dce7a8ee6b3555e7b1",
+      "mit_olean_sha256": "0fcd23886b524a4e36c763ea3a46dcfc8701de08d969e8dce7a8ee6b3555e7b1",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.FlagStabilizerTensors.RootLatticeThresholds.WuBLReproPf",
+      "archive_bytes": 151064,
+      "olean_bytes": 2978056,
+      "cache_olean_sha256": "13937af94abfc24aab5efaea727e5e6e528fc0546b808cfa62106d2f17508025",
+      "mit_olean_sha256": "a2df5e9b47f0904689b93626b26098b70d4e241343a9f36a394db44bdb116bb0",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.SiegelLatticeTheory.TraceIntegralEstimates.MomSchurG",
+      "archive_bytes": 60674,
+      "olean_bytes": 1384976,
+      "cache_olean_sha256": "53e3d95e27fdacc48196a86cd99518c88d87f2f2716c503dcffffe5ce60733af",
+      "mit_olean_sha256": "53e3d95e27fdacc48196a86cd99518c88d87f2f2716c503dcffffe5ce60733af",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.TorsionIntegrality.EisensteinTranslationProducts.AnalyticIdentityTheorems.IsogenyP",
+      "archive_bytes": 24346,
+      "olean_bytes": 423664,
+      "cache_olean_sha256": "ab84b5e9224cd328b7c4e52146340a5414bc6a0d899d59506e6b6269b2de5953",
+      "mit_olean_sha256": "ab84b5e9224cd328b7c4e52146340a5414bc6a0d899d59506e6b6269b2de5953",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.LocalToGlobal.TorsionIntegrality.QuadraticSemicharacters.CayleyGaussianIntegrals.ExtensionFiltrationStable",
+      "archive_bytes": 35397,
+      "olean_bytes": 637960,
+      "cache_olean_sha256": "5582369fdc2b308ea3f6a83dee2be87e4060a3c8bd9a3ba262c196c9932faedd",
+      "mit_olean_sha256": "40f4a50351e83127b89434de6e3cacd9e2e4d858b2cc319b0587fafcf5def90b",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.TorsionIntegrality.QuadraticSemicharacters.CayleyGaussianIntegrals.ExtensionInterSubspace",
+      "archive_bytes": 64187,
+      "olean_bytes": 1223216,
+      "cache_olean_sha256": "ce457a8ff05757f4acdbe5a509aeaee6c074bb9740fa2fbca5f16b842451e8f5",
+      "mit_olean_sha256": "02663e5764ce6c0ecb1b005b179a113dab5d8e7b7a2ab6361379dc4093c3c562",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.UnitaryNorms.Lemmas",
+      "archive_bytes": 31931,
+      "olean_bytes": 551144,
+      "cache_olean_sha256": "4eea252b6a2e35742d195ccc5aa032675e0b21937ff2bd34adc4e0fe57cb1210",
+      "mit_olean_sha256": "91b9dba72586136fa27aeb0a7b2ed24712b0476f6d43f6e6275e9296687074ed",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LocalToGlobal.Wire4F",
+      "archive_bytes": 40011,
+      "olean_bytes": 1157312,
+      "cache_olean_sha256": "c9fbbf67903f1e302c29c9d87da21fd9c7ea51bb5251df299b36d2cf3b9b80ab",
+      "mit_olean_sha256": "0f958e048394765f577352c30d0e0d24b292402fd4e6c821644e30a6459a8c1f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.LogSumExpBounds.CharacterSumPhase.NuclearNormBoundHolds",
+      "archive_bytes": 10836,
+      "olean_bytes": 160320,
+      "cache_olean_sha256": "aea2e9856b9275e6d800e987d3abdba5d51ca967c194b100aa812bbb766f83fb",
+      "mit_olean_sha256": "aea2e9856b9275e6d800e987d3abdba5d51ca967c194b100aa812bbb766f83fb",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.MonomialMeanResidues.ZerosPerVariable",
+      "archive_bytes": 1735,
+      "olean_bytes": 4672,
+      "cache_olean_sha256": "5ee11474901fa4028547d9da59bed1c85e2d4f1b2c38a6d5a0af8b329a6021c4",
+      "mit_olean_sha256": "5ee11474901fa4028547d9da59bed1c85e2d4f1b2c38a6d5a0af8b329a6021c4",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.ClassNumImQ",
+      "archive_bytes": 8432,
+      "olean_bytes": 81392,
+      "cache_olean_sha256": "606e4c63a6b7b47f9fabcac83411fb4d2b00aca6df8407d972f0e453045dca35",
+      "mit_olean_sha256": "29912637b61153a2e0c29ac696fa376668c905d9fd6865b3025953a31367996e",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.LpLower",
+      "archive_bytes": 2675,
+      "olean_bytes": 24512,
+      "cache_olean_sha256": "fcbdb5d1fa3ad02fea7ac3de64fec85f12716371c9379ed6ad44a6a0b8b29850",
+      "mit_olean_sha256": "fcbdb5d1fa3ad02fea7ac3de64fec85f12716371c9379ed6ad44a6a0b8b29850",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.CovariantHatSqOfLin",
+      "archive_bytes": 1592,
+      "olean_bytes": 4712,
+      "cache_olean_sha256": "a062eb76b50c73e644dc65e78a98aa392db4434bd8ffc01450ce85aed4bdff1f",
+      "mit_olean_sha256": "a062eb76b50c73e644dc65e78a98aa392db4434bd8ffc01450ce85aed4bdff1f",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.FlagGramNonneg",
+      "archive_bytes": 1437,
+      "olean_bytes": 3960,
+      "cache_olean_sha256": "83c232653753bc221afaef03561465a640bdc5d208854091c8782195b4c14b45",
+      "mit_olean_sha256": "83c232653753bc221afaef03561465a640bdc5d208854091c8782195b4c14b45",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.HassePresH",
+      "archive_bytes": 1570,
+      "olean_bytes": 6672,
+      "cache_olean_sha256": "d6797d6028b2d8e7aa83241d4e8dc3b77fdc0e6b64884049c9638164da1432aa",
+      "mit_olean_sha256": "d6797d6028b2d8e7aa83241d4e8dc3b77fdc0e6b64884049c9638164da1432aa",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.LatLocGlob",
+      "archive_bytes": 1427,
+      "olean_bytes": 3912,
+      "cache_olean_sha256": "a0508be8b930d92a27c45d64df58edeab8b702b36115235e4f1de2b5804f9c97",
+      "mit_olean_sha256": "a0508be8b930d92a27c45d64df58edeab8b702b36115235e4f1de2b5804f9c97",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.ScPsiExists",
+      "archive_bytes": 1507,
+      "olean_bytes": 4032,
+      "cache_olean_sha256": "f2a09df1a96bcfe36cf34ab754fe1b48689e623de167d1fe29334a8f51274337",
+      "mit_olean_sha256": "f2a09df1a96bcfe36cf34ab754fe1b48689e623de167d1fe29334a8f51274337",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.WhitFunctDual",
+      "archive_bytes": 1504,
+      "olean_bytes": 4024,
+      "cache_olean_sha256": "b9af269a98d641b5575e7509802b518394b36c8dbc47867ed839f0107bc73017",
+      "mit_olean_sha256": "b9af269a98d641b5575e7509802b518394b36c8dbc47867ed839f0107bc73017",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.OrbitalBoundsConclusion.WwInjective",
+      "archive_bytes": 1553,
+      "olean_bytes": 4560,
+      "cache_olean_sha256": "a638e216eb2ee0d850d15a4a24fcdb03aa9cb1fd833c8b67a844968816f41edf",
+      "mit_olean_sha256": "a638e216eb2ee0d850d15a4a24fcdb03aa9cb1fd833c8b67a844968816f41edf",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.BaseLengthBound.TaylorSpanGenerators",
+      "archive_bytes": 18926,
+      "olean_bytes": 374832,
+      "cache_olean_sha256": "4c56a2437661962fc0af0af5bef8e3a5d955f0a626bd30ab62a622833d3d0360",
+      "mit_olean_sha256": "4c56a2437661962fc0af0af5bef8e3a5d955f0a626bd30ab62a622833d3d0360",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.CountingFormula.OFRepFinal",
+      "archive_bytes": 1522,
+      "olean_bytes": 4552,
+      "cache_olean_sha256": "9501c67f041885a47c6d9b75f59813a1082cd8720c5eac64edad5c265e77c541",
+      "mit_olean_sha256": "9501c67f041885a47c6d9b75f59813a1082cd8720c5eac64edad5c265e77c541",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ExplicitFormula.LogWindowLe",
+      "archive_bytes": 37373,
+      "olean_bytes": 684720,
+      "cache_olean_sha256": "59e717cd0416bfbec8cfbdfd7d284774a63902c35e8a1e7bd91438ccbb015247",
+      "mit_olean_sha256": "b17d9b991a4606f3f6f4429f2928b45aef8cb7271bc33aad51bb8fb7fbc28315",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.FormalGroupChords.SubstPairSecondVariable",
+      "archive_bytes": 30607,
+      "olean_bytes": 546696,
+      "cache_olean_sha256": "06f56f107f9e2e0cfb402a88a74d06a605866d382e01020535f145c1a42106c1",
+      "mit_olean_sha256": "06f56f107f9e2e0cfb402a88a74d06a605866d382e01020535f145c1a42106c1",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.HermitianHaarMeasure.RepOnAlgebraMap",
+      "archive_bytes": 54934,
+      "olean_bytes": 1039192,
+      "cache_olean_sha256": "b0d735c7235d95ae31e7086dcb0f3859962c7a397d7745a20fe8bfe65bfc02b3",
+      "mit_olean_sha256": "b0d735c7235d95ae31e7086dcb0f3859962c7a397d7745a20fe8bfe65bfc02b3",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.IrreducibleCharacterSeries.ConjugateCharacterFormula",
+      "archive_bytes": 9702,
+      "olean_bytes": 146760,
+      "cache_olean_sha256": "b4885dbe7973637ec67109e531e20c9bc78443ffa497f23d1e779be983989eb0",
+      "mit_olean_sha256": "b4885dbe7973637ec67109e531e20c9bc78443ffa497f23d1e779be983989eb0",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.IsometryDeterminant.AlgebraMapMemCI",
+      "archive_bytes": 33117,
+      "olean_bytes": 585640,
+      "cache_olean_sha256": "5ea2712d40507be9b54196639a4ff9718ca17b4bd2ec7612b3f874aa4b044dc0",
+      "mit_olean_sha256": "4a84e3c9c95d109d781ac89f5d50749950de4879ccc1fc153fb84a6733e50a4b",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.LatticeReferenceFrame.LocalAssemblyPrincipal",
+      "archive_bytes": 42373,
+      "olean_bytes": 787920,
+      "cache_olean_sha256": "d01040590808171198035b7b878a9d157a36d6114ed0c12b791121da29d2aeae",
+      "mit_olean_sha256": "dc8b7156364d72baf23e0d3868f8d6cdb50c9dd78618127b4e3c44af78e64d76",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.LocalJacobianType.ComponentsOfD1EqZero",
+      "archive_bytes": 38024,
+      "olean_bytes": 676480,
+      "cache_olean_sha256": "514fbf6759f159f77a4a2a479808cac1410d347762da42861719f7fb96234dfd",
+      "mit_olean_sha256": "dae741a19b6d64ca101045beeb963c29f3c9fec02b8edc14a4fba7d410e5a001",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.MatrixCoefficientBound.PermRepApply",
+      "archive_bytes": 13504,
+      "olean_bytes": 188880,
+      "cache_olean_sha256": "88eb3285d7141300877547c1a8629829db95f6498593ab328961921acf372c6a",
+      "mit_olean_sha256": "88eb3285d7141300877547c1a8629829db95f6498593ab328961921acf372c6a",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ParahoricIndexCount.Development",
+      "archive_bytes": 25045,
+      "olean_bytes": 459568,
+      "cache_olean_sha256": "329940aff935600d824e74e1a32040fca22481e7dabd647d3054582e513132d2",
+      "mit_olean_sha256": "329940aff935600d824e74e1a32040fca22481e7dabd647d3054582e513132d2",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.QuadraticFormTwoTwo.Vanish",
+      "archive_bytes": 16387,
+      "olean_bytes": 283400,
+      "cache_olean_sha256": "9a7c84f98429a0bfd031499fd582cad72722d3a1d0ec07edd2f197a12132ce8e",
+      "mit_olean_sha256": "9a7c84f98429a0bfd031499fd582cad72722d3a1d0ec07edd2f197a12132ce8e",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.RowWeightSpan.RowWtSpanOfBideterminant",
+      "archive_bytes": 22974,
+      "olean_bytes": 409472,
+      "cache_olean_sha256": "e586bb38b449f04eee5b90652fe17f54142e400b79c1aa3282b8ab4119c0170d",
+      "mit_olean_sha256": "e586bb38b449f04eee5b90652fe17f54142e400b79c1aa3282b8ab4119c0170d",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SelfDualLocalBasis.Assembly",
+      "archive_bytes": 57359,
+      "olean_bytes": 1109360,
+      "cache_olean_sha256": "03a65d8b86c78ea864d1ff2f1949a8be430719b6a95fff54823f613b1c3073f4",
+      "mit_olean_sha256": "d92afbf9bbb4fbd364d05171ce2c4c368860d52f8f34c969fc02edc6852b8a29",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerOrbitVolume.LocDensHC",
+      "archive_bytes": 13131,
+      "olean_bytes": 220112,
+      "cache_olean_sha256": "57640bcf91882e1240b056d4040f3e76645b3f1842056bc174f3409501e9463d",
+      "mit_olean_sha256": "57640bcf91882e1240b056d4040f3e76645b3f1842056bc174f3409501e9463d",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerOrbitVolume.LocDensHSt",
+      "archive_bytes": 5861,
+      "olean_bytes": 66576,
+      "cache_olean_sha256": "d4eaa7fe4da1fc316ea582fed735730cea384c88ca59dc692879f59dbccbc83b",
+      "mit_olean_sha256": "d4eaa7fe4da1fc316ea582fed735730cea384c88ca59dc692879f59dbccbc83b",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerOrbitVolume.LocDensSAChar",
+      "archive_bytes": 7591,
+      "olean_bytes": 109376,
+      "cache_olean_sha256": "c1672eb2b2121ed19f77deaa510bc5cb746693e2eaa2d3594bfae515d3c86643",
+      "mit_olean_sha256": "04f52ac294271d04b8786432fe84cd65c8d9266749cca9d6d293d96c29d6fc3c",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerVolume.ArchPosHolds",
+      "archive_bytes": 36259,
+      "olean_bytes": 810416,
+      "cache_olean_sha256": "65d9508caa95c7d2648473f11845e1f7a8e3c558533ba13b34268fda8ca0e233",
+      "mit_olean_sha256": "65d9508caa95c7d2648473f11845e1f7a8e3c558533ba13b34268fda8ca0e233",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerVolume.DensVSt",
+      "archive_bytes": 17587,
+      "olean_bytes": 337808,
+      "cache_olean_sha256": "fae129362076f5f01252819d7bd80c443ad486e9f999779f1f5c0c788968cc04",
+      "mit_olean_sha256": "fae129362076f5f01252819d7bd80c443ad486e9f999779f1f5c0c788968cc04",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerVolume.HenselCountHolds",
+      "archive_bytes": 25681,
+      "olean_bytes": 424536,
+      "cache_olean_sha256": "605862e8ae10c24a99f88b8c355979cb2f3e93289ed7c538e6aba84c98a91195",
+      "mit_olean_sha256": "bcab93493e9f4b70da773b5967d4726547219ce6fd01a606b2940c14f0b36010",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.StabilizerVolume.NuNeFin",
+      "archive_bytes": 15016,
+      "olean_bytes": 290680,
+      "cache_olean_sha256": "dc80af21cd03fa9fd46e0d03c08d9b3fbbffebc16a7826f69d84ff503d41f284",
+      "mit_olean_sha256": "b5ec3f7b65064108ad01361a865bf14dc88e13991cc55d26b1d02c5c6b3af76d",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.UnipotentCost.DerivB",
+      "archive_bytes": 27173,
+      "olean_bytes": 449432,
+      "cache_olean_sha256": "1ef6461e99ac2b000725d2faefce84a4f78e2f24cd48fd27bd70c7efe5d20af6",
+      "mit_olean_sha256": "1ef6461e99ac2b000725d2faefce84a4f78e2f24cd48fd27bd70c7efe5d20af6",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.UnipotentCost.ZIterC",
+      "archive_bytes": 53846,
+      "olean_bytes": 1141016,
+      "cache_olean_sha256": "97f9b89719d922f1ee4bc2b78771dc5debd24197989ebb84733be092aceb5cf3",
+      "mit_olean_sha256": "97f9b89719d922f1ee4bc2b78771dc5debd24197989ebb84733be092aceb5cf3",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.UnitaryClassMass.UJClassMassOfHerm",
+      "archive_bytes": 1804,
+      "olean_bytes": 6312,
+      "cache_olean_sha256": "bcfa494014e764f607c2b261ff28e7150397ec0190c82bde3b0d1688029743dc",
+      "mit_olean_sha256": "bcfa494014e764f607c2b261ff28e7150397ec0190c82bde3b0d1688029743dc",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.PeriodIntegrals.UnitaryGroupMassFormula.WeylFormulaCompact.TrivKtype",
+      "archive_bytes": 13125,
+      "olean_bytes": 201880,
+      "cache_olean_sha256": "624803af43fd00a1eeaad19f0f894386b5188a497219cb2bdc226d9e019cb90c",
+      "mit_olean_sha256": "5db842a6912009db2f8c2a756e5e4e37be65ae2e0663b2940cdb96ba6afd45f6",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.QuotientMetricDivisors.FinalW",
+      "archive_bytes": 3661,
+      "olean_bytes": 16312,
+      "cache_olean_sha256": "d071be173df847ddda91235cb4af7cafee751d1232364b430629acedb7035554",
+      "mit_olean_sha256": "d071be173df847ddda91235cb4af7cafee751d1232364b430629acedb7035554",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.RealPlaceAnalysis.RealPlaceTaylor.KoszulLowersPower",
+      "archive_bytes": 10475,
+      "olean_bytes": 116616,
+      "cache_olean_sha256": "317931234f6b00449508fc37664d8dc8313631acd063bc6a6b077ec5e854f50c",
+      "mit_olean_sha256": "7c2db7d8a72dbc935d4a1180ffb05efa0ddbde9b5e0658de651a1f7fac4462cd",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.ResultantValuation.PrimePairDisjointBB",
+      "archive_bytes": 2445,
+      "olean_bytes": 20728,
+      "cache_olean_sha256": "eb25a05cd53ff8769b30fb39cf389a486517f30e23cea2cb1e20ab26db7afdf7",
+      "mit_olean_sha256": "eb25a05cd53ff8769b30fb39cf389a486517f30e23cea2cb1e20ab26db7afdf7",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SatakeDualWeyl.AdelicIwasawaHecke.Spherical",
+      "archive_bytes": 51146,
+      "olean_bytes": 908984,
+      "cache_olean_sha256": "8b139cbe4adf3d1e8f4aad9839bcef0a0388489a5e2932f3783a1265339d6b98",
+      "mit_olean_sha256": "8d149fdb9627cccc076f86b5c6c6cc52bd1f22b94f2db2bf07bea827ab89760a",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SatakeDualWeyl.StatementC",
+      "archive_bytes": 23324,
+      "olean_bytes": 357968,
+      "cache_olean_sha256": "c5db9b6d8f36819169b1a5411543338d54dfa9cd9830eed1e3ff9fe021646e1a",
+      "mit_olean_sha256": "c5db9b6d8f36819169b1a5411543338d54dfa9cd9830eed1e3ff9fe021646e1a",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.CuspSpanNormBounds.CayleyDegreeNondegeneracy.RowsSiz",
+      "archive_bytes": 38266,
+      "olean_bytes": 629728,
+      "cache_olean_sha256": "836119cd9c18cd2c652d67abb96e650a8130f86351f757cb74e59f3d4fa5d14c",
+      "mit_olean_sha256": "836119cd9c18cd2c652d67abb96e650a8130f86351f757cb74e59f3d4fa5d14c",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.CuspSpanNormBounds.ExpansionFromLemmaB",
+      "archive_bytes": 64180,
+      "olean_bytes": 1051848,
+      "cache_olean_sha256": "74743f85f8a5c02d6ccaf6c53b21b6f34fbf5ee5d55b5c60703deb436ee21872",
+      "mit_olean_sha256": "e882089d9f034163adcaaf9557e490adbffd8b830e0a047416589ad71e80c055",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.CuspSpanNormBounds.UnimodularSchurMeasures.CndRefine",
+      "archive_bytes": 24920,
+      "olean_bytes": 486808,
+      "cache_olean_sha256": "6166217181acf843b61694b7ac62b473a047f8d09a5766023d197f7a809447d0",
+      "mit_olean_sha256": "6166217181acf843b61694b7ac62b473a047f8d09a5766023d197f7a809447d0",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.CuspSpanNormBounds.UnimodularSchurMeasures.FramedTwoCoboundaries",
+      "archive_bytes": 16884,
+      "olean_bytes": 250520,
+      "cache_olean_sha256": "d6cb8d31dbc19ddad31bb2650c7819c94173baaf3a97e15672d1755a651185a9",
+      "mit_olean_sha256": "d6cb8d31dbc19ddad31bb2650c7819c94173baaf3a97e15672d1755a651185a9",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.CuspSpanNormBounds.UnimodularSchurMeasures.SchurRelationAddSecond",
+      "archive_bytes": 27281,
+      "olean_bytes": 473608,
+      "cache_olean_sha256": "e59f7489b3a173fa598ab6a8ef40668e0330596eda393db1c085f43635bdf397",
+      "mit_olean_sha256": "e59f7489b3a173fa598ab6a8ef40668e0330596eda393db1c085f43635bdf397",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.Divisibility.AbsolutelyIrreducibleSpan",
+      "archive_bytes": 208623,
+      "olean_bytes": 4301560,
+      "cache_olean_sha256": "b340c1497e4f6afd132cd8ed59eb9061e476f2d392632b57c7606e1272222fe5",
+      "mit_olean_sha256": "11cd7fb0ce3d64fbb529ca7e25b6822ba3c1681c828e60ce6e2a795720282029",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.Divisibility.JumpSets",
+      "archive_bytes": 290831,
+      "olean_bytes": 5948960,
+      "cache_olean_sha256": "d8ea4ce9e16626bc5a78a50b535e0d85a01b6e3a1a81c46f01eb44c59ba70b9f",
+      "mit_olean_sha256": "d8ea4ce9e16626bc5a78a50b535e0d85a01b6e3a1a81c46f01eb44c59ba70b9f",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.Divisibility.OrbitPlaces",
+      "archive_bytes": 293625,
+      "olean_bytes": 5177352,
+      "cache_olean_sha256": "8905299989b2c737c43c90940c48ee807364b18f5321838b608778237fd2d7c6",
+      "mit_olean_sha256": "8905299989b2c737c43c90940c48ee807364b18f5321838b608778237fd2d7c6",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.ElevenLe",
+      "archive_bytes": 16366,
+      "olean_bytes": 171760,
+      "cache_olean_sha256": "82887044a88a7d69bbaa78297e80f0595a1a42abea8460d0f854b693001258b3",
+      "mit_olean_sha256": "82887044a88a7d69bbaa78297e80f0595a1a42abea8460d0f854b693001258b3",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.BinomialPolynomialIdentities.BrCore",
+      "archive_bytes": 10074,
+      "olean_bytes": 123568,
+      "cache_olean_sha256": "e6aedbe0eab74d29fb445d292a1e25d513c7fe5ee2143e85017d680bea4edfcc",
+      "mit_olean_sha256": "e6aedbe0eab74d29fb445d292a1e25d513c7fe5ee2143e85017d680bea4edfcc",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.BinomialRatio.CardEqChainSum",
+      "archive_bytes": 72624,
+      "olean_bytes": 1190328,
+      "cache_olean_sha256": "29f934679c4219b03dc112c039d56f8cc6fbeb976817d4b5f46be5c08549d3c6",
+      "mit_olean_sha256": "1a3f2ad85798ac19c019b2a98dc716f62457763bd8d86792aef0cd323423a9cb",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.BinomialRatio.RestCountUpOfSTop",
+      "archive_bytes": 24753,
+      "olean_bytes": 466432,
+      "cache_olean_sha256": "877ad55a792d58b05c1946f3b705f054f36d67912d8f4ce38ed808204e73ef16",
+      "mit_olean_sha256": "877ad55a792d58b05c1946f3b705f054f36d67912d8f4ce38ed808204e73ef16",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.BinomialRatio.SettingCharZeroAt",
+      "archive_bytes": 4318,
+      "olean_bytes": 43208,
+      "cache_olean_sha256": "beeac75e458b1357f7d4cefb7a4f0e146f9360921c23cbdb97a6d7646b816e65",
+      "mit_olean_sha256": "beeac75e458b1357f7d4cefb7a4f0e146f9360921c23cbdb97a6d7646b816e65",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.CoarseMultiplicity.BFFinal",
+      "archive_bytes": 3359,
+      "olean_bytes": 45840,
+      "cache_olean_sha256": "d623bc1f7a6bdd1795db48b525f063b1439d658d1f585691a0831e474a89b4d6",
+      "mit_olean_sha256": "d623bc1f7a6bdd1795db48b525f063b1439d658d1f585691a0831e474a89b4d6",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.CoarseMultiplicity.BlockWithThresholds",
+      "archive_bytes": 28821,
+      "olean_bytes": 460144,
+      "cache_olean_sha256": "f2e28e718ddc24ccbd97951037d5808eac98896ff4242286adf736514bf74f6a",
+      "mit_olean_sha256": "2843ae9b456d0baf53db19c48cf446a832b45ca0c9c0c55dda770f501795c673",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.ColumnSpanDensity.RhoLowerBoundLargeConductor",
+      "archive_bytes": 44314,
+      "olean_bytes": 753392,
+      "cache_olean_sha256": "0303bd63e9899082ef28487e8a34fe051f8116d669b9a370b1ae2cc77978a486",
+      "mit_olean_sha256": "0303bd63e9899082ef28487e8a34fe051f8116d669b9a370b1ae2cc77978a486",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.DiagonalSupport.MembXXb",
+      "archive_bytes": 24327,
+      "olean_bytes": 427960,
+      "cache_olean_sha256": "4e1b7b7165a3594882cd753e4b203a250fcf7c3d619ec0251cb2c0a8136a6618",
+      "mit_olean_sha256": "464f66bc08e023b1aaaf336165748b2890f5d4fac68d0177cb4b579a2ddddb2e",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.MonomialFactorials.BlockValuationZpOfNumericBound",
+      "archive_bytes": 5573,
+      "olean_bytes": 67632,
+      "cache_olean_sha256": "edae975dc42202c90b26b431b1889a41cda4a5dffb1a60766d0ddc244273a640",
+      "mit_olean_sha256": "edae975dc42202c90b26b431b1889a41cda4a5dffb1a60766d0ddc244273a640",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.MonomialFactorials.ExponentMatrixFirstDepthEq",
+      "archive_bytes": 34179,
+      "olean_bytes": 561344,
+      "cache_olean_sha256": "7f6ccd96cdbd318caf76b36d786e6ac1b3b1d802643d36d52c8f65186ef79a12",
+      "mit_olean_sha256": "7f6ccd96cdbd318caf76b36d786e6ac1b3b1d802643d36d52c8f65186ef79a12",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.MonomialOrderSegments.CgeZeroIffIntegral",
+      "archive_bytes": 64205,
+      "olean_bytes": 1010840,
+      "cache_olean_sha256": "85dbfe2bcd0e534730fea6a8b69eeaa6f22cfb8f066d55e6a97fa4dc93e012f6",
+      "mit_olean_sha256": "d96d638181c9a2fcdf04b625f97af0a898765b09111f4fef0d202ae8d9a351cf",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.MonomialOrderSegments.SecondEmbeddingInjective",
+      "archive_bytes": 27721,
+      "olean_bytes": 396952,
+      "cache_olean_sha256": "f1d5518e6d3261c04b84b2b6f57d38c169aeaf31873e5740d3c476260e15c035",
+      "mit_olean_sha256": "cde62cfd4154486a8798e1f94314eaec3a6b1ef6779cd67e37d769df0a526f1f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.PlaneCoefficients.FortyEightBoundArith",
+      "archive_bytes": 88914,
+      "olean_bytes": 1952056,
+      "cache_olean_sha256": "e71e0b42136d3eada8a243e5a968ac30a8a98ed1316823fab9fee8c7da907961",
+      "mit_olean_sha256": "b5fd999b5207c7f47c0017cef1a31986ae020483c3ff60d72c426f60534c692b",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.RootWeights.DvrFractionFieldCharZeroPrime",
+      "archive_bytes": 22607,
+      "olean_bytes": 339672,
+      "cache_olean_sha256": "2b79a9d888151e0018ae4b8c17d87c30424718f6e265b54d53158f9cfedb83e5",
+      "mit_olean_sha256": "f6cf2a9da123ccc6fbaa93e11e2fd82bf69eae68e4c614aad02c67d6100bc93f",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.RootWeights.LinfAdjointLeEllWtHighest",
+      "archive_bytes": 30300,
+      "olean_bytes": 576000,
+      "cache_olean_sha256": "ad9c90a0ce9c6a214e1cf6900315fb5baca42507253c6280decfb1f1d5d1ecae",
+      "mit_olean_sha256": "ad9c90a0ce9c6a214e1cf6900315fb5baca42507253c6280decfb1f1d5d1ecae",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.RootWeights.RaiseLowerPowCommutatorOnWeight",
+      "archive_bytes": 54902,
+      "olean_bytes": 1009976,
+      "cache_olean_sha256": "c65d5819d706e9cd8cfdedf8b7a7897d943262038a787619041db707db8100e1",
+      "mit_olean_sha256": "3cd0a245bf0a49429e6b72b63e0093a552b3d7e7380c0b657e4d3a6ab316b419",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.ScaleEdges.ScaleZpowMono",
+      "archive_bytes": 49141,
+      "olean_bytes": 1022656,
+      "cache_olean_sha256": "ddc55bfb9fa5fa4e7515df314b8336a32f5d4c8fec632328051d41810123cf63",
+      "mit_olean_sha256": "ddc55bfb9fa5fa4e7515df314b8336a32f5d4c8fec632328051d41810123cf63",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.SegmentDegree.StrictMonoIntExists",
+      "archive_bytes": 106697,
+      "olean_bytes": 1894240,
+      "cache_olean_sha256": "aa3b4ea8fd4b09cde903160251eb51a41e02a246e4cfae81b00cf8a2c5773fae",
+      "mit_olean_sha256": "cacb96758a3973f9851e36022803f6d805875232d025121a9eefc140d8b798bf",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.SegmentDegree.TypOfTypical",
+      "archive_bytes": 64259,
+      "olean_bytes": 1202240,
+      "cache_olean_sha256": "ac30f510331f30d69d69f4a98c098ef5e3eaf022c7206a1def7c5f6c8ed02b38",
+      "mit_olean_sha256": "ac30f510331f30d69d69f4a98c098ef5e3eaf022c7206a1def7c5f6c8ed02b38",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.SharpRestriction.GrowthBounds.TwistedSubstitution.TransportMon",
+      "archive_bytes": 23046,
+      "olean_bytes": 403760,
+      "cache_olean_sha256": "f8bac2bba8162e627ff587138e2f8b5cd8a2268e580d8acb84c5f03d804e0b76",
+      "mit_olean_sha256": "6e1b52749e8bcd7782a424cef6c723cab9470251f561170f6bd5fbb8f462a3bc",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "Formalism.SmithDeterminants.DefsGram",
+      "archive_bytes": 5096,
+      "olean_bytes": 50640,
+      "cache_olean_sha256": "d19090baa46c80da96dc290838dbdde8bcc7b61a2cbe41cbfd6f49f522072929",
+      "mit_olean_sha256": "d19090baa46c80da96dc290838dbdde8bcc7b61a2cbe41cbfd6f49f522072929",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.ZeroFreeRegion.ZetaLogDerivativeBounds.AbsZetaPrimeSumErrorLeOfOneLe",
+      "archive_bytes": 16533,
+      "olean_bytes": 298560,
+      "cache_olean_sha256": "fa368a559494e1e4049642e908ba5de081e3ed97a488afacfc18c6625d638c48",
+      "mit_olean_sha256": "fa368a559494e1e4049642e908ba5de081e3ed97a488afacfc18c6625d638c48",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "Formalism.ZeroFreeRegion.ZetaLogDerivativeBounds.ZetaGrowth",
+      "archive_bytes": 26153,
+      "olean_bytes": 499496,
+      "cache_olean_sha256": "400f08f2c4769006fd65ab88556d13ce5cca2297db0c1507ba6b1f789134b851",
+      "mit_olean_sha256": "400f08f2c4769006fd65ab88556d13ce5cca2297db0c1507ba6b1f789134b851",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.BochnerInequality.InnerCrossOpEigEqZero",
+      "archive_bytes": 33417,
+      "olean_bytes": 571904,
+      "cache_olean_sha256": "2db8177072a12920687aa5458a9deda6826b8634428458f95bf33dc5cd2366fc",
+      "mit_olean_sha256": "6658e970490b93731c8c1747c47d48251264d689edbf2b2fac7e7be46c0fd3c1",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.CasimirCoefficients.KFacts",
+      "archive_bytes": 17920,
+      "olean_bytes": 279432,
+      "cache_olean_sha256": "9c3136c08d9f49eaa62b907d79a9dd4a7e8a35282e145e1b41d5d33956c13415",
+      "mit_olean_sha256": "bd2c69ddfb8783b4b14c7510b25b6c8903739099c606874a3cad237c6484c0b2",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.CasimirCoefficients.ProdOfFnSmul",
+      "archive_bytes": 27092,
+      "olean_bytes": 425984,
+      "cache_olean_sha256": "87fee494cd318656ffc5777e3d5e8f22848aaf125b5f95fd263bee39e0ae7725",
+      "mit_olean_sha256": "b5e332b2a1ed4faaeaba64c93362d8c774082282c73d4ac4ea3195893838ce23",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.DiscreteSeriesExistence.CayleyChartDomainIsOpen",
+      "archive_bytes": 52452,
+      "olean_bytes": 714296,
+      "cache_olean_sha256": "689a2311a0d8c76001ff26c83d6d4f4e2cb15b7c15e16366bfa51a8dc1983a67",
+      "mit_olean_sha256": "05be577ab5ca2d6218deb4344b7424f921c6a8414d46016fab0191a1be467629",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.DiscreteSeriesExistence.PropsAdm",
+      "archive_bytes": 13119,
+      "olean_bytes": 260192,
+      "cache_olean_sha256": "4b83004ba0cdbf3f81e11b81024c68d9a3e7e94b5c164b41bad9cb49274c8466",
+      "mit_olean_sha256": "4b83004ba0cdbf3f81e11b81024c68d9a3e7e94b5c164b41bad9cb49274c8466",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.DiscreteSeriesExistence.PropsEquivB",
+      "archive_bytes": 68914,
+      "olean_bytes": 1316120,
+      "cache_olean_sha256": "99bf75ec432f3d54ae580ce760f131ded5f3d34d8a10b44c1b765d0d139c8043",
+      "mit_olean_sha256": "99bf75ec432f3d54ae580ce760f131ded5f3d34d8a10b44c1b765d0d139c8043",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.FormalDegree.JacAll",
+      "archive_bytes": 27613,
+      "olean_bytes": 430776,
+      "cache_olean_sha256": "efb02e43b6e5408248152823429e0da504a410c466c0c5f7044fe1fdef72a17a",
+      "mit_olean_sha256": "a419991216d729c9de4a8859732a16abf541c648f2f7eed6a170a66e3e3c2ccd",
+      "identical": false,
+      "own_source_path_present": true,
+      "recorded_source_parent_prefix": "/home/jackmccarthy/remark/lean/src/"
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.HighestWeights.PRVComponents",
+      "archive_bytes": 4643,
+      "olean_bytes": 50288,
+      "cache_olean_sha256": "e505bf13557e200f10d1b955224e12fbe57f6755dbe514af7e3e1d286a8bc308",
+      "mit_olean_sha256": "e505bf13557e200f10d1b955224e12fbe57f6755dbe514af7e3e1d286a8bc308",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.HighestWeights.PieriRules.PPlusPWtInjective",
+      "archive_bytes": 24169,
+      "olean_bytes": 448680,
+      "cache_olean_sha256": "ba9147675739ba08c3c6c3fcd8ff18ae36078b63c04a9961e6dfcd37ad45196a",
+      "mit_olean_sha256": "ba9147675739ba08c3c6c3fcd8ff18ae36078b63c04a9961e6dfcd37ad45196a",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.LaplaceOperators.InterlacingWalks.Walk",
+      "archive_bytes": 9408,
+      "olean_bytes": 155088,
+      "cache_olean_sha256": "412e2cd36b33f3005b6b635d8675a5c616798eacfd9ce6be76ca2d91b9112ac5",
+      "mit_olean_sha256": "412e2cd36b33f3005b6b635d8675a5c616798eacfd9ce6be76ca2d91b9112ac5",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.LaplaceOperators.LaplaceFoundations.ImportsAlt",
+      "archive_bytes": 14274,
+      "olean_bytes": 252992,
+      "cache_olean_sha256": "c24c78cce88a58f300e03bbc20d10128736884bb82f078ce7cad613b14423999",
+      "mit_olean_sha256": "c24c78cce88a58f300e03bbc20d10128736884bb82f078ce7cad613b14423999",
+      "identical": true,
+      "own_source_path_present": false
+    },
+    {
+      "module": "ReciprocityTheory.ReductiveGroups.DiscreteSeries.MultiplicityOne.MultiplicityDescent.LocalSquareIntegrableKFinite",
+      "archive_bytes": 4745,
+      "olean_bytes": 57256,
+      "cache_olean_sha256": "0f22ffa3a61a10b8020248a8ed86178417e9dfb0fe3bcdba851dc2540d838ded",
+      "mit_olean_sha256": "0f22ffa3a61a10b8020248a8ed86178417e9dfb0fe3bcdba851dc2540d838ded",
+      "identical": true,
+      "own_source_path_present": false
+    }
+  ],
+  "source_path_comparison": {
+    "(True, False)": 90,
+    "(False, True)": 70
+  }
+}

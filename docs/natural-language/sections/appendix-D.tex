@@ -1,7 +1,7 @@
 \chapter{行格上的晶体余循环}
 \label{app:crystalline-defect}
 
-固定 \(E\) 的一个处 \(v\mid\ell\)，置 \(F_v=E_v\)，并记 \(D_v=[F_v:\Q_\ell]=e_v f_v\)。将第~\ref{sec:denominators}~节的系数环 \(O\) 取得充分大，使它包含各局部系数域、对所有这些处所需的 \(\ell^{f_v}-1\) 阶 Teichmüller 单位根，以及奇 Selmer 估计所需的根。在局部计算和行上的关系中，我们使用同一批整分块格。以 \(T_b\) 表示一个分块格，\(P=T_b^\dagger\) 表示其 Tate 对偶，并令 \(n_b=\rank_O T_b\)。Hodge--Tate 跳跃指滤过的指标，因此 \(O(1)\) 的跳跃为 \(-1\)，而取值于 \(O(1)\) 的对偶将 \(u\) 换为 \(-u-1\)。
+固定 \(E\) 的一个处 \(v\mid\ell\)，置 \(F_v=E_v\)，并记 \(D_v=[F_v:\Q_\ell]=e_v f_v\)。将第~\ref{sec:denominators}~章的系数环 \(O\) 取得充分大，使它包含各局部系数域、对所有这些处所需的 \(\ell^{f_v}-1\) 阶 Teichmüller 单位根，以及奇 Selmer 估计所需的根。在局部计算和行上的关系中，我们使用同一批整分块格。以 \(T_b\) 表示一个分块格，\(P=T_b^\dagger\) 表示其 Tate 对偶，并令 \(n_b=\rank_O T_b\)。Hodge--Tate 跳跃指滤过的指标，因此 \(O(1)\) 的跳跃为 \(-1\)，而取值于 \(O(1)\) 的对偶将 \(u\) 换为 \(-u-1\)。
 
 令 \(U_\sigma\) 为行分块与特征分块的跳跃集合之并，跳跃取自在 \(v\) 处给定的系数嵌入所对应的复嵌入 \(\sigma\)。当 \(\ell\nmid g\) 时，类 \(\mathcal C_v\) 由跳跃落在这些集合中的晶体格组成。当 \(\ell\mid g\) 时，该类由具有这些跳跃且满足公共有限处标号所规定的惯性零化多项式条件的潜在晶体格组成。这里惯性零化多项式是指能使惯性在潜在晶体周期上的作用为零的多项式。对给定的惯性元素，有限处比较中的每一列都施加同一个多项式条件。在选定的特征值系处，列格是所选行格与特征格的直和。带标号的列具有与该直和相同的跳跃多重集，改取左乘作用所用的矩阵格时，各跳跃的重数重复出现。由有理周期上的相应运算可知，该类对有限和以及稳定子格封闭。因此，它既含上述矩阵格，也含每个选定分块，且都采用同一套惯性零化多项式条件。
 
@@ -13,7 +13,7 @@
           \sum_{\sigma\text{ 位于 }v\text{ 之上}}\#\{P\text{ 的负跳跃}
                                              \text{（在 }\sigma\text{ 处）}\}.
 \end{equation}
-事实上，在有理上同调中，有限子空间的维数等于 de Rham 滤过的负部维数加上不变子空间维数。改取余循环时，还须加上表示的维数再减去不变子空间维数。\(F_v\) 到系数域共有 \(D_v\) 个嵌入。如第~\ref{sec:denominators}~节关于有限局部条件的计算所示，整的有限余循环构成这一秩的有限自由模。因此，对整数 \(A\ge0\)，有
+事实上，在有理上同调中，有限子空间的维数等于 de Rham 滤过的负部维数加上不变子空间维数。改取余循环时，还须加上表示的维数再减去不变子空间维数。\(F_v\) 到系数域共有 \(D_v\) 个嵌入。如第~\ref{sec:denominators}~章关于有限局部条件的计算所示，整的有限余循环构成这一秩的有限自由模。因此，对整数 \(A\ge0\)，有
 \begin{equation}\label{eq:crys-defect-power}
  \ell^A Z_f(P)\subset H_v(P)
  \quad\Longrightarrow\quad
@@ -24,7 +24,7 @@
 
 \section{跳跃窗口与剩余域上的 Frobenius}
 
-沿用第~\ref{sec:denominators}~节的 \(t_{\max}=5r\)，令 \(t\le t_{\max}\) 为实际出现的串长。置
+沿用第~\ref{sec:denominators}~章的 \(t_{\max}=5r\)，令 \(t\le t_{\max}\) 为实际出现的串长。置
 \[
  Q_*=kt_{\max},\qquad \eta=h_2^2+1,\qquad
  W=4t_{\max},\qquad
@@ -43,7 +43,7 @@
     -\varepsilon(\sigma)(\varsigma_q(\tau)+w_j(\tau)),
  \qquad 0\le q<r,
 \]
-其中，若 \(q<k-1\) 则 \(\varsigma_q(\tau)=k/2-1-q\)，否则取 \(h_2-w_{q+2-k}(\tau)\)。这些是将第~\ref{sec:hermitian-spaces}~节的行参数平移到接收端表示中出现的分块之后所得的参数。当 \(q<k-1\) 时，它们与 \(-\varepsilon(\sigma)w_j(\tau)\) 的差的绝对值至多为 \(t_{\max}\)。当 \(q\ge k-1\) 时，量 \(\varsigma_q+w_j\) 是 \(h_2\) 的奇数倍，且绝对值至多为 \((2m-1)h_2\)。这样的分量共有 \(m\) 个，平移后其绝对值落在 \([h_2/2,h_2^2]\) 中。\(\sigma,\bar\sigma\) 处的两个分量之和为 \(2\lfloor t_{\max}/2\rfloor\)，因此对每个指标，两者合起来至多给出一个负跳跃。在秩一比较直线上，行的跳跃改为 \(z-1-\varepsilon(\sigma)c(\tau)\)，其中 \(2z\) 是接收端的秩，且有 \(c(\tau)\le w_j(\tau)\le c(\tau)+t_{\max}-r\)、\(z\le r\)。它满足同一个大跳跃不等式，并且没有小跳跃。这一行就是行族中的秩一成员。串分块的跳跃为 \(c\in\{0,\ldots,t-1\}\)，其对偶的跳跃为 \(-c-1\)。
+其中，若 \(q<k-1\) 则 \(\varsigma_q(\tau)=k/2-1-q\)，否则取 \(h_2-w_{q+2-k}(\tau)\)。这些是将第~\ref{sec:hermitian-spaces}~章的行参数平移到接收端表示中出现的分块之后所得的参数。当 \(q<k-1\) 时，它们与 \(-\varepsilon(\sigma)w_j(\tau)\) 的差的绝对值至多为 \(t_{\max}\)。当 \(q\ge k-1\) 时，量 \(\varsigma_q+w_j\) 是 \(h_2\) 的奇数倍，且绝对值至多为 \((2m-1)h_2\)。这样的分量共有 \(m\) 个，平移后其绝对值落在 \([h_2/2,h_2^2]\) 中。\(\sigma,\bar\sigma\) 处的两个分量之和为 \(2\lfloor t_{\max}/2\rfloor\)，因此对每个指标，两者合起来至多给出一个负跳跃。在秩一比较直线上，行的跳跃改为 \(z-1-\varepsilon(\sigma)c(\tau)\)，其中 \(2z\) 是接收端的秩，且有 \(c(\tau)\le w_j(\tau)\le c(\tau)+t_{\max}-r\)、\(z\le r\)。它满足同一个大跳跃不等式，并且没有小跳跃。这一行就是行族中的秩一成员。串分块的跳跃为 \(c\in\{0,\ldots,t-1\}\)，其对偶的跳跃为 \(-c-1\)。
 
 大跳跃不等式表明，按符号定向后，绝对位置落在区间 \([w_j-t_{\max},w_j+t_{\max}]\) 中。式~\eqref{eq:crys-defect-windows} 的下端点为 \(w_j-2t_{\max}\)，因此这个区间以及将其平移一位后的区间都容纳在相应窗口内。低跳跃及其平移落在 \([-\eta,\eta]\) 内。对检验类和行分块的对偶而言，每个负跳跃都至多为 \(-h_2/2\)。在每个嵌入处计重数，对偶行在低窗口内的跳跃数至多为 \(\lfloor n_bm/k\rfloor\)。在串的情形，使用更强的条件，即其所有对偶跳跃均落在 \([-\eta,0]\) 中。这些关于权的断言用到了行的权公式，以及带标号列所共有的跳跃条件。
 
@@ -983,7 +983,7 @@ Tate 输出就具有标准指数。
   99((\eta+W)Q_*+\eta+h_2)\le h_2^3 .
  \end{gathered}
 \end{equation}
-事实上，在第~\ref{sec:parameter-choice}~节所用的尺度下，有\(k\asymp r\asymp x^5\)、\(h_2=r^8\)、\(m\asymp x^{1/2}\)、\(b_1\sim b\)以及\(b_2\sim xb/x_1\)。
+事实上，在第~\ref{sec:parameter-choice}~章所用的尺度下，有\(k\asymp r\asymp x^5\)、\(h_2=r^8\)、\(m\asymp x^{1/2}\)、\(b_1\sim b\)以及\(b_2\sim xb/x_1\)。
 因此也有\(0\le\delta_j<\eta\)、\(\delta_j+W\le b_2\)和\(e_v\le D_v\le2f\le h_2\)。
 
 \paragraph{驯分歧水平素数。
@@ -1086,7 +1086,7 @@ h_2^3\rfloor\)。
 \end{equation}
 这对每一块上的任意模数均成立。
 若选定的行为秩一的比较行，算术比较亦相同，此时该式中取\(n=1\)。
-这便是第~\ref{sec:denominators}~节中所用的项。
+这便是第~\ref{sec:denominators}~章中所用的项。
 
 对有理素数的求和估计见第~\ref{sec:fit-summation}~节。
 其中\(t=5r=t_{\max}\)，故相同的\(M_g\)与涵盖所有小于\(t_{\max}\)的指数的奇因子，连同相同的\(b_1,\lambda_\ell,L_\ell\)，在此仍然适用。

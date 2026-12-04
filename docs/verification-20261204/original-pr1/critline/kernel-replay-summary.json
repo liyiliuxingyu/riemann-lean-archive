@@ -1,0 +1,22 @@
+{
+  "exit": 0,
+  "seconds": 117.956,
+  "maxrss_KiB": 4561200,
+  "external_module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+  "lean_version": "4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lean_archive_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "method": "Lean.Environment.replay checks complete proof terms in the kernel from full MIT-identical frozen compiled modules. The second replay substitutes the theorem from the freshly built candidate helper.",
+  "kernel_code_sha256": "5845cb9f0be1e31079bb76500a5a1b6f48dbeb5d40deb2631da0e5e044f183ec",
+  "candidate_helper_olean_sha256": "e9ab2558bc5a1fdc669b3400626218b3586e5e8bf30c2636a7640a6f5712b53e",
+  "common_types_universe_parameters_and_axiom_sets_identical": true,
+  "newly_reelaborated_candidate_critline_file": false,
+  "validated_exports": [
+    "Formalism.VW.gammaFactor_ne_zero",
+    "Formalism.VW.critLine",
+    "Formalism.VW.rh_of_every"
+  ],
+  "fresh_source_rebuild_of_5899_potentially_affected_modules": false,
+  "original_critline_frozen_proof_commands_source_sha256": "ea438dfb69f2ef99457924cdebb32fa67417a94e5bd10b066127489980e78d3e"
+}

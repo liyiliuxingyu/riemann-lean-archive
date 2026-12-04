@@ -2,6 +2,8 @@
 
 归档基线 `b32465bf0a42b702d7834fbb5f983fe413fa5aa6` 的 `project/lean/original/src` 和三个项目配置文件，与上游最初镜像 `40e56bab026552e089d7afcfeff08d2defb9c005` 的 Git 对象逐一相同。缓存维护仓保留了全部原始源文件，额外加入 `Challenge.lean`，并扩充了构建配置以支持缓存及 Challenge 检查。固定清单仅列出原始的 175,187 个模块。[缓存维护仓的源码核对脚本](https://github.com/homeowmorphism/riemann-hypothesis-original/blob/dfb571ff830b527224f1af09b00c7cccfc3b7ab3/scripts/check-frozen.sh)
 
+本仓提交 `22acc126` 的[全树缓存清单核验](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47251203948)和[交付文件完整性检查](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47251203926)均已通过。
+
 ## 在标准 GitHub runner 核对清单
 
 手动启动 **Verify original cache inventory**。它在公开仓库的标准 Ubuntu runner 上读取 Git 树，验证维护仓的源码树恰好比归档多出固定的 `Challenge.lean`，并逐项对比 175,187 个源模块与经 SHA-256 固定的缓存清单。它另外下载实际的 `Main` 模块归档并核验 SHA-256。该检查覆盖全树的模块清单和一个缓存文件，未执行 Lean。也可在含上述基线提交的 Git 仓库中运行以下命令。

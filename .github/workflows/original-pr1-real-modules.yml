@@ -1,0 +1,98 @@
+name: Original Lean PR 1 local module comparison
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/original-pr1-real-modules.yml'
+      - 'docs/verification-20261204/original-pr1/reproduce/**'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Select the project modules and import environment to check
+        type: choice
+        required: true
+        options:
+          - critline-frozen-imports
+          - critline-kernel-replay
+          - small-source-closures
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      LEAN_NUM_THREADS: '2'
+      MATHLIB_NO_CACHE_ON_UPDATE: '1'
+    steps:
+      - name: Check out the verification scripts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/verification-20261204/original-pr1/reproduce/
+
+      - name: Load both original snapshots and check the build lists
+        run: python3 docs/verification-20261204/original-pr1/reproduce/check.py prepare "$RUNNER_TEMP/pr1"
+
+      - name: Install the pinned Linux Lean release
+        run: |
+          set -euo pipefail
+          if (( $(df --output=avail -BG "$RUNNER_TEMP" | tail -1 | tr -dc 0-9) < 45 )); then
+            sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /opt/ghc /opt/hostedtoolcache/CodeQL
+          fi
+          archive="$RUNNER_TEMP/lean-4.33.1-linux.tar.zst"
+          curl --fail --location --retry 3 --output "$archive" https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst
+          expected=$(python3 -c 'import json; print(json.load(open("docs/verification-20261204/original-pr1/reproduce/pins.json"))["lean_archive_sha256"])')
+          printf '%s  %s\n' "$expected" "$archive" | sha256sum --check -
+          tar --zstd -xf "$archive" -C "$RUNNER_TEMP"
+          rm "$archive"
+          printf '%s\n' "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch locked external dependencies
+        run: python3 docs/verification-20261204/original-pr1/reproduce/check.py dependencies "$RUNNER_TEMP/pr1"
+
+      - name: Restore the compressed Mathlib cache
+        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
+        with:
+          path: ${{ runner.temp }}/pr1-mathlib-cache
+          key: pr1-mathlib-linux-x64-4.33.1-0df444a360eaa60ab8c11dca51a86af692955474-${{ inputs.scope == 'critline-kernel-replay' && 'analytic' || 'full' }}-v1
+
+      - name: Materialize Mathlib from its binary cache
+        env:
+          MATHLIB_CACHE_DIR: ${{ runner.temp }}/pr1-mathlib-cache
+          PR1_SCOPE: ${{ inputs.scope }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/pr1/baseline"
+          module=Mathlib
+          if [[ "$PR1_SCOPE" == critline-kernel-replay ]]; then
+            module=Mathlib.NumberTheory.LSeries.DirichletContinuation
+          fi
+          lake exe cache get "$module" 2>&1 | tee "$RUNNER_TEMP/pr1/report/mathlib-cache.log"
+
+      - name: Compile the specified project modules and inspect their theorems
+        if: inputs.scope == 'small-source-closures'
+        run: python3 docs/verification-20261204/original-pr1/reproduce/check.py build "$RUNNER_TEMP/pr1"
+
+      - name: Re-elaborate CritLine against the frozen import environment
+        if: github.event_name == 'push' || inputs.scope == 'critline-frozen-imports'
+        run: python3 docs/verification-20261204/original-pr1/reproduce/critline.py "$RUNNER_TEMP/pr1"
+
+      - name: Replay complete CritLine proof terms in the kernel
+        if: inputs.scope == 'critline-kernel-replay'
+        run: python3 docs/verification-20261204/original-pr1/reproduce/critline.py "$RUNNER_TEMP/pr1" --kernel-replay
+
+      - name: Retain exact module, type and axiom evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: original-pr1-real-modules-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pr1/report/
+          if-no-files-found: warn
+          retention-days: 7

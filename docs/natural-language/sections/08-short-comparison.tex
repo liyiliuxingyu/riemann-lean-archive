@@ -3,7 +3,7 @@
 
 \section{范数小的整列向量}
 
-列空间 \(C\) 由 \(X_0\) 上的代数形式组成，其层级见第~\ref{sec:hermitian-spaces} 节。
+列空间 \(C\) 由 \(X_0\) 上的代数形式组成，其层级见第~\ref{sec:hermitian-spaces} 章。
 它的 Weyl 表示是取遍 \(A\) 的张量积，每一处的 Young 图都只有一行，行长为 \(a\)。
 这个表示在 \(\Phi\setminus A\) 的各处都是平凡的。整个权的行列式指数为零。在单行表示中，在向量 \(z=(z_1,\ldots,z_k)\) 处取值所得的坐标为 \(z^{\mathbf m}\)，其中 \(|\mathbf m|=a\)。其范数平方为
 \[
@@ -34,9 +34,9 @@
  (2fk^2N_1d)^{2a|A|}.
 \]
 这些张量张成整个取值空间。若一个线性泛函在上述取值上消失，它必为零。事实上，它给出的关于 \(t_{\tau j}\) 的多项式对每个变量的次数都至多为 \(a\)，而它在每个变量均有超过 \(a\) 个不同取值的网格上恒为零。
-由第~\ref{sec:hermitian-spaces} 节，各类的稳定子均平凡，故可用这些张量作仅支撑在一个类上的形式之取值。将该形式延拓到其他代表元时，有理酉矩阵作用于这些值，并相应地搬移有限处的格，因而上述两个界均得到保持。
+由第~\ref{sec:hermitian-spaces} 章，各类的稳定子均平凡，故可用这些张量作仅支撑在一个类上的形式之取值。将该形式延拓到其他代表元时，有理酉矩阵作用于这些值，并相应地搬移有限处的格，因而上述两个界均得到保持。
 
-算子 \(R_N\) 是第~\ref{sec:spanning} 节的 \(f\) 个算子 \(1-z_w\) 的乘积。
+算子 \(R_N\) 是第~\ref{sec:spanning} 章的 \(f\) 个算子 \(1-z_w\) 的乘积。
 中心平移保持各取值的整性条件和阿基米德处条件，因此依次作这些差之后，范数平方的上界至多变为原来的 \(4^f\) 倍。
 所得上界的对数为 \(O_{q_0,d}(fa\log x)\)，当 \(x\) 充分大时至多为 \(\calB\)。由于 \(R_N\) 将 \(C\) 的一个张成集映为 \(C_N\) 的一个张成集，结论得证。
 \end{proof}
@@ -876,7 +876,7 @@ k(l+2)u_0\)。\(\gamma\) 的权是 \(\eta\operatorname{row}_i(\gamma)/2\)，因�
 \]
 把最后三项对所有箭头求和，所得为 \(O_{q_0,d}(x^{60})\)。这是因为 \(n_m=O(x^{11/2})\)，\(\log(a+1)=O(\log b+\log x)\)，\(N_1=O_{q_0}(x^{11}\log x)\)，\(f=O_{q_0}(x^{12})\)，并且当 \(x\) 充分大时 \(d_{j,v,i}\le 2a\)。
 
-为求出主项，由第~\ref{sec:hermitian-spaces} 节对各列的计数，有
+为求出主项，由第~\ref{sec:hermitian-spaces} 章对各列的计数，有
 \[
  d_{j,v,i}\le
  \begin{cases}
@@ -893,7 +893,7 @@ k(l+2)u_0\)。\(\gamma\) 的权是 \(\eta\operatorname{row}_i(\gamma)/2\)，因�
 \]
 估计层级修正时用到式~\eqref{eq:short-branch-norm} 和 \(q_v\ge a_{v,1}-2b\)，因为分支因子的绝对值平方为 \(N^{-\sum_v q_v}\)。由于 \(m=O(\sqrt{x})\) 且 \(a\ge xb\)，所有量级为 \(mfb\log b\) 的附加项均为 \(o(\calB)\)。
 
-对各类求和时，中间各步的选择总数至多为 \(\exp(mx^{50})\)。由第~\ref{sec:seesaw} 节，对平凡扭曲，在每个共轭下，各系数的绝对值之和均至多为 \(\exp(x^{60})\)。将此估计应用于引理~\ref{lem:small-columns} 的整列向量，再利用对类和因子与投影因子所得的界，即得
+对各类求和时，中间各步的选择总数至多为 \(\exp(mx^{50})\)。由第~\ref{sec:seesaw} 章，对平凡扭曲，在每个共轭下，各系数的绝对值之和均至多为 \(\exp(x^{60})\)。将此估计应用于引理~\ref{lem:small-columns} 的整列向量，再利用对类和因子与投影因子所得的界，即得
 \begin{equation}\label{eq:short-unscaled}
  \|(\Theta_1Q_s z)^\sigma\|^2
    \le \exp\!\left(H_N+2\sum_pG_p\log p+2\calB+x^{99}\right).
@@ -908,7 +908,7 @@ k(l+2)u_0\)。\(\gamma\) 的权是 \(\eta\operatorname{row}_i(\gamma)/2\)，因�
 \[
  u=\prod_p p^{\lfloor c_p-G_p\rfloor},\qquad P_s=uQ_s .
 \]
-由式~\eqref{eq:short-unscaled} 和引理~\ref{lem:sum-local-loss}，\((\Theta_1P_s z)^\sigma\) 的长度平方至多为 \(\exp(H_N+4\calB+x^{99})\)。将第~\ref{sec:parameter-choice} 节对 \(H_N\) 的界代入可知，当 \(x\) 充分大时，这一上界至多为 \(\exp(H-m\mathcal R+\mathcal B_{\mathrm{cov}})\)。
+由式~\eqref{eq:short-unscaled} 和引理~\ref{lem:sum-local-loss}，\((\Theta_1P_s z)^\sigma\) 的长度平方至多为 \(\exp(H_N+4\calB+x^{99})\)。将第~\ref{sec:parameter-choice} 章对 \(H_N\) 的界代入可知，当 \(x\) 充分大时，这一上界至多为 \(\exp(H-m\mathcal R+\mathcal B_{\mathrm{cov}})\)。
 
 设一个有限元组的各项选自集合 \(P_s S\)，其中 \(s\in T\)，\(T\subset\GG\)。令 \(e_\ell=|T|(\dim C)c_\ell\log\ell\)。在 \(\ell\) 处取 \(\beta=-\lfloor c_\ell-G_\ell\rfloor\)。商 \(u/\ell^{-\beta}\) 是 \(\ell\)-进单位。按平移元 \(s\) 将此元组分组，并对每一项在 \(S\) 中选取一个原像。为估计任意长度为 \(h'\) 的一组的代价，令 \(B'\) 为包含于 \(M\) 中的一个满秩格的基矩阵，满足 \(v_\ell(\det B')\le(\dim C)c_\ell\)。设 \(F\) 的各列为这一组中的原像，并取 \(S'\) 为 \([B'\mid F]\) 的各列所生成的模的基矩阵。
 赋值环上的有限自由模的有限生成子模，经 Smith 化简可知亦为自由模。矩阵
@@ -921,4 +921,4 @@ k(l+2)u_0\)。\(\gamma\) 的权是 \(\eta\operatorname{row}_i(\gamma)/2\)，因�
 \]
 且 \(FU'\) 的列属于 \(B'\) 所生成的格。由线性可知新列也属于 \(C_N\)。将各组的变换以分块对角方式组合，得到原元组的一次重组，其行列式的赋值至多为 \(|T|(\dim C)c_\ell\)，重组后各项的提升为整。这就证明了对于上述 \(e_\ell\)，式~\eqref{eq:index} 成立。特别地，这个界 \(e_\ell\) 对 \(\ell\) 处的所有嵌入和扭曲通用。由引理~\ref{lem:sum-local-loss}，对于任何有限素数集合 \(U\)，均有 \(\sum_{\ell\in U}e_\ell\le|T|(\dim C)\calB\)。
 
-最后，第~\ref{sec:spanning} 节的秩估计用的是同一批 \(Q_s\) 的像，因为共同乘以一个非零标量保持这些像不变。选择满足 \(|T|\dim C\le5D\log(1+b^2)\) 的集合 \(T\)，再从各 \(P_sS\) 的并集中取出 \(\sum_{s\in T}\im P_s\) 的一组基 \(y_1,\ldots,y_n\)，其中 \(n\ge(1-4/b^2)D\)。由指数估计可得式~\eqref{eq:short-index}。对同一元组，将长度平方界代入 Hadamard 不等式，便对每个 \(\sigma\) 得到式~\eqref{eq:short-vol}。至此证明了命题~\ref{prop:short}。
+最后，第~\ref{sec:spanning} 章的秩估计用的是同一批 \(Q_s\) 的像，因为共同乘以一个非零标量保持这些像不变。选择满足 \(|T|\dim C\le5D\log(1+b^2)\) 的集合 \(T\)，再从各 \(P_sS\) 的并集中取出 \(\sum_{s\in T}\im P_s\) 的一组基 \(y_1,\ldots,y_n\)，其中 \(n\ge(1-4/b^2)D\)。由指数估计可得式~\eqref{eq:short-index}。对同一元组，将长度平方界代入 Hadamard 不等式，便对每个 \(\sigma\) 得到式~\eqref{eq:short-vol}。至此证明了命题~\ref{prop:short}。
