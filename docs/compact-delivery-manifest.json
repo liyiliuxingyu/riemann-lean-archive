@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T03:14:12.473128+00:00",
+  "generated_at_utc": "2026-12-04T03:16:01.486238+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -55,9 +55,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 23510,
-      "sha256": "f8be9b15cdf475b48e02009fbda942215a7c6f9e798687c072b0c4ad1e66ab45",
-      "git_blob_sha1": "e59a75a0dd86b59a9df55528b790da029ea33127"
+      "bytes": 23603,
+      "sha256": "5af06115cfec94b3591412e0af6b69f459468f8b5ab4428b572dbc19f55c6f0a",
+      "git_blob_sha1": "31959a16cf60a53ad26f701b13f6b19983de1e33"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",

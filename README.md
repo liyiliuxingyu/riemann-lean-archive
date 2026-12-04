@@ -11,13 +11,13 @@
 - [Holtz 论文中文译本，9 页，355 KiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/holtz-2612.03144v1/holtz-zh.pdf) · [可编辑 TeX](docs/holtz-2612.03144v1/holtz-zh.tex)
 - [Dirichlet 广义黎曼猜想手稿中文全译本，398 页，2.30 MiB](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/natural-language/GRH-natural-language-zh.pdf) · [分章源码及许可](docs/natural-language/README.md)
 
-使用 Python 3.8 或以上版本可把两套译本的 PDF、可编辑 TeX、构建脚本和随附许可一起下载，无需安装 Git。实测提交 `39faab1c` 共 40 个文件，解压后 3,998,148 字节，ZIP 为 **3.08 MiB**（3,232,178 字节）。脚本先读取一次 `main` 的提交号，再按该提交的公开清单逐文件核对长度、Git blob SHA-1 和 SHA-256。[下载脚本](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/download_reader.py)
+使用 Python 3.8 或以上版本可把两套译本的 PDF、可编辑 TeX、构建脚本和随附许可一起下载，无需安装 Git。实测提交 `cfda9f27` 共 40 个文件，解压后 4,004,494 字节，ZIP 为 **3.09 MiB**（3,236,792 字节）。脚本先读取一次 `main` 的提交号，再按该提交的公开清单逐文件核对长度、Git blob SHA-1 和 SHA-256。[下载脚本](https://raw.githubusercontent.com/liyiliuxingyu/riemann-lean-archive/main/docs/download_reader.py)
 
 ```bash
 python3 download_reader.py --output riemann-reader.zip
 ```
 
-复现上述 3.08 MiB 阅读包时加上 `--commit 39faab1cae469dec7ddb5d5e6ef394e9a43296cf`。清单提供 `git_mode` 时，ZIP 保留普通文件的执行权限。旧清单省略此字段时使用 `0644`；上述提交的 40 个源文件均为该权限。
+复现上述 3.09 MiB 阅读包时加上 `--commit cfda9f2741942e7a49b3d05d8d02157e3b956b4f`。该 ZIP 的 SHA-256 为 `52d180c1bad43279c300310600fb7c1e0c7f82378d890557e8251b09ab81bc9b`。清单提供 `git_mode` 时，ZIP 保留普通文件的执行权限。旧清单省略此字段时使用 `0644`；上述提交的 40 个源文件均为该权限。
 
 同时取回两套译本及全部可编辑文件，可在一个新目录的上级执行下列命令。To get both translations and their sources, use a shallow partial clone with sparse checkout.
 
