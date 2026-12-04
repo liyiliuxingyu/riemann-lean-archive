@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "seconds": 11.862,
+  "command": "lake --no-build --rehash -v build +Mathlib",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "gamma_prerequisites": {
+    "modules": 3550,
+    "bytes": {
+      "c": 277030145,
+      "ilean": 133185734
+    }
+  },
+  "incremental_external_modules": {
+    "modules": 5140,
+    "bytes": {
+      "c": 210089145,
+      "ilean": 155176378
+    }
+  },
+  "last_lines": [
+    "\u2714 [8702/8704] Replayed Mathlib.Util.Simp",
+    "\u2714 [8703/8704] Replayed Mathlib.Util.SleepHeartbeats",
+    "\u2714 [8704/8704] Replayed Mathlib",
+    "All targets up-to-date (8704 jobs)."
+  ]
+}

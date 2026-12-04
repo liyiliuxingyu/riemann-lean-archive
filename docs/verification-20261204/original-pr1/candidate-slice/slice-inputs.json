@@ -1,0 +1,61 @@
+{
+  "repository": "liyiliuxingyu/riemann-lean-archive",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "lean_archive_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "versions": {
+    "baseline": {
+      "commit": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+      "files": {
+        "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+        "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+        "src/Development/AbelianVarietyTheory/Definitions/Foundations/RayPrimes.lean": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": "09a41bf1f327641b92d332a7c89a13a3043a4804",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": "60b3e96d81c2cb7d821d14c978b38bd9fd0d97f8",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/HalfPlane.lean": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "src/Formalism/GL3MeanSquares/PrimeCountAsymptoticInProgressions.lean": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "src/Formalism/GL3MeanSquares/SmoothedRemainderRealIntegralFormula.lean": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "src/Formalism/LandauZeroFreeBounds/Statement.lean": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": "cc7e6464c45dac01a68e484ce0eb884df25d9f4f",
+        "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251"
+      }
+    },
+    "candidate": {
+      "commit": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+      "files": {
+        "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+        "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+        "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+        "src/Development/AbelianVarietyTheory/Definitions/Foundations/RayPrimes.lean": "7a15775fd81401803807bd100f89eadb63bb7411",
+        "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+        "src/Development/AutomorphicArithmetic/CharacterBoxes/HalfPlane.lean": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+        "src/Formalism/GL3MeanSquares/PrimeCountAsymptoticInProgressions.lean": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+        "src/Formalism/GL3MeanSquares/SmoothedRemainderRealIntegralFormula.lean": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+        "src/Formalism/GammaFactorNonvanishing/GammaFactor.lean": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+        "src/Formalism/LandauZeroFreeBounds/Statement.lean": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+        "src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+        "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251"
+      }
+    }
+  },
+  "packages": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "seed": {
+    "module": "Formalism.GammaFactorNonvanishing.GammaFactor",
+    "files": {
+      "outputs.jsonl": "5e22ceb89989b1dc93c76297f403a59caf2542867c8bb2f9de9e4644d1e09b01",
+      "de5e2088f5ced408.ltar": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef"
+    }
+  }
+}
