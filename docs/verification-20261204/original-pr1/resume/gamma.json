@@ -1,0 +1,127 @@
+{
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "module": "Formalism.GammaFactorNonvanishing.GammaFactor",
+  "candidate_change": "added by PR #1",
+  "input_git_blobs": {
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+    "src/Formalism/GammaFactorNonvanishing/GammaFactor.lean": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5"
+  },
+  "external_git_checkouts": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "external_prerequisite_log": "All targets up-to-date (3564 jobs).",
+  "cache_write_mode": "Only the freshly built candidate LTAR was copied into the local staging cache.",
+  "complete_lake_output_map": {
+    "14ed009112cc407b": "de5e2088f5ced408.ltar",
+    "60b94e51bc89e6ed": "179e66574f04806e.art"
+  },
+  "root_subset_staged": {
+    "14ed009112cc407b": "de5e2088f5ced408.ltar"
+  },
+  "identical_before_and_after": {
+    "depHash": "14ed009112cc407b",
+    "facets": {
+      "olean": "4c8f1f91d90c9509dce1727ce5c98971b0b5453273b94bacb331ba919155d86a",
+      "ilean": "756d37f093982381f0b6ce84ad3c1e41726526ede4885f904479cf9356a9fc6f",
+      "c": "4bd3ec356f77766e78121c0a3934fff5a6b11df3b3be320d8ba87ec67b541931"
+    }
+  },
+  "checkpoint_files": {
+    "de5e2088f5ced408.ltar": {
+      "bytes": 2731,
+      "sha256": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef"
+    },
+    "outputs.jsonl": {
+      "bytes": 59,
+      "sha256": "5e22ceb89989b1dc93c76297f403a59caf2542867c8bb2f9de9e4644d1e09b01"
+    }
+  },
+  "old_build_dir_and_cache_removed": true,
+  "fresh_absolute_job_dir": true,
+  "build_and_restore_lines": [
+    "\u2139 [3566/3567] Built Formalism.GammaFactorNonvanishing.GammaFactor (35s)",
+    "\u2139 [3566/3566] Unpacked Formalism.GammaFactorNonvanishing.GammaFactor"
+  ],
+  "command_results": [
+    {
+      "case": "external-prerequisite",
+      "args": [
+        "--no-build",
+        "--rehash",
+        "build",
+        "+Mathlib.NumberTheory.LSeries.DirichletContinuation"
+      ],
+      "exit": 0,
+      "seconds": 4.838
+    },
+    {
+      "case": "build",
+      "args": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor:ltar",
+        "-o",
+        "/tmp/grh-lake-gamma-final/map.jsonl"
+      ],
+      "exit": 0,
+      "seconds": 38.716
+    },
+    {
+      "case": "stage",
+      "args": [
+        "cache",
+        "stage",
+        "/tmp/grh-lake-gamma-final/module-map.jsonl",
+        "/tmp/grh-lake-gamma-final/checkpoint"
+      ],
+      "exit": 0,
+      "seconds": 0.031
+    },
+    {
+      "case": "cold-negative",
+      "args": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "exit": 3,
+      "seconds": 4.571
+    },
+    {
+      "case": "unstage",
+      "args": [
+        "cache",
+        "unstage",
+        "/tmp/grh-lake-gamma-final/checkpoint"
+      ],
+      "exit": 0,
+      "seconds": 0.487
+    },
+    {
+      "case": "no-build-restore",
+      "args": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "exit": 0,
+      "seconds": 3.38
+    }
+  ]
+}

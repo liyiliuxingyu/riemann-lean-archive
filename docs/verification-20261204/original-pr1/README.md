@@ -50,3 +50,5 @@ lean --run CompareDeclarations.lean baseline.olean candidate.olean
 - 此次对基线及 PR 候选均未执行全树 `lake build Main`。候选头部解析只检查导入声明，未加载项目依赖或展开项目证明。四份独立测试的运行记录及真实项目模块的编译记录分别列于上文。此次托管状态快照中，该候选仍为开放草稿，候选提交的 Actions 运行数为零。仓库现有两个活动工作流分别用于紧凑版完整构建和交付完整性核验。[PR 既有局部测试](https://github.com/liyiliuxingyu/riemann-lean-archive/tree/550ee3100e5b5460da2d373a80a5fffe2c2377f2/audits/lean_simplification_20261125/proof_tests) · [本次状态快照](source-scope.json)
 
 [全 PR 的源码影响范围](full-scope/README.md)包含全部导入清理和证明改写。候选 Main 的 175,188 个项目模块中，113,853 个的源码或传递导入含有改动。
+
+已用原版 Lake 实测跨目录恢复新增的 GammaFactor 和两个未改动模块，并附上新增模块的实际归档、输入映射和复验命令。[候选工程的检查点](resume/README.md)

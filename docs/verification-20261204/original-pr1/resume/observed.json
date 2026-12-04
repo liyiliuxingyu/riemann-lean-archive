@@ -1,0 +1,183 @@
+{
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "toolchain_git": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "package_name": "tree",
+  "tested_source_files_also_unchanged_since_baseline": true,
+  "input_git_blobs": {
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+    "src/Formalism/LocalToGlobal/NumberFieldFamilies/OwnStruct.lean": "388acb2e0d01f4e82a7b2f0d0c9d821c5aa02a32",
+    "src/BuildAid/D1.lean": "e29bf840ddd71faecd715cde3855fda9452fbde1"
+  },
+  "package_checkouts_shared_across_all_three_jobs": true,
+  "original_project_build_and_cache_removed_twice": true,
+  "earlier_target_also_requested_in_second_map": true,
+  "candidate_contract_checked": "--no-build --rehash",
+  "native_artifacts_equal_byte_for_byte": {
+    "Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct": {
+      "depHash": "6210b91a0835da0d",
+      "facets": {
+        "olean": "66f2e0cee11a06ba65ebbd9b2b3d6fe1aca28685b683189a723bacc33a72f756",
+        "ilean": "38d0d53983cee57089b9f74b2362d387cd0076865b691132d4e8f47396c88330",
+        "c": "568fed246806f6a168e35658c5311d3f8ff6912d4e2cef0589a1f59fd00a9392"
+      }
+    },
+    "BuildAid.D1": {
+      "depHash": "f31a6064cf4d5da1",
+      "facets": {
+        "olean": "eb50e5fcbd54cbab566afc0ae0f38455b7f71b72dbc59e20b950b874a8e8565c",
+        "ilean": "34137615b6bf4ee59c3c62b185ac34b52df9507afd924b3c6342363bdd3e0c3a",
+        "c": "1b120ef1af87d39e21450bec342e4fcce9ac32065935bc15a30585c204e1368e"
+      }
+    }
+  },
+  "first_checkpoint": {
+    "83b7507c2403ffdb.ltar": {
+      "bytes": 48648,
+      "sha256": "9ad508e108ac6b8906a9adf2bf05a93e8694d0f7571ef8a31e7924e5f14ca45b"
+    },
+    "outputs.jsonl": {
+      "bytes": 58,
+      "sha256": "fcbad09afcaf60c3953736b7b1fa57d71c26d680925e2c78700f5370a5088cb3"
+    }
+  },
+  "second_increment_only": {
+    "355b7e26dd974a28.ltar": {
+      "bytes": 1161,
+      "sha256": "8ebf21882817f74cf91995bf7ae093a94d0a981acb91c4f9ddc304d60760f0e9"
+    },
+    "outputs.jsonl": {
+      "bytes": 59,
+      "sha256": "97e3e11ff3d92faa188d46f4d076b1636ff0cabd8d498c10292f62c31865ea0c"
+    }
+  },
+  "command_results": [
+    {
+      "case": "first-build",
+      "exit": 0,
+      "seconds": 3.196,
+      "args": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct:ltar",
+        "-o",
+        "/tmp/grh-lake-resume-repeat/map1.jsonl"
+      ]
+    },
+    {
+      "case": "first-stage",
+      "exit": 0,
+      "seconds": 0.036,
+      "args": [
+        "cache",
+        "stage",
+        "/tmp/grh-lake-resume-repeat/map1.jsonl",
+        "/tmp/grh-lake-resume-repeat/checkpoint-1"
+      ]
+    },
+    {
+      "case": "first-cold-negative",
+      "exit": 3,
+      "seconds": 1.772,
+      "args": [
+        "--no-build",
+        "--rehash",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct"
+      ]
+    },
+    {
+      "case": "first-unstage",
+      "exit": 0,
+      "seconds": 0.531,
+      "args": [
+        "cache",
+        "unstage",
+        "/tmp/grh-lake-resume-repeat/checkpoint-1"
+      ]
+    },
+    {
+      "case": "first-restore",
+      "exit": 0,
+      "seconds": 0.824,
+      "args": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct"
+      ]
+    },
+    {
+      "case": "changed-source-negative",
+      "exit": 3,
+      "seconds": 0.603,
+      "args": [
+        "--no-build",
+        "--rehash",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct"
+      ]
+    },
+    {
+      "case": "second-build",
+      "exit": 0,
+      "seconds": 1.123,
+      "args": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct:ltar",
+        "+BuildAid.D1:ltar",
+        "-o",
+        "/tmp/grh-lake-resume-repeat/map2.jsonl"
+      ]
+    },
+    {
+      "case": "delta-stage",
+      "exit": 0,
+      "seconds": 0.029,
+      "args": [
+        "cache",
+        "stage",
+        "/tmp/grh-lake-resume-repeat/delta.jsonl",
+        "/tmp/grh-lake-resume-repeat/checkpoint-2"
+      ]
+    },
+    {
+      "case": "layer-one",
+      "exit": 0,
+      "seconds": 1.491,
+      "args": [
+        "cache",
+        "unstage",
+        "/tmp/grh-lake-resume-repeat/checkpoint-1"
+      ]
+    },
+    {
+      "case": "layer-two",
+      "exit": 0,
+      "seconds": 0.57,
+      "args": [
+        "cache",
+        "unstage",
+        "/tmp/grh-lake-resume-repeat/checkpoint-2"
+      ]
+    },
+    {
+      "case": "both-no-build-rehash",
+      "exit": 0,
+      "seconds": 0.556,
+      "args": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.LocalToGlobal.NumberFieldFamilies.OwnStruct",
+        "+BuildAid.D1"
+      ]
+    }
+  ]
+}
