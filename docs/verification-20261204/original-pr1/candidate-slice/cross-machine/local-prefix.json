@@ -1,0 +1,118 @@
+{
+  "scope": "The independent local run completed the seed restore and one additional native source build before being halted when the hosted nine fresh source builds succeeded. Its partial run supplied no archives to the hosted job.",
+  "same_platform_inputs": true,
+  "completed_local_commands": [
+    {
+      "label": "external-mathlib",
+      "exit": 0,
+      "seconds": 12.65,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "build",
+        "+Mathlib"
+      ],
+      "log": "logs/external-mathlib.log.gz"
+    },
+    {
+      "label": "seed-unstage",
+      "exit": 0,
+      "seconds": 0.626,
+      "arguments": [
+        "cache",
+        "unstage",
+        "/workspace/scratch/04f8d3d06f2e/grh-audit-run/candidate-slice/seed"
+      ],
+      "log": "logs/seed-unstage.log.gz"
+    },
+    {
+      "label": "seed-no-build",
+      "exit": 0,
+      "seconds": 4.71,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "log": "logs/seed-no-build.log.gz"
+    },
+    {
+      "label": "00-build-Formalism.GammaFactorNonvanishing.GammaFactor",
+      "exit": 0,
+      "seconds": 4.622,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor:ltar",
+        "-o",
+        "/tmp/grh-pr1-native-ten/maps/0.jsonl"
+      ],
+      "log": "logs/00-build-Formalism.GammaFactorNonvanishing.GammaFactor.log.gz"
+    },
+    {
+      "label": "01-build-Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+      "exit": 0,
+      "seconds": 530.247,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane:ltar",
+        "-o",
+        "/tmp/grh-pr1-native-ten/maps/1.jsonl"
+      ],
+      "log": "logs/01-build-Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane.log.gz"
+    }
+  ],
+  "comparison_with_hosted": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "source_of_local_result": "native seed restore",
+      "depHash": "14ed009112cc407b",
+      "facets": {
+        "olean": {
+          "bytes": 24600,
+          "sha256": "4c8f1f91d90c9509dce1727ce5c98971b0b5453273b94bacb331ba919155d86a"
+        },
+        "ilean": {
+          "bytes": 2676,
+          "sha256": "756d37f093982381f0b6ce84ad3c1e41726526ede4885f904479cf9356a9fc6f"
+        },
+        "c": {
+          "bytes": 1461,
+          "sha256": "4bd3ec356f77766e78121c0a3934fff5a6b11df3b3be320d8ba87ec67b541931"
+        }
+      },
+      "native_ltar_sha256": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef",
+      "hosted_ltar_sha256": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef",
+      "local_trace_file_sha256": "37b0d1684b12e3cfccf26dae6ef097fbebe0266a0aef7e1e27848023697aff8d",
+      "hosted_trace_file_sha256": "37b0d1684b12e3cfccf26dae6ef097fbebe0266a0aef7e1e27848023697aff8d",
+      "entire_trace_json_equal_after_exact_path_prefix_replacements": true
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
+      "source_of_local_result": "native candidate source build",
+      "depHash": "0912780c8d405a79",
+      "facets": {
+        "olean": {
+          "bytes": 19840,
+          "sha256": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759"
+        },
+        "ilean": {
+          "bytes": 1986,
+          "sha256": "70d3aa578c2fb21a501eb12012b0c4986c51afeb2f2b85d930bce5b5e41a03b4"
+        },
+        "c": {
+          "bytes": 1358,
+          "sha256": "488a5d04986372ed3e4a92880a01e29f841d5f0697cc94423c414e52317d5bd8"
+        }
+      },
+      "native_ltar_sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4",
+      "hosted_ltar_sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4",
+      "local_trace_file_sha256": "c66948e87e8e98d381f88a3aa5e2c5fc095b6a6753e05b7fe6922d421f509c70",
+      "hosted_trace_file_sha256": "2fc12ef2c92b5a9098ebad6bcab77b3bcb7d7f20db2495c41957c9dd09b73a25",
+      "entire_trace_json_equal_after_exact_path_prefix_replacements": true
+    }
+  }
+}

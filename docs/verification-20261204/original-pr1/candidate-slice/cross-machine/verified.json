@@ -1,0 +1,275 @@
+{
+  "receipt_sha256": "c156d3953815034c5e20611de4859a4108ab53bfec31e23a192ad3dbfa5bab3f",
+  "native_map_sha256": "d909bd1a0f852e70f51955355a987cc4a42604451ab8f1be75573e6dc77eb9c7",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "commands": [
+    {
+      "step": "cold",
+      "exit": 3,
+      "seconds": 13.798
+    },
+    {
+      "step": "unstage",
+      "exit": 0,
+      "seconds": 0.572
+    },
+    {
+      "step": "restore",
+      "exit": 0,
+      "seconds": 11.846
+    }
+  ],
+  "modules": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "depHash": "14ed009112cc407b",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "c769390619817d45.olean"
+        ],
+        "i": "ea76d35b6045e744.ilean",
+        "c": "3bb6ffe7e40f19f1.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 24600,
+          "sha256": "4c8f1f91d90c9509dce1727ce5c98971b0b5453273b94bacb331ba919155d86a"
+        },
+        "ilean": {
+          "bytes": 2676,
+          "sha256": "756d37f093982381f0b6ce84ad3c1e41726526ede4885f904479cf9356a9fc6f"
+        },
+        "c": {
+          "bytes": 1461,
+          "sha256": "4bd3ec356f77766e78121c0a3934fff5a6b11df3b3be320d8ba87ec67b541931"
+        }
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
+      "depHash": "0912780c8d405a79",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "8c56f9364a2e9ea1.olean"
+        ],
+        "i": "52ab0375fdaa98a6.ilean",
+        "c": "f9782b31cf561ca5.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 19840,
+          "sha256": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759"
+        },
+        "ilean": {
+          "bytes": 1986,
+          "sha256": "70d3aa578c2fb21a501eb12012b0c4986c51afeb2f2b85d930bce5b5e41a03b4"
+        },
+        "c": {
+          "bytes": 1358,
+          "sha256": "488a5d04986372ed3e4a92880a01e29f841d5f0697cc94423c414e52317d5bd8"
+        }
+      }
+    },
+    "Formalism.LandauZeroFreeBounds.Statement": {
+      "depHash": "0cd775b81a19d057",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "51d6305c0a07603c.olean"
+        ],
+        "i": "160397e26bb18217.ilean",
+        "c": "ce5becf2ba253137.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 29296,
+          "sha256": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00"
+        },
+        "ilean": {
+          "bytes": 3406,
+          "sha256": "3c0bb4ec211ac59d11fefe565b825734e34cc18171f6ea090174c88e9e5c0e70"
+        },
+        "c": {
+          "bytes": 1322,
+          "sha256": "f8bdb5b91ad18f716eafa635991bb01a31883160ec3e6be790ed35889b9d598f"
+        }
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": {
+      "depHash": "12e9e02bcd46630f",
+      "trace_outputs": {
+        "c": "09c3007b30fd99ef.c",
+        "i": "55ba5598a1684a43.ilean",
+        "m": false,
+        "o": [
+          "9d8d304281be9287.olean"
+        ]
+      },
+      "facets": {
+        "olean": {
+          "bytes": 2322584,
+          "sha256": "944b86a103e5d65b535d2492beb70db7077c8fb345cb53d72f9fac502e8d8537"
+        },
+        "ilean": {
+          "bytes": 43900,
+          "sha256": "5d5561c9e5bbad56af7b9da0950faf0540a8d0972250cabc36b6af8fd8780a3f"
+        },
+        "c": {
+          "bytes": 85782,
+          "sha256": "64420c9d9c55ddbb579f42c2520f352df4dff47ff2e3c257a84bc706deb13d1a"
+        }
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "depHash": "8ef7e31374fcdf9d",
+      "trace_outputs": {
+        "c": "8c023032e4282061.c",
+        "i": "095ceb9ec6d6a69e.ilean",
+        "m": false,
+        "o": [
+          "d7fd5c8aa59b9a56.olean"
+        ]
+      },
+      "facets": {
+        "olean": {
+          "bytes": 242336,
+          "sha256": "936e3ed60396cf184f09f07154202fe6f50285bd5233210a9552eebd5042eae2"
+        },
+        "ilean": {
+          "bytes": 14558,
+          "sha256": "a3334cdd133856e7bf7b4e7c843d72915692c5e8a2e90d43c2a2d9c24e776d13"
+        },
+        "c": {
+          "bytes": 1803,
+          "sha256": "6b6b088ffc417d99d0e5d876f52510a6e5a9c39cad5720e668a2330e92ab2a11"
+        }
+      }
+    },
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": {
+      "depHash": "eb61b266b344e016",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "a8d1370ccebe85f3.olean"
+        ],
+        "i": "26f500830a33bef9.ilean",
+        "c": "28833f62f570381d.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 142536,
+          "sha256": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed"
+        },
+        "ilean": {
+          "bytes": 43211,
+          "sha256": "5b7c5691508fcb8611ebc30a23da6fc25e6f01a4eaba5c3b6f12ed0b603a7ce1"
+        },
+        "c": {
+          "bytes": 5649,
+          "sha256": "3c7cf919d5ec77a54cefbc2b97480ca5f3ff693df8b9f3b453be4ae39c83193e"
+        }
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "depHash": "e740d86cf33e2ab4",
+      "trace_outputs": {
+        "c": "74c16089ff5ab1f4.c",
+        "i": "264073e37a87463d.ilean",
+        "m": false,
+        "o": [
+          "9b0a941a27d602eb.olean"
+        ]
+      },
+      "facets": {
+        "olean": {
+          "bytes": 2942704,
+          "sha256": "367c9d297e52fb46bd94d890a273e2ca4420a5119e653d89503e30b6443306c5"
+        },
+        "ilean": {
+          "bytes": 32260,
+          "sha256": "09795b32de6fccc51f221a05d2f128649bba44b2d00b553a95d6a3bdb08cbd90"
+        },
+        "c": {
+          "bytes": 29597,
+          "sha256": "59af1486ba5fe3b613bc2643b7da47d867967f2ea3e1fcaa865b25a2ac0d6b00"
+        }
+      }
+    },
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": {
+      "depHash": "99411d336e9d3e38",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "6fd2f1d7cc78660f.olean"
+        ],
+        "i": "86b7ca40c5508781.ilean",
+        "c": "99e4a2ad208d0ea8.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 126312,
+          "sha256": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045"
+        },
+        "ilean": {
+          "bytes": 32311,
+          "sha256": "f7754582fc9c470f53eff107471bcef8136eaa6bef632420c053179de49d30ec"
+        },
+        "c": {
+          "bytes": 5528,
+          "sha256": "a3071cc74e81162661da89e687e106afeb49de7004f135f9fe642131ace6554f"
+        }
+      }
+    },
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes": {
+      "depHash": "aa7478882b87b60c",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "533108e1c23bbc21.olean"
+        ],
+        "i": "ec6003ca0978be4c.ilean",
+        "c": "aa4cf7dde3387228.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 66040,
+          "sha256": "c6742e9df9fed90fec8b0511f547430f6f192a67b192601577049c559616eb10"
+        },
+        "ilean": {
+          "bytes": 11196,
+          "sha256": "4fb944cebf65e787485adb8ca8ce7cf50c8eca2d030684d29157a56a655c4fe9"
+        },
+        "c": {
+          "bytes": 1712,
+          "sha256": "60afacd9f0544aa30a7d7c8df52146129fd01ca8cf4406b54a71ddc73eb61b9d"
+        }
+      }
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "depHash": "8d220b6b08c3a1e9",
+      "trace_outputs": {
+        "m": false,
+        "o": [
+          "886b4bc74e4c776b.olean"
+        ],
+        "i": "d1f12e8f4286323b.ilean",
+        "c": "6ac537feed689af7.c"
+      },
+      "facets": {
+        "olean": {
+          "bytes": 268264,
+          "sha256": "75e20b82e53996b3aa71bf287ed3dcdc6c102913a80d9eb7e6125445e45ee04e"
+        },
+        "ilean": {
+          "bytes": 18962,
+          "sha256": "11f70d53ad8572e6cccf9b08327a27fcd7a5f9296287bf0882990bf7154c0f90"
+        },
+        "c": {
+          "bytes": 2063,
+          "sha256": "93cad5c9803f5c171a22436bc6f7661df984f0919240c97c8e4d61413721367c"
+        }
+      }
+    }
+  },
+  "all_source_build_logs_and_thirty_restored_facets_verified": true
+}

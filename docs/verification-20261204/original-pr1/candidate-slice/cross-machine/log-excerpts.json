@@ -1,0 +1,20 @@
+{
+  "cold.log.gz": {
+    "full_stdout_gzip_sha256": "10dc12c9e86f8d3f57b939649b6568199aef1ef0b8cb478c0e1640bec30a6258",
+    "full_lines": 8897,
+    "stored_original_lines": 9,
+    "excerpt_sha256": "f76da47997a8786ce7a470967d8dd5f5b5cf12d3f26767f7d17371247e155683"
+  },
+  "restore.log.gz": {
+    "full_stdout_gzip_sha256": "9310051806352ebbac0ce2c31dbd5fa967b7a906f801df6912c85c6c8670d654",
+    "full_lines": 8959,
+    "stored_original_lines": 12,
+    "excerpt_sha256": "99c3cba6658fc251dae23572fff93a46ddf4beef57b5927beaf7a887b774dd26"
+  },
+  "unstage.log.gz": {
+    "full_stdout_gzip_sha256": "7bdf58013e19e75c2f41af9aca7694a20e387e8a35166b53b4158afa1a315b8e",
+    "full_lines": 0,
+    "stored_original_lines": 0,
+    "excerpt_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+  }
+}

@@ -68,7 +68,7 @@ python3 tools/verify_compact_delivery.py
 
 - **继续精简 Lean：**从 `src/Main.lean` 的五个出口及 `src/New/Main.lean` 开始，按中文导航追溯共享输入。全部 794 个模块在导入闭包内，不能仅凭文件名或文本搜索没有引用就删除。一次修改一处，保留命题和假设，随后重建受影响模块并完成最终接口/公理验收。
 - **独立验证。** 已保存[本地导出重放及外部原始工程验证的来源](verification-20261203/README.md)。继续验证时从本仓固定紧凑源码重新生成解答与题面导出，核对哈希，再运行完整的 Comparator。题面中五个待证目标的名称及本次核验结果可与原始日志逐项比对。
-- **原始 PR #1 分批续编。** 已重新编译四个既有改动模块的前后版本，另编译一个新增模块。可使用[候选新增模块的真实 Lake 检查点](verification-20261204/original-pr1/resume/README.md)验证跨作业恢复，再继续全候选工程。
+- **原始 PR #1 分批续编。** 已重新编译四个既有改动模块的前后版本，另编译一个新增模块。可使用[候选新增模块的真实 Lake 检查点](verification-20261204/original-pr1/resume/README.md)验证跨作业恢复，继续时可导入[已经跨机器恢复的十模块检查点](verification-20261204/original-pr1/candidate-slice/README.md)。
 - **31 页中文导读。** 从[五组问题的对照](natural-language/READING_CROSSWALK.md)进入相应纸面推导及旧 Lean 文件，逐项核查旧稿所用参数和量词。
 - **变更后的交付：**更新相应文件清单；证明输入有变化时必须先完成新全量验收并保存证据，不能只刷新哈希把旧成功记录用于新证明。
 

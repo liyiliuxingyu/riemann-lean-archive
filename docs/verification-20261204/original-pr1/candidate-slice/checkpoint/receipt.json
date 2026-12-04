@@ -1,0 +1,734 @@
+{
+  "repository": "liyiliuxingyu/riemann-lean-archive",
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "external_git_revisions": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "config_and_source_git_blobs": {
+    "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+    "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+    "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+    "src/Development/AbelianVarietyTheory/Definitions/Foundations/RayPrimes.lean": "7a15775fd81401803807bd100f89eadb63bb7411",
+    "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/DirichletLZeroSymmetry.lean": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+    "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+    "src/Development/AutomorphicArithmetic/CharacterBoxes/HalfPlane.lean": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+    "src/Formalism/GL3MeanSquares/PrimeCountAsymptoticInProgressions.lean": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+    "src/Formalism/GL3MeanSquares/SmoothedRemainderRealIntegralFormula.lean": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+    "src/Formalism/GammaFactorNonvanishing/GammaFactor.lean": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+    "src/Formalism/LandauZeroFreeBounds/Statement.lean": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+    "src/ReciprocityTheory/GaloisValuations/ContinuousConstSMulQuotient.lean": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+    "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251"
+  },
+  "project_imports": {
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes": [
+      "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions"
+    ],
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": [
+      "Formalism.LandauZeroFreeBounds.Statement"
+    ],
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": [],
+    "Formalism.GammaFactorNonvanishing.GammaFactor": [],
+    "Formalism.LandauZeroFreeBounds.Statement": [],
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": [
+      "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula"
+    ],
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": [],
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": [
+      "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": [
+      "Formalism.GammaFactorNonvanishing.GammaFactor",
+      "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes"
+    ],
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": [
+      "Formalism.GammaFactorNonvanishing.GammaFactor",
+      "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane"
+    ]
+  },
+  "ordered_modules": [
+    "Formalism.GammaFactorNonvanishing.GammaFactor",
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+    "Formalism.LandauZeroFreeBounds.Statement",
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry"
+  ],
+  "seed_files": {
+    "outputs.jsonl": "5e22ceb89989b1dc93c76297f403a59caf2542867c8bb2f9de9e4644d1e09b01",
+    "de5e2088f5ced408.ltar": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef"
+  },
+  "commands": [
+    {
+      "label": "external-mathlib",
+      "exit": 0,
+      "seconds": 5.947,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "build",
+        "+Mathlib"
+      ],
+      "log": "logs/external-mathlib.log.gz"
+    },
+    {
+      "label": "seed-unstage",
+      "exit": 0,
+      "seconds": 0.443,
+      "arguments": [
+        "cache",
+        "unstage",
+        "/home/runner/work/riemann-lean-archive/riemann-lean-archive/docs/verification-20261204/original-pr1/candidate-slice/seed"
+      ],
+      "log": "logs/seed-unstage.log.gz"
+    },
+    {
+      "label": "seed-no-build",
+      "exit": 0,
+      "seconds": 2.056,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor"
+      ],
+      "log": "logs/seed-no-build.log.gz"
+    },
+    {
+      "label": "00-build-Formalism.GammaFactorNonvanishing.GammaFactor",
+      "exit": 0,
+      "seconds": 2.159,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/0.jsonl"
+      ],
+      "log": "logs/00-build-Formalism.GammaFactorNonvanishing.GammaFactor.log.gz"
+    },
+    {
+      "label": "01-build-Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+      "exit": 0,
+      "seconds": 7.688,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/1.jsonl"
+      ],
+      "log": "logs/01-build-Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane.log.gz"
+    },
+    {
+      "label": "02-build-Formalism.LandauZeroFreeBounds.Statement",
+      "exit": 0,
+      "seconds": 7.686,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.LandauZeroFreeBounds.Statement:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/2.jsonl"
+      ],
+      "log": "logs/02-build-Formalism.LandauZeroFreeBounds.Statement.log.gz"
+    },
+    {
+      "label": "03-build-ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+      "exit": 0,
+      "seconds": 13.997,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/3.jsonl"
+      ],
+      "log": "logs/03-build-ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem.log.gz"
+    },
+    {
+      "label": "04-build-Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+      "exit": 0,
+      "seconds": 8.301,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/4.jsonl"
+      ],
+      "log": "logs/04-build-Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip.log.gz"
+    },
+    {
+      "label": "05-build-Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+      "exit": 0,
+      "seconds": 8.495,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/5.jsonl"
+      ],
+      "log": "logs/05-build-Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula.log.gz"
+    },
+    {
+      "label": "06-build-ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+      "exit": 0,
+      "seconds": 12.989,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/6.jsonl"
+      ],
+      "log": "logs/06-build-ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient.log.gz"
+    },
+    {
+      "label": "07-build-Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+      "exit": 0,
+      "seconds": 8.184,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/7.jsonl"
+      ],
+      "log": "logs/07-build-Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions.log.gz"
+    },
+    {
+      "label": "08-build-Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+      "exit": 0,
+      "seconds": 7.997,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/8.jsonl"
+      ],
+      "log": "logs/08-build-Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes.log.gz"
+    },
+    {
+      "label": "09-build-Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry",
+      "exit": 0,
+      "seconds": 8.498,
+      "arguments": [
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice.27u6miWx/work/maps/9.jsonl"
+      ],
+      "log": "logs/09-build-Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry.log.gz"
+    },
+    {
+      "label": "complete-map",
+      "exit": 0,
+      "seconds": 4.976,
+      "arguments": [
+        "--rehash",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor:ltar",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane:ltar",
+        "+Formalism.LandauZeroFreeBounds.Statement:ltar",
+        "+ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem:ltar",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip:ltar",
+        "+Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula:ltar",
+        "+ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient:ltar",
+        "+Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions:ltar",
+        "+Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes:ltar",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry:ltar",
+        "-o",
+        "/home/runner/work/_temp/candidate-slice-evidence/output/full.jsonl"
+      ],
+      "log": "logs/complete-map.log.gz"
+    },
+    {
+      "label": "stage-full",
+      "exit": 0,
+      "seconds": 0.036,
+      "arguments": [
+        "cache",
+        "stage",
+        "/home/runner/work/_temp/candidate-slice-evidence/output/full.jsonl",
+        "/home/runner/work/_temp/candidate-slice-evidence/output/stage"
+      ],
+      "log": "logs/stage-full.log.gz"
+    },
+    {
+      "label": "cold-negative",
+      "exit": 3,
+      "seconds": 5.846,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "+Formalism.LandauZeroFreeBounds.Statement",
+        "+ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "+Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "+ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "+Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "+Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry"
+      ],
+      "log": "logs/cold-negative.log.gz"
+    },
+    {
+      "label": "unstage-complete",
+      "exit": 0,
+      "seconds": 0.439,
+      "arguments": [
+        "cache",
+        "unstage",
+        "/home/runner/work/_temp/candidate-slice-evidence/output/stage"
+      ],
+      "log": "logs/unstage-complete.log.gz"
+    },
+    {
+      "label": "restore-all",
+      "exit": 0,
+      "seconds": 4.987,
+      "arguments": [
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+Formalism.GammaFactorNonvanishing.GammaFactor",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane",
+        "+Formalism.LandauZeroFreeBounds.Statement",
+        "+ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+        "+Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip",
+        "+Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula",
+        "+ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient",
+        "+Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions",
+        "+Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry"
+      ],
+      "log": "logs/restore-all.log.gz"
+    }
+  ],
+  "modules": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "source": "native seed restore",
+      "git_blob": "fc18eda5b69aa26f060f93b716a0fa6b6a6768f5",
+      "archive": "de5e2088f5ced408.ltar",
+      "archive_sha256": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef",
+      "archive_bytes": 2731,
+      "trace_sha256": "37b0d1684b12e3cfccf26dae6ef097fbebe0266a0aef7e1e27848023697aff8d",
+      "products": {
+        "depHash": "14ed009112cc407b",
+        "trace_outputs": {
+          "m": false,
+          "o": [
+            "c769390619817d45.olean"
+          ],
+          "i": "ea76d35b6045e744.ilean",
+          "c": "3bb6ffe7e40f19f1.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 24600,
+            "sha256": "4c8f1f91d90c9509dce1727ce5c98971b0b5453273b94bacb331ba919155d86a"
+          },
+          "ilean": {
+            "bytes": 2676,
+            "sha256": "756d37f093982381f0b6ce84ad3c1e41726526ede4885f904479cf9356a9fc6f"
+          },
+          "c": {
+            "bytes": 1461,
+            "sha256": "4bd3ec356f77766e78121c0a3934fff5a6b11df3b3be320d8ba87ec67b541931"
+          }
+        }
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
+      "source": "native candidate source build",
+      "git_blob": "dcd66cb38f94dfabe24700848a68dc9135bbd3fe",
+      "archive": "7565b0897846e95c.ltar",
+      "archive_sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4",
+      "archive_bytes": 2473,
+      "trace_sha256": "2fc12ef2c92b5a9098ebad6bcab77b3bcb7d7f20db2495c41957c9dd09b73a25",
+      "products": {
+        "depHash": "0912780c8d405a79",
+        "trace_outputs": {
+          "o": [
+            "8c56f9364a2e9ea1.olean"
+          ],
+          "m": false,
+          "i": "52ab0375fdaa98a6.ilean",
+          "c": "f9782b31cf561ca5.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 19840,
+            "sha256": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759"
+          },
+          "ilean": {
+            "bytes": 1986,
+            "sha256": "70d3aa578c2fb21a501eb12012b0c4986c51afeb2f2b85d930bce5b5e41a03b4"
+          },
+          "c": {
+            "bytes": 1358,
+            "sha256": "488a5d04986372ed3e4a92880a01e29f841d5f0697cc94423c414e52317d5bd8"
+          }
+        }
+      }
+    },
+    "Formalism.LandauZeroFreeBounds.Statement": {
+      "source": "native candidate source build",
+      "git_blob": "a090de92b0ef66f98ad1ef8fb3a65e3c8aa4cc25",
+      "archive": "c6b5190d7950c7c4.ltar",
+      "archive_sha256": "2eed81b4f4f32ef55c3907f4c3e8ef1707bd91fc0801179110ff894b43a160aa",
+      "archive_bytes": 2988,
+      "trace_sha256": "a01638d36163d419d7629c61f7e8abc9051092eb78db76f48c6955a4da50aee5",
+      "products": {
+        "depHash": "0cd775b81a19d057",
+        "trace_outputs": {
+          "o": [
+            "51d6305c0a07603c.olean"
+          ],
+          "m": false,
+          "i": "160397e26bb18217.ilean",
+          "c": "ce5becf2ba253137.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 29296,
+            "sha256": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00"
+          },
+          "ilean": {
+            "bytes": 3406,
+            "sha256": "3c0bb4ec211ac59d11fefe565b825734e34cc18171f6ea090174c88e9e5c0e70"
+          },
+          "c": {
+            "bytes": 1322,
+            "sha256": "f8bdb5b91ad18f716eafa635991bb01a31883160ec3e6be790ed35889b9d598f"
+          }
+        }
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": {
+      "source": "native candidate source build",
+      "git_blob": "5860d068c8ee7b7d2845256ce5e2871cf3c9c251",
+      "archive": "d177e4a689838933.ltar",
+      "archive_sha256": "392f23d0242cde0ece658a339ef47cff7dff3baf1715bdb0e6a00b1cabfbf5ed",
+      "archive_bytes": 120985,
+      "trace_sha256": "2d8390189baa626298003e3aa8ffb5c4044c48f4401fb6ffd79d1e5660198c41",
+      "products": {
+        "depHash": "12e9e02bcd46630f",
+        "trace_outputs": {
+          "o": [
+            "9d8d304281be9287.olean"
+          ],
+          "m": false,
+          "i": "55ba5598a1684a43.ilean",
+          "c": "09c3007b30fd99ef.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 2322584,
+            "sha256": "944b86a103e5d65b535d2492beb70db7077c8fb345cb53d72f9fac502e8d8537"
+          },
+          "ilean": {
+            "bytes": 43900,
+            "sha256": "5d5561c9e5bbad56af7b9da0950faf0540a8d0972250cabc36b6af8fd8780a3f"
+          },
+          "c": {
+            "bytes": 85782,
+            "sha256": "64420c9d9c55ddbb579f42c2520f352df4dff47ff2e3c257a84bc706deb13d1a"
+          }
+        }
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "source": "native candidate source build",
+      "git_blob": "100aeccfff06ce88dfb0117b53c6db441b193cf1",
+      "archive": "1dbd9026694cd332.ltar",
+      "archive_sha256": "428dcb0ae79e29f30d1f328e3e929ce6cbf3d4e008f03374368cb18c9c270d9c",
+      "archive_bytes": 16436,
+      "trace_sha256": "c4d7c1be0e27956c4fab91f8372273ecb99cdcfa89fc823ea768420b8157d5e6",
+      "products": {
+        "depHash": "8ef7e31374fcdf9d",
+        "trace_outputs": {
+          "o": [
+            "d7fd5c8aa59b9a56.olean"
+          ],
+          "m": false,
+          "i": "095ceb9ec6d6a69e.ilean",
+          "c": "8c023032e4282061.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 242336,
+            "sha256": "936e3ed60396cf184f09f07154202fe6f50285bd5233210a9552eebd5042eae2"
+          },
+          "ilean": {
+            "bytes": 14558,
+            "sha256": "a3334cdd133856e7bf7b4e7c843d72915692c5e8a2e90d43c2a2d9c24e776d13"
+          },
+          "c": {
+            "bytes": 1803,
+            "sha256": "6b6b088ffc417d99d0e5d876f52510a6e5a9c39cad5720e668a2330e92ab2a11"
+          }
+        }
+      }
+    },
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": {
+      "source": "native candidate source build",
+      "git_blob": "9d9ece3ed20ea4480c0981c5a799d1de983701bb",
+      "archive": "4b39f21be861a1de.ltar",
+      "archive_sha256": "4e3170a1c8ad8744554ec178812cbc61a0ae44aed8a66e44ecc4597550758c0c",
+      "archive_bytes": 14173,
+      "trace_sha256": "dd8f4e342f54a4e5232b07e4de4248c921e36e62f035e0695b829abff12e27fd",
+      "products": {
+        "depHash": "eb61b266b344e016",
+        "trace_outputs": {
+          "o": [
+            "a8d1370ccebe85f3.olean"
+          ],
+          "m": false,
+          "i": "26f500830a33bef9.ilean",
+          "c": "28833f62f570381d.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 142536,
+            "sha256": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed"
+          },
+          "ilean": {
+            "bytes": 43211,
+            "sha256": "5b7c5691508fcb8611ebc30a23da6fc25e6f01a4eaba5c3b6f12ed0b603a7ce1"
+          },
+          "c": {
+            "bytes": 5649,
+            "sha256": "3c7cf919d5ec77a54cefbc2b97480ca5f3ff693df8b9f3b453be4ae39c83193e"
+          }
+        }
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "source": "native candidate source build",
+      "git_blob": "3aae7211c273ca52d1fe227a8be576fa6966aee7",
+      "archive": "8765029f04bf0e20.ltar",
+      "archive_sha256": "b55f2dfa77b29c52d346f0ebc449a141a4b8591cca7d7a1f7bb712c6de0fa130",
+      "archive_bytes": 129128,
+      "trace_sha256": "cbd9f8c872e004dc806b510ad8a9f76e5ecd8cc41fe4fb7e03f7e2acdc6c446c",
+      "products": {
+        "depHash": "e740d86cf33e2ab4",
+        "trace_outputs": {
+          "o": [
+            "9b0a941a27d602eb.olean"
+          ],
+          "m": false,
+          "i": "264073e37a87463d.ilean",
+          "c": "74c16089ff5ab1f4.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 2942704,
+            "sha256": "367c9d297e52fb46bd94d890a273e2ca4420a5119e653d89503e30b6443306c5"
+          },
+          "ilean": {
+            "bytes": 32260,
+            "sha256": "09795b32de6fccc51f221a05d2f128649bba44b2d00b553a95d6a3bdb08cbd90"
+          },
+          "c": {
+            "bytes": 29597,
+            "sha256": "59af1486ba5fe3b613bc2643b7da47d867967f2ea3e1fcaa865b25a2ac0d6b00"
+          }
+        }
+      }
+    },
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": {
+      "source": "native candidate source build",
+      "git_blob": "7d9cc798a57f7b4bd98e95ae8b12e8c9c8499ce7",
+      "archive": "8869978e5e6063a5.ltar",
+      "archive_sha256": "696f1ca0033e9f27a3e5fe19aa1e1ebafd215d23c77858d4967809e110094307",
+      "archive_bytes": 12541,
+      "trace_sha256": "8d3b1b7a0931386636600aef0db4d9f90f6b411f915b33896d942d46e30449aa",
+      "products": {
+        "depHash": "99411d336e9d3e38",
+        "trace_outputs": {
+          "o": [
+            "6fd2f1d7cc78660f.olean"
+          ],
+          "m": false,
+          "i": "86b7ca40c5508781.ilean",
+          "c": "99e4a2ad208d0ea8.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 126312,
+            "sha256": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045"
+          },
+          "ilean": {
+            "bytes": 32311,
+            "sha256": "f7754582fc9c470f53eff107471bcef8136eaa6bef632420c053179de49d30ec"
+          },
+          "c": {
+            "bytes": 5528,
+            "sha256": "a3071cc74e81162661da89e687e106afeb49de7004f135f9fe642131ace6554f"
+          }
+        }
+      }
+    },
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes": {
+      "source": "native candidate source build",
+      "git_blob": "7a15775fd81401803807bd100f89eadb63bb7411",
+      "archive": "72b45575254ab3b0.ltar",
+      "archive_sha256": "d71359f57d79e6d6e224d740d84e480d60409571445bde3b0eb43462e4c6a149",
+      "archive_bytes": 6330,
+      "trace_sha256": "b9f752c4624e4eb889c1094416edd3cae2f1b3af06e3ab667efcbb356bf6471b",
+      "products": {
+        "depHash": "aa7478882b87b60c",
+        "trace_outputs": {
+          "o": [
+            "533108e1c23bbc21.olean"
+          ],
+          "m": false,
+          "i": "ec6003ca0978be4c.ilean",
+          "c": "aa4cf7dde3387228.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 66040,
+            "sha256": "c6742e9df9fed90fec8b0511f547430f6f192a67b192601577049c559616eb10"
+          },
+          "ilean": {
+            "bytes": 11196,
+            "sha256": "4fb944cebf65e787485adb8ca8ce7cf50c8eca2d030684d29157a56a655c4fe9"
+          },
+          "c": {
+            "bytes": 1712,
+            "sha256": "60afacd9f0544aa30a7d7c8df52146129fd01ca8cf4406b54a71ddc73eb61b9d"
+          }
+        }
+      }
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "source": "native candidate source build",
+      "git_blob": "9dc7671e4f5eef1cb056437069ccc1f2b524920a",
+      "archive": "e5f131ff45361c16.ltar",
+      "archive_sha256": "1bbc4af852ed45e8dcafd842c1e78c44a08c358d8132518b7ecb6952579573f8",
+      "archive_bytes": 17381,
+      "trace_sha256": "be27d893ffbe4e3f7b0b898c7df8efde9b3d69a88eae86f797c6ecc1fe7fc833",
+      "products": {
+        "depHash": "8d220b6b08c3a1e9",
+        "trace_outputs": {
+          "o": [
+            "886b4bc74e4c776b.olean"
+          ],
+          "m": false,
+          "i": "d1f12e8f4286323b.ilean",
+          "c": "6ac537feed689af7.c"
+        },
+        "facets": {
+          "olean": {
+            "bytes": 268264,
+            "sha256": "75e20b82e53996b3aa71bf287ed3dcdc6c102913a80d9eb7e6125445e45ee04e"
+          },
+          "ilean": {
+            "bytes": 18962,
+            "sha256": "11f70d53ad8572e6cccf9b08327a27fcd7a5f9296287bf0882990bf7154c0f90"
+          },
+          "c": {
+            "bytes": 2063,
+            "sha256": "93cad5c9803f5c171a22436bc6f7661df984f0919240c97c8e4d61413721367c"
+          }
+        }
+      }
+    }
+  },
+  "passed": true,
+  "stage_files": {
+    "179e66574f04806e.art": {
+      "bytes": 172140,
+      "sha256": "3850e21b0823d6200db6da336ce1bd17a463db97ce314585ae47ed81a7327a7d"
+    },
+    "1dbd9026694cd332.ltar": {
+      "bytes": 16436,
+      "sha256": "428dcb0ae79e29f30d1f328e3e929ce6cbf3d4e008f03374368cb18c9c270d9c"
+    },
+    "4b39f21be861a1de.ltar": {
+      "bytes": 14173,
+      "sha256": "4e3170a1c8ad8744554ec178812cbc61a0ae44aed8a66e44ecc4597550758c0c"
+    },
+    "72b45575254ab3b0.ltar": {
+      "bytes": 6330,
+      "sha256": "d71359f57d79e6d6e224d740d84e480d60409571445bde3b0eb43462e4c6a149"
+    },
+    "7565b0897846e95c.ltar": {
+      "bytes": 2473,
+      "sha256": "45391ab893d8eef3258d85332d31aa455915c4b17bdd45c79759cccc5c6680d4"
+    },
+    "8765029f04bf0e20.ltar": {
+      "bytes": 129128,
+      "sha256": "b55f2dfa77b29c52d346f0ebc449a141a4b8591cca7d7a1f7bb712c6de0fa130"
+    },
+    "8869978e5e6063a5.ltar": {
+      "bytes": 12541,
+      "sha256": "696f1ca0033e9f27a3e5fe19aa1e1ebafd215d23c77858d4967809e110094307"
+    },
+    "c6b5190d7950c7c4.ltar": {
+      "bytes": 2988,
+      "sha256": "2eed81b4f4f32ef55c3907f4c3e8ef1707bd91fc0801179110ff894b43a160aa"
+    },
+    "d177e4a689838933.ltar": {
+      "bytes": 120985,
+      "sha256": "392f23d0242cde0ece658a339ef47cff7dff3baf1715bdb0e6a00b1cabfbf5ed"
+    },
+    "de5e2088f5ced408.ltar": {
+      "bytes": 2731,
+      "sha256": "00ba4b88d7247733abb2bfa622a8550994bd7d23ab1840292b3ab6e2abc83cef"
+    },
+    "e5f131ff45361c16.ltar": {
+      "bytes": 17381,
+      "sha256": "1bbc4af852ed45e8dcafd842c1e78c44a08c358d8132518b7ecb6952579573f8"
+    },
+    "outputs.jsonl": {
+      "bytes": 507,
+      "sha256": "d909bd1a0f852e70f51955355a987cc4a42604451ab8f1be75573e6dc77eb9c7"
+    }
+  },
+  "external_generic_artifact": {
+    "map": {
+      "60b94e51bc89e6ed": "179e66574f04806e.art"
+    },
+    "package_path": "proofwidgets/widget/package-lock.json",
+    "sha256": "3850e21b0823d6200db6da336ce1bd17a463db97ce314585ae47ed81a7327a7d"
+  },
+  "source_build_directory_and_project_cache_removed": true,
+  "all_ten_observed_unpacked_in_distinct_clean_project": true,
+  "stage_total_bytes": 497813
+}

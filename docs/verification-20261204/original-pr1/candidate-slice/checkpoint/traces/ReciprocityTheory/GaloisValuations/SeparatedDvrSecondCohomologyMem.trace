@@ -1,0 +1,54 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["9d8d304281be9287.olean"],
+  "m": false,
+  "i": "55ba5598a1684a43.ilean",
+  "c": "09c3007b30fd99ef.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/Cli/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/batteries/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/Qq/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/aesop/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/importGraph/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/plausible/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/project/.lake/packages/mathlib/.lake/build/lib/lean:/home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/.lake/build/lib/lean /home/runner/work/_temp/candidate-slice.27u6miWx/lean-4.33.1-linux/bin/lean --tstack=400000 /home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean -o /home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/.lake/build/lib/lean/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.olean -i /home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/.lake/build/lib/lean/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.ilean -c /home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/.lake/build/ir/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.c --setup /home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/.lake/build/ir/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:40:0: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.mem_riemannRochSpace_iff_regularAt_everywhere`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:55:8: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.amitsur_d0_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:59:0: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.mem_coboundaries1`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:94:8: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.d1_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"},
+  {"message":
+   "src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean:116:0: automatically included section variable(s) unused in theorem `ReciprocityTheory.Gal.dn_apply`:\n  [TopologicalSpace G]\n  [TopologicalSpace M]\n  [IsTopologicalAddGroup M]\n  [ContinuousConstSMul R M]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [TopologicalSpace G] [TopologicalSpace M] [IsTopologicalAddGroup M] [ContinuousConstSMul R M] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+   "level": "warning"}],
+ "inputs":
+ [["deps",
+   [["tree/ReciprocityTheory:extraDep",
+     [["@tree:extraDep", "00000000000006bb"]]],
+    ["imports",
+     [["Mathlib transitive imports (legacy)", "a55206209482f734"],
+      ["Mathlib:importAllArts", "414d8c59726bb571"]]]]],
+  ["libs",
+   [["import dynlibs", "00000000000006bb"],
+    ["package external libraries", "00000000000006bb"],
+    ["module dynlibs", "00000000000006bb"],
+    ["module plugins", "00000000000006bb"]]],
+  ["Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+   "0051240b7c23c453"],
+  ["/home/runner/work/_temp/candidate-slice.27u6miWx/work/source-build/src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean",
+   "45e57f8f30d352c8"],
+  ["options",
+   [["-DmaxSynthPendingDepth=3", "c78e353d34de85d4"],
+    ["-DrelaxedAutoImplicit=false", "74a2b5546b55be80"],
+    ["-DmaxHeartbeats=4000000", "25921114450be9fb"],
+    ["-Dpp.unicode.fun=true", "9b94070140457fab"],
+    ["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem",
+   "3d21638b89e24a07"],
+  ["Package.id?: (some tree)", "846ebb34a1612bca"],
+  ["Module.leanArgs: #[--tstack=400000]", "66252bd877d02963"]],
+ "depHash": "12e9e02bcd46630f"}

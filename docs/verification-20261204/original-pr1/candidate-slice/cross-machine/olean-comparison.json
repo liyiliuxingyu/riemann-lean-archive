@@ -1,0 +1,178 @@
+{
+  "scope": "Ten candidate project modules from prior native Lean command-line compilation (only identical dependency closures reused) versus nine hosted native Lake source builds and the pinned GammaFactor seed after cross-machine restore. Read back all module constants, full types including names/annotations, universe parameters, theorem status, and all available theorem/opaque/definition values using Lean.Expr.equal.",
+  "modules": {
+    "Formalism.GammaFactorNonvanishing.GammaFactor": {
+      "previous_local_method": "compiled in this run before the whole Mathlib cache was added",
+      "previous_local_olean_sha256": "e9ab2558bc5a1fdc669b3400626218b3586e5e8bf30c2636a7640a6f5712b53e",
+      "restored_hosted_olean_sha256": "4c8f1f91d90c9509dce1727ce5c98971b0b5453273b94bacb331ba919155d86a",
+      "comparison": {
+        "baseline_count": 1,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 1,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "6256a0e9e3ce22932d12dab8d0c3c4d95710ed51fd8f22e15e37aa4d5a0a85f1",
+      "restored_hosted_olean_sha256": "936f8ec2a284ec487e3649b3e3f418ab0b04a4e222f329a49fda90c907a4a759",
+      "comparison": {
+        "baseline_count": 4,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 4,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 4,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip": {
+      "previous_local_method": "compiled in this run in distinct candidate-only search path",
+      "previous_local_olean_sha256": "596f5958ee90264f93818e0e4c77fd4c6b1c74c5f3d47888f18eebe132863f78",
+      "restored_hosted_olean_sha256": "936e3ed60396cf184f09f07154202fe6f50285bd5233210a9552eebd5042eae2",
+      "comparison": {
+        "baseline_count": 7,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 7,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 7,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Formalism.LandauZeroFreeBounds.Statement": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "a765228ea489c9d6025b4878a24eb0947abf110e5dba97c076bb4a07981bbc85",
+      "restored_hosted_olean_sha256": "9ae088c34ab37002e69027881a50f4050d97f250598b38abd26742e91fad3f00",
+      "comparison": {
+        "baseline_count": 4,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 4,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 4,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "90d50b0c9207caa6d81f127f9e983dd62afd63ea8f6396dac769fdbe052ee3a2",
+      "restored_hosted_olean_sha256": "32b0dab9b68454fcfd08afc74dd500ffe102e89d6fe9c9c2f6cc587afa465fed",
+      "comparison": {
+        "baseline_count": 43,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 43,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 43,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "c11c6677e71acb15f59267a49733e219f458246ed43dd16cb37edca2d99637cf",
+      "restored_hosted_olean_sha256": "7beec0c58bac93f266a5bdc1cfc9d186a993e0b36d17dac8f85a269743f1a045",
+      "comparison": {
+        "baseline_count": 33,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 33,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 33,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "6637c8157b2952499c848e4ca75bbaf4a2eadbe989fa7e508ed61b88236eb212",
+      "restored_hosted_olean_sha256": "c6742e9df9fed90fec8b0511f547430f6f192a67b192601577049c559616eb10",
+      "comparison": {
+        "baseline_count": 12,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 12,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 12,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry": {
+      "previous_local_method": "compiled in this run",
+      "previous_local_olean_sha256": "e3af52c3537427186b135b14bf387da3f8b1ee55d2e6abe96d3bb6d08c08e311",
+      "restored_hosted_olean_sha256": "75e20b82e53996b3aa71bf287ed3dcdc6c102913a80d9eb7e6125445e45ee04e",
+      "comparison": {
+        "baseline_count": 20,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 20,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 20,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem": {
+      "previous_local_method": "reused locally compiled baseline prerequisite with identical transitive project sources, external caches, and options",
+      "previous_local_olean_sha256": "553f27cf5b9777b9ad24255c807b0983fd8e36a566d5429cd9df8f2b515660dd",
+      "restored_hosted_olean_sha256": "944b86a103e5d65b535d2492beb70db7077c8fb345cb53d72f9fac502e8d8537",
+      "comparison": {
+        "baseline_count": 106,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 106,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 106,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    },
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient": {
+      "previous_local_method": "compiled in this run",
+      "previous_local_olean_sha256": "bf0db887131a28fc1f2eb0abcfd20ad8d42f9cf115bcdbf44e4165e41810d4ef",
+      "restored_hosted_olean_sha256": "367c9d297e52fb46bd94d890a273e2ca4420a5119e653d89503e30b6443306c5",
+      "comparison": {
+        "baseline_count": 74,
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 74,
+        "candidate_only_names": [],
+        "declarations_with_values_on_both_sides": 74,
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    }
+  },
+  "declarations_compared": 304,
+  "values_compared": 304,
+  "all_identical": true
+}

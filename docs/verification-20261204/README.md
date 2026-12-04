@@ -40,3 +40,5 @@ Lean 内核已分别接受原始和替换 Gamma 因子证明后的 8 个工程�
 [完整 CritLine 源码的托管重编](original-pr1/critline/README.md)也已通过；除候选新编译的 GammaFactor 外，双方使用同一批冻结导入。三个出口定理的原始类型、宇宙参数和公理输出逐字一致。[成功运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47254597567)
 
 全书 43 个编号定理类陈述均已逐条对照两种文字的假设、量词和结论。推论 10.5 现明确源端秩，引理 B.8 现写出逐点上界，命题 B.9 已标注原文的绝对积分术语。[逐项表 1–22](translation/theorem-statements-1.md) · [逐项表 23–43](translation/theorem-statements-2.md)
+
+原始候选的十模块 Lake 检查点已在第二台机器、全新的项目目录中恢复。十个模块的 30 个产物 SHA-256 均一致，另对照本机此前编译的十个模块，全部 304 个声明的类型及证明项或定义体一致。[可直接复用的检查点和复验收据](original-pr1/candidate-slice/README.md)

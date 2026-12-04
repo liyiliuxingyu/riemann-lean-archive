@@ -1,0 +1,18 @@
+{
+  "repository": "liyiliuxingyu/riemann-lean-archive",
+  "workflow_commit": "5d5e4266e5ac20bfcceae0129bca4f3478b31d2d",
+  "candidate_source_commit": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "run_id": 47258435441,
+  "job_id": 144791572446,
+  "run_attempt": 1,
+  "conclusion": "success",
+  "artifact_id": 15805382530,
+  "artifact": "original-pr1-candidate-slice-47258435441-1",
+  "artifact_sha256": "67e2b009b7b1017debbefa19f7d1db1b86662c827d7d6e8ec248cd7f9f26ff46",
+  "artifact_bytes": 1804374,
+  "native_stage_file_count": 12,
+  "native_stage_bytes": 497813,
+  "original_receipt_sha256": "c156d3953815034c5e20611de4859a4108ab53bfec31e23a192ad3dbfa5bab3f",
+  "native_outputs_map_sha256": "d909bd1a0f852e70f51955355a987cc4a42604451ab8f1be75573e6dc77eb9c7",
+  "compact_copy": "The stage, original receipt, full map, HTTP descriptors, module traces and SHA256SUMS retain their original bytes. Wire .art aliases are represented by their descriptors rather than duplicating matching native bytes. The accompanying logs are line excerpts; each unabridged hosted log hash is recorded in log-excerpts.json."
+}

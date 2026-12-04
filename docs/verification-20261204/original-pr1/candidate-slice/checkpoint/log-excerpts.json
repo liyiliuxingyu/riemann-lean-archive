@@ -1,0 +1,110 @@
+{
+  "00-build-Formalism.GammaFactorNonvanishing.GammaFactor.log.gz": {
+    "original_gzip_sha256": "a1e14126e2f6b1798d78af2154fccd63fa666bf2de88da3842ce290916a29fbc",
+    "original_lines": 3744,
+    "excerpt_lines": 3,
+    "excerpt_gzip_sha256": "c34b69b3050dae9f1326010dd03a9ee85d00e3607e991cf1fe2be8c50b0ac5e0"
+  },
+  "01-build-Development.AutomorphicArithmetic.CharacterBoxes.HalfPlane.log.gz": {
+    "original_gzip_sha256": "bfb5e4f1d52dcdab61d4dcaa190fb2c58c9ffe2e28ba4b7b89f0c854381a7bf9",
+    "original_lines": 8885,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "2f2fc9fd14692da0071cb61f93a212e8cf523ae22b50252a756f837663a23c4d"
+  },
+  "02-build-Formalism.LandauZeroFreeBounds.Statement.log.gz": {
+    "original_gzip_sha256": "f07eac6d4be597afbdf0be8b1ea9e7f88704230ecc8d4b0728febfd1f4d216ff",
+    "original_lines": 8885,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "85da6972cce6ae720844c64f1f4ab08874e904ae64f5843fbce4b05239a7ef5a"
+  },
+  "03-build-ReciprocityTheory.GaloisValuations.SeparatedDvrSecondCohomologyMem.log.gz": {
+    "original_gzip_sha256": "3829c21f3266c7a3d8a992fb41489d444a1c177efbca6babcf2a2c6718c39894",
+    "original_lines": 8930,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "3d7573102008223e13510d52730d73d0e1c783a263608b7e93b32ff2d84dfc9e"
+  },
+  "04-build-Development.AutomorphicArithmetic.CharacterBoxes.ClaimStrip.log.gz": {
+    "original_gzip_sha256": "49d0d552c749a740326b0168cf29c88417e25a233ec86b8270fbcc6577f74869",
+    "original_lines": 8896,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "f98531a5146359bb1def5bc115b3c133d87032cd3a1adeb4815362e8c04fffd1"
+  },
+  "05-build-Formalism.GL3MeanSquares.SmoothedRemainderRealIntegralFormula.log.gz": {
+    "original_gzip_sha256": "ecf28deee28a45a7a3c9f6130399a884902f6fe1e00dffc7632ee5a09acb2308",
+    "original_lines": 8887,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "7f81bd727cde7372382a07fa00244c9e629624f5afdb7dd530e2625af5a425cf"
+  },
+  "06-build-ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient.log.gz": {
+    "original_gzip_sha256": "6f83721b5baffe0e54bb6c643db4dca4fefb05e4a1a62129166526a6d8fc89b8",
+    "original_lines": 8939,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "a2ad4fb98a75852e6f87dd9029562c59e9270dc7fe5162c382734b1ac565a9d0"
+  },
+  "07-build-Formalism.GL3MeanSquares.PrimeCountAsymptoticInProgressions.log.gz": {
+    "original_gzip_sha256": "b119758639ff4952fcc4fc0be3ba6a8c2018094fa9e816439c5f2240a89147d4",
+    "original_lines": 8889,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "cabce53d74a85a70fd24e784dc9d2bdb0cc354059f36f6cf9ca2966d655ee44e"
+  },
+  "08-build-Development.AbelianVarietyTheory.Definitions.Foundations.RayPrimes.log.gz": {
+    "original_gzip_sha256": "49d7ea25c88503e7cd1727d3ede8feebffd54bdb608446f0145d8ebbe15ac099",
+    "original_lines": 8891,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "a8422530e5780795589d855d2ebd9151e0fedac112136dd98f708101c4b4f76d"
+  },
+  "09-build-Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DirichletLZeroSymmetry.log.gz": {
+    "original_gzip_sha256": "f54da95e30ae01c1e0228f121fc3dca714aecf475d9a88d01c0ae19d533c0aff",
+    "original_lines": 8894,
+    "excerpt_lines": 4,
+    "excerpt_gzip_sha256": "955f76e609a0ce760268c13e4366e16404f778d39377bb0024c4c1b77edaad3e"
+  },
+  "cold-negative.log.gz": {
+    "original_gzip_sha256": "b86886ae3285cd5eb0b00f25eff1cd0b2be1295d5e30eaac66be0d208ffa95b1",
+    "original_lines": 8898,
+    "excerpt_lines": 9,
+    "excerpt_gzip_sha256": "d52fff0841306b12a816b1470835c32b10d3391b52f10c0fbcfdeb8beef7bffa"
+  },
+  "complete-map.log.gz": {
+    "original_gzip_sha256": "839bab5e22ed08dba0f51460bdb2fbb2cfa0ddae5bca0c2aba551be53c0ad497",
+    "original_lines": 65,
+    "excerpt_lines": 3,
+    "excerpt_gzip_sha256": "067b65b843d96d0b33ff23afeb0c7d0d11a0235d0d9109f908dcf39946568b2d"
+  },
+  "external-mathlib.log.gz": {
+    "original_gzip_sha256": "20a750cd3c5931120478ec0dde7a8229405e2b2b0de33cd1201c0270f27b0ce1",
+    "original_lines": 1,
+    "excerpt_lines": 1,
+    "excerpt_gzip_sha256": "53202e9a8b716c5f0fc75d8bef1c0bffa101e4efa6f98e06b38aff08eb811174"
+  },
+  "restore-all.log.gz": {
+    "original_gzip_sha256": "1258771e8cd762f56f9da97b5d0ddfd7ab6631f81d2ec6771d89f23db0300bb1",
+    "original_lines": 8960,
+    "excerpt_lines": 13,
+    "excerpt_gzip_sha256": "693d4cb750b1511773a88813df46c530dc16fa9d5ad4c7276d036195a6cd72be"
+  },
+  "seed-no-build.log.gz": {
+    "original_gzip_sha256": "509dd2b6cba5431d3af9d3ae31608e7c54057504f0411a4feb231fbde8670fe3",
+    "original_lines": 3742,
+    "excerpt_lines": 3,
+    "excerpt_gzip_sha256": "1f9e86d0f37a0c1429c84200bd9fe994004820e5550a14c8832de248bde8e5dc"
+  },
+  "seed-unstage.log.gz": {
+    "original_gzip_sha256": "8026eea3879275c2244e8487cd5dedb3fcf9ca201de55610f6472120d6072408",
+    "original_lines": 0,
+    "excerpt_lines": 0,
+    "excerpt_gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+  },
+  "stage-full.log.gz": {
+    "original_gzip_sha256": "584bf7c054f1b1fe9c2d4647ca198d42e15be369cda797121d44130d7c429b79",
+    "original_lines": 0,
+    "excerpt_lines": 0,
+    "excerpt_gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+  },
+  "unstage-complete.log.gz": {
+    "original_gzip_sha256": "4f5975ddf6852ba47cec8d33320519e8d0bc2e7f8d1729c060d44fee61a4ebf6",
+    "original_lines": 0,
+    "excerpt_lines": 0,
+    "excerpt_gzip_sha256": "f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec"
+  }
+}
