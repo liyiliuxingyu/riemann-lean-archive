@@ -2,6 +2,8 @@
 
 固定版本 `6aef966fdad559c5bc53141cf3820cbfb8985e44`。原 PDF 页是每节起始页，不是中文 PDF 页。各章跨度和审查情况不可从公式编号或页数比例推算。
 
+2026 年 12 月 4 日：依据[英文作者的引言勘误](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis/commit/ff4c5ac1ad0365e83f3628c3b091d7c3676f9fe3)修正两处尺度说明。校正项取在较大的尺度 `x₁`；固定模数的素数定理控制 `x₁` 处的余项，以得到 `x` 处余项的单侧估计。其余正文和 Lean 文件未改动。
+
 | 原文 | 原 PDF 起页 | 英文源码 | 中文状态 |
 | --- | ---: | --- | --- |
 | 摘要 | 1 | `main.tex` | 已译 |

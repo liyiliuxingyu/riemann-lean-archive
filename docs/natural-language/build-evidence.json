@@ -1,16 +1,16 @@
 {
   "schema": "grh-nl-translation-build-v1",
-  "edition_date": "2026-12-03",
+  "edition_date": "2026-12-04",
   "document_class": "ctexbook (default options)",
   "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
   "driver": "Latexmk, John Collins, 11 Dec. 2024. Version 4.86",
   "build_command": "python3 docs/natural-language/build.py",
-  "local_runtime": "Existing compatible XeLaTeX formats and Chinese resources. No global TeX changes.",
+  "local_runtime": "Workspace-local TeX Live formats and Chinese resources; no global TeX changes.",
   "pdf": {
     "path": "GRH-natural-language-zh.pdf",
     "pages": 398,
-    "bytes": 2416529,
-    "sha256": "7c10c2a3682787cd515b9722e17a85604418bc1396f287f53dac380111488d56",
+    "bytes": 2416531,
+    "sha256": "f090640dbeeb3626c489e1a1450dee768567867880f53a583a1c95c87b7ffb54",
     "fonts_embedded": true
   },
   "diagnostics": {
@@ -19,7 +19,7 @@
     "undefined_references_or_citations": 0,
     "font_warnings_in_tex_log": 0,
     "environment_advisories": [
-      "xdvipdfmx:warning: Couldn't open font map file \"kanjix.map\"."
+      "xdvipdfmx:warning: Could not open config file \"dvipdfmx.cfg\"."
     ]
   },
   "checked": {
@@ -145,5 +145,10 @@
     "Full Yui NL0 / Audit A or B",
     "Byte-for-byte reproducibility across TeX distributions",
     "A Lean formalization produced from the translated manuscript"
-  ]
+  ],
+  "erratum": {
+    "upstream_commit": "ff4c5ac1ad0365e83f3628c3b091d7c3676f9fe3",
+    "scope": "Two introductory sentences: the correction is at the larger scale x_1; the fixed-modulus prime number theorem bounds remainders at x_1 to obtain the one-sided estimate at x. The base translation revision stays unchanged.",
+    "rebuild_verification": "Rebuilt the entire XeLaTeX document with build.py; checked embedded fonts and inspected both corrections on physical PDF page 11. The prior full-edition structural and visual audit records are retained."
+  }
 }
