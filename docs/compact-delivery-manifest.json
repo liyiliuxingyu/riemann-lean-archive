@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T03:30:17.322948+00:00",
+  "generated_at_utc": "2026-12-04T03:41:47.400569+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -857,9 +857,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/README.md",
-      "bytes": 8282,
-      "sha256": "561dc26c5896b4def1c636af3281aa6214bc19b41cada0e432b6c23b3e586571",
-      "git_blob_sha1": "a164322a351a9d3525eae346b388304b909b2d6d"
+      "bytes": 8548,
+      "sha256": "eac3670c048692f1276c7516d57d921100e61fa189f1e86cbfb6e67980bd8f95",
+      "git_blob_sha1": "fa0172cc35c0ab9ab500a9a801981b4fc52e13f6"
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/README.md",
@@ -1439,15 +1439,27 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/import-sample/README.md",
-      "bytes": 4001,
-      "sha256": "384c2022382efea74aeacf8ef6694249e5097c5c56d1c8373c01caff79bfb96c",
-      "git_blob_sha1": "f9ce6d07edc9a7d636f115ea61503f046e0fb963"
+      "bytes": 5782,
+      "sha256": "81d9ae7b861ec4e7643181b03b5c20d8a87dd5aa8741de4c9763b23bb2ba946b",
+      "git_blob_sha1": "9aab407331cd5b65579f48944f6bd9ad8952bcb8"
     },
     {
       "path": "docs/verification-20261204/original-pr1/import-sample/preflight.json",
       "bytes": 3176,
       "sha256": "1def5aaf4921641ccf62a764e0439a50bbf2aba434e7980e0a884d64f663a75c",
       "git_blob_sha1": "676e038a833d9d2ad7dae9a8d58b9238af9c0c49"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/import-sample/receipt.json",
+      "bytes": 5048,
+      "sha256": "3cab7429652b3515621294f5d52f8eb19b26b2f570afb7fe59c688c624b63a69",
+      "git_blob_sha1": "9f87f3e1e2b1c2417ba341570d61b0534971f375"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/import-sample/results.json",
+      "bytes": 44222,
+      "sha256": "bbe8de9a02a29ceecd59881d926f51b633ec76d7e02c7a9f40b3d699f8ba6c91",
+      "git_blob_sha1": "4fc8ea4b6afce80fcc0c31569b3acb0f5d61a998"
     },
     {
       "path": "docs/verification-20261204/original-pr1/import-sample/run-ci.sh",

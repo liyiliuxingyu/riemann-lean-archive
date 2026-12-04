@@ -2,6 +2,14 @@
 
 PR #1 的变更清单列有 19,897 对仅删重复 `import` 的文件。本检验抽取其中八对，分别从两个提交读出完整源文件，使用原始 `lakefile.toml` 和 Lean 4.33.1 编译两端。`sample.json` 记录选样，`results.json` 记录实际编译、模块摘要和逐声明比较。
 
+## 托管实测结果
+
+固定基线 `b32465bf0a42b702d7834fbb5f983fe413fa5aa6` 与候选 `550ee3100e5b5460da2d373a80a5fffe2c2377f2` 的八对文件均从源码成功编译。已逐份读回 16 份原生编译日志、8 份比较器日志及逐声明结果。固定域自同构模块有 3 条声明，其余七个模块各有 1 条，共 10 条。两端的 10 条声明在名称、种类、宇宙参数及原始类型上逐条相同，10 个可读的证明或定义值也逐个相同。每条声明两端记录的公理都是 `propext`、`Classical.choice`、`Quot.sound`，没有缺项。八对完整 `.olean` 文件的 SHA-256 均有差异。
+
+独立本机和托管 runner 都从原文件重编了 `ExistsDualFrameSpanUnitaryRepresentation` 前置。两次 Lake 输入哈希均为 `080df6b0abc4bd23`，生成的二进制 SHA-256 不同。分别与同一份公共基线 `.olean` 对照时，两次的 17 条声明、17 个值和全部导出公理记录均逐项相同。这 17 条属于前置，单独列在 `receipt.json`，没有计入八对目标的 10 条声明。
+
+托管工作流的提交为 `46271fb733f29ae186c0697b6e5acf9fbfd2a668`。检查作业 ID 为 `144794980290`，八对比较和上传两个步骤均成功。下载的压缩包为 1,815,911 字节，SHA-256 为 `48f0fe8a7f66cf54f6ae327be128c9fea97b9b9014f59737e860f29f5e067254`。本目录 `results.json` 保留原始托管回执（SHA-256 `bbe8de9a02a29ceecd59881d926f51b633ec76d7e02c7a9f40b3d699f8ba6c91`）；`receipt.json` 汇总对原始日志和两台机器结果的复核。[检查作业](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47259444113/job/144794980290) · [原始产物](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/47259444113/artifacts/15805909211)
+
 ## 选样与输入
 
 `select_sample.py` 核对固定提交中的清单与全部五卷依赖索引。去除另一批已检验的十个模块，并要求项目内传递前置最多三个，且每个前置及其前置的源文件均未变动。共 1,570 个文件满足条件，其中项目闭包大小为 1、2、3、4 的文件分别有 1、1,037、326、206 个。选择时优先较小闭包，以 UTF-8 模块名的 SHA-256 打破平局，先遍历不同一级目录，再遍历更深的相异目录，直到选定八个。这个有意偏向小闭包的样本不能推断全部文件的表现。

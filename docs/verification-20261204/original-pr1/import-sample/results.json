@@ -1,0 +1,1008 @@
+{
+  "source_git_blobs": {
+    "baseline": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosets.lean": "afe411d9761613aa8bbba4bb9235145764d4a03f",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCount.lean": "2d1b463a65c8a556f85532db91144a177057194a",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumps.lean": "7ea30f05ea47d5f38d4b8905ecb5459c263f3552",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmall.lean": "f87b4df4875ee3552ffbb74451a574c19edcde37",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentation.lean": "a4acfa7919798e31a0701a8f884bc16026f9dd70",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfForm.lean": "84d5890fce38452a689fe065307fadccb9544b13",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOne.lean": "4fc55282a17cada843afab81acee6290e2d40fa6",
+      "src/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/MemOfFixedByAutomorphisms.lean": "9ffe106d739e57c8c151d51f3cfa8a08f152f8c8",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosetsStatement.lean": "ba5f46fa597c4ba29c5fc2cc135acec63277d499",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCountStatement.lean": "93abf513147b7d91c8c2dad95877b1443d85f75e",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumpsStatement.lean": "1d396627159658aa83e1063245f87ab386939926",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmallStatement.lean": "d5a6c78f52ae15de8639ab85fca1ca37487fb635",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentationStatement.lean": "1c90eaed3bed7b3a50660380afb74d257d4c58fd",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfFormStatement.lean": "e54dbef0d2a922bc9c3c4dbc98236ca3407af174",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOneStatement.lean": "08d4efa465c4ae288498c2a0c60d9c42826a39bd"
+    },
+    "candidate": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosets.lean": "afe411d9761613aa8bbba4bb9235145764d4a03f",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCount.lean": "2d1b463a65c8a556f85532db91144a177057194a",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumps.lean": "7ea30f05ea47d5f38d4b8905ecb5459c263f3552",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmall.lean": "f87b4df4875ee3552ffbb74451a574c19edcde37",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentation.lean": "a4acfa7919798e31a0701a8f884bc16026f9dd70",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfForm.lean": "84d5890fce38452a689fe065307fadccb9544b13",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOne.lean": "4fc55282a17cada843afab81acee6290e2d40fa6",
+      "src/Development/WeilBound/CoreStatements/TorusUniformisation/ChowMahlerFamilies/MemOfFixedByAutomorphisms.lean": "cdcaeca893678d1bd0587b1152980d871726f96b",
+      "src/CompanionTheory/SpectralGeometry/LocalGlobalProofs/StableLattices/CompactSubgroupFiniteOpenCosetsStatement.lean": "8fe63589f065a78b21c93aa1eb6c0f481d5dd649",
+      "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FinsumRestrictedProductCountStatement.lean": "4904d161a23505abfd5f162b9cdede287cbc1f33",
+      "src/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ApproximateIdentityProductBumpsStatement.lean": "cdd75e45e7824f3b3f013078584f49fd729526be",
+      "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/EqOneOfNormOneValuationSubOneSmallStatement.lean": "8022f968bbf85d404ca72626533da829ba5e5264",
+      "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsDualFrameSpanUnitaryRepresentationStatement.lean": "f699b868ab8350775876d434d2d705eb0882d28b",
+      "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsSemilinearDescentToBaseChangeOfFormStatement.lean": "0e093d0f248db40f8be62ab3f0d9f31e445d7a3f",
+      "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/ExistsAlternatingFormLeftCorankLeOneStatement.lean": "ce4c7b867b8406f9f78e986502f7c8a23feeef94"
+    }
+  },
+  "source_sample_sha256": "4975ce243eba8281c081ad75d328c2bd9391d8084b2ee9816f5962ab4edce586",
+  "prerequisite_archives": {
+    "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets": [
+      "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+      "ce1877a4f1a34a02",
+      "2ae5b964330c915b.ltar",
+      "376cf01efced222357a04e2bb4b16f8c2bf2a64f43c95144d261a0bb89787449"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount": [
+      "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+      "45f1bf49f831fb48",
+      "f2ff837cea5e6b8a.ltar",
+      "1cda1c4a886f91b381845ee5d04520abb9e87957e897c7e13a73e930f0074db2"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne": [
+      "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+      "40d1dc6fe05c4a54",
+      "f3d78eb8baced539.ltar",
+      "596184dee6e13aad172531dbaae86d61f54c8a5f1f53a1ed83809718b1af500b"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm": [
+      "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+      "1cdacd63a41d607b",
+      "18a4c19e6c4559fa.ltar",
+      "b888603e2687c80128043904944a9167a70ba661c70e9c4076b7a32e48276826"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall": [
+      "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+      "10d0201c63bb4dcc",
+      "1666f002bcedae39.ltar",
+      "c8c08fb888cb4e206b1145a0378c5aab2453b6bc9a358befa22af999dc87cb29"
+    ],
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": [
+      "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+      "080df6b0abc4bd23",
+      "a2202d813ae00338.ltar",
+      "357bb939c3f2ca3899c5dca7c88f26dbfe2d6ea87f229d6cc2016c4d218563c9"
+    ],
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps": [
+      "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps",
+      "72928536840d2ff3",
+      "eb1de58cb1d179e6.ltar",
+      "db5e535c930bc8e28bd5dbce3f0a7d9e137da240667fb4fbef3d23b99a52a1ab"
+    ]
+  },
+  "independent_mit_sha256": {
+    "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": "e676eaeb798489bed21032ee767b6637a9373cccaba1c7c47c9c0039aeaa027f",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a"
+  },
+  "reference_manifest_sha256": "292caa386a620d935cfc736b56fcceaab9fe7073086693b62e899c1ee4725f04",
+  "mit_manifest_sha256": "375cbee2fc3fc0f5088ef2e6dc9a5ac5530924310dc62422ec65aac9dc4c1d25",
+  "compiler_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "prerequisite_verification": {
+    "baseline": {
+      "exit": 0,
+      "seconds": 20.021,
+      "command": [
+        "lake",
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+        "+Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+        "+Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+        "+Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+        "+Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+        "+Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps"
+      ],
+      "unpacked_count": 6,
+      "verified_prerequisite_olean_sha256": {
+        "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+        "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": "1cb176fdef056eb6f94c1bfad3901f09e3fc3375a2f93a4a3c6b9c04153b899c",
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a"
+      },
+      "last_line": "All targets up-to-date (8712 jobs)."
+    },
+    "candidate": {
+      "exit": 0,
+      "seconds": 19.695,
+      "command": [
+        "lake",
+        "--no-build",
+        "--rehash",
+        "-v",
+        "build",
+        "+CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+        "+Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+        "+Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+        "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+        "+Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+        "+Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+        "+Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps"
+      ],
+      "unpacked_count": 7,
+      "verified_prerequisite_olean_sha256": {
+        "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+        "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": "1cb176fdef056eb6f94c1bfad3901f09e3fc3375a2f93a4a3c6b9c04153b899c",
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a"
+      },
+      "last_line": "All targets up-to-date (8712 jobs)."
+    }
+  },
+  "pairs": [
+    {
+      "module": "Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 29.024,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms"
+          ],
+          "lake_log_entry": "⚠ [8706/8706] Built Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms (9.1s)",
+          "depHash": "d080fbb9eb235452",
+          "olean_sha256": "b137aac8a01dc39f97386cf49d14adfab3033cadfeaa78f01cd1ae98f3cddc37"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 29.511,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms"
+          ],
+          "lake_log_entry": "⚠ [8706/8706] Built Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms (9.6s)",
+          "depHash": "af4099037c328057",
+          "olean_sha256": "e387149ae8de1f3d4c4b0e8d72528835513d3bea429a8f5a012896b8d50e349a"
+        }
+      },
+      "declarations": {
+        "baseline_count": 3,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 3,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 3,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "PositivityTheory.Xgn.mem_of_fixed_by_automorphisms"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "PositivityTheory.Xgn.FixedFieldAutomorphism.exists_aut"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "PositivityTheory.Xgn.FixedFieldAutomorphism.exists_equiv"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.123
+    },
+    {
+      "module": "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.901,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement (3.9s)",
+          "depHash": "4c1e4d3fb6ae788b",
+          "olean_sha256": "6f85962a863f0581d4b6545368412724332119d696d7c273a5d3d36750f78577"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.699,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement (3.8s)",
+          "depHash": "9d2d51661ce8370c",
+          "olean_sha256": "0c0057938ac7a4aca4343d4c13514b6b75d1eea61ab57765fe4daf2ce051f4a5"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.compact_subgroup_finite_open_cosets"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.135
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 24.138,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement (3.9s)",
+          "depHash": "aa5ac2a872a75bda",
+          "olean_sha256": "d2224864daebfd16fa5e8bad06673162a4f3f0b8da791fc07a19a495b416f77c"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.726,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement (3.9s)",
+          "depHash": "35f844afe004b76a",
+          "olean_sha256": "034af6f3bf79dce1964ba307ed100fffeafaf72b2a47826581273a0cf1984a4b"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.finsum_restricted_product_count"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.118
+    },
+    {
+      "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.949,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement (3.0s)",
+          "depHash": "eab866e1c68985b1",
+          "olean_sha256": "a5fcef06873036e72921a069f4957473020f5136bbe9de71fe2b53d10cfaec78"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.917,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement (4.1s)",
+          "depHash": "c9015441dc8873fa",
+          "olean_sha256": "93538a98c7ad86a0056986694e24d1871e18aafd425ffb6dae702db9ce9a1a3d"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.approximate_identity_product_bumps"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.127
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.813,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement (3.9s)",
+          "depHash": "b7392b9013c6b12e",
+          "olean_sha256": "c9eed8b636b0f319e6ba528bdb88b93848ee5990d5c95333f815e4d4897e5880"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.82,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement (3.9s)",
+          "depHash": "97d00731cbc96bb2",
+          "olean_sha256": "1acd4b8d177befaedbcb44c6a61067dd278df41815ecdd11c0bf4c7e32b41ed1"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.eq_one_of_norm_one_valuation_sub_one_small"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.109
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.924,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement (4.0s)",
+          "depHash": "8e564cb3fa0b22ee",
+          "olean_sha256": "f77776fffb6e858682cb1d0c3832c6759f9f530e1ab5e7fe67fc6cce8f02819d"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.91,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement (4.1s)",
+          "depHash": "a9e9bc03f1d0c521",
+          "olean_sha256": "4e3cb9c0fbdea5178176d48ea3d767eef7cd4dc667ea5dade5ee5767e712d3ac"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.exists_dual_frame_span_unitary_representation"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.164
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.733,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement (3.0s)",
+          "depHash": "8af10a9ef14a8af9",
+          "olean_sha256": "3f9043a3cc8b83e00936ef6873a4d2604b2000b017e866dba395f9272d70d1fa"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.685,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement (3.9s)",
+          "depHash": "5572984dccdb2900",
+          "olean_sha256": "a2a30b21d156768e4c4d7bc8b4d07d5429d941f2dab51a18735c235d691b38e1"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.exists_semilinear_descent_to_baseChange_of_form"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.174
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement",
+      "builds": {
+        "baseline": {
+          "exit": 0,
+          "seconds": 23.827,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement (3.9s)",
+          "depHash": "70e450cffd3d21b4",
+          "olean_sha256": "10d246a4edc527ad59c3d772eaba8491bba55e59fd0e266b7a0a32959eefc15e"
+        },
+        "candidate": {
+          "exit": 0,
+          "seconds": 23.679,
+          "command": [
+            "lake",
+            "--rehash",
+            "-v",
+            "build",
+            "+Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement"
+          ],
+          "lake_log_entry": "⚠ [8707/8707] Built Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement (3.0s)",
+          "depHash": "10ec917f2031c9c2",
+          "olean_sha256": "2dd81f2d380d58df0ead85e6d91ccdece99712f1e892d73b0fe1fcee13b87b9c"
+        }
+      },
+      "declarations": {
+        "baseline_count": 1,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 1,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 1,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.T.exists_alternating_form_left_corank_le_one"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      },
+      "comparison_seconds": 1.135
+    }
+  ],
+  "all_pairs_built_and_compared": true,
+  "prerequisite_cache_olean_sha256": {
+    "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets": "64539931299b8fcc92eca288042aa0816034481d6cf5d8e74b4104a4d2b3f4b4",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount": "549d468a799b92929f2eb96f2d3a61016eedabe58cb958a13ff266dafabcfa52",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne": "244ddf7658942de837b11f0cdeb6c66cbc12f27b3f69a415eedc916686a8c283",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm": "f5a2dc5db24c7f11fb966bc161a604aaf43acfe7930b14ab68a5e24e99caf7ab",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall": "d41fb43817f07eb0bbb7c621908f88239454f058e4f5e39a10b2b8eea0b256fe",
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": "8c9cbc5c3386795a3666f21fcbc8dda4bdf6e8b3225c25d8820aa95743b514f7",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps": "d9251a166ef995e68e76ab69c84d65efb574fdbe02d12add52710f0af617e57a"
+  },
+  "prerequisite_archive_matches_mit": [
+    "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosets",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCount",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOne",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfForm",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmall",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumps"
+  ],
+  "prerequisites_rebuilt_locally": {
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation": {
+      "build_exit": 0,
+      "build_seconds": 28.325,
+      "command": [
+        "lake",
+        "--rehash",
+        "-v",
+        "build",
+        "+Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation:ltar",
+        "-o",
+        "/home/runner/work/_temp/eight-import-pair-build/fresh-prereq-0.jsonl"
+      ],
+      "source_input": "080df6b0abc4bd23",
+      "native_output": "b7d88d8128414ee0.ltar",
+      "native_archive_sha256": "dee735a1d0be789206059edc9567434ff1213aa26180f8d68b403c890e54f372",
+      "local_olean_sha256": "1cb176fdef056eb6f94c1bfad3901f09e3fc3375a2f93a4a3c6b9c04153b899c",
+      "original_third_party_to_local_comparison": {
+        "baseline_count": 17,
+        "baseline_missing_axiom_records": [],
+        "baseline_only_names": [],
+        "bound_name_hygiene_erased_type_different": [],
+        "candidate_count": 17,
+        "candidate_missing_axiom_records": [],
+        "candidate_only_names": [],
+        "constant_info_kind_different": [],
+        "declarations_with_values_on_both_sides": 17,
+        "exported_axiom_records": [
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.adjoint_mem_span"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.comp_mem_span"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.comp_sum'"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.dual_frame"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.eq_zero_of_trace_adjoint_comp_self"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing_apply"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing_nondegenerate"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.sum_comp'"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.dual_frame._simp_1_1"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_1"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_2"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_3"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_4"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_5"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_6"
+          },
+          {
+            "baseline": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "candidate": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "name": "GlobalTheory.DualFrameSpan.pairing._proof_7"
+          }
+        ],
+        "exported_axioms_different": [],
+        "raw_type_different": [],
+        "raw_value_expr_different": [],
+        "theorem_status_different": [],
+        "universe_parameters_different": []
+      }
+    }
+  },
+  "summary": {
+    "compiled_source_files": 16,
+    "declarations_per_side": {
+      "baseline": 10,
+      "candidate": 10
+    },
+    "paired_values": 10,
+    "count_by_comparison": {
+      "baseline_only_names": 0,
+      "candidate_only_names": 0,
+      "raw_type_different": 0,
+      "bound_name_hygiene_erased_type_different": 0,
+      "universe_parameters_different": 0,
+      "constant_info_kind_different": 0,
+      "raw_value_expr_different": 0,
+      "baseline_missing_axiom_records": 0,
+      "candidate_missing_axiom_records": 0,
+      "exported_axioms_different": 0
+    }
+  },
+  "strict_compiled_declaration_comparison_passed": true
+}

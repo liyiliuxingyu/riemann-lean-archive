@@ -1,0 +1,115 @@
+{
+  "workflow_repository": "liyiliuxingyu/riemann-lean-archive",
+  "workflow_commit": "46271fb733f29ae186c0697b6e5acf9fbfd2a668",
+  "run_id": 47259444113,
+  "job_id": 144794980290,
+  "artifact_id": 15805909211,
+  "artifact_bytes": 1815911,
+  "artifact_sha256": "48f0fe8a7f66cf54f6ae327be128c9fea97b9b9014f59737e860f29f5e067254",
+  "hosted_results_sha256": "bbe8de9a02a29ceecd59881d926f51b633ec76d7e02c7a9f40b3d699f8ba6c91",
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "compiler_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "scope": "Eight source pairs, all targets rebuilt with the original Linux Lean 4.33.1 project configuration. No whole-PR or whole-project equivalence claim.",
+  "source_and_prerequisite_input_receipt_matches_local": true,
+  "source_log_count": 16,
+  "comparison_log_count": 8,
+  "summary": {
+    "compiled_source_files": 16,
+    "declarations_per_side": {
+      "baseline": 10,
+      "candidate": 10
+    },
+    "paired_values": 10,
+    "count_by_comparison": {
+      "baseline_only_names": 0,
+      "candidate_only_names": 0,
+      "raw_type_different": 0,
+      "bound_name_hygiene_erased_type_different": 0,
+      "universe_parameters_different": 0,
+      "constant_info_kind_different": 0,
+      "raw_value_expr_different": 0,
+      "baseline_missing_axiom_records": 0,
+      "candidate_missing_axiom_records": 0,
+      "exported_axioms_different": 0
+    }
+  },
+  "strict_compiled_declaration_comparison_passed": true,
+  "common_exported_axiom_names_for_each_of_the_ten_declarations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "pairs": [
+    {
+      "module": "Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.MemOfFixedByAutomorphisms",
+      "declarations": 3,
+      "paired_values": 3,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "CompanionTheory.SpectralGeometry.LocalGlobalProofs.StableLattices.CompactSubgroupFiniteOpenCosetsStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinsumRestrictedProductCountStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ApproximateIdentityProductBumpsStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.SatakeParameters.EqOneOfNormOneValuationSubOneSmallStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentationStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSemilinearDescentToBaseChangeOfFormStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsAlternatingFormLeftCorankLeOneStatement",
+      "declarations": 1,
+      "paired_values": 1,
+      "both_fresh_compiler_logs_and_comparator_log_checked": true,
+      "target_olean_sha256_equal": false
+    }
+  ],
+  "mismatching_public_prerequisite_independently_rebuilt": {
+    "module": "Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation",
+    "source_input": "080df6b0abc4bd23",
+    "mit_olean_sha256": "e676eaeb798489bed21032ee767b6637a9373cccaba1c7c47c9c0039aeaa027f",
+    "public_reference_olean_sha256": "8c9cbc5c3386795a3666f21fcbc8dda4bdf6e8b3225c25d8820aa95743b514f7",
+    "local_rebuild_olean_sha256": "533f7a32ca7558cdcc878462cbdff81d52d6121d99a8b6b9834dc86cd396dfb6",
+    "hosted_rebuild_olean_sha256": "1cb176fdef056eb6f94c1bfad3901f09e3fc3375a2f93a4a3c6b9c04153b899c",
+    "local_build_seconds": 475.778,
+    "hosted_build_seconds": 28.325,
+    "comparison_anchor": "Both independently built oleans were compared against the same public baseline olean by content; the complete comparison rows for all 17 declarations agree.",
+    "each_comparison_declarations": 17,
+    "each_comparison_values": 17,
+    "all_raw_type_value_and_exported_axiom_records_equal": true
+  }
+}
