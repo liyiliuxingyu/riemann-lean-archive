@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-04T03:41:47.400569+00:00",
+  "generated_at_utc": "2026-12-10T12:30:51.373436+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -13,9 +13,9 @@
     },
     {
       "path": ".github/workflows/compact-comparator.yml",
-      "bytes": 1681,
-      "sha256": "12ee9c73b12806ffa45b57dd27038920050a5d963edf9a87f1b0842df1d2ca53",
-      "git_blob_sha1": "dd3a83153b1075c932af645d6d0cb49e60f3640b"
+      "bytes": 3308,
+      "sha256": "29e64bba88e264d63cfc5bce91af56737626421df9bf20ab5041dfe5cbd5181f",
+      "git_blob_sha1": "86ba6ebadeacd51bb2a161d32d817f50d5b63190"
     },
     {
       "path": ".github/workflows/compact-lean.yml",
@@ -37,9 +37,9 @@
     },
     {
       "path": ".github/workflows/original-pr1-candidate-batch.yml",
-      "bytes": 3913,
-      "sha256": "0ac0294a28126593222979b0ff45da17fba2711dbb724788416ba5db21d8c0d7",
-      "git_blob_sha1": "9e376aeeffbe8276ba742dd2ca0d77d2a4a00e1c"
+      "bytes": 4198,
+      "sha256": "6de43dcf287b3eb48ee5879b4fb200238ceba40ebf6b74e9dd352c918be1d3a0",
+      "git_blob_sha1": "e68762af2ce8d3821afcaee731a28810d7b8ba59"
     },
     {
       "path": ".github/workflows/original-pr1-candidate-slice.yml",
@@ -361,9 +361,9 @@
     },
     {
       "path": "docs/compact-comparator/run.sh",
-      "bytes": 4682,
-      "sha256": "2c566ef2cc51ecdc959185a791a68d1dcd5b702dc3ac3b9e4fb0507fc9c5a444",
-      "git_blob_sha1": "c95ebfd82b8ae521fa11817429df42ef2e374c3a"
+      "bytes": 5732,
+      "sha256": "50895cedbf5e78115b37d82f775f1e171bbf014a64729503e88f21185fa9968d",
+      "git_blob_sha1": "7487baeb890e4151db076a053a9803d79d1706b2"
     },
     {
       "path": "docs/download_reader.py",
@@ -868,6 +868,12 @@
       "git_blob_sha1": "7b54ea498698e7491012d17913d0bcf53f25c68b"
     },
     {
+      "path": "docs/verification-20261204/original-pr1/candidate-batch/batch-0001.json",
+      "bytes": 118395,
+      "sha256": "436b75c2da36a4535a2ef305e96bb4f8aeda02378b81c00122960b12daf01018",
+      "git_blob_sha1": "e2a8e6eed2b73f8bfc332d03265228300cb0ac9e"
+    },
+    {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/batch.json",
       "bytes": 117436,
       "sha256": "53b901a2b4e017b83566b2036964057823ca60db01be0ab15e410df3887303cb",
@@ -875,9 +881,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/build.py",
-      "bytes": 9018,
-      "sha256": "13e347894f4810da70f5d78074c4ad842086dfe52e5c658e148cd3e8e48619e0",
-      "git_blob_sha1": "c8ba0aae0f2a76eb41e220ba171d12d03e178298"
+      "bytes": 9003,
+      "sha256": "c412728c69bdb0398caefba30dd307db1fb2b95c233b3678e076d7adf9458b33",
+      "git_blob_sha1": "c596184f58d0cb8fcae3ee840f41f3b60f3903b6"
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/freeze.py",
@@ -893,9 +899,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/prepare.py",
-      "bytes": 2853,
-      "sha256": "41f17ce91fdd910ab48907be7d2952d234624c5682acadea7bf35503719b168c",
-      "git_blob_sha1": "ee48cbbd88dadadf8ff5819b18dd01052eaea839"
+      "bytes": 2983,
+      "sha256": "c60fd0615e4e9bcb15759c953b65e1683ac9b996b534f682206e53ece559296f",
+      "git_blob_sha1": "ad40d51db671fbeb7f7af8d7a38597ea7588f4a7"
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-slice/CI.md",

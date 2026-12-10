@@ -4,6 +4,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import importlib.util
 import json
+import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -18,7 +19,9 @@ def shared_driver(name):
 
 
 upstream = shared_driver("prepare")
-PLAN = json.loads((HERE / "batch.json").read_text())
+BATCH_FILES = {"0000": "batch.json", "0001": "batch-0001.json"}
+PLAN_FILE = HERE / BATCH_FILES[os.environ.get("GRH_BATCH", "0000")]
+PLAN = json.loads(PLAN_FILE.read_text())
 
 
 def source_path(name):

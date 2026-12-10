@@ -1,10 +1,18 @@
 #!/usr/bin/env bash
-# Run from a clean checkout with Ubuntu's bubblewrap, curl, git, tar, zstd and Python 3.
+# Run from a clean checkout with Ubuntu's bubblewrap, curl, git, GNU coreutils, tar and zstd.
 set -euo pipefail
+mode=${1:-all}
+case "$mode" in
+  all|export|verify) ;;
+  *) echo "Usage: $0 [all|export|verify] [exports-directory]" >&2; exit 2 ;;
+esac
 repo=$(git rev-parse --show-toplevel)
 project="$repo/project/lean/compact"
 run_dir=$(mktemp -d "${RUNNER_TEMP:-/tmp}/compact-comparator.XXXXXXXX")
-evidence="${RUNNER_TEMP:-$run_dir}/compact-comparator-evidence"
+evidence="${RUNNER_TEMP:-$run_dir}/compact-comparator-$mode-evidence"
+exports_dir=${2:-"${RUNNER_TEMP:-$run_dir}/compact-comparator-exports"}
+# Resolve before cd so callers can also give a relative directory.
+exports_dir=$(realpath -m -- "$exports_dir")
 mkdir -p "$evidence"
 exec > >(tee "$evidence/run.log") 2>&1
 printf 'Evidence directory: %s\n' "$evidence"
@@ -44,42 +52,62 @@ lean --version
 lake --version
 ulimit -s unlimited
 ulimit -n 65536
-# Resolve only the pinned packages and download Mathlib's official compiled cache.
-lake exe cache get
-git diff --exit-code HEAD -- lake-manifest.json
-git -C .lake/packages/mathlib rev-parse HEAD | grep -Fx 56a005855ea17e0b0958f73ec801ae140b0a1679
-df -h "$project" "$run_dir" /tmp
-# Lake resolves dependencies inside its own sandbox. The build and exporter have no network.
-lake comparator --paranoid |& tee "$evidence/comparator.log"
-grep -Fx 'Your solution is okay!' "$evidence/comparator.log"
-for checker in 'Lean paranoid' lean4lean nanoda con-leche con-ron 'Lean default'; do
-  grep -Fx "$checker kernel accepts the solution" "$evidence/comparator.log"
-done
+# These are the export bytes published for the pinned compact edition. Each job
+# checks the bytes it actually handles, including the transfer between runners.
+check_exports() {
+  local module file
+  : > "$evidence/exports.txt"
+  for module in Challenge Main; do
+    file="$run_dir/$module.ndjson"
+    printf '%s %s %s\n' "$(sha256sum "$file" | cut -d' ' -f1)" "$(stat -c %s "$file")" "$module" >> "$evidence/exports.txt"
+  done
+  cat "$evidence/exports.txt"
+  grep -Fx '20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694 354827875 Challenge' "$evidence/exports.txt"
+  grep -Fx 'ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b 5172274528 Main' "$evidence/exports.txt"
+}
 
-# Re-export independently with the same target order as Lake v4.35.0 CLI/Check.lean.
-# Stream the bytes to SHA-256 so no second 5.17 GB export needs to stay on disk.
-roots=(riemannHypothesis riemannZeta_eq_zero_re LFunction_ne_zero_of_half_lt_re
-       LFunction_eq_zero_re LFunction_eq_zero_re_of_isPrimitive)
-targets=(Quot Quot.mk Quot.lift Quot.ind "${roots[@]}" propext Quot.sound Classical.choice
-         Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor
-         Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat
-         String String.mk Char optParam autoParam semiOutParam outParam)
-lean_path=$(lake env printenv LEAN_PATH)
-sandbox=(bwrap --ro-bind / / --tmpfs /home --tmpfs /root --tmpfs /tmp --tmpfs /run --tmpfs /var
-         --dev /dev --proc /proc --ro-bind "$project" "$project" --ro-bind "$toolchain" "$toolchain"
-         --unshare-all --die-with-parent --new-session --clearenv --setenv HOME /tmp
-         --setenv PATH "$toolchain/bin:/usr/bin:/bin" --setenv LEAN_PATH "$lean_path" --chdir "$project" --)
-for module in Challenge Main; do
-  # The checker writes the export to stdout. All diagnostics stay on stderr.
-  "${sandbox[@]}" "$toolchain/bin/leanexport" "$module" -- "${targets[@]}" |
-    python3 -c 'import hashlib, sys
-digest = hashlib.sha256()
-length = 0
-for block in iter(lambda: sys.stdin.buffer.read(1048576), b""):
-    length += len(block)
-    digest.update(block)
-print(f"{digest.hexdigest()} {length} {sys.argv[1]}")' "$module"
-done | tee "$evidence/exports.txt"
-grep -Fx '20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694 354827875 Challenge' "$evidence/exports.txt"
-grep -Fx 'ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b 5172274528 Main' "$evidence/exports.txt"
+if [[ "$mode" != verify ]]; then
+  lake exe cache get
+  git diff --exit-code HEAD -- lake-manifest.json
+  git -C .lake/packages/mathlib rev-parse HEAD | grep -Fx 56a005855ea17e0b0958f73ec801ae140b0a1679
+  lean_path=$(lake env printenv LEAN_PATH)
+  sandbox=(bwrap --ro-bind / / --tmpfs /home --tmpfs /root --tmpfs /tmp --tmpfs /run --tmpfs /var
+           --dir /tmp/home --dev /dev --proc /proc --ro-bind "$project" "$project" --ro-bind "$toolchain" "$toolchain"
+           --unshare-all --die-with-parent --new-session --clearenv --setenv HOME /tmp/home
+           --setenv PATH "$toolchain/bin:/usr/bin:/bin" --setenv LEAN_ABORT_ON_PANIC 1 --chdir "$project")
+  "${sandbox[@]}" --bind "$project/.lake" "$project/.lake" -- "$toolchain/bin/lake" build Challenge Main
+  # Export with the target order used by Lake v4.35.0's CLI/Check.lean.
+  roots=(riemannHypothesis riemannZeta_eq_zero_re LFunction_ne_zero_of_half_lt_re
+         LFunction_eq_zero_re LFunction_eq_zero_re_of_isPrimitive)
+  targets=(Quot Quot.mk Quot.lift Quot.ind "${roots[@]}" propext Quot.sound Classical.choice
+           Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor
+           Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat
+           String String.mk Char optParam autoParam semiOutParam outParam)
+  for module in Challenge Main; do
+    "${sandbox[@]}" --setenv LEAN_PATH "$lean_path" -- "$toolchain/bin/leanexport" "$module" -- "${targets[@]}" > "$run_dir/$module.ndjson"
+  done
+  check_exports
+  if [[ "$mode" == export ]]; then
+    mkdir -p -- "$exports_dir"
+    for module in Challenge Main; do
+      zstd -q -T2 -3 "$run_dir/$module.ndjson" -o "$exports_dir/$module.ndjson.zst"
+    done
+  fi
+else
+  for module in Challenge Main; do
+    zstd -qdc -- "$exports_dir/$module.ndjson.zst" > "$run_dir/$module.ndjson"
+  done
+  check_exports
+fi
+
+if [[ "$mode" != export ]]; then
+  # Both from-export flags skip rebuilding; Lake still compares types, checks
+  # the axiom whitelist and runs every configured and paranoid kernel.
+  lake comparator --paranoid --challenge-from-export "$run_dir/Challenge.ndjson" \
+       --solution-from-export "$run_dir/Main.ndjson" |& tee "$evidence/comparator.log"
+  grep -Fx 'Your solution is okay!' "$evidence/comparator.log"
+  for checker in 'Lean paranoid' lean4lean nanoda con-leche con-ron 'Lean default'; do
+    grep -Fx "$checker kernel accepts the solution" "$evidence/comparator.log"
+  done
+fi
 date -u

@@ -1,10 +1,10 @@
-name: Recompile and cold-restore candidate batch 0000 with eight paired comparisons
+name: Recompile and cold-restore original PR 1 candidate batches
 on:
   push:
     branches: [main]
     paths:
       - '.github/workflows/original-pr1-candidate-batch.yml'
-      - 'docs/verification-20261204/original-pr1/candidate-batch/batch.json'
+      - 'docs/verification-20261204/original-pr1/candidate-batch/batch*.json'
       - 'docs/verification-20261204/original-pr1/candidate-batch/build.py'
       - 'docs/verification-20261204/original-pr1/candidate-batch/prepare.py'
       - 'docs/verification-20261204/original-pr1/import-sample/verify.py'
@@ -14,6 +14,11 @@ on:
       - 'docs/verification-20261204/original-pr1/import-sample/source-pins.json'
   workflow_dispatch:
     inputs:
+      batch:
+        description: Frozen batch (0000 covers offsets 0–127, 0001 covers 128–255)
+        type: choice
+        default: '0000'
+        options: ['0000', '0001']
       resume_at:
         description: First target offset (skip only checkpoints already preserved)
         type: choice
@@ -28,6 +33,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     env:
+      GRH_BATCH: ${{ inputs.batch || '0001' }}
       AUDIT: docs/verification-20261204/original-pr1
       LEAN_NUM_THREADS: '2'
       LEAN_ABORT_ON_PANIC: '1'
@@ -49,13 +55,13 @@ jobs:
           export GRH_PREPARE_DRIVER="$PWD/$AUDIT/candidate-batch/prepare.py" GRH_SETUP_ONLY=1
           bash "$AUDIT/candidate-slice/run-ci.sh"
       - name: Compare both revisions of eight modules
-        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && env.GRH_BATCH == '0000' }}
         timeout-minutes: 75
         env:
           ORIGINAL_PROJECT: ${{ steps.setup.outputs.project }}
         run: bash "$AUDIT/import-sample/run-ci.sh" "$ORIGINAL_PROJECT" "$RUNNER_TEMP/import-pair-evidence"
       - name: Archive the separate eight-pair evidence
-        if: always()
+        if: ${{ always() && env.GRH_BATCH == '0000' }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: original-pr1-import-pairs-${{ github.run_id }}-${{ github.run_attempt }}
@@ -75,7 +81,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: original-pr1-batch-0000-${{ github.run_id }}-${{ github.run_attempt }}
+          name: original-pr1-batch-${{ env.GRH_BATCH }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/candidate-batch-evidence/
             ${{ runner.temp }}/candidate-slice-evidence/

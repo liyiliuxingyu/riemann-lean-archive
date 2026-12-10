@@ -10,7 +10,7 @@ import shutil
 import subprocess
 import time
 
-from prepare import HERE, PLAN, shared_driver, source_path, upstream
+from prepare import PLAN, PLAN_FILE, shared_driver, source_path, upstream
 
 native = shared_driver("slice")
 pins = upstream.PINS
@@ -29,8 +29,8 @@ def run(project, work, output, resume_at):
     native.mirror(project, source)
     observed = {"passed": False, "commits": [PLAN["baseline"], PLAN["candidate"]], "external_revisions": revs,
                 "lean_commit": pins["lean_commit"], "original_config_blobs": config,
-                "batch_sha256": native.digest(HERE / "batch.json"), "commands": [], "checkpoints": []}
-    shutil.copyfile(HERE / "batch.json", output / "batch.json")
+                "batch_sha256": native.digest(PLAN_FILE), "commands": [], "checkpoints": []}
+    shutil.copyfile(PLAN_FILE, output / "batch.json")
     if resume_at not in range(0, len(PLAN["targets"]), 16):
         raise ValueError("Resume offset must be a checkpoint boundary within this manifest")
     targets = PLAN["targets"][resume_at:]
