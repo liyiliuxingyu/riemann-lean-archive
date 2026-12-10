@@ -44,3 +44,5 @@ python3 verify_artifact.py --artifact downloaded-actions.zip \
 ```
 
 对第 0001 批，换用 `batch-0001.json` 和对应工件在 GitHub 上的摘要。默认验收完整批次。仅验收续编的后缀时传入与运行一致的 `--resume-at`，输出给出实际覆盖的偏移区间。任一项目未通过均返回非零。
+
+第 0000 批又使用官方 leantar 在空目录解包了 256 个模块，独立读回并核对了全部 768 个编译产物。恢复 trace 的依赖键和产物映射逐模块匹配原编译收据，恢复后的 trace 文件有各自的字节摘要。[实际解包、差异和复验命令](unpacked-0000.md)
