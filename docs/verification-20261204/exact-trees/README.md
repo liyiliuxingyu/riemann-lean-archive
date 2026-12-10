@@ -18,3 +18,5 @@
 | `unexpected_error` 或 `not_run` | 命令异常、前置核验或取数未完成。以退出码、失败阶段和日志为准。 |
 
 GitHub artifact 根的 `result.json` 属于原有缓存维护版。新增的 `exact-trees/baseline.json`、`candidate.json`、各自的 Lake 日志及 `summary.json` 分别记录原样基线和候选。工作流成功要求原样基线为 `up_to_date`，且候选得到明确分类。候选的 `needs_rebuild` 表示检查已完成并发现缓存过期。监控结论时应读取两份独立收据。
+
+[原样基线和候选的实际运行收据及完整 Lake 日志](evidence/README.md)已归档。两端实际退出码分别为 0 和 3。

@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "commit": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+    "src_tree": "b41b516b1f7baee4d83ced235ecc71fd43c97695",
+    "verified_source_files": 175187,
+    "original_configuration_blobs": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "cache_client_challenge_present": false,
+    "command": [
+      "lake",
+      "--no-build",
+      "--rehash",
+      "build",
+      "Main"
+    ],
+    "exit_code": 0,
+    "classification": "up_to_date",
+    "source_rebuilt": false,
+    "elapsed_seconds": 225.91,
+    "log": "baseline.log",
+    "log_sha256": "b2961c4bf89218c9f97019b059996ed70f3d34ce69675aad5ffbd5b719e805bb",
+    "source_and_config_rechecked_after_command": true
+  },
+  "candidate": {
+    "commit": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+    "src_tree": "c23110c2fe6ed7f2f21dc8485f4f92843c25ddb0",
+    "verified_source_files": 175188,
+    "original_configuration_blobs": {
+      "lakefile.toml": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+      "lake-manifest.json": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+    },
+    "cache_client_challenge_present": false,
+    "changed_source_paths": 19902,
+    "unique_candidate_blobs_in_bulk_fetch": 19902,
+    "command": [
+      "lake",
+      "--no-build",
+      "--rehash",
+      "build",
+      "Main"
+    ],
+    "exit_code": 3,
+    "classification": "needs_rebuild",
+    "source_rebuilt": false,
+    "elapsed_seconds": 161.04,
+    "log": "candidate.log",
+    "log_sha256": "390300e1ec4bc946f2d7490e55a4af3f086e715720044942b5cc96ebcb0ed23b",
+    "source_and_config_rechecked_after_command": true
+  },
+  "workflow_commit": "98c81ac076af53095ae40d84a00261b5c014d344",
+  "run_id": "47259571987",
+  "run_attempt": "1",
+  "last_stage": "completed"
+}

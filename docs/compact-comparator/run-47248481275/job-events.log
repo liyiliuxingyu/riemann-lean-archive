@@ -1,0 +1,21 @@
+2026-12-04T02:04:23.9740680Z Building Challenge
+2026-12-04T02:04:38.0841070Z Build completed successfully (9049 jobs).
+2026-12-04T02:05:00.8526976Z Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, riemannHypothesis, riemannZeta_eq_zero_re, LFunction_ne_zero_of_half_lt_re, LFunction_eq_zero_re, LFunction_eq_zero_re_of_isPrimitive, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+2026-12-04T02:05:00.8556412Z Building Main
+2026-12-04T05:18:43.4602980Z Build completed successfully (9841 jobs).
+2026-12-04T05:27:53.0359700Z Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, riemannHypothesis, riemannZeta_eq_zero_re, LFunction_ne_zero_of_half_lt_re, LFunction_eq_zero_re, LFunction_eq_zero_re_of_isPrimitive, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Main
+2026-12-04T05:27:53.0373249Z Running nanoda kernel on solution
+2026-12-04T05:41:01.2546236Z nanoda kernel accepts the solution
+2026-12-04T05:41:01.2552310Z Running Lean paranoid kernel on solution
+2026-12-04T06:41:35.1777767Z Lean paranoid kernel accepts the solution
+2026-12-04T06:41:35.1778350Z Running lean4lean kernel on solution
+2026-12-04T07:33:32.5981411Z checked 204580 declarations
+2026-12-04T07:33:32.7450362Z lean4lean kernel accepts the solution
+2026-12-04T07:33:32.7450767Z Running nanoda kernel on solution
+2026-12-04T07:47:11.6142418Z nanoda kernel accepts the solution
+2026-12-04T07:47:11.6142780Z Running con-leche kernel on solution
+2026-12-04T07:58:14.7695603Z con-leche: accepted 204583 declarations (--verified)
+2026-12-04T07:58:14.8105625Z con-leche kernel accepts the solution
+2026-12-04T07:58:14.8105996Z Running con-ron kernel on solution
+2026-12-04T08:02:48.5639677Z ##[error]The operation was canceled.
+2026-12-04T08:02:50.3567602Z SHA256 digest of uploaded artifact is aa4ac11fca540d94a4b787de83e1269987f57df0bd77ea06de51d7195e88e20c
