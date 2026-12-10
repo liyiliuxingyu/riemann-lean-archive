@@ -1,0 +1,291 @@
+Evidence directory: /home/runner/work/_temp/compact-comparator-verify-evidence
+Thu Dec 10 15:55:39 UTC 2026
+a8065bb75e8aa3830094518a1783f4e9fb394ab5
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   61G   85G  42% /
+/dev/root       146G   61G   85G  42% /
+/dev/root       146G   61G   85G  42% /
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       639Mi        12Gi        46Mi       2.4Gi        14Gi
+Swap:          3.0Gi          0B       3.0Gi
+Challenge.lean: OK
+comparator.json: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+lean-toolchain: OK
+/home/runner/work/_temp/compact-comparator.TjP58XF3/lean.tar.zst: OK
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694 354827875 Challenge
+ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b 5172274528 Main
+20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694 354827875 Challenge
+ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b 5172274528 Main
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 1158
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 1265
+[anonymous]:thmDecl g₂_g₃_eq_eisenstein._proof_1_86: lean4lean took 2101
+[anonymous]:thmDecl exists_abs_sub_thetaSum_le: lean4lean took 1453
+[anonymous]:thmDecl cupProduct._proof_10: lean4lean took 1412
+[anonymous]:thmDecl IsPlaceOver.localArtin_tame_symbol: lean4lean took 1022
+[anonymous]:thmDecl CMLattice.norm_disc_eq_one._proof_1_71: lean4lean took 1227
+[anonymous]:thmDecl Data.hasLogBound_varpi._proof_38: lean4lean took 1048
+[anonymous]:thmDecl Data.hasGap_gridParam._proof_1_6: lean4lean took 11176
+[anonymous]:thmDecl Data.hasGap_gridParam._proof_1_4: lean4lean took 4440
+[anonymous]:thmDecl Space.lintegral_encard_ne_top._proof_1_16: lean4lean took 2017
+[anonymous]:thmDecl Space.omega_integrated: lean4lean took 1133
+[anonymous]:thmDecl IsMatch.swap._proof_1_2: lean4lean took 1119
+[anonymous]:thmDecl IsMatch.sign_mul_lowestKType_sub_nonneg._proof_1_9: lean4lean took 4717
+[anonymous]:thmDecl IsMatch.isLayering._proof_1_14: lean4lean took 1343
+[anonymous]:thmDecl IsMatch.lowestKType_sub_vacuumWeight_eq_neg._proof_1_3: lean4lean took 1677
+[anonymous]:thmDecl IsMatch.lowestKType_sub_vacuumWeight_eq_neg._proof_1_4: lean4lean took 1564
+[anonymous]:thmDecl IsMatch.lowestKType_sub_vacuumWeight_eq_neg._proof_1_2: lean4lean took 4182
+[anonymous]:thmDecl rightDerivMat._proof_30: lean4lean took 1509
+[anonymous]:thmDecl IsMatch.unique._proof_1_15: lean4lean took 2681
+[anonymous]:thmDecl Space.isAutomorphic_realConv: lean4lean took 102105
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_28: lean4lean took 6084
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_31: lean4lean took 1791
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_36: lean4lean took 1126
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_26: lean4lean took 1117
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_34: lean4lean took 1411
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_29: lean4lean took 1753
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_40: lean4lean took 1420
+[anonymous]:thmDecl Data.paramsCorrespond_grid._proof_1_33: lean4lean took 1914
+[anonymous]:thmDecl Filling.amplitudeAbs_lt_top_and_cut_le._proof_1_52: lean4lean took 1869
+[anonymous]:thmDecl Filling.lintegral_classCutoff_eq_unipCovolume: lean4lean took 1108
+[anonymous]:thmDecl Algebra.Generators.CotangentSpace.compEquiv_symm_inr: lean4lean took 1213
+[anonymous]:thmDecl Algebra.Generators.CotangentSpace.fst_compEquiv: lean4lean took 2291
+[anonymous]:thmDecl AlgebraicGeometry.compactSpace_of_universallyClosed: lean4lean took 1567
+[anonymous]:thmDecl Submodule.pow_induction_on_left': lean4lean took 1779
+[anonymous]:thmDecl CliffordAlgebra.GradedAlgebra.lift_ι_eq: lean4lean took 5269
+[anonymous]:thmDecl geomPoints._proof_8: lean4lean took 1054
+[anonymous]:defnDecl Std.map: lean4lean took 2238
+[anonymous]:thmDecl Std.ω_map: lean4lean took 1549
+[anonymous]:thmDecl exists_norm_eq_norm_one_add_mul._proof_1_8: lean4lean took 2051
+[anonymous]:thmDecl Std.map_integrated: lean4lean took 3654
+[anonymous]:thmDecl exists_wedderburn: lean4lean took 16587
+[anonymous]:thmDecl isConjSelfDual_of_attached: lean4lean took 1285
+[anonymous]:thmDecl exists_comp_artinMap: lean4lean took 1322
+[anonymous]:thmDecl exists_global_root: lean4lean took 1126
+[anonymous]:thmDecl twisted_trace_identity: lean4lean took 1205
+[anonymous]:thmDecl exists_remaining_places: lean4lean took 1273
+[anonymous]:thmDecl IsSplitPrimeToDisc.exists_place_above_ne._proof_1_20: lean4lean took 2298
+[anonymous]:thmDecl IsSplitPrimeToDisc.exists_place_above_ne._proof_1_19: lean4lean took 3384
+[anonymous]:thmDecl isCrystalline_of_trace_limit: lean4lean took 1434
+[anonymous]:thmDecl local_clauses_of_trace_limit: lean4lean took 2411
+[anonymous]:thmDecl exists_occursInWeight: lean4lean took 1627
+[anonymous]:thmDecl exists_analyticFamily_positiveBall: lean4lean took 5352
+[anonymous]:thmDecl LineBundle.IsProjEmbedding.exists_affine_chart: lean4lean took 1256
+[anonymous]:thmDecl instIsIntegralLeftSchemeDiscretePUnitOfIsAlgClosedOfIsAbelianScheme: lean4lean took 1437
+[anonymous]:thmDecl ThetaObject.TorusModel.isRigid_pullback: lean4lean took 7387
+[anonymous]:thmDecl ThetaObject.IsRigid.eq_of_hom: lean4lean took 4988
+[anonymous]:thmDecl AnalyticFamily.holomorphic_immersive: lean4lean took 1024
+[anonymous]:thmDecl ThetaObject.FullStructure.exists_pullback: lean4lean took 11175
+[anonymous]:thmDecl Uniformisation.appell_humbert: lean4lean took 1014
+[anonymous]:thmDecl UniversalFamily.GraphClosure.point_surjective: lean4lean took 7575
+[anonymous]:thmDecl UniversalFamily.congruence_step: lean4lean took 5266
+[anonymous]:thmDecl exists_model: lean4lean took 2543
+[anonymous]:thmDecl rank_eq_and_charpoly_eq: lean4lean took 18544
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₃': lean4lean took 1703
+[anonymous]:thmDecl CategoryTheory.Abelian.Ext.covariant_sequence_exact₁': lean4lean took 1647
+[anonymous]:thmDecl ModuleCat.monoidalCategory._proof_4: lean4lean took 2206
+[anonymous]:thmDecl AddCommGrpCat.Colimits.Quot.desc_quotQuotUliftAddEquiv: lean4lean took 1656
+[anonymous]:thmDecl CoeffCompBij.periodAlg_of_almostCoeff: lean4lean took 1814
+[anonymous]:thmDecl exists_primitive_period_comparison: lean4lean took 1420
+[anonymous]:thmDecl witnessed.cokerBoundary._proof_1: lean4lean took 1790
+[anonymous]:thmDecl exists_tensor_class: lean4lean took 5469
+[anonymous]:thmDecl line_mayer_vietoris: lean4lean took 5248
+[anonymous]:thmDecl aicSubrings.exists_split_mayer_vietoris: lean4lean took 1988
+[anonymous]:thmDecl IsProperOver.exists_placeSpace_cover: lean4lean took 1075
+[anonymous]:thmDecl IsProperOver.proper_base_change: lean4lean took 2109
+[anonymous]:defnDecl IsProperOver.isCohomEquiv_field_extension.match_1_1: lean4lean took 6433
+[anonymous]:thmDecl IsCohomContinuous.isFilteredColimit_adjoin: lean4lean took 6416
+[anonymous]:defnDecl IsProperOver.isCohomEquiv_field_extension.match_1_3: lean4lean took 6361
+[anonymous]:thmDecl IsProperOver.isCohomEquiv_field_extension: lean4lean took 6100
+[anonymous]:thmDecl TorsionCoeff.comp_etaAt: lean4lean took 2333
+[anonymous]:thmDecl TorsionCoeff.etaAt_naturality: lean4lean took 1048
+[anonymous]:thmDecl ComparedTheory.isGood_of_integrate_params: lean4lean took 1600
+[anonymous]:thmDecl Theory.mulClass_congr_of_eq_on_zeros: lean4lean took 1641
+[anonymous]:thmDecl TorsionCoeff.mulClass_naturality: lean4lean took 1237
+[anonymous]:thmDecl IdealFamily.exists_move_kernel: lean4lean took 26444
+[anonymous]:thmDecl ComparedTheory.isGood_topPoints_of_surjective: lean4lean took 3337
+[anonymous]:thmDecl ComparedTheory.mulClassOp._proof_6: lean4lean took 1079
+[anonymous]:thmDecl ComparedTheory.isGood_of_prod_projLine: lean4lean took 3165
+[anonymous]:thmDecl isCohomEquiv_gluing_tilt: lean4lean took 1500
+[anonymous]:thmDecl hasLineFormula_tiltTheory: lean4lean took 2374
+[anonymous]:thmDecl LinearMap.lTensor_tensor: lean4lean took 1889
+[anonymous]:thmDecl finite_and_primitive_comparison: lean4lean took 2586
+[anonymous]:thmDecl exists_period_map: lean4lean took 1900
+[anonymous]:thmDecl HodgeTatePair.galTwist._proof_5: lean4lean took 1545
+[anonymous]:thmDecl HodgeTatePair.twistForms._proof_1: lean4lean took 1385
+[anonymous]:thmDecl hodgeTateMap_galois_twist: lean4lean took 11718
+[anonymous]:thmDecl exists_hasHodgeTateWeight: lean4lean took 3525
+[anonymous]:thmDecl ellAdicCohom.continuous_galoisAction: lean4lean took 3676
+[anonymous]:thmDecl EtaleChart.tangent_mem_range_of_jet: lean4lean took 4791
+[anonymous]:thmDecl DepthVanishing.subsingleton_of_isWeaklyRegular: lean4lean took 1613
+[anonymous]:thmDecl symbolClass_transformation: lean4lean took 1667
+[anonymous]:thmDecl exists_diagonal_class: lean4lean took 1265
+[anonymous]:thmDecl exists_diagonal_local_terms: lean4lean took 1774
+[anonymous]:thmDecl exists_diagonal_pointClass: lean4lean took 2598
+[anonymous]:thmDecl symbolClass_succ: lean4lean took 3735
+[anonymous]:thmDecl kunneth: lean4lean took 1542
+[anonymous]:thmDecl HodgeTatePair.contractionPow_cup: lean4lean took 1412
+[anonymous]:thmDecl hodgeTateMap_symbolClass: lean4lean took 1257
+[anonymous]:thmDecl projSpace.exists_hodgeTateMap_pointClass_line: lean4lean took 1805
+[anonymous]:thmDecl projSpace.hodgeTateMap_pointClass_ne_zero: lean4lean took 5263
+[anonymous]:thmDecl CutsOutLocus.IsNoetherNormalization.pullback_injective: lean4lean took 6259
+[anonymous]:thmDecl linearIndepOn_hodgeTateMap_pointClass: lean4lean took 1301
+[anonymous]:thmDecl ellAdicCohom.woods_hole: lean4lean took 1723
+[anonymous]:thmDecl PadicTest.isLine_rootSystems: lean4lean took 2314
+[anonymous]:thmDecl span_range_crysComparison_pull_eq_top: lean4lean took 5905
+[anonymous]:thmDecl ellAdicCohom.isCrystalline_and_linearFrob_rel: lean4lean took 3724
+[anonymous]:thmDecl Model.exists_galois_rep: lean4lean took 1493
+[anonymous]:thmDecl exists_thetaFamily_of_points: lean4lean took 1956
+[anonymous]:thmDecl isLinear_and_pairing_eq_of_reduction: lean4lean took 7072
+[anonymous]:thmDecl tangent_bound: lean4lean took 1507
+[anonymous]:thmDecl nonempty_universalFamily: lean4lean took 1433
+[anonymous]:thmDecl exists_rep_of_cuspidal_type: lean4lean took 1035
+[anonymous]:thmDecl sphericalCompat_of_odd: lean4lean took 2025
+[anonymous]:thmDecl ae_ascConv_mem_unipotentBelow._proof_1_5: lean4lean took 1168
+[anonymous]:thmDecl exists_principalMinor_eq_exp: lean4lean took 1178
+[anonymous]:thmDecl IsSteep.exists_isTwoFactor_besselPairHom: lean4lean took 1094
+[anonymous]:thmDecl Orbital.exists_laurent_orbital_integral: lean4lean took 1043
+[anonymous]:thmDecl isOpen_openOrbit_and_lintegral_le: lean4lean took 1093
+[anonymous]:thmDecl gramSection._proof_3: lean4lean took 1404
+[anonymous]:thmDecl openCellChart_injOn: lean4lean took 1114
+[anonymous]:thmDecl logDerivU_unipotentOf_mul_embedH: lean4lean took 1157
+[anonymous]:thmDecl openCellChart_jacobian: lean4lean took 1890
+[anonymous]:thmDecl RealPlaceSizes.haarRatio_spec: lean4lean took 20071
+[anonymous]:thmDecl Data.abs_gridParam_le._proof_1_5: lean4lean took 2670
+[anonymous]:thmDecl Data.exists_isSteep._proof_1_18: lean4lean took 1214
+[anonymous]:thmDecl Data.exists_isSteep._proof_1_14: lean4lean took 9400
+[anonymous]:thmDecl Data.exists_isSteep._proof_1_19: lean4lean took 2943
+[anonymous]:thmDecl Data.exists_besselSystem: lean4lean took 23443
+[anonymous]:thmDecl Space.integral_quotMeasure_eq_classSum: lean4lean took 49280
+[anonymous]:thmDecl integral_algFormCoeff_blockEmb: lean4lean took 1515
+[anonymous]:thmDecl Data.gridParam_interlace._proof_1_9: lean4lean took 12541
+[anonymous]:thmDecl Data.gridParam_interlace._proof_1_8: lean4lean took 1002
+[anonymous]:thmDecl Data.exists_mul_endPeriod_mem_embValRing._proof_1_20: lean4lean took 2287
+[anonymous]:thmDecl Data.endPeriod_mem: lean4lean took 2879
+[anonymous]:thmDecl exists_mul_mem_integralAbove: lean4lean took 187357
+[anonymous]:thmDecl Parameters.exists_isTightFrame._proof_1_10: lean4lean took 2401
+[anonymous]:thmDecl crystalline_defect_le._proof_1_22: lean4lean took 2292
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_10: lean4lean took 1217
+[anonymous]:thmDecl Filling.Fits.adelicEquiv_ratEquiv: lean4lean took 3565
+[anonymous]:thmDecl IsSplitLevel.translateSum_eq_sum_name._proof_1_38: lean4lean took 1100
+[anonymous]:thmDecl Data.fitsParams_auxPair._proof_1_29: lean4lean took 1956
+[anonymous]:thmDecl Data.fitsParams_auxPair._proof_1_6: lean4lean took 3432
+[anonymous]:thmDecl exists_isAdmissibleEval_std._proof_1_20: lean4lean took 3859
+[anonymous]:thmDecl Data.exists_isTriangle._proof_1_46: lean4lean took 1855
+[anonymous]:thmDecl Grading.HasNearLines.step._proof_1_16: lean4lean took 2609
+[anonymous]:thmDecl Data.endPeriod_le._proof_1_34: lean4lean took 4232
+[anonymous]:thmDecl Data.endPeriod_le._proof_1_23: lean4lean took 2677
+[anonymous]:thmDecl Data.exists_isTriangle._proof_1_45: lean4lean took 1775
+[anonymous]:thmDecl tsum_lineTerm: lean4lean took 1094
+[anonymous]:thmDecl exists_unfold_constant_term: lean4lean took 1304
+[anonymous]:thmDecl exists_constant_term_thetaLarge: lean4lean took 1621
+[anonymous]:thmDecl exists_stdExchange_removing_planes: lean4lean took 1084
+[anonymous]:thmDecl IsEquivariantLift.apply_stdColDatum_eq_zero: lean4lean took 1077
+[anonymous]:thmDecl stdExchange_of_periods: lean4lean took 1670
+[anonymous]:thmDecl exists_stdExchange_top: lean4lean took 1416
+[anonymous]:thmDecl exchange_of_partners: lean4lean took 1269
+[anonymous]:thmDecl exists_equalRankThetaRatio_value: lean4lean took 1596
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_15: lean4lean took 1147
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_12: lean4lean took 3937
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_17: lean4lean took 4358
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_13: lean4lean took 1273
+[anonymous]:thmDecl Data.paramsCorrespond_first_arrow._proof_1_18: lean4lean took 1098
+[anonymous]:thmDecl Data.exists_isTriangle: lean4lean took 1885
+[anonymous]:thmDecl norm_poincare_period_sub_le: lean4lean took 1116
+[anonymous]:thmDecl Data.exists_isLevelTidy_iotaPlus_eq: lean4lean took 9537
+[anonymous]:thmDecl Data.hasRoute_succ: lean4lean took 1339
+[anonymous]:thmDecl Data.crude_rows: lean4lean took 1219
+[anonymous]:thmDecl CMLattice.translatedWpDeriv_add_mem_multiPhiRing._proof_1_15: lean4lean took 7131
+[anonymous]:thmDecl Grading.formAdjoint_stringMap_mul_stringMap._proof_1_12: lean4lean took 1546
+[anonymous]:thmDecl Data.cosetKernelSum_eq_fNatural: lean4lean took 1513
+[anonymous]:thmDecl Data.exists_fNatural_approx: lean4lean took 1033
+[anonymous]:thmDecl exists_isFitFamily._proof_1_30: lean4lean took 1549
+[anonymous]:thmDecl exists_isFitFamily._proof_1_34: lean4lean took 1338
+[anonymous]:thmDecl exists_isFitFamily._proof_1_20: lean4lean took 2520
+[anonymous]:thmDecl exists_isFitFamily._proof_1_16: lean4lean took 1385
+[anonymous]:thmDecl isRowType_auxPair._proof_1_13: lean4lean took 1462
+[anonymous]:thmDecl exists_baseLevel: lean4lean took 1035
+[anonymous]:thmDecl BaseLevel.exists_tie: lean4lean took 1076
+[anonymous]:thmDecl BaseLevel.exists_diagOp_mem_ellIntegralForms: lean4lean took 1366
+[anonymous]:thmDecl ribet_first_order: lean4lean took 1284
+[anonymous]:thmDecl Lift.Pairing.ScaledCupBounds.of_isSafe: lean4lean took 1122
+[anonymous]:thmDecl Lift.KummerChart.PairingSide.exists_scaledCupBounds_few_low_jumps._proof_1_21: lean4lean took 3662
+[anonymous]:thmDecl Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows._proof_1_16: lean4lean took 1541
+[anonymous]:thmDecl Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows._proof_1_19: lean4lean took 1014
+[anonymous]:thmDecl Lift.KummerChart.PairingSide.SidePairing.scaledCupBounds_of_cut_windows._proof_1_14: lean4lean took 1216
+[anonymous]:thmDecl crystalline_defect_le._proof_1_42: lean4lean took 1398
+[anonymous]:thmDecl card_mul_card_le_of_orthogonal: lean4lean took 1308
+[anonymous]:thmDecl IsPotCrys.relIndex_dvd_of_orthogonal: lean4lean took 1539
+[anonymous]:thmDecl ribet_columns: lean4lean took 1545
+[anonymous]:thmDecl SplitPlaces.card_trivialised_of_isHigmanProjective: lean4lean took 1618
+[anonymous]:thmDecl exists_isLaw: lean4lean took 1176
+[anonymous]:thmDecl exists_isPrimeTriangle: lean4lean took 1236
+[anonymous]:thmDecl denominatorLe_rowBudget: lean4lean took 7055
+[anonymous]:thmDecl exists_anticyclotomic_twist: lean4lean took 1812
+[anonymous]:thmDecl exists_modKernel_integral_bound._proof_1_20: lean4lean took 1576
+[anonymous]:thmDecl LValueData.inner_trivialLift_self_eq_L: lean4lean took 1195
+[anonymous]:thmDecl Data.Pair.isIntegralMeasure_intAlgPart: lean4lean took 5126
+[anonymous]:thmDecl exists_mFoldTwist_selmerLengthLe: lean4lean took 1233
+[anonymous]:thmDecl Data.lineMultiplier_integral_and_small._proof_1_58: lean4lean took 1835
+[anonymous]:thmDecl Data.lineMultiplier_integral_and_small: lean4lean took 1094
+[anonymous]:thmDecl period_eq_zero: lean4lean took 1031
+[anonymous]:thmDecl AuxPair.descentsVanish_of_reflectionSum: lean4lean took 1814
+[anonymous]:thmDecl stdClassSum_period_eq_zero: lean4lean took 1306
+[anonymous]:thmDecl classSum_norm_eq: lean4lean took 1927
+[anonymous]:thmDecl Data.instIsAdmissibleEFilling._proof_34: lean4lean took 1920
+[anonymous]:thmDecl IntegralPlace.exists_isLatticeLevel: lean4lean took 1112
+[anonymous]:thmDecl Data.instIsAdmissibleEFilling._proof_31: lean4lean took 4798
+[anonymous]:thmDecl Filling.IsNear.le_classSize_and_cellMass_le._proof_1_15: lean4lean took 1448
+[anonymous]:thmDecl Filling.IsFillingLevel.exists_intermediateGroup_lines: lean4lean took 6565
+[anonymous]:thmDecl Filling.energy_fixingSet_le: lean4lean took 1332
+[anonymous]:thmDecl Filling.eq_one_of_reduceAt_eq_one._proof_1_4: lean4lean took 1012
+[anonymous]:thmDecl normSqAt_comparisonForm_le._proof_1_39: lean4lean took 1392
+[anonymous]:thmDecl Data.exists_test_form_inner_kernelForm: lean4lean took 1159
+[anonymous]:thmDecl Data.Pair.norm_conj_intAlgPart_le._proof_1_49: lean4lean took 1504
+[anonymous]:thmDecl Data.depth_indicator_jet._proof_1_14: lean4lean took 1442
+[anonymous]:thmDecl Data.exists_isFrobPacking._proof_1_57: lean4lean took 2046
+[anonymous]:thmDecl Data.depth_indicator_jet: lean4lean took 1248
+[anonymous]:thmDecl Data.abs_mainHeight_add_remainder_le._proof_1_34: lean4lean took 1391
+[anonymous]:thmDecl Data.exists_isGoodDatum_of_invariant: lean4lean took 1565
+[anonymous]:thmDecl Data.unfoldStage_even: lean4lean took 2509
+[anonymous]:thmDecl Data.seesaw: lean4lean took 1666
+[anonymous]:thmDecl Data.chain₂_pairTranslates_eq_smul_chain: lean4lean took 2580
+[anonymous]:thmDecl Data.gaugeLe_Bmu_at_N: lean4lean took 1290
+[anonymous]:thmDecl Columns.hasType_markOperator: lean4lean took 1211
+[anonymous]:thmDecl Data.le_jetExponent._proof_1_42: lean4lean took 14679
+[anonymous]:thmDecl Data.le_jetExponent._proof_1_37: lean4lean took 2669
+[anonymous]:thmDecl Data.span_short_ramifiedColumns._proof_1_13: lean4lean took 1702
+[anonymous]:thmDecl Data.weylNormSq_restrictToY_le._proof_1_17: lean4lean took 1210
+[anonymous]:thmDecl Data.weylNormSq_Bmu_le._proof_1_55: lean4lean took 1809
+[anonymous]:thmDecl Data.weylNormSq_Bmu_le._proof_1_43: lean4lean took 1477
+[anonymous]:thmDecl isPolar_primeError._proof_1_18: lean4lean took 1597
+checked 204580 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 204583 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 204583 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Your solution is okay!
+Lean paranoid kernel accepts the solution
+lean4lean kernel accepts the solution
+nanoda kernel accepts the solution
+nanoda kernel accepts the solution
+con-leche kernel accepts the solution
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+Thu Dec 10 19:17:05 UTC 2026

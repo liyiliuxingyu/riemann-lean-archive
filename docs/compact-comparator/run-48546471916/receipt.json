@@ -1,0 +1,24 @@
+{
+  "source_commit": "a8065bb75e8aa3830094518a1783f4e9fb394ab5",
+  "run_id": 48546471916,
+  "conclusion": "success",
+  "exports": {
+    "Challenge": {"bytes": 354827875, "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"},
+    "Main": {"bytes": 5172274528, "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"}
+  },
+  "acceptance": {
+    "nanoda_configured": true,
+    "nanoda_paranoid": true,
+    "lean_paranoid": true,
+    "lean4lean": true,
+    "con_leche": true,
+    "con_ron": true,
+    "lean_default": true,
+    "final_line": "Your solution is okay!"
+  },
+  "artifacts": {
+    "export_evidence": {"id": 16423264288, "sha256": "2edc8feeb59baf82abb1f73140465586b0231652aea77211c978e708bb553c52", "locally_rehashed": true},
+    "verify_evidence": {"id": 16444723135, "sha256": "919c1d803540c638f81a94411e0f79478ba45b2c657cc487106dd8002018dfa4", "locally_rehashed": true},
+    "exports": {"id": 16425105020, "bytes": 896965781, "sha256": "e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f", "digest_source": "github-server", "decompressed_exports_rehashed_in_verify_job": true}
+  }
+}
