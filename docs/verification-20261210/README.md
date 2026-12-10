@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 紧凑版 Lean 4.35.0 | 首次由本仓源码生成题面及解答，题面匹配、公理筛查通过，四种不同的内核接受了解答。运行在 con-ron 检查时满六小时。[旧日志与收据](../compact-comparator/run-47248481275/README.md) | 新运行将导出与核验分到两个作业，按固定长度和 SHA-256 在传输前后检查同一对导出，再执行完整 Comparator。最终结果和每种内核的结论以日志为准。[本次运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916) |
 | 原始基线和 PR #1 的整棵源码树 | 用同一批已有编译产物重新散列。基线全部 183,893 项作业均为最新，候选有 4,436 个明确报告过期的目标。新编上游后，实际受影响的下游范围还可能变化。[两份日志和原始收据](../verification-20261204/exact-trees/evidence/README.md) | 基线有 175,187 个项目模块，候选有 175,188 个。基线从空项目缓存重编、候选完整 `Main` 集成验收仍待完成。 |
+| 原始两版仅导入 Lean 自带库的模块 | 按固定导入清单选出同一组 7 个项目模块。在基线和候选的独立空项目缓存中实际编译，各有 7 个 Built 事件。两端的 7 份 .olean、7 份 .ilean 和 7 份 C 输出逐一相同。[六份原始日志与逐文件收据](original-core/README.md) | 该组源文件在两端相同。涉及改动的核验另见候选批次及全树复验。 |
 | 原始候选第 0000 批 | 128 个改动目标及 128 个前置均由源码编译，随后在新路径冷恢复。源码编译和恢复日志涉及同一组 256 个项目模块。八组可独立恢复的原生检查点已归档。[检查点、摘要和收据](../verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md) | 第 0001 批使用同一候选，其 128 个改动目标和上一批互不重合。继续时核对实际 `Built` 与 `Unpacked` 名单及每组校验和。[运行](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471903) · [固定输入](../verification-20261204/original-pr1/candidate-batch/batch-0001.json) |
 
 ## 自然语言证明的局部审阅

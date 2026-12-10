@@ -21,7 +21,7 @@
 
 ## 尚未完成或尚未验证
 
-1. 原始 Lean 4.33.1 基线的 175,187 个项目模块已[通过全树缓存复验](verification-20261204/original-compressed/evidence/README.md)。此外，使用原始归档的两棵精确源码树及同一批已有产物复验，基线全部 183,893 项作业为最新，候选返回 3，4,436 个目标明确报告过期。[两端 Lake 日志及范围](verification-20261204/exact-trees/evidence/README.md)。候选已另外实编并冷恢复 [256 个项目模块](verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md)。原始基线从空项目缓存的全树重编及候选全树验收仍待完成。
+1. 原始 Lean 4.33.1 基线的 175,187 个项目模块已[通过全树缓存复验](verification-20261204/original-compressed/evidence/README.md)。此外，使用原始归档的两棵精确源码树及同一批已有产物复验，基线全部 183,893 项作业为最新，候选返回 3，4,436 个目标明确报告过期。[两端 Lake 日志及范围](verification-20261204/exact-trees/evidence/README.md)。候选已另外实编并冷恢复 [256 个项目模块](verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md)。另在两个独立空项目缓存中实编了两端相同的 [7 个仅导入 Lean 自带库的模块](verification-20261210/original-core/README.md)，21 对输出一致。原始基线从空项目缓存的全树重编及候选全树验收仍待完成。
 2. 紧凑 Comparator [首次托管运行](compact-comparator/run-47248481275/README.md)从本仓源码生成两份导出，通过题面匹配、公理筛查且四种内核接受了解答，在 con-ron 阶段达到六小时上限。已启动[拆分为两个作业的重新核验](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916)。验收需要两个导出的长度、SHA-256 以及全部内核和 Comparator 的最终接受日志。手稿的全稿独立逐条审阅和同行评议仍待完成。
 3. 31 页中文导读保留归档原貌。短稿中省略的五组论证已经[对照全译本](natural-language/READING_CROSSWALK.md)，已[核对原始形式化、紧凑形式化与英文手稿从素数幂余项到五个定理的不同路线](verification-20261204/README.md)，已[补出旧稿漏列的 `LinkN` 输入及逐单位误差括号](verification-20261210/paper/GUIDE-LINKN.md)。手稿的三个新增局部核算涉及分歧列、共同限制点和 CM theta 整性，具体采用的上游前提见[审阅目录](verification-20261210/README.md)。
 4. 本次没有重新下载和散列全部 168.55 GB 注释正文；本轮远端元数据核对与既有字节检查通过固定 Git 对象关联。

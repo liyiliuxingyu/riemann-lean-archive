@@ -1,7 +1,7 @@
 {
   "schema": "compact-delivery-v1",
   "repository": "liyiliuxingyu/riemann-lean-archive",
-  "generated_at_utc": "2026-12-10T12:33:23.104459+00:00",
+  "generated_at_utc": "2026-12-10T12:35:11.584306+00:00",
   "scope": "Complete compact working files, delivery documentation and fixed CI evidence; preserved original archives are covered by Git object anchors. No archived-body redownload or new Lean build is implied. Includes the Chinese natural-language manuscript through section 11.17, appendices A–F and the 42-entry bibliography, along with its editable sources. Includes the complete Chinese translation of Holtz, arXiv:2612.03144v1, and its editable source. Includes the subtitled outreach video and evidence from a local con-ron comparison of MIT-published compact exports.",
   "anchor_baseline_commit": "328dc7d7b7c747d8a9e56130787ce7a3c8c3ed27",
   "files": [
@@ -325,9 +325,9 @@
     },
     {
       "path": "docs/CONTINUATION.md",
-      "bytes": 9986,
-      "sha256": "92fbc3315514015a8aa8f5eef3e73f1efb4d7d59e1080d9bf349d736f381d82b",
-      "git_blob_sha1": "8e06baa2bf8305edd149b9c7c649995c2fc303fd"
+      "bytes": 10158,
+      "sha256": "ade0852057ae9f74eab02367815ea3b7d772845ba383a3317220dbbfa14ae165",
+      "git_blob_sha1": "1b8cb0c5bfe75775dad59f086e7853856dba6084"
     },
     {
       "path": "docs/INDIVIDUAL_FILES.md",
@@ -905,9 +905,9 @@
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/README.md",
-      "bytes": 4735,
-      "sha256": "e301a5d47d2b31b225fc99c70111d107881907cfd2228158905c25301e31dfc2",
-      "git_blob_sha1": "5b5af147c3ccc08d2be39e4c03d932c54e9794d9"
+      "bytes": 5698,
+      "sha256": "4862481cc58975925e4f27d974804ed80b0a891a3ad5c5e2b98b675f2f43e416",
+      "git_blob_sha1": "a6c66bc8b291bce0c9de632d1233942b02f78ce3"
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-batch/batch-0001.json",
@@ -1016,6 +1016,12 @@
       "bytes": 2983,
       "sha256": "c60fd0615e4e9bcb15759c953b65e1683ac9b996b534f682206e53ece559296f",
       "git_blob_sha1": "ad40d51db671fbeb7f7af8d7a38597ea7588f4a7"
+    },
+    {
+      "path": "docs/verification-20261204/original-pr1/candidate-batch/verify_artifact.py",
+      "bytes": 9038,
+      "sha256": "3a4909b1516b8e7be4bae7927a050964aac262ee871f68f60624515663ea9498",
+      "git_blob_sha1": "f73330563945eaee2d26368a346de09980210c2f"
     },
     {
       "path": "docs/verification-20261204/original-pr1/candidate-slice/CI.md",
@@ -1829,9 +1835,57 @@
     },
     {
       "path": "docs/verification-20261210/README.md",
-      "bytes": 3514,
-      "sha256": "8144c29b26b62db43f4c88ec1efc0dd0870bf5bd36ff76a818d4f42dc8193664",
-      "git_blob_sha1": "ad772e741f9480f2533757bcef6abe7a705b9f57"
+      "bytes": 3939,
+      "sha256": "e963ce478e128eab38ac372767dfed98f3636414a85cab937bb30af054d80fe6",
+      "git_blob_sha1": "3476abbdbc6fa5794ff7599850d3f45b55c20952"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/README.md",
+      "bytes": 2841,
+      "sha256": "251556b2886ed0d4dbf460b9d440a847c104cbd29cd589bac82844b34e247d3d",
+      "git_blob_sha1": "dc09a5c232bbc845e01ec48e9e818dd4166f5e1e"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/baseline-build.log.gz",
+      "bytes": 796,
+      "sha256": "79d4d55dd26f755c7396d25a613bfb28f6c2609b2fd9ab49300c20935ffae4c2",
+      "git_blob_sha1": "62807249fa99f5969e5153cbdaa43b6ec09268a2"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/baseline-cold.log.gz",
+      "bytes": 264,
+      "sha256": "abbb1f94697b3276392bde7d2e0e633876b48012ecfb17e335fa252ca22f59d1",
+      "git_blob_sha1": "881a80d28f5a734fa469f4b3c3ee157de22af869"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/baseline-rehash.log.gz",
+      "bytes": 199,
+      "sha256": "86f39572cbe281fa1b392879a778bf3501de4ecbed13f949670396695fa3abac",
+      "git_blob_sha1": "9f3beceb13c8915826c313566562e7cb128cf07b"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/candidate-build.log.gz",
+      "bytes": 796,
+      "sha256": "20288a96e23ac79233cdb452ed8f944ed784801bcefc2c485e89f0b995fdebf8",
+      "git_blob_sha1": "d84e106a5875c86aed5d72fed3d7d1e0367410ab"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/candidate-cold.log.gz",
+      "bytes": 264,
+      "sha256": "abbb1f94697b3276392bde7d2e0e633876b48012ecfb17e335fa252ca22f59d1",
+      "git_blob_sha1": "881a80d28f5a734fa469f4b3c3ee157de22af869"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/candidate-rehash.log.gz",
+      "bytes": 199,
+      "sha256": "86f39572cbe281fa1b392879a778bf3501de4ecbed13f949670396695fa3abac",
+      "git_blob_sha1": "9f3beceb13c8915826c313566562e7cb128cf07b"
+    },
+    {
+      "path": "docs/verification-20261210/original-core/receipt.json",
+      "bytes": 14992,
+      "sha256": "7dfdb4290f35cf80bfd12871571a4fda50cfc61f010d47331763aeb6c3bb901f",
+      "git_blob_sha1": "e9eb388eafc72f3e3659a429c0c035e9ab189672"
     },
     {
       "path": "docs/verification-20261210/paper/CM-THETA.md",
