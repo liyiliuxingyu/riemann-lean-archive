@@ -64,6 +64,14 @@ python3 tools/verify_compact_delivery.py
 [按卷浏览与下载](annotations/unpacked/) · [完成清单](annotations/unpacked/progress.json) · [远端文件核验报告](docs/full-annotation-upload-verification-20261125.json)。原始 Release 附件作为备份保留。
 <!-- /full-annotation-expansion-status -->
 
+## 2026-11-25 简化工作分支
+
+本分支在归档基线之上删除了 **20,058 条重复 import**，并将三处 Gamma 因子非零论证共用一个引理、简化一处商映射连续性证明。共修改 **19,901 个既有 Lean 文件**、新增 **1 个共享引理模块**，Lean 源码净减少 **326,922 字节**。导入清理通过逐字节复核与官方解析对照；四个目标定理的独立编译、实际类型和公理依赖比较通过。尚未完成全工程重新构建。
+
+完整修改清单、复核命令、已通过检查及后续候选见 [Lean 简化审计记录](audits/lean_simplification_20261125/README.md)。原 Release、索引和历史哈希记录对应 [原始归档基线](https://github.com/liyiliuxingyu/riemann-lean-archive/tree/b32465bf0a42b702d7834fbb5f983fe413fa5aa6)；本分支源码字节已发生有记录的改变，旧归档清单不是精简版的哈希清单。
+
+另已完成[循环证明定向核查](audits/lean_circularity_20261125/README.md)：当前内部模块导入图无环，已读主链、几何接口与证书解释链未定位到可确认的循环证明；完整声明依赖闭包与最终公理审计仍未完成。该轮只新增审计记录，没有修改 Lean 源码。
+
 ## 交付内容与目录
 
 Release 中的源码汇编已恢复为完整模块树，工程索引和注释工具包也已展开到普通 Git 文件。原工程常规成员及后续展开的第三方源码可直接按文件阅读，随机访问索引按原字节提取；大于单文件上限的依赖索引按完整行拆为 5 卷。`audits/` 的两份有限审查及复核证据也已展开。
@@ -72,7 +80,7 @@ Release 中的源码汇编已恢复为完整模块树，工程索引和注释工
 
 | 文件或资料 | 内容与大小 | 现在的位置 |
 | --- | --- | --- |
-| 完整 Lean 模块树 | 175,187 个 `.lean` 模块及 3 个配置文件；1,030,536,719 字节 | [project/lean/original/](project/lean/original/) |
+| 完整 Lean 模块树 | 175,188 个 `.lean` 模块及 3 个配置文件；本分支当前 1,030,209,797 字节 | [project/lean/original/](project/lean/original/) |
 | 最终入口与命题 | 保持原始源码 | [Main.lean](project/lean/original/src/Main.lean)、[Statements.lean](project/lean/original/src/Statements.lean) |
 | `RH_AllSources.index.jsonl` | 原始随机访问索引；68,614,751 字节 | [project/lean/RH_AllSources.index.jsonl](project/lean/RH_AllSources.index.jsonl) |
 | 依赖索引 | 原件 214,948,999 字节，拆为 5 个完整行分卷，可逐字节还原 | [project/lean/dependencies/](project/lean/dependencies/) |
