@@ -15,12 +15,12 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: Frozen batch (0000 covers 0–127, 0001 covers 128–255, 0002 covers 256–383)
+        description: Frozen batch number (0012 contains the last 34 targets)
         type: choice
-        default: '0002'
-        options: ['0000', '0001', '0002']
+        default: '0003'
+        options: ['0000', '0001', '0002', '0003', '0004', '0005', '0006', '0007', '0008', '0009', '0010', '0011', '0012']
       resume_at:
-        description: First target offset (skip only checkpoints already preserved)
+        description: First unverified checkpoint in this batch (0012 allows only 0, 16, 32)
         type: choice
         default: '0'
         options: ['0', '16', '32', '48', '64', '80', '96', '112']
@@ -28,12 +28,65 @@ permissions:
   contents: read
 
 jobs:
-  verify:
+  select:
     if: github.event.repository.private == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      batches: ${{ steps.select.outputs.batches }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/verification-20261204/original-pr1/candidate-batch/batch*.json
+            /docs/verification-20261204/original-pr1/candidate-batch/evidence-*/receipt.json
+      - id: select
+        name: Select only unarchived batches on push or the requested batch on dispatch
+        working-directory: docs/verification-20261204/original-pr1/candidate-batch
+        env:
+          REQUESTED: ${{ inputs.batch }}
+          RESUME: ${{ inputs.resume_at || '0' }}
+        run: |
+          python3 - <<'PYTHON'
+          import hashlib, json, os
+          from pathlib import Path
+          requested = os.environ['REQUESTED']
+          pending = []
+          for i in range(13):
+              batch = f'{i:04}'
+              if requested and batch != requested:
+                  continue
+              raw = Path(f'batch-{batch}.json' if i else 'batch.json').read_bytes()
+              plan = json.loads(raw)
+              if plan['start'] != i * 128 or int(os.environ['RESUME']) not in range(0, len(plan['targets']), 16):
+                  raise ValueError(f'Invalid manifest or resume offset for {batch}')
+              receipt = Path(f'evidence-{batch}/receipt.json')
+              if not requested and receipt.is_file():
+                  done = json.loads(receipt.read_bytes())
+                  if done['passed'] and done['resume_offset_in_manifest'] == 0 and done['batch_sha256'] == hashlib.sha256(raw).hexdigest():
+                      continue
+              pending.append(batch)
+          if requested and not pending:
+              raise ValueError('Unknown batch')
+          print('Batches selected', pending)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('batches=' + json.dumps(pending), file=out)
+          PYTHON
+  verify:
+    needs: select
+    name: Verify batch ${{ matrix.batch }}
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        batch: ${{ fromJSON(needs.select.outputs.batches) }}
+    if: needs.select.outputs.batches != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     env:
-      GRH_BATCH: ${{ inputs.batch || '0002' }}
+      GRH_BATCH: ${{ matrix.batch }}
       AUDIT: docs/verification-20261204/original-pr1
       LEAN_NUM_THREADS: '2'
       LEAN_ABORT_ON_PANIC: '1'
@@ -46,7 +99,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /docs/verification-20261204/original-pr1/candidate-batch/
+            /docs/verification-20261204/original-pr1/candidate-batch/*.py
+            /docs/verification-20261204/original-pr1/candidate-batch/batch*.json
             /docs/verification-20261204/original-pr1/candidate-slice/
             /docs/verification-20261204/original-pr1/import-sample/
       - name: Verify candidate and base sources and load fixed Mathlib
@@ -68,7 +122,7 @@ jobs:
           path: ${{ runner.temp }}/import-pair-evidence/
           if-no-files-found: warn
           retention-days: 14
-      - name: Compile 128 candidate targets and cold-restore their project closures
+      - name: Compile the selected candidate targets and cold-restore their project closures
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         timeout-minutes: 220
         env:
