@@ -19,7 +19,7 @@ def shared_driver(name):
 
 
 upstream = shared_driver("prepare")
-BATCH_FILES = {"0000": "batch.json", "0001": "batch-0001.json"}
+BATCH_FILES = {"0000": "batch.json", "0001": "batch-0001.json", "0002": "batch-0002.json"}
 PLAN_FILE = HERE / BATCH_FILES[os.environ.get("GRH_BATCH", "0000")]
 PLAN = json.loads(PLAN_FILE.read_text())
 

@@ -1,0 +1,2446 @@
+{
+  "baseline": "b32465bf0a42b702d7834fbb5f983fe413fa5aa6",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "source_index_sha256": "1321696d0bd1141923163735d6479916ba1bf4061e2e78c7427fa0e3fe36c431",
+  "changes_sha256": "f09043aadcaca61b53b775be7895bc789aad9b09fe82780c144b6654e3bd8e08",
+  "population": 1570,
+  "ordered_population_sha256": "982d263f509de71de9b308275b671b832faea80c02f45a2f6ffa4bada095d337",
+  "start": 256,
+  "next_start": 384,
+  "targets": [
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CharpolyMulLeftSeparableOfAdjoinEqTopStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDerivationExtendingKernelFormOfLiftingStatement",
+    "Development.AbelianVarietyTheory.Proofs.FlagMeasures.AeEqOfDenseOfLocalSqBoundStatement",
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.SectionExtendsFromStalkPullbackStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordinateProjectionComplexStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UniversallyClosedOfClosedCoverInUniversallyCloseStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PolyGrowthSpreadOfIntegralMonodromyStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCountLogConcavePrimePowersStatement",
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.IntegrableOnFundamentalDomainOfCocompactStatement",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SemidirectProductHomeomorphOfClosedComplementStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.MonoidAlgebraExistsRightInvOfMapFieldStatement",
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.EigenProjectorFieldEmbeddingStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBasisOfBlockLowerTriangularInvStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealInverseBoundedIndexStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.SchurComplementBlockQuadraticLowerBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmoothIntegralOverUnitCubeStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialIdealEqBotOfPderivStableNoConstantsStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsRegularLocalRingAtPrimeLocalizationTensorStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.KrullDimGenerizationDropStatement",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UniformLowerBoundNearInjectiveStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SpeiserDescentSpanStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MatrixEqOfImDotProductMulVecStarEqOnSpanStatement",
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IrreducibleUnitaryVectorDensityStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzContinuousAtOfPointwiseOfBoundedStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneLeNormMulPowIdealStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubleCosetRelIndexInfConjConstStatement",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.TensorPrimeOverIdealCompletionStatement",
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsChooseSmallPadicValAxInductionStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SumTranslatesEqDoubleCosetAverageStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBasisBoundedModuleValuationRingPiStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PositiveQuadraticLowerBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingElementRingHomModuleFiniteIntStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TateWeightGradedStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFormEqCombinationOfSelfAdjointIdentityStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepTraceEqMulTraceStatement",
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.SelfDualHermitianLatticeExistsNormOneModStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDetOneMulStdBlockStatement",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormLeOfRecurrenceGrowthStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ComapSingleSpanAlgebraMapNumberFieldStatement",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.FourierTransformMatrixSpaceInvolutionStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealCoprimeElementExistsStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizationBasicOpenCoverStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankIsotropicLeCardStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIdempotentLiftAdicCompleteFreeAlgebraStatement",
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ValuationZetaSubOnePowTotientStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeaklyConvergentSchwartzBoundedStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LengthKerCokerLsmulQuotientSpanSwapStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjugateLinearTensorModuleDecompositionStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TensorCentralizerInjectiveCommutantEqStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionTwoGeneratorsGlobalStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ReducedArtinianInvolutionIdempotentSplitStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FiniteOfLocallyFiniteFreeLocalizationsStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationIntegralClosureArtinianReducedDomainStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PosSemidefRealOfIntQuadFormNonnegStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExplicitHeightBoundLogDiscriminantStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BijectiveLinearCombinationOfRankAtStalkStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BicharDerivContDiffStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFlagComplementPosDefFactorizationStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ProperMapBumpFunctionExistsStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowMapsTorsionIntoSmulTopStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DvrSubringEqTopStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoefficientBoundPeriodBasisStatement",
+    "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.QuadraticAtMostTwoPrimesOverStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ChainLeIInfSupPowSmulTopOfPrecompleteStatement",
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceMatrixPiOperatorStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CauchySliceEqRemovableExtensionStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RightInvariantGLOfUpperTriangularRightInvariantStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PosSemidefQuadraticAdjointPairBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WindowAroundLastMaxNullSequenceStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TensorProductBasisCoordinatesStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalHeightOneLocalizationStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitLogSpanTraceZeroStatement",
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.MemOfSumMulPowMemOfValuationZpowStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteFreeModuleCompactAdicDvrStatement",
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.LinearMapZeroOfInjectiveFullRankStatement",
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IntertwinerMemISupRangeEqSumSmulStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzDensityTransportLinearEquivChirpStatement",
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.NumberFieldMapsLocalRingUniqueStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjDualPartsKilledOfPerfectPairingStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSqLocalizationOfPderivMemStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubsingletonOfAdicCompletionTensorStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LatticeBasisDeterminantUnitStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoordsEqPairingsRationalSymplecticBasisStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlueClosedImmersionsOpenCoverStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedComplementDimBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsOpenAvoidingNonGenericStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPiecewiseConstantStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankInfKerAddOneOfNeZeroStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsConjSkewDetUnitOfAvoidanceStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HolomorphicParamIntegralStatement",
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.AdjoinInverseElementFormStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsFieldOfUniquePrimeStalkStatement",
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrimeMemIffNotUnitLocalizationStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ResidueTopFactorThroughBottomStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalHomAdicCompletionExtendStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IdempotentEqOfBasicOpenEqStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormInvLePowCardOfNormProdEqOneStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedCoverAffineNbhdMapsIntoAffineStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFourierStableGaussianSubmoduleStatement",
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsHyperbolicCompletionStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntegralOfFiniteBaseChangeImageStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPositiveAveragingFunctionStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExtensionAcrossZeroOfExpTwoPiIBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardLeOfDoubleAnnihilatorPairingStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPolyAnnihilatesCommutingLinearCombinationStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMatrixSqrtNearOneUltrametricStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BarGapParameterInequalityStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ContinuousAtCharSeriesCoefZeroStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PadicMemRangeCompleteDvrPadicAlgClStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsFinRepsProjectiveFinrankLeNumberFieldStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogConcaveMultiplicativeGrowthBoundStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPrimitiveElementUnramifiedStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordsRangeIdempotentOfRetractStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSpanGenEigenOfFiniteDimensionalOrbitStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingBasicOpenFunctionsStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalRingPointsIdealCriterionStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalizationAwayFromPrimeStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialTensorBaseChangeRingEquivStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianNormTriangleInequalityStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnipotentMatrixCoefficientsMemStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationProjectiveKernelFiniteStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FrobeniusSemilinearMatrixIterateEqZeroOfNilpotenStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardQuotientEqOfPowSubSelfMemStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SemilinearRankComparisonStatement",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.NormEqMulNormIdempotentCornerStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjTransposeMulMulSelfOfUnitaryConjStatement",
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticeMultipleMemSublatticeStatement",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntTraceModEqSumResiduesSplitPrimeStatement"
+  ],
+  "modules": {
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BarGapParameterInequality": {
+      "baseline_blob": "ee0720b4d34e21162132e5a948ec13594340226d",
+      "candidate_blob": "ee0720b4d34e21162132e5a948ec13594340226d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BarGapParameterInequalityStatement": {
+      "baseline_blob": "274c8690629eb12637f8f1af239f57588db762f1",
+      "candidate_blob": "6afaf5c52894123f6b3460070940655b4d5a562e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BarGapParameterInequality"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BarGapParameterInequality"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BicharDerivContDiff": {
+      "baseline_blob": "1022880e7fe1d768220ec42c7f53c43e297900aa",
+      "candidate_blob": "1022880e7fe1d768220ec42c7f53c43e297900aa",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BicharDerivContDiffStatement": {
+      "baseline_blob": "8c3d88a8df7fe169e700bfc7f2b79a6bacdb3fa1",
+      "candidate_blob": "b88e33535cf0d34df7c9256439c6fe0fe6dba4b9",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BicharDerivContDiff"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BicharDerivContDiff"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BijectiveLinearCombinationOfRankAtStalk": {
+      "baseline_blob": "43f1162c2139fb6404d5b56636aaf0c539261b9c",
+      "candidate_blob": "43f1162c2139fb6404d5b56636aaf0c539261b9c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BijectiveLinearCombinationOfRankAtStalkStatement": {
+      "baseline_blob": "90cd6d0c4de01d3f11c183eee3bdabba95ce75c8",
+      "candidate_blob": "481fcb8d9de69e1d1e75e55cb6cb0d3f403cf657",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BijectiveLinearCombinationOfRankAtStalk"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.BijectiveLinearCombinationOfRankAtStalk"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedComplementDimBound": {
+      "baseline_blob": "1d6d95b6b47cd73c6169d4fbb94ec0d9e9bd2562",
+      "candidate_blob": "1d6d95b6b47cd73c6169d4fbb94ec0d9e9bd2562",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedComplementDimBoundStatement": {
+      "baseline_blob": "a562e84fb95ce9a565f437720869ce14c69380d2",
+      "candidate_blob": "cb7f9d0ae3c5d2fca12950c3e6ff08e642b47c0e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedComplementDimBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedComplementDimBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedCoverAffineNbhdMapsIntoAffine": {
+      "baseline_blob": "d7cb54101e937c7d3d651403168646e9d3cce91c",
+      "candidate_blob": "d7cb54101e937c7d3d651403168646e9d3cce91c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedCoverAffineNbhdMapsIntoAffineStatement": {
+      "baseline_blob": "19bd3aaf5737bd68d72e95617921dbe72fa0166a",
+      "candidate_blob": "5c3b064893235ec255e3be7adeed6a43fe96d7fe",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedCoverAffineNbhdMapsIntoAffine"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ClosedCoverAffineNbhdMapsIntoAffine"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjDualPartsKilledOfPerfectPairing": {
+      "baseline_blob": "8c44b9dc7034c61fc1e0c94decca532b21d71cdf",
+      "candidate_blob": "8c44b9dc7034c61fc1e0c94decca532b21d71cdf",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjDualPartsKilledOfPerfectPairingStatement": {
+      "baseline_blob": "22e5203870033681ab58efba41d1b7bde2e48ebb",
+      "candidate_blob": "142eb4439967419b1161f625709abba016ae7b10",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjDualPartsKilledOfPerfectPairing"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjDualPartsKilledOfPerfectPairing"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjTransposeMulMulSelfOfUnitaryConj": {
+      "baseline_blob": "0453c0608ea0a4570a0eb9219c11ccfb2a5566b1",
+      "candidate_blob": "0453c0608ea0a4570a0eb9219c11ccfb2a5566b1",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjTransposeMulMulSelfOfUnitaryConjStatement": {
+      "baseline_blob": "3fa395e64fdd820b283e10210b791f2f1510c7ef",
+      "candidate_blob": "adb4847c37aca732d766da9b1503919471be1061",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjTransposeMulMulSelfOfUnitaryConj"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjTransposeMulMulSelfOfUnitaryConj"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjugateLinearTensorModuleDecomposition": {
+      "baseline_blob": "e6c545c3c3c8ab0e6ab3d7d6c86ea2f2cc9c53fd",
+      "candidate_blob": "e6c545c3c3c8ab0e6ab3d7d6c86ea2f2cc9c53fd",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjugateLinearTensorModuleDecompositionStatement": {
+      "baseline_blob": "991cd128df881ae551c921ca14a4b7743d000d3a",
+      "candidate_blob": "f1828cc7b23e0a947b20e8bbbe11007a496f7442",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjugateLinearTensorModuleDecomposition"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ConjugateLinearTensorModuleDecomposition"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ContinuousAtCharSeriesCoefZero": {
+      "baseline_blob": "e61a22d0b51c39762dee409b4d1cc83bdcce1126",
+      "candidate_blob": "e61a22d0b51c39762dee409b4d1cc83bdcce1126",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ContinuousAtCharSeriesCoefZeroStatement": {
+      "baseline_blob": "4116e1bc1425147b1200f0db1d387854424851dc",
+      "candidate_blob": "4a6a84ddb8a7e597546c77dfe94c752a81630df1",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ContinuousAtCharSeriesCoefZero"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ContinuousAtCharSeriesCoefZero"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubleCosetRelIndexInfConjConst": {
+      "baseline_blob": "8afbd402fb75f41ea8143c9cfe68def29235e0bf",
+      "candidate_blob": "8afbd402fb75f41ea8143c9cfe68def29235e0bf",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubleCosetRelIndexInfConjConstStatement": {
+      "baseline_blob": "f729e6156be3d99b2115a32c32960d635c8fc5ba",
+      "candidate_blob": "ad92af60fe7313c7c5de76304648a40cb1184a05",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubleCosetRelIndexInfConjConst"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DoubleCosetRelIndexInfConjConst"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DvrSubringEqTop": {
+      "baseline_blob": "27b6716f513f22816ca36ff171b6eff22185204a",
+      "candidate_blob": "27b6716f513f22816ca36ff171b6eff22185204a",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DvrSubringEqTopStatement": {
+      "baseline_blob": "daace27d6764c6b15b79981a01ed2fca0136a0de",
+      "candidate_blob": "7a103c0ce719754a1e55b751fe4fe1288f5400a5",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DvrSubringEqTop"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.DvrSubringEqTop"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBasisOfBlockLowerTriangularInv": {
+      "baseline_blob": "396efd5b6d1d8525d5b560692c48fd2aed8dd0fd",
+      "candidate_blob": "396efd5b6d1d8525d5b560692c48fd2aed8dd0fd",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBasisOfBlockLowerTriangularInvStatement": {
+      "baseline_blob": "2e9e93a667d5c874b936bb6aa13d07dbac7b64d8",
+      "candidate_blob": "18a94089e8b5c5b6dcd137483201f516af20e3e4",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBasisOfBlockLowerTriangularInv"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsBasisOfBlockLowerTriangularInv"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsConjSkewDetUnitOfAvoidance": {
+      "baseline_blob": "4c7c78479e2094469c6c7aeeabc8b08b527f0ee4",
+      "candidate_blob": "4c7c78479e2094469c6c7aeeabc8b08b527f0ee4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsConjSkewDetUnitOfAvoidanceStatement": {
+      "baseline_blob": "c309d08a7d2ab3fee92a72f2c00717822497b781",
+      "candidate_blob": "dfe31549b3a95cf2062b0ab6f2fc868d6b189eed",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsConjSkewDetUnitOfAvoidance"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsConjSkewDetUnitOfAvoidance"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordinateProjectionComplex": {
+      "baseline_blob": "d83bb7948e7836976e20d7b449c88278667e24f8",
+      "candidate_blob": "d83bb7948e7836976e20d7b449c88278667e24f8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordinateProjectionComplexStatement": {
+      "baseline_blob": "03323cfb1396629c7639a0d1c583e06ebd7a70d0",
+      "candidate_blob": "9895702011d19deec950fd560b72bba76d3236c0",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordinateProjectionComplex"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordinateProjectionComplex"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordsRangeIdempotentOfRetract": {
+      "baseline_blob": "884f254c501234675c1c5436c10039cf6f2ea672",
+      "candidate_blob": "884f254c501234675c1c5436c10039cf6f2ea672",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordsRangeIdempotentOfRetractStatement": {
+      "baseline_blob": "854014de4556e0b48e43e6dc500032e63231d636",
+      "candidate_blob": "a2f1eaed1baa22ef9670ccd8eb39c1730b37d431",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordsRangeIdempotentOfRetract"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsCoordsRangeIdempotentOfRetract"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDerivationExtendingKernelFormOfLifting": {
+      "baseline_blob": "d7b5ef1135a8b0486b7cab5a0d641dc081312b9a",
+      "candidate_blob": "d7b5ef1135a8b0486b7cab5a0d641dc081312b9a",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDerivationExtendingKernelFormOfLiftingStatement": {
+      "baseline_blob": "f78147b55d585c247555cdbab5077c2cb447adbf",
+      "candidate_blob": "67c43d340aa839ad4ddc91ccf4cb60ee2154cedc",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDerivationExtendingKernelFormOfLifting"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDerivationExtendingKernelFormOfLifting"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDetOneMulStdBlock": {
+      "baseline_blob": "54c28e2f7688cad8306a6f50ff397ca6446a6d81",
+      "candidate_blob": "54c28e2f7688cad8306a6f50ff397ca6446a6d81",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDetOneMulStdBlockStatement": {
+      "baseline_blob": "37adc93ae732b459639b2527127dbec40bc69bd4",
+      "candidate_blob": "ff60043d92008308bb0fc8be20601d0c7485f275",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDetOneMulStdBlock"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsDetOneMulStdBlock"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFourierStableGaussianSubmodule": {
+      "baseline_blob": "7c6ab63218beae864809814064f88f8f6cb9b48e",
+      "candidate_blob": "7c6ab63218beae864809814064f88f8f6cb9b48e",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFourierStableGaussianSubmoduleStatement": {
+      "baseline_blob": "7fc8da371864ef271d44765e307464d0bc8fdd90",
+      "candidate_blob": "2c3d913cc7473311254bbdeb6be5f66a129010d2",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFourierStableGaussianSubmodule"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsFourierStableGaussianSubmodule"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlueClosedImmersionsOpenCover": {
+      "baseline_blob": "6337998936ce3c16840bcf9b1789f569dcae2d5e",
+      "candidate_blob": "6337998936ce3c16840bcf9b1789f569dcae2d5e",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlueClosedImmersionsOpenCoverStatement": {
+      "baseline_blob": "3cb833b4c389c45e94faf929dc4c028b20a99c00",
+      "candidate_blob": "b2fe6093e98f99eec45debb348d52c9044b54f46",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlueClosedImmersionsOpenCover"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGlueClosedImmersionsOpenCover"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIdempotentLiftAdicCompleteFreeAlgebra": {
+      "baseline_blob": "c8208e4bb55741bb3f726804537ef1a3ee89d2aa",
+      "candidate_blob": "c8208e4bb55741bb3f726804537ef1a3ee89d2aa",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIdempotentLiftAdicCompleteFreeAlgebraStatement": {
+      "baseline_blob": "882de8d377661441194ed28f50c00a6772382311",
+      "candidate_blob": "a6e0e369df29445fb8d4f8e4ab4b25b27e03af6a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIdempotentLiftAdicCompleteFreeAlgebra"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIdempotentLiftAdicCompleteFreeAlgebra"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalHomAdicCompletionExtend": {
+      "baseline_blob": "59176811550d09efe06487a85c7a9b27672a9531",
+      "candidate_blob": "59176811550d09efe06487a85c7a9b27672a9531",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalHomAdicCompletionExtendStatement": {
+      "baseline_blob": "6728e35542a576b8e2cab9e7230181c00f25a9b7",
+      "candidate_blob": "03650f0aeb5af56caa82ef7e34a50656c478b3bd",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalHomAdicCompletionExtend"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalHomAdicCompletionExtend"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalizationAwayFromPrime": {
+      "baseline_blob": "752b1c47b22207a24087cff20ce77c67d359639c",
+      "candidate_blob": "752b1c47b22207a24087cff20ce77c67d359639c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalizationAwayFromPrimeStatement": {
+      "baseline_blob": "ceb2124cbdf78b2651f37a4bf6180a215f40373c",
+      "candidate_blob": "23918a91e68b006919742f9bea11fe7e0c829cc8",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalizationAwayFromPrime"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsLocalizationAwayFromPrime"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMatrixSqrtNearOneUltrametric": {
+      "baseline_blob": "16bcc83f70e8fef1bc8397fdb55bd26627b26505",
+      "candidate_blob": "16bcc83f70e8fef1bc8397fdb55bd26627b26505",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMatrixSqrtNearOneUltrametricStatement": {
+      "baseline_blob": "642b7a7911df281f379219703314376b3550aada",
+      "candidate_blob": "b9fcb74b0e8edbdbaa1d38d9073c1fb947617119",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMatrixSqrtNearOneUltrametric"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsMatrixSqrtNearOneUltrametric"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPolyAnnihilatesCommutingLinearCombination": {
+      "baseline_blob": "b50e3c01184461a43d3855c08343b49733593e70",
+      "candidate_blob": "b50e3c01184461a43d3855c08343b49733593e70",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPolyAnnihilatesCommutingLinearCombinationStatement": {
+      "baseline_blob": "7fc606db4d7b3ea0967b761fb27dabf49d710d49",
+      "candidate_blob": "a031ddf66148e227d5a7a6cf7ab8cdadab8c9bac",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPolyAnnihilatesCommutingLinearCombination"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPolyAnnihilatesCommutingLinearCombination"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPositiveAveragingFunction": {
+      "baseline_blob": "04f8d55f288bd67981f7d589c7002030082f49a8",
+      "candidate_blob": "04f8d55f288bd67981f7d589c7002030082f49a8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPositiveAveragingFunctionStatement": {
+      "baseline_blob": "6a4666e2fd23ec2ffc325948a2bd05921c4d937b",
+      "candidate_blob": "f9d247621d3b3ad128fe76c7fead224dd41e0c7d",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPositiveAveragingFunction"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsPositiveAveragingFunction"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingBasicOpenFunctions": {
+      "baseline_blob": "068b8abcbc58b48c02c5c850608c3f666a0f588b",
+      "candidate_blob": "068b8abcbc58b48c02c5c850608c3f666a0f588b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingBasicOpenFunctionsStatement": {
+      "baseline_blob": "8b62f0cd5690a573cdaf67eb9ebed4e25ed06836",
+      "candidate_blob": "dcefc258e9313a6c06e5f759d39105be5461d40a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingBasicOpenFunctions"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingBasicOpenFunctions"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingElementRingHomModuleFiniteInt": {
+      "baseline_blob": "bcd84c73773fe5e16e0d25aa55dfb68d097d6c55",
+      "candidate_blob": "bcd84c73773fe5e16e0d25aa55dfb68d097d6c55",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingElementRingHomModuleFiniteIntStatement": {
+      "baseline_blob": "7c659b10a1d231e5e88145618c8734d1d3d12880",
+      "candidate_blob": "2852489b73927808080cfe1bbf4b0d8799c3a76b",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingElementRingHomModuleFiniteInt"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparatingElementRingHomModuleFiniteInt"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExplicitHeightBoundLogDiscriminant": {
+      "baseline_blob": "54d407f41197b4c7d9bf0e2090c1427a14952e6c",
+      "candidate_blob": "54d407f41197b4c7d9bf0e2090c1427a14952e6c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExplicitHeightBoundLogDiscriminantStatement": {
+      "baseline_blob": "99bb8d16753ff38e8b15a89df91c71d6eb67b12e",
+      "candidate_blob": "8174a1487ac2a5be6cc85c0818d599d083e3cc92",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExplicitHeightBoundLogDiscriminant"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExplicitHeightBoundLogDiscriminant"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FiniteOfLocallyFiniteFreeLocalizations": {
+      "baseline_blob": "c39afaec3aec2ebec2a606d20ee1d010976fbe07",
+      "candidate_blob": "c39afaec3aec2ebec2a606d20ee1d010976fbe07",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FiniteOfLocallyFiniteFreeLocalizationsStatement": {
+      "baseline_blob": "760ac96a57e60d044de2773379d9956636707d24",
+      "candidate_blob": "59cd0e4e35a2744016bbb112e8991b59a769d4bf",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FiniteOfLocallyFiniteFreeLocalizations"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FiniteOfLocallyFiniteFreeLocalizations"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankInfKerAddOneOfNeZero": {
+      "baseline_blob": "c3fc442e1492bcba0960a5bcff022692fa8f03e8",
+      "candidate_blob": "c3fc442e1492bcba0960a5bcff022692fa8f03e8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankInfKerAddOneOfNeZeroStatement": {
+      "baseline_blob": "56e0cf890244d222776973feeabd0e08e4919423",
+      "candidate_blob": "cacde1db8e63552fedf9bf38596b5ccd3ad992bb",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankInfKerAddOneOfNeZero"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankInfKerAddOneOfNeZero"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankIsotropicLeCard": {
+      "baseline_blob": "5fd93c7328b2f4a94233a5fb1da44c6656f31083",
+      "candidate_blob": "5fd93c7328b2f4a94233a5fb1da44c6656f31083",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankIsotropicLeCardStatement": {
+      "baseline_blob": "d8d96398d0d14fa1edefff08bd3a36565fb108ff",
+      "candidate_blob": "820329f36c9215a311ae9ab73f345d18d10f159a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankIsotropicLeCard"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FinrankIsotropicLeCard"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealCoprimeElementExists": {
+      "baseline_blob": "5419280281fa3d2fa342262380dfa99879b6d699",
+      "candidate_blob": "5419280281fa3d2fa342262380dfa99879b6d699",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealCoprimeElementExistsStatement": {
+      "baseline_blob": "4c8e8f7937c3d68b13c9d5da5259c03c96f10308",
+      "candidate_blob": "d37fd9dfd876d02d8178d68dee199b830d39f826",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealCoprimeElementExists"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealCoprimeElementExists"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealInverseBoundedIndex": {
+      "baseline_blob": "557205e5d195db2fbd4ffb0e7eafc96b569891fd",
+      "candidate_blob": "557205e5d195db2fbd4ffb0e7eafc96b569891fd",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealInverseBoundedIndexStatement": {
+      "baseline_blob": "3eec51ad07f0fb43be66e5c45c11ff6a6be2afea",
+      "candidate_blob": "8e6bb32fe4cea3b24ee61f2f350d7976d3d40411",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealInverseBoundedIndex"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FractionalIdealInverseBoundedIndex"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FrobeniusSemilinearMatrixIterateEqZeroOfNilpoten": {
+      "baseline_blob": "5f64e22fda89b40bdfce7fb085cd19bb07309fa5",
+      "candidate_blob": "5f64e22fda89b40bdfce7fb085cd19bb07309fa5",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FrobeniusSemilinearMatrixIterateEqZeroOfNilpotenStatement": {
+      "baseline_blob": "0f37d56dcb57ad64d6766ffaac862279b9dc2433",
+      "candidate_blob": "6695bc55b2c71a80a44705913495df2cde57629d",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FrobeniusSemilinearMatrixIterateEqZeroOfNilpoten"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.FrobeniusSemilinearMatrixIterateEqZeroOfNilpoten"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFlagComplementPosDefFactorization": {
+      "baseline_blob": "20257085ec5bd70f416da247c0e5c1516691e873",
+      "candidate_blob": "20257085ec5bd70f416da247c0e5c1516691e873",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFlagComplementPosDefFactorizationStatement": {
+      "baseline_blob": "7e91dfe2d23fcea3b27c520d270e109040d869c9",
+      "candidate_blob": "63362de44b32edc78c5e1d0e129deb0b159cdfb1",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFlagComplementPosDefFactorization"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFlagComplementPosDefFactorization"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFormEqCombinationOfSelfAdjointIdentity": {
+      "baseline_blob": "8725ba7f8a9f66e8a07867f5045b3e5777d008e4",
+      "candidate_blob": "8725ba7f8a9f66e8a07867f5045b3e5777d008e4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFormEqCombinationOfSelfAdjointIdentityStatement": {
+      "baseline_blob": "a90072454272e9f194ef62a55994c847b0168ae4",
+      "candidate_blob": "da66c112dee889a2e94ac64d94be363bb0cf00dd",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFormEqCombinationOfSelfAdjointIdentity"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianFormEqCombinationOfSelfAdjointIdentity"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianNormTriangleInequality": {
+      "baseline_blob": "5f3a8b1a9dcf1551ab9140ed523ef1abad8c541d",
+      "candidate_blob": "5f3a8b1a9dcf1551ab9140ed523ef1abad8c541d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianNormTriangleInequalityStatement": {
+      "baseline_blob": "a8d63779926559b356fc6163eda37d2a8817380b",
+      "candidate_blob": "27c9bcf7d5f9084badc02132d5e749b54755e020",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianNormTriangleInequality"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianNormTriangleInequality"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HolomorphicParamIntegral": {
+      "baseline_blob": "f352eb46e8bb905b4b8b16c99df6dd5a422c5ba2",
+      "candidate_blob": "f352eb46e8bb905b4b8b16c99df6dd5a422c5ba2",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HolomorphicParamIntegralStatement": {
+      "baseline_blob": "84c44137740850dfec6f8b105497c1568d6c7c7b",
+      "candidate_blob": "8f7db4c676a47b5850071bc614fb42d400dde102",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HolomorphicParamIntegral"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.HolomorphicParamIntegral"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IdempotentEqOfBasicOpenEq": {
+      "baseline_blob": "fc37a01db5b89292d3de0c08653e80d9e96efbf8",
+      "candidate_blob": "fc37a01db5b89292d3de0c08653e80d9e96efbf8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IdempotentEqOfBasicOpenEqStatement": {
+      "baseline_blob": "f5cce8a621f05e9825ecff85a7c958d92685791d",
+      "candidate_blob": "cd75db3a765171c30bd6cd34c1e20fdaaac9f94e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IdempotentEqOfBasicOpenEq"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IdempotentEqOfBasicOpenEq"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPiecewiseConstant": {
+      "baseline_blob": "82d8850fd58ee7b2ef4a1eb32f0a5ef7f5de14c5",
+      "candidate_blob": "82d8850fd58ee7b2ef4a1eb32f0a5ef7f5de14c5",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPiecewiseConstantStatement": {
+      "baseline_blob": "05701ecd3a41489f3a531d5434b595ea3c6f9699",
+      "candidate_blob": "ad0328e9f6adff12f9ae350f0d900bc253207c61",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPiecewiseConstant"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IntegralPiecewiseConstant"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsFieldOfUniquePrimeStalk": {
+      "baseline_blob": "c4c7025d6de51e06d11bd4d9f156d8d6a87510df",
+      "candidate_blob": "c4c7025d6de51e06d11bd4d9f156d8d6a87510df",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsFieldOfUniquePrimeStalkStatement": {
+      "baseline_blob": "a0d38c80530dfff41727b9e47e4a691d8d4e4bff",
+      "candidate_blob": "c6758e58029299c9518688d68106f03404f0fafc",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsFieldOfUniquePrimeStalk"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsFieldOfUniquePrimeStalk"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsRegularLocalRingAtPrimeLocalizationTensor": {
+      "baseline_blob": "a331b54198e3a662c3ec6dbb303fad8512987800",
+      "candidate_blob": "a331b54198e3a662c3ec6dbb303fad8512987800",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsRegularLocalRingAtPrimeLocalizationTensorStatement": {
+      "baseline_blob": "767d76070f5f230593ebf5deede0d4966d88a814",
+      "candidate_blob": "dd5a7cf6e93c253a80f98d3b499a3ae36ed0ab43",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsRegularLocalRingAtPrimeLocalizationTensor"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsRegularLocalRingAtPrimeLocalizationTensor"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticeMultipleMemSublattice": {
+      "baseline_blob": "2dff95850018d3e4825a9535e491a900b8f269a5",
+      "candidate_blob": "2dff95850018d3e4825a9535e491a900b8f269a5",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticeMultipleMemSublatticeStatement": {
+      "baseline_blob": "9518fbdf706d1a69186123f88e23420fd61d3616",
+      "candidate_blob": "aafc62c138c47e4adf42cbacdd3660f414fc047d",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticeMultipleMemSublattice"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticeMultipleMemSublattice"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LengthKerCokerLsmulQuotientSpanSwap": {
+      "baseline_blob": "9759b0208e5b367c093ffab4f4b79e7dad8d65e6",
+      "candidate_blob": "9759b0208e5b367c093ffab4f4b79e7dad8d65e6",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LengthKerCokerLsmulQuotientSpanSwapStatement": {
+      "baseline_blob": "b1011a4b49e30cc5fc4ee8dd474a779a71ac451f",
+      "candidate_blob": "465c4e9bdb1768f7fa7d4d30f8f3acdf9a7eba2f",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LengthKerCokerLsmulQuotientSpanSwap"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LengthKerCokerLsmulQuotientSpanSwap"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalRingPointsIdealCriterion": {
+      "baseline_blob": "e6bf72fddc3a24b7bfe6208238b74d8a5ed7735c",
+      "candidate_blob": "e6bf72fddc3a24b7bfe6208238b74d8a5ed7735c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalRingPointsIdealCriterionStatement": {
+      "baseline_blob": "789c98ffc488a832ff921764c207a37d9fca8733",
+      "candidate_blob": "f061408d1756d9de7942253c8e7424bc8edea050",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalRingPointsIdealCriterion"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalRingPointsIdealCriterion"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationIntegralClosureArtinianReducedDomain": {
+      "baseline_blob": "275da1ea81721d367418de4c248e742d38460686",
+      "candidate_blob": "275da1ea81721d367418de4c248e742d38460686",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationIntegralClosureArtinianReducedDomainStatement": {
+      "baseline_blob": "0b7eecf41071705273c463586c123bc4d418502e",
+      "candidate_blob": "33a3fb188233b1f9a3dcf94df1e07e9183e8fc2c",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationIntegralClosureArtinianReducedDomain"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationIntegralClosureArtinianReducedDomain"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationProjectiveKernelFinite": {
+      "baseline_blob": "b9573134ff06db466230e4957038ea61d3c8d0f0",
+      "candidate_blob": "b9573134ff06db466230e4957038ea61d3c8d0f0",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationProjectiveKernelFiniteStatement": {
+      "baseline_blob": "1471b6d2626f500cdec4c32d253a7e9fb071d81c",
+      "candidate_blob": "5aa2d465d00ed145ba3c62230d707fe4f7201152",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationProjectiveKernelFinite"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LocalizationProjectiveKernelFinite"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogConcaveMultiplicativeGrowthBound": {
+      "baseline_blob": "6d307584d7d9f064606813b6d936850ffc614647",
+      "candidate_blob": "6d307584d7d9f064606813b6d936850ffc614647",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogConcaveMultiplicativeGrowthBoundStatement": {
+      "baseline_blob": "afcb8156829d84930db40b9a9c53bc5a2a45692f",
+      "candidate_blob": "79584a96fd68e0e10ad74ac23f3f05ddb1388b76",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogConcaveMultiplicativeGrowthBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.LogConcaveMultiplicativeGrowthBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MatrixEqOfImDotProductMulVecStarEqOnSpan": {
+      "baseline_blob": "59d67b88d8e310b2e04267b2ef4e820eee7ccde7",
+      "candidate_blob": "59d67b88d8e310b2e04267b2ef4e820eee7ccde7",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MatrixEqOfImDotProductMulVecStarEqOnSpanStatement": {
+      "baseline_blob": "1ed3f26f0c29ea1e69f26ee8bbb7f374cbd7a765",
+      "candidate_blob": "949b4e47499ce69650b0a803e840807d42ead9fb",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MatrixEqOfImDotProductMulVecStarEqOnSpan"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MatrixEqOfImDotProductMulVecStarEqOnSpan"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSpanGenEigenOfFiniteDimensionalOrbit": {
+      "baseline_blob": "5ac230d7cfea34f69b626ab30448c8165786bc7a",
+      "candidate_blob": "5ac230d7cfea34f69b626ab30448c8165786bc7a",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSpanGenEigenOfFiniteDimensionalOrbitStatement": {
+      "baseline_blob": "7a8b2baa612ffb3638efb5b9aa2d0ee2fffc4215",
+      "candidate_blob": "bb1e050b630968d91a254f0c2d8553747661ca97",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSpanGenEigenOfFiniteDimensionalOrbit"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSpanGenEigenOfFiniteDimensionalOrbit"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSqLocalizationOfPderivMem": {
+      "baseline_blob": "7074b6d1690b8dfd65575b04a290f8a8133489f0",
+      "candidate_blob": "7074b6d1690b8dfd65575b04a290f8a8133489f0",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSqLocalizationOfPderivMemStatement": {
+      "baseline_blob": "a34091f176609eaf050b61a6ae6021705906b884",
+      "candidate_blob": "6e52c63da850928ff5d85d8b877c073632430a78",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSqLocalizationOfPderivMem"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MemSqLocalizationOfPderivMem"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialIdealEqBotOfPderivStableNoConstants": {
+      "baseline_blob": "1b359b7be660e0ce50017e045de53cc719c06654",
+      "candidate_blob": "1b359b7be660e0ce50017e045de53cc719c06654",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialIdealEqBotOfPderivStableNoConstantsStatement": {
+      "baseline_blob": "e96de639bc6ea541a34494bd506100e767b1e771",
+      "candidate_blob": "81b3ac7a7fd1399f60394487b1a6bb425105bb34",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialIdealEqBotOfPderivStableNoConstants"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialIdealEqBotOfPderivStableNoConstants"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialTensorBaseChangeRingEquiv": {
+      "baseline_blob": "445c22f058b8a29fcd1f1e21efb3f2e616bec979",
+      "candidate_blob": "445c22f058b8a29fcd1f1e21efb3f2e616bec979",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialTensorBaseChangeRingEquivStatement": {
+      "baseline_blob": "bc48e06d54b327dc45a8c01bf7b8845bf6c76c61",
+      "candidate_blob": "1936b4b8935016470b4ff036fa42e8d432cdf1f5",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialTensorBaseChangeRingEquiv"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.MvPolynomialTensorBaseChangeRingEquiv"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormInvLePowCardOfNormProdEqOne": {
+      "baseline_blob": "76a2f56a155fed0f8e40fd853d1972b8df69d0ca",
+      "candidate_blob": "76a2f56a155fed0f8e40fd853d1972b8df69d0ca",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormInvLePowCardOfNormProdEqOneStatement": {
+      "baseline_blob": "980555c95b1b4331a0a375078bf532efbcffbbc1",
+      "candidate_blob": "745ff7910bae45902b372999993604b83209f593",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormInvLePowCardOfNormProdEqOne"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormInvLePowCardOfNormProdEqOne"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizationBasicOpenCover": {
+      "baseline_blob": "04612d420565450a35681a32f8087e1b89f29392",
+      "candidate_blob": "04612d420565450a35681a32f8087e1b89f29392",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizationBasicOpenCoverStatement": {
+      "baseline_blob": "7bb48495463708f61bc2b8437a974efbba2b68fc",
+      "candidate_blob": "9a1f54fdc71d54274bc76c87ff33ecd004c2fbd9",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizationBasicOpenCover"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.NormalizationBasicOpenCover"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneLeNormMulPowIdeal": {
+      "baseline_blob": "4498913f65ceb28fc5270ba703e774ef474ece8b",
+      "candidate_blob": "4498913f65ceb28fc5270ba703e774ef474ece8b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneLeNormMulPowIdealStatement": {
+      "baseline_blob": "7f891b1a509990a02c9d9703d75fac397fcb0a93",
+      "candidate_blob": "2b512d71bc00c6f3d8872fba1135b9f2bd098c1d",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneLeNormMulPowIdeal"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.OneLeNormMulPowIdeal"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PadicMemRangeCompleteDvrPadicAlgCl": {
+      "baseline_blob": "9e046d8abb754ee0398df5e383f157f2f0600013",
+      "candidate_blob": "9e046d8abb754ee0398df5e383f157f2f0600013",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PadicMemRangeCompleteDvrPadicAlgClStatement": {
+      "baseline_blob": "b77019ab118e874af6cd438a595a6d2c1b1284c5",
+      "candidate_blob": "580421d30145d1e9b472330c4bfdc3aa936ade2e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PadicMemRangeCompleteDvrPadicAlgCl"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PadicMemRangeCompleteDvrPadicAlgCl"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PolyGrowthSpreadOfIntegralMonodromy": {
+      "baseline_blob": "8ccfa53d0ae4c8968d8b1dc7bb82d59a8e1ac567",
+      "candidate_blob": "8ccfa53d0ae4c8968d8b1dc7bb82d59a8e1ac567",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PolyGrowthSpreadOfIntegralMonodromyStatement": {
+      "baseline_blob": "0a9aa22d42f4dc0953884e0d690132bbd51ab805",
+      "candidate_blob": "108687d42cb0c8cd01e43185c16c22c52b1c4b36",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PolyGrowthSpreadOfIntegralMonodromy"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PolyGrowthSpreadOfIntegralMonodromy"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PosSemidefQuadraticAdjointPairBound": {
+      "baseline_blob": "ad5496b74fe0a684bb866cf676d858467f545f5c",
+      "candidate_blob": "ad5496b74fe0a684bb866cf676d858467f545f5c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PosSemidefQuadraticAdjointPairBoundStatement": {
+      "baseline_blob": "3f60ee1e45e759a2faf78623421f72afd22f462a",
+      "candidate_blob": "7f3fa107d85c6be222d00d3e11e6f07626f1bc8c",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PosSemidefQuadraticAdjointPairBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PosSemidefQuadraticAdjointPairBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PositiveQuadraticLowerBound": {
+      "baseline_blob": "cded1d731319f154971978c61ed1f7dc10434773",
+      "candidate_blob": "cded1d731319f154971978c61ed1f7dc10434773",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PositiveQuadraticLowerBoundStatement": {
+      "baseline_blob": "af8ae12f87387cf3f0407373963e69ea6226709e",
+      "candidate_blob": "4395d7040554167128ce919e52f023ff5582d21a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PositiveQuadraticLowerBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PositiveQuadraticLowerBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowMapsTorsionIntoSmulTop": {
+      "baseline_blob": "b5d795054418374c90214f1369d60a9978218566",
+      "candidate_blob": "b5d795054418374c90214f1369d60a9978218566",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowMapsTorsionIntoSmulTopStatement": {
+      "baseline_blob": "6e33d130d4ce3a612cd1188d351ef34be947f17c",
+      "candidate_blob": "adff276bbd7c0be8dddd18bafa17ff44fab99481",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowMapsTorsionIntoSmulTop"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowMapsTorsionIntoSmulTop"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ProperMapBumpFunctionExists": {
+      "baseline_blob": "ae7246078a5c77447a27351d871eb46caae6c0b4",
+      "candidate_blob": "ae7246078a5c77447a27351d871eb46caae6c0b4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ProperMapBumpFunctionExistsStatement": {
+      "baseline_blob": "fcf6a6c193999b8f34241380ac779e171335ab38",
+      "candidate_blob": "a871d60f1f0494ac3bdd4b857e48c0d0dafa88c8",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ProperMapBumpFunctionExists"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ProperMapBumpFunctionExists"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ReducedArtinianInvolutionIdempotentSplit": {
+      "baseline_blob": "87bbfda205202657e3937510447f1f3b804cddc4",
+      "candidate_blob": "87bbfda205202657e3937510447f1f3b804cddc4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ReducedArtinianInvolutionIdempotentSplitStatement": {
+      "baseline_blob": "b71681c8ed9f6b39a25c311ff2bcf196872a8262",
+      "candidate_blob": "0d60a7514bf193fc315b4f1cac162a3fffc4fb28",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ReducedArtinianInvolutionIdempotentSplit"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.ReducedArtinianInvolutionIdempotentSplit"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepTraceEqMulTrace": {
+      "baseline_blob": "876f920809c4fb5d5b1aa8901ee9491a18892033",
+      "candidate_blob": "876f920809c4fb5d5b1aa8901ee9491a18892033",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepTraceEqMulTraceStatement": {
+      "baseline_blob": "4a1444dfca7689ee9d1333d62f87673c204e4cf8",
+      "candidate_blob": "25b3cbd771a5fe4414c4b4cd3116f58c8225ee8f",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepTraceEqMulTrace"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RepTraceEqMulTrace"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RightInvariantGLOfUpperTriangularRightInvariant": {
+      "baseline_blob": "54b6a6129aa7468107d74a6fb74775d8df096c36",
+      "candidate_blob": "54b6a6129aa7468107d74a6fb74775d8df096c36",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RightInvariantGLOfUpperTriangularRightInvariantStatement": {
+      "baseline_blob": "06a599d7ee57ad0e13c4e0c4c850890f3c959e96",
+      "candidate_blob": "9ca2ed26543e22850300418e9c158ac98e7db5fd",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RightInvariantGLOfUpperTriangularRightInvariant"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.RightInvariantGLOfUpperTriangularRightInvariant"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzContinuousAtOfPointwiseOfBounded": {
+      "baseline_blob": "296702f135c1cab29e10d8d56ee4df20cb03c780",
+      "candidate_blob": "296702f135c1cab29e10d8d56ee4df20cb03c780",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzContinuousAtOfPointwiseOfBoundedStatement": {
+      "baseline_blob": "30872cde05a39afc2a550bfaf5feaad796e793a0",
+      "candidate_blob": "a15d281c8841a211e957f9b86ef6cc7ad54b477e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzContinuousAtOfPointwiseOfBounded"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzContinuousAtOfPointwiseOfBounded"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzDensityTransportLinearEquivChirp": {
+      "baseline_blob": "edb9163e29fec592426469018711b8ee1f7e9ee4",
+      "candidate_blob": "edb9163e29fec592426469018711b8ee1f7e9ee4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzDensityTransportLinearEquivChirpStatement": {
+      "baseline_blob": "0385e596ccd5e85324423584a3540d9c621d101c",
+      "candidate_blob": "fd654324cef68073a52be0c6632a98994c4b70c1",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzDensityTransportLinearEquivChirp"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SchwartzDensityTransportLinearEquivChirp"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SemilinearRankComparison": {
+      "baseline_blob": "756ab70deb4e2c44e988b79f2948094e491ac901",
+      "candidate_blob": "756ab70deb4e2c44e988b79f2948094e491ac901",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SemilinearRankComparisonStatement": {
+      "baseline_blob": "4923498b7b04f3d7d88ed13e1b092ab28be68051",
+      "candidate_blob": "46babf49dd0cf1056893e8725898c75c0b2fbaa9",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SemilinearRankComparison"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SemilinearRankComparison"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmoothIntegralOverUnitCube": {
+      "baseline_blob": "5a5c1887ce6b6b7fbed96fcb7754e589a424e22d",
+      "candidate_blob": "5a5c1887ce6b6b7fbed96fcb7754e589a424e22d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmoothIntegralOverUnitCubeStatement": {
+      "baseline_blob": "c1775c337bb4e582c1783175ed45566ffa49dc01",
+      "candidate_blob": "8e94a5dc5aed52f85c5560a0257ddf5452f7dbf5",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmoothIntegralOverUnitCube"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SmoothIntegralOverUnitCube"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubsingletonOfAdicCompletionTensor": {
+      "baseline_blob": "18cb6f2e08f69c8bb19cbb0fcf5f900067ea603d",
+      "candidate_blob": "18cb6f2e08f69c8bb19cbb0fcf5f900067ea603d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubsingletonOfAdicCompletionTensorStatement": {
+      "baseline_blob": "c52d18903101203d70f4e4f497e0143a3ad3f7f6",
+      "candidate_blob": "596d4961f0ee39ba7f3bccb24d654fb367da882e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubsingletonOfAdicCompletionTensor"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubsingletonOfAdicCompletionTensor"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SumTranslatesEqDoubleCosetAverage": {
+      "baseline_blob": "a64ced854a0c5d0bb8ac713fee6a47edadacf15d",
+      "candidate_blob": "a64ced854a0c5d0bb8ac713fee6a47edadacf15d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SumTranslatesEqDoubleCosetAverageStatement": {
+      "baseline_blob": "f0082b2b5469f79d13045beafccc7829c377a418",
+      "candidate_blob": "abb547838dd43d9ba061c79356b670feb47a798b",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SumTranslatesEqDoubleCosetAverage"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.SumTranslatesEqDoubleCosetAverage"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TensorCentralizerInjectiveCommutantEq": {
+      "baseline_blob": "ae121eabadd6671cee228a7f8bf2a20716abee04",
+      "candidate_blob": "ae121eabadd6671cee228a7f8bf2a20716abee04",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TensorCentralizerInjectiveCommutantEqStatement": {
+      "baseline_blob": "7fe51036a4af6ce3a619ab34a4348cdcf6445a67",
+      "candidate_blob": "1ed76549670f15e6fc9260197f7e32852303ee91",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TensorCentralizerInjectiveCommutantEq"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TensorCentralizerInjectiveCommutantEq"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCountLogConcavePrimePowers": {
+      "baseline_blob": "3dd3fa36abf9a723c8ebc332b0f394ee2aa19092",
+      "candidate_blob": "3dd3fa36abf9a723c8ebc332b0f394ee2aa19092",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCountLogConcavePrimePowersStatement": {
+      "baseline_blob": "a9efdf5548ac909e65505d09e017ea35eb2c09d8",
+      "candidate_blob": "24f67986bca079480cf365255f847819e22c378b",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCountLogConcavePrimePowers"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionCountLogConcavePrimePowers"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionTwoGeneratorsGlobal": {
+      "baseline_blob": "7c248428028805db9eab8fb1af39c696fdcc7ee1",
+      "candidate_blob": "7c248428028805db9eab8fb1af39c696fdcc7ee1",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionTwoGeneratorsGlobalStatement": {
+      "baseline_blob": "4543fd59a8840c564019bd8f87d9a9602bef843d",
+      "candidate_blob": "300bfffbc18970ee6c1d5b9b60560dd2579ce6e0",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionTwoGeneratorsGlobal"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsionTwoGeneratorsGlobal"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnipotentMatrixCoefficientsMem": {
+      "baseline_blob": "f89be3304af53aeabca72a060a187a7b37878165",
+      "candidate_blob": "f89be3304af53aeabca72a060a187a7b37878165",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnipotentMatrixCoefficientsMemStatement": {
+      "baseline_blob": "e3225fb5e08981c27b96b4d6b2f69c6fa8e3ee76",
+      "candidate_blob": "c55cb3883cd51153c94763eb016b86f59fc4bba9",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnipotentMatrixCoefficientsMem"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnipotentMatrixCoefficientsMem"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitLogSpanTraceZero": {
+      "baseline_blob": "bab66a79b2e6dac939e555ae7ac5e262e68b2317",
+      "candidate_blob": "bab66a79b2e6dac939e555ae7ac5e262e68b2317",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitLogSpanTraceZeroStatement": {
+      "baseline_blob": "5a7853b058fd0be9bc986aed36edda8ff7fa9ad3",
+      "candidate_blob": "91348df9ed6dae615ddda0db625a1b40ad9cf70b",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitLogSpanTraceZero"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UnitLogSpanTraceZero"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UniversallyClosedOfClosedCoverInUniversallyClose": {
+      "baseline_blob": "d240658e651be402f670d5dc49623c1aaa89314f",
+      "candidate_blob": "d240658e651be402f670d5dc49623c1aaa89314f",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UniversallyClosedOfClosedCoverInUniversallyCloseStatement": {
+      "baseline_blob": "85e61062dcd3689d813b95ec72243038298731a0",
+      "candidate_blob": "11c0d8abf9adf178d1e0ad3a180d4f711b876b21",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UniversallyClosedOfClosedCoverInUniversallyClose"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.UniversallyClosedOfClosedCoverInUniversallyClose"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeaklyConvergentSchwartzBounded": {
+      "baseline_blob": "e892e1e3c5dd2e176978af3fdc0e362d40f11544",
+      "candidate_blob": "e892e1e3c5dd2e176978af3fdc0e362d40f11544",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeaklyConvergentSchwartzBoundedStatement": {
+      "baseline_blob": "b9e415db075d829a58061e4e9dadf64208bccf53",
+      "candidate_blob": "1fe41668227de43dc402939227c6a8ed8db252b5",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeaklyConvergentSchwartzBounded"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.WeaklyConvergentSchwartzBounded"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.FlagMeasures.AeEqOfDenseOfLocalSqBound": {
+      "baseline_blob": "968193e9e9da80de250994c7fc515d22188b64f4",
+      "candidate_blob": "968193e9e9da80de250994c7fc515d22188b64f4",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.FlagMeasures.AeEqOfDenseOfLocalSqBoundStatement": {
+      "baseline_blob": "15a913409a765e7907d41cc0b257bf41801d093b",
+      "candidate_blob": "1b7a447f74b770c01c531f0c75232f85bdaed8ab",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.FlagMeasures.AeEqOfDenseOfLocalSqBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.FlagMeasures.AeEqOfDenseOfLocalSqBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsChooseSmallPadicValAxInduction": {
+      "baseline_blob": "dda8324ff7232ea213d009aa60b3644745494f0b",
+      "candidate_blob": "dda8324ff7232ea213d009aa60b3644745494f0b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsChooseSmallPadicValAxInductionStatement": {
+      "baseline_blob": "7ede6d8637991c0382cac67e21adca690bd406b4",
+      "candidate_blob": "2dc5989845fcd95290b7c963ae96f49150dcb458",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsChooseSmallPadicValAxInduction"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsChooseSmallPadicValAxInduction"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.MemOfSumMulPowMemOfValuationZpow": {
+      "baseline_blob": "e8d8feca285104048e75579a2a96f71f1b6a407d",
+      "candidate_blob": "e8d8feca285104048e75579a2a96f71f1b6a407d",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.MemOfSumMulPowMemOfValuationZpowStatement": {
+      "baseline_blob": "a1fb7142f4f5038b08540b010cdd85540ec74321",
+      "candidate_blob": "7835c952a0d1f0fe5f7da306f118816fcbad31c1",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.MemOfSumMulPowMemOfValuationZpow"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.MemOfSumMulPowMemOfValuationZpow"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.SelfDualHermitianLatticeExistsNormOneMod": {
+      "baseline_blob": "9bc62f9a42acff6803304cb0956293ded87c636c",
+      "candidate_blob": "9bc62f9a42acff6803304cb0956293ded87c636c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.SelfDualHermitianLatticeExistsNormOneModStatement": {
+      "baseline_blob": "72aef9efb0bc6b7797e3cd592374882c53fdfded",
+      "candidate_blob": "c4900ad3061de1ffc6d327579311e9b7c7b63a93",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.SelfDualHermitianLatticeExistsNormOneMod"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.SelfDualHermitianLatticeExistsNormOneMod"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ValuationZetaSubOnePowTotient": {
+      "baseline_blob": "c464463a1f5fc720d4de66e6750b350c6d68b246",
+      "candidate_blob": "c464463a1f5fc720d4de66e6750b350c6d68b246",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ValuationZetaSubOnePowTotientStatement": {
+      "baseline_blob": "e99606e9faef77f605ca129d54b6a608b48dc40c",
+      "candidate_blob": "ac7b393cfd2bb5b87d17e845b914225fbf7e829e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ValuationZetaSubOnePowTotient"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ValuationZetaSubOnePowTotient"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.QuadraticAtMostTwoPrimesOver": {
+      "baseline_blob": "6f67a9dbb11e2ef79ba91e7cdfed1a8c12547c6e",
+      "candidate_blob": "6f67a9dbb11e2ef79ba91e7cdfed1a8c12547c6e",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.QuadraticAtMostTwoPrimesOverStatement": {
+      "baseline_blob": "960478082cc75ed63e823f8817ba21480bff87e6",
+      "candidate_blob": "5486609590f9771f8c37e719dc76efc4ca3c33e2",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.QuadraticAtMostTwoPrimesOver"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.QuadraticAtMostTwoPrimesOver"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsHyperbolicCompletion": {
+      "baseline_blob": "91e8579532a863901f164dbfe665ba6e3d75f853",
+      "candidate_blob": "91e8579532a863901f164dbfe665ba6e3d75f853",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsHyperbolicCompletionStatement": {
+      "baseline_blob": "34e58bac25cedbd4eede685e6790d01f2ef316b5",
+      "candidate_blob": "a9cb349cf6453b83a0c2375c43167d2805f46e90",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsHyperbolicCompletion"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsHyperbolicCompletion"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.IntegrableOnFundamentalDomainOfCocompact": {
+      "baseline_blob": "37984c0f799d35fb117aa381ad6fc1845f40186b",
+      "candidate_blob": "37984c0f799d35fb117aa381ad6fc1845f40186b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.HeightProofs.IntegrableOnFundamentalDomainOfCocompactStatement": {
+      "baseline_blob": "b3757b93f714c29ad21e6817310fbcd1fa010896",
+      "candidate_blob": "158e150cf1951b5bcc8f67f852e04ea9d40582e0",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.HeightProofs.IntegrableOnFundamentalDomainOfCocompact"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.HeightProofs.IntegrableOnFundamentalDomainOfCocompact"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardLeOfDoubleAnnihilatorPairing": {
+      "baseline_blob": "f76a5d0bab5ac6261bb2b07cf345cb05ce57389e",
+      "candidate_blob": "f76a5d0bab5ac6261bb2b07cf345cb05ce57389e",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardLeOfDoubleAnnihilatorPairingStatement": {
+      "baseline_blob": "38adb5865d32271e40a82ab0d572b86f8966ccf5",
+      "candidate_blob": "db0a8930fc83a39437228eda9ad53e239b7b5f45",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardLeOfDoubleAnnihilatorPairing"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardLeOfDoubleAnnihilatorPairing"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardQuotientEqOfPowSubSelfMem": {
+      "baseline_blob": "d897f289ab8382d9df5d4e54c517a5783ec763eb",
+      "candidate_blob": "d897f289ab8382d9df5d4e54c517a5783ec763eb",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardQuotientEqOfPowSubSelfMemStatement": {
+      "baseline_blob": "14afc21b61ac0979520ceab331e9d69f7209b49d",
+      "candidate_blob": "daef0b8e2b72aac753657adba0d4b0bff157d786",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardQuotientEqOfPowSubSelfMem"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CardQuotientEqOfPowSubSelfMem"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ChainLeIInfSupPowSmulTopOfPrecomplete": {
+      "baseline_blob": "88237e78e1758e15cda7ef8f281b327c2528526c",
+      "candidate_blob": "88237e78e1758e15cda7ef8f281b327c2528526c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ChainLeIInfSupPowSmulTopOfPrecompleteStatement": {
+      "baseline_blob": "daf72e62f394d9235e5730da5aa7ca3b2dd38a20",
+      "candidate_blob": "7902134908093dcfd95b1ba2426a4b6b2593df8f",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ChainLeIInfSupPowSmulTopOfPrecomplete"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ChainLeIInfSupPowSmulTopOfPrecomplete"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CharpolyMulLeftSeparableOfAdjoinEqTop": {
+      "baseline_blob": "3ac425e434620be2e8b4663c7aad1d1bd603e3a7",
+      "candidate_blob": "3ac425e434620be2e8b4663c7aad1d1bd603e3a7",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CharpolyMulLeftSeparableOfAdjoinEqTopStatement": {
+      "baseline_blob": "4144d280b02f2234328839500325a943d8a86398",
+      "candidate_blob": "f9e085468f9cb5e95bbef7e9baabf4f9554f6949",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CharpolyMulLeftSeparableOfAdjoinEqTop"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CharpolyMulLeftSeparableOfAdjoinEqTop"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBasisBoundedModuleValuationRingPi": {
+      "baseline_blob": "8c8c0f244f5b483676b0c11b0a47008b43f9cdc8",
+      "candidate_blob": "8c8c0f244f5b483676b0c11b0a47008b43f9cdc8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBasisBoundedModuleValuationRingPiStatement": {
+      "baseline_blob": "f79c73df9a1829cad4c1b5365aaad1584175673c",
+      "candidate_blob": "b228a0833f631ee2ef8a0aed86ac4802608caa5b",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBasisBoundedModuleValuationRingPi"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsBasisBoundedModuleValuationRingPi"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteFreeModuleCompactAdicDvr": {
+      "baseline_blob": "a8e08b5d229e0383abcd81512f5ac416bd5953da",
+      "candidate_blob": "a8e08b5d229e0383abcd81512f5ac416bd5953da",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteFreeModuleCompactAdicDvrStatement": {
+      "baseline_blob": "591f5a59b74913ae8c4f1777f4126c0b60393fd3",
+      "candidate_blob": "f152684146dbdf1dab471cd1ec237d94fe6ec607",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteFreeModuleCompactAdicDvr"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteFreeModuleCompactAdicDvr"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.MonoidAlgebraExistsRightInvOfMapField": {
+      "baseline_blob": "b33d6d0952132fb90ab7bf37a13aeb036bdad2a5",
+      "candidate_blob": "b33d6d0952132fb90ab7bf37a13aeb036bdad2a5",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.MonoidAlgebraExistsRightInvOfMapFieldStatement": {
+      "baseline_blob": "e887e7079521fc0ed25619fec07e0c60a728c2c9",
+      "candidate_blob": "eb1987af1a9014cf81bf94bf0ade84e42c3bb3bc",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.MonoidAlgebraExistsRightInvOfMapField"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.MonoidAlgebraExistsRightInvOfMapField"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.NormEqMulNormIdempotentCorner": {
+      "baseline_blob": "b0f7233565f5562da2c70772976924b36366243f",
+      "candidate_blob": "b0f7233565f5562da2c70772976924b36366243f",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.NormEqMulNormIdempotentCornerStatement": {
+      "baseline_blob": "83cbb35e82118a8ae39de522fefba97474aacd25",
+      "candidate_blob": "f9fafb17bc62e541ea5abb247b4920ab1ec3e60f",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.NormEqMulNormIdempotentCorner"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.NormEqMulNormIdempotentCorner"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ResidueTopFactorThroughBottom": {
+      "baseline_blob": "8226f58be41c8301f9eb42dea2ccec730ff56413",
+      "candidate_blob": "8226f58be41c8301f9eb42dea2ccec730ff56413",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ResidueTopFactorThroughBottomStatement": {
+      "baseline_blob": "acce2b4135a08b61b56792c5dedcfddb0dfbef16",
+      "candidate_blob": "a52656875a6dbd9b2d5aa12b330b060b1fc9bd51",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ResidueTopFactorThroughBottom"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ResidueTopFactorThroughBottom"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SpeiserDescentSpan": {
+      "baseline_blob": "9621755d1e5f5cbc72c0f0a3c84960f60caed245",
+      "candidate_blob": "9621755d1e5f5cbc72c0f0a3c84960f60caed245",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SpeiserDescentSpanStatement": {
+      "baseline_blob": "a439dabdeb712466455e9dbc9642a0df383a9724",
+      "candidate_blob": "65fa8b27c4de0c55228d494a30c0a177e532e7f3",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SpeiserDescentSpan"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SpeiserDescentSpan"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TateWeightGraded": {
+      "baseline_blob": "e1b540c69777461c480371adbeeddf0ce22982e1",
+      "candidate_blob": "e1b540c69777461c480371adbeeddf0ce22982e1",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TateWeightGradedStatement": {
+      "baseline_blob": "fd233a0f4ef3a04625a77aae230126c1470de355",
+      "candidate_blob": "896bbabef8641ecfa3de958b870f5fec85bd298a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TateWeightGraded"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TateWeightGraded"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TensorProductBasisCoordinates": {
+      "baseline_blob": "67eb4818b0a26910f90cd212428d9288640ac76b",
+      "candidate_blob": "67eb4818b0a26910f90cd212428d9288640ac76b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TensorProductBasisCoordinatesStatement": {
+      "baseline_blob": "ccff3bcbe5d31d8b56a847b6273c0ba549e1d28a",
+      "candidate_blob": "d38737ec4e67cd52adda5a073d14b921bede0c0c",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TensorProductBasisCoordinates"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.TensorProductBasisCoordinates"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WindowAroundLastMaxNullSequence": {
+      "baseline_blob": "1711383b4055173178edd770c713d7aa9a081744",
+      "candidate_blob": "1711383b4055173178edd770c713d7aa9a081744",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WindowAroundLastMaxNullSequenceStatement": {
+      "baseline_blob": "809fbc2b0146eb3f80bd71c1da5517f4017e89cd",
+      "candidate_blob": "bcc85b218b900ed774f0f122bfcdb2d693161fa4",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WindowAroundLastMaxNullSequence"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WindowAroundLastMaxNullSequence"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CauchySliceEqRemovableExtension": {
+      "baseline_blob": "2dc3514b8f1e01c799cd213ef61390df55e1fd7f",
+      "candidate_blob": "2dc3514b8f1e01c799cd213ef61390df55e1fd7f",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CauchySliceEqRemovableExtensionStatement": {
+      "baseline_blob": "07ad7a75cb4149053a470f035063a7af830ea503",
+      "candidate_blob": "3d9f746c23077065242a778255c91d509c5cda6c",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CauchySliceEqRemovableExtension"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CauchySliceEqRemovableExtension"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoefficientBoundPeriodBasis": {
+      "baseline_blob": "a2b266b2e736c69b962921a8c2718b8943288229",
+      "candidate_blob": "a2b266b2e736c69b962921a8c2718b8943288229",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoefficientBoundPeriodBasisStatement": {
+      "baseline_blob": "d933d4eb662543f9ce2e64f44d9c5d014f33415b",
+      "candidate_blob": "b6fb6cc464388b5ad9a7b964f4e9384ec218eb0d",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoefficientBoundPeriodBasis"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoefficientBoundPeriodBasis"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ComapSingleSpanAlgebraMapNumberField": {
+      "baseline_blob": "2694c2debc838e13f7fca73d6c6b6641349d5800",
+      "candidate_blob": "2694c2debc838e13f7fca73d6c6b6641349d5800",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ComapSingleSpanAlgebraMapNumberFieldStatement": {
+      "baseline_blob": "0df5275a53b6cd7345db3874779cc13ff63226a0",
+      "candidate_blob": "843a099b280daf1544d7fafeaabea26dbef00cf5",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ComapSingleSpanAlgebraMapNumberField"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ComapSingleSpanAlgebraMapNumberField"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoordsEqPairingsRationalSymplecticBasis": {
+      "baseline_blob": "5128437579f6ca2fd33d09cd21513581d3aacc12",
+      "candidate_blob": "5128437579f6ca2fd33d09cd21513581d3aacc12",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoordsEqPairingsRationalSymplecticBasisStatement": {
+      "baseline_blob": "eca1f3aad20025a8d6c7dd5810944eb6c16d5b41",
+      "candidate_blob": "cb5f6149c4958196e113bb9ddbf1e9fd9ec74242",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoordsEqPairingsRationalSymplecticBasis"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.CoordsEqPairingsRationalSymplecticBasis"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsFinRepsProjectiveFinrankLeNumberField": {
+      "baseline_blob": "152e99e9f53d44a2b3f2d52d2ef89e8e1506026c",
+      "candidate_blob": "152e99e9f53d44a2b3f2d52d2ef89e8e1506026c",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsFinRepsProjectiveFinrankLeNumberFieldStatement": {
+      "baseline_blob": "30441b25d8f43236c7c51dba6eea6bc9c63f2177",
+      "candidate_blob": "0b4ad9162a72bd3680d0da753797a58b13148693",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsFinRepsProjectiveFinrankLeNumberField"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsFinRepsProjectiveFinrankLeNumberField"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsOpenAvoidingNonGeneric": {
+      "baseline_blob": "2ae47915f9a00e6d1dc3e267c6991a68a4ef90a1",
+      "candidate_blob": "2ae47915f9a00e6d1dc3e267c6991a68a4ef90a1",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsOpenAvoidingNonGenericStatement": {
+      "baseline_blob": "40954ab3a87ec3a9c9764d43ef8a9455ea98b308",
+      "candidate_blob": "1b67bd74b8d5290affcc218765a1a544966d23e8",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsOpenAvoidingNonGeneric"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsOpenAvoidingNonGeneric"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPrimitiveElementUnramified": {
+      "baseline_blob": "1394c4a25b560febc70bdb938fa0c57b274d38e8",
+      "candidate_blob": "1394c4a25b560febc70bdb938fa0c57b274d38e8",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPrimitiveElementUnramifiedStatement": {
+      "baseline_blob": "413c35ec80351a993ed5910de6b0ca22e8718311",
+      "candidate_blob": "e1a6dbd1e6aa29d0d364f3a26cb271050fbb8c11",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPrimitiveElementUnramified"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPrimitiveElementUnramified"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExtensionAcrossZeroOfExpTwoPiIBound": {
+      "baseline_blob": "9a2b93b68d8f0bcbae94b471f6a4423904f2df26",
+      "candidate_blob": "9a2b93b68d8f0bcbae94b471f6a4423904f2df26",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExtensionAcrossZeroOfExpTwoPiIBoundStatement": {
+      "baseline_blob": "26a92dd83d6c4be7d55d255a13dcfd9869d916d8",
+      "candidate_blob": "3868ab5ecc0b772d7f971f2f9507770bb88deded",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExtensionAcrossZeroOfExpTwoPiIBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExtensionAcrossZeroOfExpTwoPiIBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntTraceModEqSumResiduesSplitPrime": {
+      "baseline_blob": "f9bd7c3a936e87dadc2d2a8cad3ad2a22b690561",
+      "candidate_blob": "f9bd7c3a936e87dadc2d2a8cad3ad2a22b690561",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntTraceModEqSumResiduesSplitPrimeStatement": {
+      "baseline_blob": "92e7249579088733ad39785011a6a9f8e8e6a3ba",
+      "candidate_blob": "b76b29ac246504402d6676c78c1f1e99d9fed48e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntTraceModEqSumResiduesSplitPrime"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntTraceModEqSumResiduesSplitPrime"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntegralOfFiniteBaseChangeImage": {
+      "baseline_blob": "abc19e2a00454b439fb110ae76e54b05d2284419",
+      "candidate_blob": "abc19e2a00454b439fb110ae76e54b05d2284419",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntegralOfFiniteBaseChangeImageStatement": {
+      "baseline_blob": "22d2afd64e195fcad4146f8ade9b568aca5f4eca",
+      "candidate_blob": "e3f924516169d67eb26b21aafefa0d92ec0bce68",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntegralOfFiniteBaseChangeImage"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IntegralOfFiniteBaseChangeImage"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.KrullDimGenerizationDrop": {
+      "baseline_blob": "69e5543c3cbfd0cdb30b067d600ecb5b0f9371b1",
+      "candidate_blob": "69e5543c3cbfd0cdb30b067d600ecb5b0f9371b1",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.KrullDimGenerizationDropStatement": {
+      "baseline_blob": "4ee0c94037c567a61932f6026208671d28d4a1c8",
+      "candidate_blob": "172a9ffb8820838a9312ba87155efb49fb5492cb",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.KrullDimGenerizationDrop"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.KrullDimGenerizationDrop"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LatticeBasisDeterminantUnit": {
+      "baseline_blob": "27f8b27249ae631ea0b8f3fa13286d77960c0250",
+      "candidate_blob": "27f8b27249ae631ea0b8f3fa13286d77960c0250",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LatticeBasisDeterminantUnitStatement": {
+      "baseline_blob": "afef47deeb7590fb8b54146161c4a8597816fcb0",
+      "candidate_blob": "a4e0bf1053c119a12cf7e1280d4b2cec5758fe4e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LatticeBasisDeterminantUnit"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.LatticeBasisDeterminantUnit"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PosSemidefRealOfIntQuadFormNonneg": {
+      "baseline_blob": "cc4676aa1dbba284f72210c45fbbaaf7bfb8a6ab",
+      "candidate_blob": "cc4676aa1dbba284f72210c45fbbaaf7bfb8a6ab",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PosSemidefRealOfIntQuadFormNonnegStatement": {
+      "baseline_blob": "c81cd3d02975e23f6e2329dc2846cbf01b28cb0d",
+      "candidate_blob": "5ba4235ee0ba3c8f50fd1c36d81cc0303d44d579",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PosSemidefRealOfIntQuadFormNonneg"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PosSemidefRealOfIntQuadFormNonneg"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalHeightOneLocalization": {
+      "baseline_blob": "b5ce9b2594e1076dbb53a99f4686a7fd98f67b35",
+      "candidate_blob": "b5ce9b2594e1076dbb53a99f4686a7fd98f67b35",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalHeightOneLocalizationStatement": {
+      "baseline_blob": "f55a6d25bc2bbd92799b59fa22a358d9076431ad",
+      "candidate_blob": "0f43e3f0893a8ba83442e614928e7ac05e11212e",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalHeightOneLocalization"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PrincipalHeightOneLocalization"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.SchurComplementBlockQuadraticLowerBound": {
+      "baseline_blob": "36b3d09eba4fd088cf819a47e0e5c7f25e70edca",
+      "candidate_blob": "36b3d09eba4fd088cf819a47e0e5c7f25e70edca",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.SchurComplementBlockQuadraticLowerBoundStatement": {
+      "baseline_blob": "144e24093b50bd5f8aa5f2b5f18ab9b2137f428d",
+      "candidate_blob": "53f77e05ccfd6f7e7d295d7e3a3c87dde52afad4",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.SchurComplementBlockQuadraticLowerBound"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.SchurComplementBlockQuadraticLowerBound"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormLeOfRecurrenceGrowth": {
+      "baseline_blob": "415d8e0ac74aeb7494bb78ed01a7d54dafcb5f08",
+      "candidate_blob": "415d8e0ac74aeb7494bb78ed01a7d54dafcb5f08",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormLeOfRecurrenceGrowthStatement": {
+      "baseline_blob": "b1f530f89c51e1f4b9ebb02f38e21ec7bea248c7",
+      "candidate_blob": "3361a56e21973a5182e474ce6d5d511bdceeabf7",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormLeOfRecurrenceGrowth"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormLeOfRecurrenceGrowth"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IntertwinerMemISupRangeEqSumSmul": {
+      "baseline_blob": "20423a7d62333fbbb318360f9b0a79ba683e4024",
+      "candidate_blob": "20423a7d62333fbbb318360f9b0a79ba683e4024",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IntertwinerMemISupRangeEqSumSmulStatement": {
+      "baseline_blob": "3e4b127b4e88f882306e5c8e149604b8fc030a12",
+      "candidate_blob": "d94ecb9d886de1cbd3e785009f0ad31805b88b2a",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IntertwinerMemISupRangeEqSumSmul"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IntertwinerMemISupRangeEqSumSmul"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IrreducibleUnitaryVectorDensity": {
+      "baseline_blob": "419cc7707fe93d2fac4e2275140791acb028408b",
+      "candidate_blob": "419cc7707fe93d2fac4e2275140791acb028408b",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IrreducibleUnitaryVectorDensityStatement": {
+      "baseline_blob": "0f5920ca89819379b2388411f1ea4ff60a827c60",
+      "candidate_blob": "cfc8eba805064bf1d64b783b29358b83e745a5e9",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IrreducibleUnitaryVectorDensity"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.IrreducibleUnitaryVectorDensity"
+      ]
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceMatrixPiOperator": {
+      "baseline_blob": "8b37d8e258ecd901b79dc63618800dac3f58e2e3",
+      "candidate_blob": "8b37d8e258ecd901b79dc63618800dac3f58e2e3",
+      "imports": []
+    },
+    "Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceMatrixPiOperatorStatement": {
+      "baseline_blob": "2cc7fac93dea33cb6b5fa6b2680bad325023c838",
+      "candidate_blob": "f6c0cc95a97fa364e98800324d0cbd09d9581071",
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceMatrixPiOperator"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceMatrixPiOperator"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.FourierTransformMatrixSpaceInvolution": {
+      "baseline_blob": "f5ca72abb9ea2095150d5a1346634aa342e79b35",
+      "candidate_blob": "f5ca72abb9ea2095150d5a1346634aa342e79b35",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.FourierTransformMatrixSpaceInvolutionStatement": {
+      "baseline_blob": "b1d201cf43b6cb1d832c5d5024abddd1d82f045a",
+      "candidate_blob": "a76993f7f81695834c2e999a7e25cbd21b953671",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.FourierTransformMatrixSpaceInvolution"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.FourierTransformMatrixSpaceInvolution"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.LinearMapZeroOfInjectiveFullRank": {
+      "baseline_blob": "5eb22a5cf23e5c15ba206c5f0b6b189db98a0410",
+      "candidate_blob": "5eb22a5cf23e5c15ba206c5f0b6b189db98a0410",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.LinearMapZeroOfInjectiveFullRankStatement": {
+      "baseline_blob": "9664f2adb2ffcb2cc2181173a3bdadf46eb1fc55",
+      "candidate_blob": "12351ad2a3106e6ca54dd8effb7b9a510bf1ac45",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.LinearMapZeroOfInjectiveFullRank"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.LinearMapZeroOfInjectiveFullRank"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SemidirectProductHomeomorphOfClosedComplement": {
+      "baseline_blob": "61bbec520c74ec72f78555f144bf8d875b30c7fb",
+      "candidate_blob": "61bbec520c74ec72f78555f144bf8d875b30c7fb",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SemidirectProductHomeomorphOfClosedComplementStatement": {
+      "baseline_blob": "4196aa09f90b56aee62dff947da2d77903098422",
+      "candidate_blob": "c280f877e01be60fc243c1b5be645fae2121ed3a",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SemidirectProductHomeomorphOfClosedComplement"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SemidirectProductHomeomorphOfClosedComplement"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.TensorPrimeOverIdealCompletion": {
+      "baseline_blob": "21efc3ef318002a811e124bd60e54d799f26ac13",
+      "candidate_blob": "21efc3ef318002a811e124bd60e54d799f26ac13",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.TensorPrimeOverIdealCompletionStatement": {
+      "baseline_blob": "edc8a766d89a49336fa4d956059fc17b968a52fc",
+      "candidate_blob": "3c038d059e4bf4d3d3bcdc460c62a20b5a40f688",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.TensorPrimeOverIdealCompletion"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.TensorPrimeOverIdealCompletion"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UniformLowerBoundNearInjective": {
+      "baseline_blob": "60d2d0721615ea7a3268a14dbfce99c6bce61c36",
+      "candidate_blob": "60d2d0721615ea7a3268a14dbfce99c6bce61c36",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UniformLowerBoundNearInjectiveStatement": {
+      "baseline_blob": "d74aa5529db1e6e9780311a643a96347c00ac5bc",
+      "candidate_blob": "4b7b2714cce123d09cee8fe1b117c0d8d584a5e8",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UniformLowerBoundNearInjective"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UniformLowerBoundNearInjective"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.AdjoinInverseElementForm": {
+      "baseline_blob": "1b1ee183d052bede29cc90f1cb3e0d82b0aed7c6",
+      "candidate_blob": "1b1ee183d052bede29cc90f1cb3e0d82b0aed7c6",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.AdjoinInverseElementFormStatement": {
+      "baseline_blob": "d9c318816d4e56613db3ef909d6ddd0dfa3e1483",
+      "candidate_blob": "029343667e836e29490099e8a60748024bc8fd58",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.AdjoinInverseElementForm"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.AdjoinInverseElementForm"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.EigenProjectorFieldEmbedding": {
+      "baseline_blob": "9e452bc275f584fc182e5f80ebdb1c9070da1b00",
+      "candidate_blob": "9e452bc275f584fc182e5f80ebdb1c9070da1b00",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.EigenProjectorFieldEmbeddingStatement": {
+      "baseline_blob": "9bc551877e69420221d1db5fdc3580aff2f83287",
+      "candidate_blob": "df0413aa54947d401b8ac9fd65230670e36d74dd",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.EigenProjectorFieldEmbedding"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.EigenProjectorFieldEmbedding"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.NumberFieldMapsLocalRingUnique": {
+      "baseline_blob": "e7af5890889f68559e52dee37f692630f3192fd4",
+      "candidate_blob": "e7af5890889f68559e52dee37f692630f3192fd4",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.NumberFieldMapsLocalRingUniqueStatement": {
+      "baseline_blob": "cb83c80cbe5536ed8b2ba20a2c817cc997bfd47e",
+      "candidate_blob": "01891b2f08380ec4f45cff455482b5698d22331a",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.NumberFieldMapsLocalRingUnique"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.NumberFieldMapsLocalRingUnique"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrimeMemIffNotUnitLocalization": {
+      "baseline_blob": "263e64751c81dd22c94d8b84272f85e0c3561b93",
+      "candidate_blob": "263e64751c81dd22c94d8b84272f85e0c3561b93",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrimeMemIffNotUnitLocalizationStatement": {
+      "baseline_blob": "cf6d4bd37d0255d2f31067aa5b81b5d288ee7699",
+      "candidate_blob": "2ed0d134fb9d398f4cfeac077ddd345f06b8dcc7",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrimeMemIffNotUnitLocalization"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrimeMemIffNotUnitLocalization"
+      ]
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.SectionExtendsFromStalkPullback": {
+      "baseline_blob": "d2ffa1f8c2829cb9c50a850a0f773562ea53b0f7",
+      "candidate_blob": "d2ffa1f8c2829cb9c50a850a0f773562ea53b0f7",
+      "imports": []
+    },
+    "Development.AutomorphicSpectrum.Proofs.GeometryProofs.SectionExtendsFromStalkPullbackStatement": {
+      "baseline_blob": "7c5357218de724fab4cf4cd782cace3bd5fc9de9",
+      "candidate_blob": "2733664c3a8c6e52e6e39ec2d4173f56c6bf9eed",
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.SectionExtendsFromStalkPullback"
+      ],
+      "removed_lines": [
+        3
+      ],
+      "prerequisites": [
+        "Development.AutomorphicSpectrum.Proofs.GeometryProofs.SectionExtendsFromStalkPullback"
+      ]
+    }
+  }
+}

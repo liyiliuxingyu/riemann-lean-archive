@@ -15,10 +15,10 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: Frozen batch (0000 covers offsets 0–127, 0001 covers 128–255)
+        description: Frozen batch (0000 covers 0–127, 0001 covers 128–255, 0002 covers 256–383)
         type: choice
-        default: '0000'
-        options: ['0000', '0001']
+        default: '0002'
+        options: ['0000', '0001', '0002']
       resume_at:
         description: First target offset (skip only checkpoints already preserved)
         type: choice
@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     env:
-      GRH_BATCH: ${{ inputs.batch || '0001' }}
+      GRH_BATCH: ${{ inputs.batch || '0002' }}
       AUDIT: docs/verification-20261204/original-pr1
       LEAN_NUM_THREADS: '2'
       LEAN_ABORT_ON_PANIC: '1'
