@@ -13,16 +13,42 @@
 
 ## Comparator 结论
 
-正式日志 [`comparator.log`](comparator.log) 记录：题面匹配与公理检查通过；nanoda（普通及 paranoid）、Lean paranoid、lean4lean、con-leche、con-ron、Lean default 均接受解答。最终接受行是 `Your solution is okay!`。其中 lean4lean 检查 204,580 个声明；con-leche 与 con-ron 各接受 204,583 个声明。
+固定版本的 [Lake 比较逻辑](https://github.com/leanprover/lean4/blob/eb6cafb7290e8bd5f2937522d8d804f58f02bafc/src/lake/Lake/CLI/Check.lean#L515-L538) 先比较题面并筛查公理，成功后才调用内核。由执行次序和最终接受行可知这两步通过。[配置](../../../project/lean/compact/comparator.json)列出五项目标及允许的公理 `propext`、`Quot.sound`、`Classical.choice`。
 
-完整作业输出保存为 [`export-run.log`](export-run.log) 和 [`verify-run.log`](verify-run.log)。两份小型原始附件 [`export-evidence.zip`](export-evidence.zip) 与 [`verify-evidence.zip`](verify-evidence.zip) 已重新下载、核对 SHA-256 并通过 ZIP CRC 检查。
+| [Comparator 原始输出](comparator.log)行号 | 校验器 | 结论 |
+| ---: | --- | --- |
+| 2 | nanoda（项目配置） | 接受 |
+| 4 | Lean paranoid | 接受 |
+| 248–249 | lean4lean | 检查 204,580 个声明，接受 |
+| 251 | nanoda（paranoid 附带） | 接受 |
+| 253–254 | con-leche | 接受 204,583 个声明，`--verified` |
+| 256–257 | con-ron | 接受 204,583 个声明，`--verified` |
+| 259 | Lean default | 接受 |
+| 260 | Comparator | `Your solution is okay!` |
+
+两次 `run.sh` 的完整输出保存为 [`export-run.log`](export-run.log) 和 [`verify-run.log`](verify-run.log)。两份小型原始附件 [`export-evidence.zip`](export-evidence.zip) 与 [`verify-evidence.zip`](verify-evidence.zip) 已重新下载、核对 SHA-256 并通过 ZIP CRC 检查。汇总脚本会用 `grep` 再打印接受行，表中的次数只按 `comparator.log` 计算。
 
 ## 附件摘要边界
 
-| GitHub 附件 | ID | GitHub 报告的 SHA-256 | 本地复核 |
+| GitHub 附件 | ID | GitHub 报告的 SHA-256 | 复核范围 |
 | --- | ---: | --- | --- |
 | compact-comparator-export-evidence | 16423264288 | `2edc8feeb59baf82abb1f73140465586b0231652aea77211c978e708bb553c52` | 外层 ZIP 摘要及 CRC 均已核对 |
 | compact-comparator-evidence | 16444723135 | `919c1d803540c638f81a94411e0f79478ba45b2c657cc487106dd8002018dfa4` | 外层 ZIP 摘要及 CRC 均已核对 |
-| compact-comparator-exports | 16425105020 | `e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f` | 896,965,781 字节的外层 ZIP 未收入 Git；该值为 GitHub 服务端摘要。核验作业已对其解压后的两份导出重新散列并与上表一致 |
+| compact-comparator-exports | 16425105020 | `e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f` | 896,965,781 字节。上传作业、下载作业各自计算的外层 ZIP 摘要与 GitHub 记录相同。未在本地重新下载此 ZIP，也未将它收入 Git |
 
-机器可读固定收据见 [`receipt.json`](receipt.json)。
+2026-12-12 复核了[导出作业](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916/job/149151834451)和[核验作业](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916/job/149292918819)的[传输日志摘录](transfer.log)。下载阶段设置 `digest-mismatch: error`，记录预期值、下载实测值与成功终态。摘录按作业先后拼接，保留时间戳，原作业日志的行号范围从 1 起计，见[收据](receipt.json)的 `transfer_log`。
+
+## 附件过期后的复核与恢复
+
+在仓库根目录执行 `python3 docs/compact-comparator/verify_evidence.py`，即可核对 HEAD 的八个输入对象、两个证据 ZIP 与对应文件、跨作业传输记录、两个导出摘要及七次内核接受。该命令不重新调用 Lean。
+
+2026-12-12 从 MIT 重新取得[公开副本](../../verification-20261203/evidence.json)。两个压缩文件的长度与 SHA-256 均匹配此前记录。流式解压后，题面与解答各自的长度和 SHA-256 也都匹配本仓导出。以下命令在新目录中取回相同内容的核验输入，保留仓库生成的导出与公开副本各自的来源。公开副本不会重建 Actions 的外层 ZIP。
+
+```bash
+inputs=$(mktemp -d)
+curl -fL https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst -o "$inputs/challenge.ndjson.zst"
+curl -fL https://math.mit.edu/~drew/shortgrh/compact-solution.ndjson.zst -o "$inputs/compact-solution.ndjson.zst"
+python3 docs/compact-comparator/verify_evidence.py --public-dir "$inputs"
+```
+
+核验成功后，若需重新执行全部内核，在满足[运行脚本](../run.sh)依赖的干净 Ubuntu 工作副本上，将两份文件依次命名为 `Challenge.ndjson.zst` 和 `Main.ndjson.zst`，运行 `bash docs/compact-comparator/run.sh verify "$inputs"`。本次只复核公开副本及原始日志，未重复运行内核。

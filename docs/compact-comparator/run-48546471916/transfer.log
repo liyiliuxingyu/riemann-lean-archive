@@ -1,0 +1,54 @@
+2026-12-10T15:54:49.9089445Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-10T15:54:49.9096730Z with:
+2026-12-10T15:54:49.9104162Z   name: compact-comparator-exports
+2026-12-10T15:54:49.9112885Z   path: /home/runner/work/_temp/compact-comparator-exports/*.ndjson.zst
+2026-12-10T15:54:49.9118715Z   compression-level: 0
+2026-12-10T15:54:49.9121257Z   if-no-files-found: error
+2026-12-10T15:54:49.9124106Z   retention-days: 7
+2026-12-10T15:54:49.9124642Z   overwrite: false
+2026-12-10T15:54:49.9134336Z   include-hidden-files: false
+2026-12-10T15:54:49.9137006Z   archive: true
+2026-12-10T15:54:49.9140121Z ##[endgroup]
+2026-12-10T15:54:50.2435274Z With the provided path, there will be 2 files uploaded
+2026-12-10T15:54:50.2444318Z Artifact name is valid!
+2026-12-10T15:54:50.2452414Z Root directory input is valid!
+2026-12-10T15:54:50.5959933Z Uploading artifact: compact-comparator-exports.zip
+2026-12-10T15:54:50.6012845Z Beginning upload of artifact content to blob storage
+2026-12-10T15:54:57.8109906Z Uploaded bytes 896965781
+2026-12-10T15:54:57.8552346Z Finished uploading artifact content to blob storage!
+2026-12-10T15:54:57.8562536Z SHA256 digest of uploaded artifact is e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f
+2026-12-10T15:54:57.8564390Z Finalizing artifact upload
+2026-12-10T15:54:58.2703666Z Artifact compact-comparator-exports successfully finalized. Artifact ID 16425105020
+2026-12-10T15:54:58.2708175Z Artifact compact-comparator-exports has been successfully uploaded! Final size is 896965781 bytes. Artifact ID is 16425105020
+2026-12-10T15:54:58.2719639Z Artifact download URL: https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916/artifacts/16425105020
+2026-12-10T15:54:58.9728538Z Uploaded bytes 31251
+2026-12-10T15:54:59.0160954Z Finished uploading artifact content to blob storage!
+2026-12-10T15:54:59.0162545Z SHA256 digest of uploaded artifact is 2edc8feeb59baf82abb1f73140465586b0231652aea77211c978e708bb553c52
+2026-12-10T15:54:59.0164014Z Finalizing artifact upload
+2026-12-10T15:54:59.4972785Z Artifact compact-comparator-export-evidence successfully finalized. Artifact ID 16423264288
+2026-12-10T15:54:59.4974363Z Artifact compact-comparator-export-evidence has been successfully uploaded! Final size is 31251 bytes. Artifact ID is 16423264288
+2026-12-10T15:54:59.4979827Z Artifact download URL: https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916/artifacts/16423264288
+2026-12-10T15:55:29.0494015Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-10T15:55:29.0494503Z with:
+2026-12-10T15:55:29.0494740Z   name: compact-comparator-exports
+2026-12-10T15:55:29.0495093Z   path: /home/runner/work/_temp/compact-comparator-exports
+2026-12-10T15:55:29.0495430Z   merge-multiple: false
+2026-12-10T15:55:29.0495699Z   repository: liyiliuxingyu/riemann-lean-archive
+2026-12-10T15:55:29.0496013Z   run-id: 48546471916
+2026-12-10T15:55:29.0496246Z   skip-decompress: false
+2026-12-10T15:55:29.0496484Z   digest-mismatch: error
+2026-12-10T15:55:29.0496710Z ##[endgroup]
+2026-12-10T15:55:29.1980293Z Downloading single artifact
+2026-12-10T15:55:29.3834152Z Preparing to download the following artifacts:
+2026-12-10T15:55:29.3835502Z - compact-comparator-exports (ID: 16425105020, Size: 896965781, Expected Digest: sha256:e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f)
+2026-12-10T15:55:38.9857604Z SHA256 digest of downloaded artifact is e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f
+2026-12-10T15:55:38.9858806Z Artifact download completed successfully.
+2026-12-10T15:55:38.9859437Z Total of 1 artifact(s) downloaded
+2026-12-10T15:55:38.9867320Z Download artifact has finished successfully
+2026-12-10T19:17:06.2764991Z Uploaded bytes 10316
+2026-12-10T19:17:06.2941636Z Finished uploading artifact content to blob storage!
+2026-12-10T19:17:06.2942778Z SHA256 digest of uploaded artifact is 919c1d803540c638f81a94411e0f79478ba45b2c657cc487106dd8002018dfa4
+2026-12-10T19:17:06.2944071Z Finalizing artifact upload
+2026-12-10T19:17:06.7058955Z Artifact compact-comparator-evidence successfully finalized. Artifact ID 16444723135
+2026-12-10T19:17:06.7060578Z Artifact compact-comparator-evidence has been successfully uploaded! Final size is 10316 bytes. Artifact ID is 16444723135
+2026-12-10T19:17:06.7064321Z Artifact download URL: https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471916/artifacts/16444723135

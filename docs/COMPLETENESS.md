@@ -1,8 +1,10 @@
 # 仓库完整性：范围、证据与复查方法
 
+**2026-12-12 更新。** [紧凑版 Comparator 拆分复验](compact-comparator/run-48546471916/README.md)已成功。上传端、下载端与 GitHub 记录三处的 ZIP 摘要一致。独立取得的两个 MIT 公开副本解压后均与本仓导出的长度和 SHA-256 相符。下文较早的检查范围按当时情况保留。
+
 **2026-12-10 补记。** 本仓固定紧凑源码的首次托管运行已生成两份导出，完成题面、公理及四种内核检查后超时；另已核对原始归档与候选的全树缓存结果及候选第 0000、0001 批共 512 个已编译、已冷恢复的模块。[分项核验与后续作业](verification-20261210/README.md)
 
-**2026-12-03 补记。** 已交付[398 页中文全译本](natural-language/README.md)，并在本地[独立核验 MIT 发布的紧凑版导出](verification-20261203/README.md)，五个公开目标均获接受。本仓尚须由源码重新生成导出；原始大工程的本仓完整重编及手稿的独立数学审阅也待完成。以下保留 11 月 26 日审计时的范围。
+**2026-12-03 补记。** 已交付[398 页中文全译本](natural-language/README.md)，并在本地[独立核验 MIT 发布的紧凑版导出](verification-20261203/README.md)，五个公开目标均获接受。当时本仓尚未由源码重新生成导出。原始大工程的完整重编及手稿的独立数学审阅仍待完成。以下保留 11 月 26 日审计时的范围。
 
 日期：2026-11-26。这里的“完整”指现有工程及归档清单中的文件有明确去向、当前紧凑工程具备构建与续作所需的源码和配置、已验证结论有可保存的证据。中文数学稿的待展开部分、独立内核复核等研究任务另见[接续说明](CONTINUATION.md)。
 
@@ -38,6 +40,8 @@ python3 tools/verify_compact_delivery.py --output /tmp/compact-delivery-check.js
 ```
 
 工具要求 Python 3.11+ 与 Git，使用标准库。它检查缺失、多余的紧凑源文件、字节变化、错误的目录对象、CI 报告和被测输入之间的不一致；失败返回非零。验证器的 17 个小型正负例记录见[测试记录](../audits/repository_completeness_20261126/integrity_guard_cases.json)，[测试源码](../audits/repository_completeness_20261126/check_integrity_guard_cases.py)可复跑。这项快速检查不会重新运行 Lean。
+
+交付 CI 还对照[紧凑版验收日志](compact-comparator/run-48546471916/README.md)检查传输摘要与最终接受行，并对[候选批次](verification-20261204/original-pr1/candidate-batch/README.md) 0001、0002 的已存命令日志、逐名编译及恢复事件、检查点、映射和收据做离线核对。重新解包 `.ltar` 的字节验证需要指定固定的 `leantar`，单独执行。
 
 ## 第三步：保存完整构建和五个出口的实际验收
 

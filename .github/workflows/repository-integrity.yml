@@ -38,7 +38,18 @@ jobs:
             /tools/verify_compact_delivery.py
       - name: Verify files, retained archive trees and successful CI inputs
         run: python3 tools/verify_compact_delivery.py --output "$RUNNER_TEMP/delivery-integrity.json"
+      - name: Cross-check compact Comparator transfers and acceptance logs
+        run: python3 docs/compact-comparator/verify_evidence.py
+      - name: Verify archived candidate checkpoints against source-build and cold-restore logs
+        working-directory: docs/verification-20261204/original-pr1/candidate-batch
+        run: |
+          for batch in 0001 0002; do
+            python3 check_archived_batch.py --manifest "batch-$batch.json" --evidence "evidence-$batch"
+          done
       - name: Summarize the verification scope
         if: success()
         run: |
-          printf '%s\n' '## Delivery integrity passed' 'The checked files match the delivery manifest. Retained archive Git objects and the inputs of the recorded successful full Lean build are unchanged.' 'This job does not rebuild Lean or redownload the large annotation text.' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' '## Delivery integrity passed' \
+            'Files match the manifest. Archive objects and inputs of the recorded Lean build and Comparator run are unchanged.' \
+            'The archived Comparator logs and the batch 0001 and 0002 checkpoint inventories, receipts and module events agree.' \
+            'This offline job does not run Lean, unpack native compiler products or download the original large artifacts.' >> "$GITHUB_STEP_SUMMARY"

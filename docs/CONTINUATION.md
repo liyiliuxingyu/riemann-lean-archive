@@ -1,6 +1,6 @@
 # 接续说明
 
-更新时间：2026-12-10。仓库：`liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
+更新时间为 2026-12-12。仓库为 `liyiliuxingyu/riemann-lean-archive`。优先从[完整性说明](COMPLETENESS.md)、[紧凑工程](../project/lean/compact/README.md)及[中文代码导航](LEAN_COMPACT_GUIDE.md)开始。
 
 ## 已完成与实际通过
 
@@ -19,16 +19,20 @@
 
 - 12 月 10 日已取回两份原始工程全树复验日志和候选第 0000 批的八个原生检查点，实测核对文件及源码编译、冷恢复事件；紧凑 Comparator 第一次运行的原始日志和超时位置已经归档。[汇总及直接入口](verification-20261210/README.md)
 
+- 紧凑版[拆分复验](compact-comparator/run-48546471916/README.md)已成功。固定源码生成的 Challenge 为 354,827,875 字节，Main 为 5,172,274,528 字节。七次内核检查和 Comparator 均接受。2026-12-12 补查了上传端、下载端与 GitHub 三处 ZIP 摘要，三者相同。另从 MIT 重新取得两份公开副本，解压后的长度与 SHA-256 均匹配本仓导出。
+
+- [原始 PR #1 第 0002 批](verification-20261204/original-pr1/candidate-batch/evidence-0002/README.md)通过源码编译、冷恢复及本地解包复核。256 条 `Built` 与 256 条 `Unpacked` 逐名一致。8 组原生检查点、107 份日志和 768 个编译产物的核验记录已归档。
+
 ## 尚未完成或尚未验证
 
-1. 原始 Lean 4.33.1 基线的 175,187 个项目模块已[通过全树缓存复验](verification-20261204/original-compressed/evidence/README.md)。此外，使用原始归档的两棵精确源码树及同一批已有产物复验，基线全部 183,893 项作业为最新，候选返回 3，4,436 个目标明确报告过期。[两端 Lake 日志及范围](verification-20261204/exact-trees/evidence/README.md)。候选已另外实编并冷恢复 [第 0000 批](verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md)和[第 0001 批](verification-20261204/original-pr1/candidate-batch/evidence-0001/README.md)。两批合计 512 个互不重合的项目模块，其中 256 个为修改目标。另在两个独立空项目缓存中实编了两端相同的 [7 个仅导入 Lean 自带库的模块](verification-20261210/original-core/README.md)，21 对输出一致。原始基线从空项目缓存的全树重编及候选全树验收仍待完成。
-2. 紧凑 Comparator 的[拆分复验](compact-comparator/run-48546471916/README.md)已成功。由固定源码提交生成的 Challenge 为 354,827,875 字节、Main 为 5,172,274,528 字节；传输后摘要逐项一致，全部七项内核检查和 Comparator 最终接受。手稿的全稿独立逐条审阅和同行评议仍待完成。
+1. 原始 Lean 4.33.1 基线的 175,187 个项目模块已[通过全树缓存复验](verification-20261204/original-compressed/evidence/README.md)。此外，使用原始归档的两棵精确源码树及同一批已有产物复验，基线全部 183,893 项作业为最新，候选返回 3，4,436 个目标明确报告过期。[两端 Lake 日志及范围](verification-20261204/exact-trees/evidence/README.md)。候选已另外实编并冷恢复 [第 0000 批](verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md)、[第 0001 批](verification-20261204/original-pr1/candidate-batch/evidence-0001/README.md)和[第 0002 批](verification-20261204/original-pr1/candidate-batch/evidence-0002/README.md)。三批合计 768 个互不重合的项目模块，其中 384 个为修改目标。另在两个独立空项目缓存中实编了两端相同的 [7 个仅导入 Lean 自带库的模块](verification-20261210/original-core/README.md)，21 对输出一致。原始基线从空项目缓存的全树重编及候选全树验收仍待完成。
+2. 手稿的全稿独立逐条审阅和同行评议仍待完成。
 3. 31 页中文导读保留归档原貌。短稿中省略的五组论证已经[对照全译本](natural-language/READING_CROSSWALK.md)，已[核对原始形式化、紧凑形式化与英文手稿从素数幂余项到五个定理的不同路线](verification-20261204/README.md)，已[补出旧稿漏列的 `LinkN` 输入及逐单位误差括号](verification-20261210/paper/GUIDE-LINKN.md)。手稿的三个新增局部核算涉及分歧列、共同限制点和 CM theta 整性，具体采用的上游前提见[审阅目录](verification-20261210/README.md)。
 4. 本次没有重新下载和散列全部 168.55 GB 注释正文；本轮远端元数据核对与既有字节检查通过固定 Git 对象关联。
 
 [草稿 PR #1](https://github.com/liyiliuxingyu/riemann-lean-archive/pull/1) 修改原始 Lean 4.33.1 归档，在该分支中去除重复导入并重构四项局部证明。所公开的独立测试覆盖这四项证明。整棵源码树在该分支的集成构建还待验证，当前紧凑版 CI 和五项目标重放都对应另一套源码。 12 月 3 日又比对了基线与草稿分支实际变化的 19,902 条源码路径、五份证明重构文件改动前后的九个 Git 对象，并重跑导入检查的两项回归测试。见[独立复查记录](verification-20261203/original-pr1.json)。
 
-若要复核原工程，入口是其固定工具链下的 `lake build Main`。MIT 公布的原工程解答导出为 61,570,595,788 字节，本次本地环境的总磁盘容量为 20 GiB。若要从紧凑版源码重新导出，可在空间充足的环境，从 `project/lean/compact/` 运行 `lake comparator --paranoid`，保存两份导出及校验和；现有紧凑版 CI 的范围、固定依赖和已有证据见[核验记录](verification-20261203/README.md)。
+若要复核原工程，入口是其固定工具链下的 `lake build Main`。MIT 公布的原工程解答导出为 61,570,595,788 字节，本次本地环境的总磁盘容量为 20 GiB。紧凑版可以在独立工作副本上按[两阶段工作流](../.github/workflows/compact-comparator.yml)生成并保存两份导出，再从导出执行核验。已通过的检查及其输入范围见[Comparator 收据](compact-comparator/run-48546471916/README.md)。
 
 [公开原始构建缓存](verification-20261204/original-cache/README.md)与本仓基线 175,187 个源模块逐一对应。完整缓存展开需要大容量存储。本轮已实编精简草稿三个修改模块的两个版本及新增 GammaFactor；101 个既有声明的完整类型和宇宙参数逐一相同。另以 Lean 内核重放了 CritLine 的局部证明项，具体覆盖及未覆盖部分见[原始 PR 核验](verification-20261204/original-pr1/README.md)。三份已公布的编译清单有[逐模块比较记录](verification-20261204/original-manifests/README.md)。
 
@@ -69,8 +73,8 @@ python3 tools/verify_compact_delivery.py
 - **全译本的数学审阅。** 从[全稿校核记录](natural-language/REVIEW-COMPLETE.md)和[全书覆盖表](natural-language/PROGRESS.md)定位原文。可循 §11.11、§11.16 的共同向量族，经 §11.17 回到 §3 的余体积上下界比较，逐项追踪定理条件。
 
 - **继续精简 Lean：**从 `src/Main.lean` 的五个出口及 `src/New/Main.lean` 开始，按中文导航追溯共享输入。全部 794 个模块在导入闭包内，不能仅凭文件名或文本搜索没有引用就删除。一次修改一处，保留命题和假设，随后重建受影响模块并完成最终接口/公理验收。
-- **独立验证。** 已保存[本地导出重放及外部原始工程验证的来源](verification-20261203/README.md)。继续验证时从本仓固定紧凑源码重新生成解答与题面导出，核对哈希，再运行完整的 Comparator。题面中五个待证目标的名称及本次核验结果可与原始日志逐项比对。
-- **原始 PR #1 分批续编。** 已重新编译四个既有改动模块的前后版本，另编译一个新增模块。可使用[候选新增模块的真实 Lake 检查点](verification-20261204/original-pr1/resume/README.md)验证跨作业恢复，也可导入[十模块检查点](verification-20261204/original-pr1/candidate-slice/README.md)及[第 0000 批的八个检查点](verification-20261204/original-pr1/candidate-batch/evidence-0000/README.md)。第 0001 批排序偏移 128–255 已[通过托管验收](https://github.com/liyiliuxingyu/riemann-lean-archive/actions/runs/48546471903)，256 个编译事件与冷恢复事件逐名一致，768 个实际解包产物的长度和 SHA-256 均匹配。[八组新检查点及核验记录](verification-20261204/original-pr1/candidate-batch/evidence-0001/README.md)。按小闭包清单继续编译时，下一个未覆盖的零基偏移为 256。
+- **复查紧凑版。** 在根目录运行 `python3 docs/compact-comparator/verify_evidence.py`。它读取已保存的两个 ZIP、传输日志与内核接受行。原始导出附件过期后可按[公开副本恢复步骤](compact-comparator/run-48546471916/README.md)取回同摘要的核验输入。固定输入未变时无需重新编译。
+- **原始 PR #1 分批续编。** [候选批次目录](verification-20261204/original-pr1/candidate-batch/README.md)列出选样规则、打包和离线复核命令。第 0002 批已覆盖零基偏移 256–383。下一批为 0003，可用 `freeze.py` 的 `--start 384 --count 128` 生成清单。当前工作流默认仍指向 0002，须先核对远端是否已有后续运行，并在同一次提交中同步清单、准备脚本和工作流的批次选项及推送默认值。批内 `resume_at` 从 0 计起。两端完整源码树的重编仍需单独核验。
 - **31 页中文导读。** 从[五组问题的对照](natural-language/READING_CROSSWALK.md)进入相应纸面推导及旧 Lean 文件，逐项核查旧稿所用参数和量词。
 - **变更后的交付：**更新相应文件清单；证明输入有变化时必须先完成新全量验收并保存证据，不能只刷新哈希把旧成功记录用于新证明。
 

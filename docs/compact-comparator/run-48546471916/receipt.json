@@ -3,8 +3,14 @@
   "run_id": 48546471916,
   "conclusion": "success",
   "exports": {
-    "Challenge": {"bytes": 354827875, "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"},
-    "Main": {"bytes": 5172274528, "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"}
+    "Challenge": {
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+    },
+    "Main": {
+      "bytes": 5172274528,
+      "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+    }
   },
   "acceptance": {
     "nanoda_configured": true,
@@ -17,8 +23,79 @@
     "final_line": "Your solution is okay!"
   },
   "artifacts": {
-    "export_evidence": {"id": 16423264288, "sha256": "2edc8feeb59baf82abb1f73140465586b0231652aea77211c978e708bb553c52", "locally_rehashed": true},
-    "verify_evidence": {"id": 16444723135, "sha256": "919c1d803540c638f81a94411e0f79478ba45b2c657cc487106dd8002018dfa4", "locally_rehashed": true},
-    "exports": {"id": 16425105020, "bytes": 896965781, "sha256": "e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f", "digest_source": "github-server", "decompressed_exports_rehashed_in_verify_job": true}
+    "export_evidence": {
+      "id": 16423264288,
+      "sha256": "2edc8feeb59baf82abb1f73140465586b0231652aea77211c978e708bb553c52",
+      "locally_rehashed": true,
+      "name": "compact-comparator-export-evidence",
+      "bytes": 31251
+    },
+    "verify_evidence": {
+      "id": 16444723135,
+      "sha256": "919c1d803540c638f81a94411e0f79478ba45b2c657cc487106dd8002018dfa4",
+      "locally_rehashed": true,
+      "name": "compact-comparator-evidence",
+      "bytes": 10316
+    },
+    "exports": {
+      "id": 16425105020,
+      "bytes": 896965781,
+      "sha256": "e9ffb44348049802eb119a39b9e103da721fbb2e0f3021c23abf55059462d58f",
+      "digest_source": "GitHub Actions API, upload and download job logs",
+      "decompressed_exports_rehashed_in_verify_job": true,
+      "name": "compact-comparator-exports",
+      "locally_rehashed": false,
+      "download_digest_matches": true
+    }
+  },
+  "run_attempt": 1,
+  "transfer_log": {
+    "file": "transfer.log",
+    "jobs": {
+      "export": {
+        "id": 149151834451,
+        "ranges": [
+          [
+            3193,
+            3208
+          ],
+          [
+            3315,
+            3321
+          ],
+          [
+            3338,
+            3344
+          ]
+        ]
+      },
+      "verify": {
+        "id": 149292918819,
+        "ranges": [
+          [
+            211,
+            223
+          ],
+          [
+            228,
+            231
+          ],
+          [
+            543,
+            549
+          ]
+        ]
+      }
+    }
+  },
+  "input_objects": {
+    ".github/workflows/compact-comparator.yml": "86ba6ebadeacd51bb2a161d32d817f50d5b63190",
+    "docs/compact-comparator/run.sh": "7487baeb890e4151db076a053a9803d79d1706b2",
+    "project/lean/compact/Challenge.lean": "4230ff8fe8b0265a44db348c22cd5f03a7c3f3fe",
+    "project/lean/compact/comparator.json": "41af22dfbc5566ecd62268b4fed5548c30a8f529",
+    "project/lean/compact/lake-manifest.json": "4fb97032cff9044f1ad40f17668f4fcb8ec6d2c7",
+    "project/lean/compact/lakefile.toml": "171c6a3a8cf59aaf629a4a2c8b5533ae1e80c611",
+    "project/lean/compact/lean-toolchain": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+    "project/lean/compact/src": "b834f80c6399db99d54ce171ba541c4a95a4f90f"
   }
 }
