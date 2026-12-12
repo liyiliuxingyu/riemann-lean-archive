@@ -4,9 +4,15 @@
 
 本仓库保存黎曼猜想相关工程及其可复查的证据。**紧凑版已在本仓库的 GitHub Actions 中完整构建，五个公开定理的类型和公理依赖均通过检查。** 2026 年 12 月 3 日，又在本地使用独立 Rust 检查器 con-ron 验证了 MIT 发布的题面与紧凑版解答导出，五个目标均获接受。该次检查没有从本仓库源码重新生成导出。原始 Lean 4.33.1 基线的 175,187 个项目模块已完整恢复，Lake 对 Main 的全树重新散列通过。[基线复验收据](docs/verification-20261204/original-compressed/evidence/README.md)。原始工程的全树源码重编和自然语言证明的独立数学审阅仍待完成。[命令、哈希及原始日志](docs/verification-20261203/README.md)
 
-## 2026 年 12 月 10 日核验进展
+## 2026 年 12 月 12 日核验进展
 
-原始 Lean 精简候选已完成[第 0002 批验收](docs/verification-20261204/original-pr1/candidate-batch/evidence-0002/README.md)。第 0000–0002 批累计从源码编译并冷恢复 384 个修改目标和 384 个前置模块，24 组原生检查点均已归档。此前用同一批缓存复验原始两棵完整源码树，基线通过，候选明确报告 4,436 个过期目标。紧凑版已由本仓源码生成题面与解答导出，传输前后摘要一致，全部内核检查及 Comparator 最终接受。[紧凑版日志与输入恢复](docs/compact-comparator/run-48546471916/README.md) · [验收与数学审阅](docs/verification-20261210/README.md)
+原始 PR #1 的[13 批小闭包验收](docs/verification-20261204/original-pr1/candidate-batch/README.md)全部通过。共 1,570 个删去重复导入的目标和 1,840 个未改前置，合计 3,410 个不同项目模块。对照公开基线读回 18,313 条声明，检查的类型、可读证明与定义值、导出公理记录均一致。各批还保留了完整编译与冷恢复日志、原生检查点和[可合并的 Lake 缓存](docs/verification-20261204/original-pr1/candidate-batch/join_stage.py)。
+
+用同一批缓存复验原始两棵完整源码树时，基线通过，候选明确报告 4,436 个过期目标。新验收的 13 批和单独验证的十模块切片合计覆盖其中 1,572 个。首份日志仍有 2,864 项未覆盖，后续重编还可能暴露新的过期项。[差集与下一组输入](docs/verification-20261204/original-pr1/candidate-batch/stale-frontier.json) · [接续说明](docs/CONTINUATION.md)
+
+[余体积估计复核](docs/verification-20261212/paper/volume.md)保留了手稿放宽之前的中间误差项，给出一个条件性单侧界。其[两步代数推导](docs/verification-20261212/paper/VolumeBound.lean)已由 Lean 4.33.1 验证，上游高度及整性估计仍待独立审阅。
+
+紧凑版已由本仓源码生成题面与解答导出，传输前后摘要一致，全部内核检查及 Comparator 最终接受。[紧凑版日志与输入恢复](docs/compact-comparator/run-48546471916/README.md) · [验收与数学审阅](docs/verification-20261210/README.md)
 
 31 页中文导读在从上同调长度推到几何尺寸界时漏列了同族假设 `LinkN`。校读稿列出这个输入的定义、传参位置和常数，也展开逐单位估计的误差括号。[导读订正及原始 Lean 声明](docs/verification-20261210/paper/GUIDE-LINKN.md)
 

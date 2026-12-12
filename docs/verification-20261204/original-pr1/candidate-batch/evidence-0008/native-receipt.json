@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "artifact_sha256": "6584548bd9d0311b5d4cfe7b679dbdd02beae33ee28938cb4f52aa49552f05cd",
+  "manifest_sha256": "08c0867ace05f40898269edc683cea608b720bdab14e418017384bd2ff706ac2",
+  "first_offset": 1024,
+  "end_offset_exclusive": 1152,
+  "changed_targets": 128,
+  "built_modules": 339,
+  "unpacked_modules": 339,
+  "checkpoints": 8,
+  "lean_release_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "leantar_sha256": "06d613dffd2a6fd996b095bfd835c2bb720886f9eb7e13ed2adddd7df4507bf3",
+  "leantar_version": "leantar 0.1.20",
+  "groups": [
+    {
+      "checkpoint": "checkpoint-1024",
+      "modules": 41,
+      "facet_bytes": {
+        "olean": 10760936,
+        "ilean": 672311,
+        "c": 114618
+      },
+      "trace_dep_hash_and_outputs_match": 41,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1040",
+      "modules": 48,
+      "facet_bytes": {
+        "olean": 15486928,
+        "ilean": 1021753,
+        "c": 225240
+      },
+      "trace_dep_hash_and_outputs_match": 48,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1056",
+      "modules": 47,
+      "facet_bytes": {
+        "olean": 11952464,
+        "ilean": 708828,
+        "c": 205741
+      },
+      "trace_dep_hash_and_outputs_match": 47,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1072",
+      "modules": 47,
+      "facet_bytes": {
+        "olean": 12432472,
+        "ilean": 695344,
+        "c": 125183
+      },
+      "trace_dep_hash_and_outputs_match": 47,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1088",
+      "modules": 47,
+      "facet_bytes": {
+        "olean": 15191712,
+        "ilean": 775084,
+        "c": 159774
+      },
+      "trace_dep_hash_and_outputs_match": 47,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1104",
+      "modules": 47,
+      "facet_bytes": {
+        "olean": 16867656,
+        "ilean": 947633,
+        "c": 340597
+      },
+      "trace_dep_hash_and_outputs_match": 47,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1120",
+      "modules": 48,
+      "facet_bytes": {
+        "olean": 17038000,
+        "ilean": 960124,
+        "c": 241228
+      },
+      "trace_dep_hash_and_outputs_match": 48,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1136",
+      "modules": 46,
+      "facet_bytes": {
+        "olean": 16979656,
+        "ilean": 814827,
+        "c": 187550
+      },
+      "trace_dep_hash_and_outputs_match": 46,
+      "trace_bytes_match_original": 0
+    }
+  ],
+  "facets_checked": 1113,
+  "trace_fields_matched": 371,
+  "trace_bytes_equal_original": 0,
+  "trace_rows_uncompressed_sha256": "5897cf802ec9c15220b09401971b91415d4b80328a15ebd75a7e9c96a97e8ab1"
+}

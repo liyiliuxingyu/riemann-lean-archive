@@ -17,6 +17,10 @@ from verify_artifact import EVENT, ROOT, SHA256, check, closure, decode, digest,
 from verify_unpacked import LEANTAR_SHA256, RELEASE_SHA256, verify_checkpoint
 
 
+# The first workflow had one fixed plan and no GRH_BATCH variable.
+FIRST_MANIFEST = "53b901a2b4e017b83566b2036964057823ca60db01be0ab15e410df3887303cb"
+
+
 def check_pins(receipt, plan):
     pins = decode((Path(__file__).resolve().parent.parent / "candidate-slice/slice-inputs.json").read_bytes())
     versions = pins["versions"]
@@ -46,24 +50,35 @@ class Checkpoint:
 
 def check_logs(folder, receipt, plan, groups):
     # Derive the expected events independently, including multiplicity and command boundaries.
-    expected, built = {}, set()
+    expected, built, argv = {}, set(), {}
+    # Only the runner's temporary directory is variable. Derive it from the first map.
+    mapping = next((c["argv"][-1] for c in receipt["commands"] if c["step"].endswith("-map")), "")
+    output = Path(mapping).parent.parent
+    check(output.is_absolute() and output.name == ROOT.rstrip("/") and ".." not in output.parts,
+          "checkpoint output path")
     for cp, group in groups.items():
         for i in range(0, len(group), 2):
-            fresh = closure(plan, group[i:i+2]) - built
-            expected[f"{cp}-{i:02}-compile"] = Counter(("Built", n) for n in fresh)
-            built.update(fresh)
+            pair = closure(plan, group[i:i+2])
+            step = f"{cp}-{i:02}-compile"
+            expected[step] = Counter(("Built", n) for n in pair - built)
+            argv[step] = ["--rehash", "-v", "build", *("+" + n + ":ltar" for n in sorted(pair))]
+            built.update(pair)
         for op in ("map", "stage", "cold-negative", "unstage"):
             expected[cp + "-" + op] = Counter()
-        expected[cp + "-cold-restore"] = Counter(("Unpacked", n) for n in closure(plan, group))
+        names = sorted(closure(plan, group))
+        expected[cp + "-cold-restore"] = Counter(("Unpacked", n) for n in names)
+        path, stage = str(output / cp / "full.jsonl"), str(output / cp / "stage")
+        argv[cp + "-map"] = ["--rehash", "build", *("+" + n + ":ltar" for n in names), "-o", path]
+        argv[cp + "-stage"] = ["cache", "stage", path, stage]
+        argv[cp + "-unstage"] = ["cache", "unstage", stage]
+        cold = ["--no-build", "--rehash", "-v", "build", *("+" + n for n in names)]
+        argv[cp + "-cold-negative"] = argv[cp + "-cold-restore"] = cold
     check([c["step"] for c in receipt["commands"]] == list(expected), "command sequence")
     for cmd in receipt["commands"]:
         step = cmd["step"]
         check(cmd["log"] == f"logs/{step}.log.gz" and
               cmd["exit"] == (3 if step.endswith("-cold-negative") else 0), step + " receipt")
-        if step.endswith(("-cold-negative", "-cold-restore")):
-            wanted = closure(plan, groups[step.split("-cold-")[0]])
-            check(cmd["argv"] == ["--no-build", "--rehash", "-v", "build", *("+" + n for n in sorted(wanted))],
-                  step + " cold check arguments")
+        check(cmd["argv"] == argv[step], step + " arguments")
 
     sources = {ROOT + c["log"]: c["step"] for c in receipt["commands"]}
     for name in ("mathlib-cache", "mathlib-rehash", "setup"):
@@ -114,21 +129,30 @@ def check_logs(folder, receipt, plan, groups):
     return len(observed), sum(size for size, _ in observed.values()), Counter(action for action, _ in EVENT.findall(events))
 
 
-def check_upload(folder, receipt, native, modules, log_count, log_bytes, events):
+def check_upload(folder, receipt, native, modules, log_count, log_bytes, events, members):
     record = decode((folder / "archive.json").read_bytes())
     lines = [s.split(" ", 1)[1] for s in (folder / "job-events.log").read_text().splitlines()]
     expected = [f"{c['step']} {c['exit']}" for c in receipt["commands"]]
     check([s for s in lines if s.startswith("checkpoint-")] == expected, "hosted command results")
     sha, size = record["artifact_sha256"], record["artifact_bytes"]
     run, oid, name = record["run_id"], record["artifact_id"], record["artifact_name"]
+    batch = f"{native['first_offset']//128:04}"
+    first = native["manifest_sha256"] == FIRST_MANIFEST
+    batch_env = {s.strip() for s in lines if s.strip().startswith("GRH_BATCH:")}
+    check(batch_env == (set() if first else {"GRH_BATCH: " + batch}), "hosted job batch")
+    check(re.fullmatch(r"[0-9a-f]{40}", record["workflow_commit"])
+          and f"Uploaded bytes {size}" in lines
+          and [s for s in lines if s.startswith("SHA256 digest of uploaded artifact is ")]
+              == [f"SHA256 digest of uploaded artifact is {sha}"], "upload digest or size")
     check(record["workflow_commit"] in lines and record["passed"] is True and record["conclusion"] == "success"
-          and name.endswith(f"-{run}-{record['attempt']}") and sha == native["artifact_sha256"]
-          and f"SHA256 digest of uploaded artifact is {sha}" in lines
+          and name == f"original-pr1-batch-{batch}-{run}-{record['attempt']}" and sha == native["artifact_sha256"]
           and f"Artifact {name} has been successfully uploaded! Final size is {size} bytes. Artifact ID is {oid}" in lines
           and lines[-1].endswith(f"/actions/runs/{run}/artifacts/{oid}"), "upload provenance")
     for key in ("manifest_sha256", "first_offset", "end_offset_exclusive", "changed_targets",
                 "built_modules", "unpacked_modules", "checkpoints"):
         check(record[key] == native[key], key + " in archive record")
+    check(record["batch_logs"] == len(receipt["commands"]) and record["setup_logs"] == 3
+          and record["checkpoint_members"] == members, "archive member counts")
     check(record["command_logs"] == log_count and record["log_bytes"] == log_bytes and
           record["built_events"] == events["Built"] and record["unpacked_events"] == events["Unpacked"]
           and record["project_names_sha256_sorted_utf8_lf"] == digest(("\n".join(sorted(modules)) + "\n").encode()),
@@ -154,11 +178,12 @@ def check_archive(manifest, evidence, leantar=None):
           == len(modules)-len(targets) and counts["initial_project_cache_only_observed"] == 0, "batch counts")
     log_count, log_bytes, events = check_logs(evidence, receipt, plan, groups)
 
-    native = decode((evidence / "native-receipt.json").read_bytes())
-    # Batch 0001 predates the separate upload receipt and job log excerpts.
-    if (evidence / "archive.json").exists() or (evidence / "job-events.log").exists():
-        check_upload(evidence, receipt, native, modules, log_count, log_bytes, events)
-    ledger = gzip.decompress((evidence / "native-traces.jsonl.gz").read_bytes())
+    # Preserve the published locations of the first batch's native receipt and traces.
+    first = digest(frozen) == FIRST_MANIFEST
+    native_file = evidence.parent / "receipt-0000.json" if first else evidence / "native-receipt.json"
+    ledger_file = evidence.parent / "traces-0000.jsonl.gz" if first else evidence / "native-traces.jsonl.gz"
+    native = decode(native_file.read_bytes())
+    ledger = gzip.decompress(ledger_file.read_bytes())
     traces = [decode(line) for line in ledger.splitlines()]
     check(native["passed"] is True and native["manifest_sha256"] == digest(frozen)
           and native["first_offset"] == plan["start"] and native["end_offset_exclusive"] == plan["next_start"]
@@ -175,13 +200,14 @@ def check_archive(manifest, evidence, leantar=None):
     check(sums.keys() == {cp + ".zip" for cp in groups} == {p.name for p in evidence.glob("checkpoint-*.zip")}
           and [cp["path"] for cp in receipt["checkpoints"]] == list(groups), "checkpoint inventory")
     reports, replay = [], []
-    index = 0
+    index = members = 0
     for record in receipt["checkpoints"]:
         cp = record["path"]
         raw = (evidence / (cp + ".zip")).read_bytes()
         check(digest(raw) == sums[cp + ".zip"], cp + " ZIP SHA-256")
         with ZipFile(BytesIO(raw)) as archive:
             names = archive.namelist()
+            members += len(names)
             check(len(names) == len(set(names)) and {n for n in names if not n.startswith("stage/")}
                   == {"products.json", "full.jsonl", "SHA256SUMS"} and archive.testzip() is None, cp + " ZIP")
             view = Checkpoint(archive, cp)
@@ -203,6 +229,9 @@ def check_archive(manifest, evidence, leantar=None):
     check(native["groups"] == reports and index == len(traces) == native["trace_fields_matched"]
           and 3*index == native["facets_checked"] and native["trace_bytes_equal_original"]
           == sum(g["trace_bytes_match_original"] for g in reports), "native counts")
+    upload = (evidence / "archive.json", evidence / "job-events.log")
+    check(all(p.is_file() for p in upload), "missing upload receipt or job events")
+    check_upload(evidence, receipt, native, modules, log_count, log_bytes, events, members)
     if leantar:
         check(traces == replay, "independent trace replay")
     return dict(passed=True, manifest_sha256=digest(frozen), logs=log_count, checkpoints=len(groups),

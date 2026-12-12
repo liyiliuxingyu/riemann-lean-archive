@@ -1,0 +1,13 @@
+{
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "lean": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "project_modules": 3420,
+  "input_registrations": 3889,
+  "unique_mappings": 3421,
+  "duplicated_registrations": 468,
+  "stage_files": 3422,
+  "stage_bytes": 47256504,
+  "outputs_sha256": "f41c81ed92332aedee75a6746ff4acb8775cf81238670afd7ebf22f99d1b4ed0",
+  "sorted_inventory_sha256": "9357f921bef8209b285fc6bb26a3f08ebbfab265787fb5fbfa57853f8b084768",
+  "isolated_lake_roundtrip": true
+}

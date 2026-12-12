@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "artifact_sha256": "83173eaf0be433a36d687b949f6fbea6cf14e123f64a5fb935bf75e9df39e57a",
+  "manifest_sha256": "3aa936efc57d1eac38c11c666fb34bc558e72fc8bf8ddf9c75e1c7a2171be0d3",
+  "first_offset": 1536,
+  "end_offset_exclusive": 1570,
+  "changed_targets": 34,
+  "built_modules": 108,
+  "unpacked_modules": 108,
+  "checkpoints": 3,
+  "lean_release_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "leantar_sha256": "06d613dffd2a6fd996b095bfd835c2bb720886f9eb7e13ed2adddd7df4507bf3",
+  "leantar_version": "leantar 0.1.20",
+  "groups": [
+    {
+      "checkpoint": "checkpoint-1536",
+      "modules": 56,
+      "facet_bytes": {
+        "olean": 22790176,
+        "ilean": 1040069,
+        "c": 569216
+      },
+      "trace_dep_hash_and_outputs_match": 56,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1552",
+      "modules": 50,
+      "facet_bytes": {
+        "olean": 16853648,
+        "ilean": 736233,
+        "c": 221050
+      },
+      "trace_dep_hash_and_outputs_match": 50,
+      "trace_bytes_match_original": 0
+    },
+    {
+      "checkpoint": "checkpoint-1568",
+      "modules": 4,
+      "facet_bytes": {
+        "olean": 258920,
+        "ilean": 22242,
+        "c": 6628
+      },
+      "trace_dep_hash_and_outputs_match": 4,
+      "trace_bytes_match_original": 0
+    }
+  ],
+  "facets_checked": 330,
+  "trace_fields_matched": 110,
+  "trace_bytes_equal_original": 0,
+  "trace_rows_uncompressed_sha256": "849c0241c8406e1ebf77345e0be0a68f85410487da7fad5ca07d04fa3ceac641"
+}

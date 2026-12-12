@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+d884b565121036286996379c239ce246683847f56640a4fd95767f27208a9ef4  VolumeBound.lean
+'VolumeComparison.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VolumeComparison.chain' depends on axioms: [propext, Classical.choice, Quot.sound]

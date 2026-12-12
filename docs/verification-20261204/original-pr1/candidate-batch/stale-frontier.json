@@ -1,0 +1,30 @@
+{
+  "scope": "Only the initial --no-build log. Assumes all 13 plans and the slice are available. No new Lake run.",
+  "candidate": "550ee3100e5b5460da2d373a80a5fffe2c2377f2",
+  "initial_stale": 4436,
+  "stale_duplicate_import_edits": 4434,
+  "stale_in_batches": 1570,
+  "stale_in_slice": [
+    "Formalism.GammaFactorNonvanishing.GammaFactor",
+    "ReciprocityTheory.GaloisValuations.ContinuousConstSMulQuotient"
+  ],
+  "remaining_stale": 2864,
+  "remaining_names_sha256_sorted_utf8_lf": "f2241d95f10bab7336fba24916aac444868c01bda81b482e11b0c6addb4247c1",
+  "project_closure": 20228,
+  "already_in_checkpoint_plans": 172,
+  "additional_unchanged_prerequisites": 17192,
+  "additional_modules": 20056,
+  "at_most_three_additional_prerequisites": {
+    "targets": 215,
+    "additional_prerequisites": 339
+  },
+  "disjoint_population": 556,
+  "next_disjoint_window": {
+    "targets": 128,
+    "prerequisites": 270,
+    "unique_modules": 398,
+    "max_prerequisites_per_target": 6,
+    "manifest_sha256": "b858e61927c0ec6cdf2053e8799f37c5075c3c2ae77659b3732a07c17c30bccb",
+    "verified_git_references": 802
+  }
+}

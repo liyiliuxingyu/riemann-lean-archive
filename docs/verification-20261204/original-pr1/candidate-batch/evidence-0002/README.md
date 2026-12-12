@@ -30,3 +30,7 @@ unzip checkpoint-0256.zip -d recovered-0256
 ```
 
 在相同候选工程和锁定依赖环境中执行 `lake cache unstage /absolute/path/to/recovered-0256/stage` 可导入首组。其余各组的起点为 272、288、304、320、336、352、368。下一批从零基偏移 384 开始。
+
+## 2026 年 12 月 12 日补充复核
+
+重新取得原始附件并核对上传摘要、字节数和 ZIP 校验值。保存了[作业摘录](job-events.log)、[归档记录](archive.json)及[完整命令日志](command-logs.tar.xz)。[逐项比较](interfaces.jsonl.gz)覆盖全部 256 个模块的 921 条声明。比较使用公开基线和本批实际解包的候选编译产物，方法见[全组说明](../README.md)。

@@ -14,3 +14,7 @@ lake cache unstage /absolute/path/to/recovered-0000/stage
 ```
 
 `products.json` 逐模块保存源码对象、归档名、三个产物摘要及原始 trace 摘要。托管收据给出这些产物在冷恢复前后的一致性。本次复核读取已生成的日志及归档，保留源码重编与冷恢复各自的证据。复核范围为这 256 个项目模块。原始基线和候选全树的独立源码重编均另行验收。
+
+## 2026 年 12 月 12 日补充复核
+
+重新取得原始附件并核对上传摘要、字节数和 ZIP 校验值。保存了[作业摘录](job-events.log)、[归档记录](archive.json)及[完整命令日志](command-logs.tar.xz)。[逐项比较](interfaces.jsonl.gz)覆盖全部 256 个模块的 736 条声明。比较使用公开基线和本批实际解包的候选编译产物，方法见[全组说明](../README.md)。

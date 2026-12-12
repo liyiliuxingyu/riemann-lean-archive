@@ -15,3 +15,7 @@ unzip checkpoint-0128.zip -d recovered-0128
 从同一候选工程和锁定依赖环境执行 `lake cache unstage /absolute/path/to/recovered-0128/stage` 可以导入这组检查点。排序表的下一处零基偏移为 256。两批的覆盖数均按模块去重，候选全工程仍有 175,188 个模块，整体 Main 的逐源重编另行验收。
 
 [完整命令日志](command-logs.tar.xz)含运行工件的 104 份批次日志及 3 份环境准备日志，按原路径保留。原 gzip 成员展开为日志正文，所有 107 份正文均已重新读回，与工件对应成员的解压字节逐一比较。包内的 `LOGS.json` 同时列出原成员 SHA-256、正文长度与 SHA-256。只查看某次调用可使用 `tar -xOf command-logs.tar.xz candidate-batch-evidence/logs/checkpoint-0128-00-compile.log`。
+
+## 2026 年 12 月 12 日补充复核
+
+重新取得原始附件并核对上传摘要、字节数和 ZIP 校验值。保存了[作业摘录](job-events.log)、[归档记录](archive.json)及[完整命令日志](command-logs.tar.xz)。[逐项比较](interfaces.jsonl.gz)覆盖全部 256 个模块的 902 条声明。比较使用公开基线和本批实际解包的候选编译产物，方法见[全组说明](../README.md)。

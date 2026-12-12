@@ -41,7 +41,7 @@ python3 tools/verify_compact_delivery.py --output /tmp/compact-delivery-check.js
 
 工具要求 Python 3.11+ 与 Git，使用标准库。它检查缺失、多余的紧凑源文件、字节变化、错误的目录对象、CI 报告和被测输入之间的不一致；失败返回非零。验证器的 17 个小型正负例记录见[测试记录](../audits/repository_completeness_20261126/integrity_guard_cases.json)，[测试源码](../audits/repository_completeness_20261126/check_integrity_guard_cases.py)可复跑。这项快速检查不会重新运行 Lean。
 
-交付 CI 还对照[紧凑版验收日志](compact-comparator/run-48546471916/README.md)检查传输摘要与最终接受行，并对[候选批次](verification-20261204/original-pr1/candidate-batch/README.md) 0001、0002 的已存命令日志、逐名编译及恢复事件、检查点、映射和收据做离线核对。重新解包 `.ltar` 的字节验证需要指定固定的 `leantar`，单独执行。
+交付 CI 还对照[紧凑版验收日志](compact-comparator/run-48546471916/README.md)检查传输摘要与最终接受行，并对[候选批次](verification-20261204/original-pr1/candidate-batch/README.md) 0000–0012 的全部命令参数、日志、逐名事件、上传记录及检查点做离线核对。另核对固定顺序和逐声明比较记录，按模块去重。CI 不重跑 Lean。独立解包与声明复算的命令见同一目录。
 
 ## 第三步：保存完整构建和五个出口的实际验收
 
